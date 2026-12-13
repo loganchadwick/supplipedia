@@ -1,0 +1,119 @@
+# Supplipedia
+
+A supplement reference built around a free stack checker, rather than around
+encyclopedia entries.
+
+## Why it is shaped like this
+
+The original Supplipedia was ~85 WordPress entries of around 425 words each,
+monetised with Amazon affiliate links. It earned nothing. Three reasons, none
+of which were fixable by rebuilding the same thing faster:
+
+1. **Amazon pays ~1% on Health & Personal Care.** A $30 bottle earns 30 cents.
+2. **The keywords are YMYL** — "ashwagandha benefits" is contested by Healthline,
+   WebMD, Examine and the Mayo Clinic, all with medical review boards.
+3. **AI Overviews absorb the clicks** for exactly this kind of definitional
+   health query.
+
+So this version changes the product, not the engine:
+
+- **The tool is the front door.** A stack checker is something people use,
+  return to, and send to other people. It is not a query an AI Overview can
+  answer, because the answer depends on what the user typed in.
+- **Content targets selection, not definition.** "Which magnesium should I
+  buy" has commercial intent and a buyer at the end of it. "What is magnesium"
+  does not.
+- **Affiliate links route to higher-commission programmes**, with Amazon kept
+  only as a fallback. See `lib/affiliates.ts`.
+- **Every factual claim is cited**, and entries that conclude "don't bother"
+  carry no purchase links at all.
+
+## Stack
+
+Next.js 16 (App Router, Turbopack) · React 19 · Tailwind v4 · TypeScript.
+No database, no API routes, no client-side analytics. 58 statically generated
+pages. The checker runs entirely in the browser.
+
+## Layout
+
+```
+app/
+  page.tsx                    homepage — hero, embedded checker, featured entries
+  stack-checker/page.tsx      the tool, with its methodology written out
+  supplements/page.tsx        A–Z index grouped by category
+  supplements/[slug]/page.tsx entry pages, statically generated per supplement
+  how-we-rate/page.tsx        evidence grading, editorial rules
+  disclosure/page.tsx         FTC affiliate disclosure
+  sitemap.ts, robots.ts
+components/
+  StackChecker.tsx            the whole tool — client component
+  Severity.tsx                severity badges, evidence meter
+data/
+  supplements.ts              47 entries: dose, timing, forms, flags, citations
+  nutrients.ts                upper intake limits (NIH Food and Nutrition Board)
+  interactions.ts             55 rules + 23 medication classes
+lib/
+  engine.ts                   the analysis: limits, interactions, doses, schedule
+  affiliates.ts               every outbound commercial link is built here
+  related.ts                  reverse lookups for entry pages
+  types.ts
+```
+
+## How the engine works
+
+`analyseStack(items, medications)` runs four passes:
+
+1. **Dose summation.** Each supplement declares what it contributes to a
+   canonical nutrient key. Multivitamins declare a whole profile. Totals are
+   compared against Tolerable Upper Intake Levels. This catches the duplication
+   that nobody notices.
+2. **Interaction matching.** Rules match on slugs *or* on flags
+   (`antiplatelet`, `serotonergic`, `hepatotoxic-risk`, …), so a rule written
+   once covers every supplement carrying that property. A pair rule requires
+   two distinct products.
+3. **Medication rules.** Same matcher, keyed to 23 drug classes.
+4. **Schedule building.** Assigns each item to a slot, separating things that
+   block each other — iron fasted, calcium at dinner, fat-soluble grouped into
+   one fatty meal.
+
+### Adding a supplement
+
+Append to `data/supplements.ts`. The index page, entry page, sitemap, search
+and checker all pick it up with no further changes. Give it the right `flags`
+and it inherits every relevant interaction rule automatically.
+
+## Before going live
+
+- [ ] **Affiliate IDs.** `lib/affiliates.ts` ships with placeholders
+      (`YOUR-IHERB-CODE`). Set `NEXT_PUBLIC_IHERB_TAG` and
+      `NEXT_PUBLIC_AMAZON_TAG`, or edit the file. Set `enabled: false` on any
+      programme you have not been accepted into.
+- [ ] **Check the Amazon Associates account.** It was likely closed for
+      inactivity — Amazon terminates accounts with no qualifying sales in 180
+      days.
+- [ ] **Set `NEXT_PUBLIC_SITE_URL`** so the sitemap and canonicals are right.
+- [ ] **Point the domain.** `supplipedia.com` currently resolves to the private
+      WordPress.com blog. Moving it means changing nameservers or A records at
+      the registrar — doing that takes the old site offline, so export the
+      WordPress content first if you want to keep it.
+- [ ] **Have a pharmacist read the interaction data.** It is sourced and
+      conservative, but one qualified pass over `data/interactions.ts` before
+      it is public is cheap and worth it. That review is also the single best
+      trust signal you can put in the footer.
+- [ ] **Medical reviewer byline.** The competitors all have one. It is the
+      biggest remaining gap for YMYL ranking.
+
+## Local development
+
+```bash
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # static generation of all 58 pages
+```
+
+## What is deliberately not here
+
+No newsletter popup, no cookie banner, no analytics, no "Shop now" grid, no
+house supplement brand. A reference whose recommendations are for sale is not
+a reference, and the whole position of this version is that it will tell you
+to skip things.

@@ -1,0 +1,121 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { SUPPLEMENTS } from "@/data/supplements";
+import { EvidenceMeter } from "@/components/Severity";
+
+export const metadata: Metadata = {
+  title: "How we rate evidence",
+  description:
+    "The four evidence grades used across Supplipedia, what each one means, and how we decide — including why we say to skip things.",
+  alternates: { canonical: "/how-we-rate" },
+};
+
+const GRADES = [
+  {
+    key: "strong",
+    when: "Multiple large randomised trials point the same way, and the mechanism is understood.",
+    examples: ["creatine", "vitamin-d3", "psyllium"],
+  },
+  {
+    key: "moderate",
+    when: "Several trials support it, but with meaningful limitations — small samples, soft endpoints, industry funding, or a large trial that disagreed.",
+    examples: ["fish-oil", "zinc", "magnesium-glycinate"],
+  },
+  {
+    key: "limited",
+    when: "The evidence is small-scale or has not replicated well. Plausible, unproven.",
+    examples: ["l-theanine", "coq10", "collagen-peptides"],
+  },
+  {
+    key: "weak",
+    when: "Large or well-designed trials found little or nothing, or the risks outweigh what has been shown.",
+    examples: ["ginkgo", "saw-palmetto", "vitamin-e"],
+  },
+];
+
+export default function HowWeRate() {
+  const counts = GRADES.map((g) => ({
+    ...g,
+    count: SUPPLEMENTS.filter((s) => s.evidence === g.key).length,
+  }));
+
+  return (
+    <div className="mx-auto max-w-3xl px-5 py-14">
+      <h1 className="font-serif text-4xl font-semibold tracking-tight text-ink">
+        How we rate evidence
+      </h1>
+      <p className="mt-4 text-lg leading-relaxed text-ink-2">
+        Four grades, applied to the question &ldquo;does this do the thing it is
+        sold for?&rdquo; — not to whether it is safe, and not to whether it is
+        popular.
+      </p>
+
+      <div className="mt-10 space-y-5">
+        {counts.map((g) => (
+          <div key={g.key} className="rounded-xl border border-rule bg-white p-5">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <EvidenceMeter evidence={g.key} />
+              <span className="text-xs tabular-nums text-ink-3">
+                {g.count} of {SUPPLEMENTS.length} entries
+              </span>
+            </div>
+            <p className="mt-3 text-sm leading-relaxed text-ink-2">{g.when}</p>
+            <p className="mt-3 text-xs text-ink-3">
+              For example:{" "}
+              {g.examples.map((slug, i) => {
+                const s = SUPPLEMENTS.find((x) => x.slug === slug);
+                if (!s) return null;
+                return (
+                  <span key={slug}>
+                    {i > 0 && ", "}
+                    <Link
+                      href={`/supplements/${slug}`}
+                      className="underline underline-offset-2 hover:text-accent"
+                    >
+                      {s.name}
+                    </Link>
+                  </span>
+                );
+              })}
+            </p>
+          </div>
+        ))}
+      </div>
+
+      <section className="prose-entry mt-14">
+        <h2 className="mb-3 font-serif text-2xl font-semibold tracking-tight text-ink">
+          The rules we hold ourselves to
+        </h2>
+        <p>
+          <strong>A named trial beats a mechanism.</strong> Plenty of
+          supplements have a beautiful story about what they do in a petri dish
+          and no effect in a person. Where a large trial has tested the actual
+          claim, that trial decides the grade, whichever way it went.
+        </p>
+        <p>
+          <strong>Who paid matters.</strong> Where the positive trials are
+          funded by the manufacturer and the independent ones are null, we say
+          so in the entry. That pattern appears more than once on this site.
+        </p>
+        <p>
+          <strong>A negative verdict is a finding, not a gap.</strong> We would
+          rather tell you to keep your money. The affiliate links on entries we
+          recommend against are switched off, not optimised.
+        </p>
+        <p>
+          <strong>Every factual claim is sourced.</strong> Upper limits and
+          requirements come from the NIH Office of Dietary Supplements. Trial
+          results link to the paper. If an entry asserts something with no
+          citation, that is a defect — tell us.
+        </p>
+        <p>
+          <strong>We are not clinicians.</strong> This is a reference, compiled
+          from published sources. It is not a consultation, and it does not know
+          anything about you. Where a finding matters, the entry says to ask a
+          pharmacist, because a pharmacist will check your actual medication list
+          against your actual supplements for free.
+        </p>
+      </section>
+    </div>
+  );
+}
