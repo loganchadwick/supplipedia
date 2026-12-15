@@ -2,21 +2,28 @@ import type { MetadataRoute } from "next";
 import { SITE_URL as SITE } from "@/lib/site";
 
 /**
- * Currently disallowing everything.
+ * The reference pages are open to search engines. The stack checker is not.
  *
- * The interaction rules in data/interactions.ts have not been reviewed by a
- * pharmacist. The site is live and can be shared with anyone directly; it
- * just should not be picking up search traffic from people who would land on
- * a clinical-looking tool assuming someone qualified had checked it.
+ * The distinction is deliberate. Entry pages describe what the evidence says
+ * and cite it, which is ordinary published health reference material. The
+ * checker takes a person's own list of supplements and medications and tells
+ * them what to do about it — that is closer to advice, the consequences of an
+ * error are specific to the individual, and no clinician has reviewed the
+ * rules behind it.
  *
- * To publish: swap the rule below for `{ userAgent: "*", allow: "/" }` and
- * set robots.index/follow to true in app/layout.tsx. Those two must agree —
- * a noindex meta tag with an allow here, or the reverse, sends search
- * engines contradictory signals.
+ * To open the checker up once data/interactions.ts has been reviewed: remove
+ * the /stack-checker disallow below, and remove the per-page robots override
+ * in app/stack-checker/page.tsx. Those two must always agree.
  */
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: [{ userAgent: "*", disallow: "/" }],
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/stack-checker"],
+      },
+    ],
     sitemap: `${SITE}/sitemap.xml`,
   };
 }

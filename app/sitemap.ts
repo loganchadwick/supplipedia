@@ -6,7 +6,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   const staticPages = [
     { url: SITE, priority: 1 },
-    { url: `${SITE}/stack-checker`, priority: 0.9 },
     { url: `${SITE}/supplements`, priority: 0.8 },
     { url: `${SITE}/how-we-rate`, priority: 0.5 },
     { url: `${SITE}/disclosure`, priority: 0.3 },

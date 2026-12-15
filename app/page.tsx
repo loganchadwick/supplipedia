@@ -1,31 +1,38 @@
-import { Suspense } from "react";
 import Link from "next/link";
-import StackChecker from "@/components/StackChecker";
-import { ReviewNotice } from "@/components/ReviewNotice";
-import { SUPPLEMENTS } from "@/data/supplements";
+import { SUPPLEMENTS, CATEGORY_LABELS } from "@/data/supplements";
 import { EvidenceMeter } from "@/components/Severity";
+import type { Category } from "@/lib/types";
 
-const CATCHES = [
+const PRINCIPLES = [
   {
-    stat: "40 mg",
-    title: "Duplicate dosing",
-    body: "Your multivitamin has 15 mg of zinc in it. Your zinc tablet has 50. Together you are over the upper limit, and chronic excess zinc depletes copper.",
+    heading: "A verdict, not a hedge",
+    body: "Every entry opens by saying who should actually bother and who should not. No supplement gets a paragraph of 'some studies suggest' in place of an answer.",
   },
   {
-    stat: "4 h",
-    title: "Timing conflicts",
-    body: "Calcium, iron and magnesium bind levothyroxine in the gut. Taken in the same hour, your thyroid dose is not the dose you think it is.",
+    heading: "The trial that settled it, by name",
+    body: "Where a large trial has tested the actual claim, we name it and say what it found — including when it found nothing. SELECT, GAIT, VITAL, CAMUS, the Ginkgo Evaluation of Memory study.",
   },
   {
-    stat: "100×",
-    title: "Hidden drug duplication",
-    body: "Red yeast rice is lovastatin under another name. Taken with a prescription statin it is double-dosing, and monacolin content varies up to a hundredfold between products.",
+    heading: "Which form, and which to avoid",
+    body: "Magnesium oxide is absorbed at roughly four percent. Plain turmeric is barely absorbed at all. The form on the label often matters more than the dose.",
   },
   {
-    stat: "½",
-    title: "Wasted absorption",
-    body: "Vitamins A, D, E, K, CoQ10 and fish oil all need dietary fat. Swallowed with morning coffee, a large share of what you paid for goes straight through.",
+    heading: "Nothing to sell you",
+    body: "No purchase links, no commission, no house brand. Telling you to skip something costs us nothing, which is the only thing that makes it worth reading.",
   },
+];
+
+const ORDER: Category[] = [
+  "vitamin",
+  "mineral",
+  "omega",
+  "performance",
+  "sleep",
+  "herb",
+  "amino-acid",
+  "joint",
+  "gut",
+  "other",
 ];
 
 export default function Home() {
@@ -40,109 +47,60 @@ export default function Home() {
     .map((s) => SUPPLEMENTS.find((x) => x.slug === s)!)
     .filter(Boolean);
 
-  const negativeCount = SUPPLEMENTS.filter((s) => s.evidence === "weak").length;
+  const negative = SUPPLEMENTS.filter((s) => s.evidence === "weak");
+
+  const categories = ORDER.map((cat) => ({
+    cat,
+    label: CATEGORY_LABELS[cat],
+    count: SUPPLEMENTS.filter((s) => s.category === cat).length,
+  })).filter((c) => c.count > 0);
 
   return (
     <>
       {/* hero */}
       <section className="border-b border-rule bg-paper-2">
-        <div className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
+        <div className="mx-auto max-w-6xl px-5 py-16 sm:py-24">
           <div className="max-w-3xl">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
-              Free · nothing leaves your browser
+              An independent supplement reference
             </p>
             <h1 className="mt-4 font-serif text-4xl font-semibold leading-[1.06] tracking-tight text-ink sm:text-display">
-              Check your supplement stack
-              <span className="block text-ink-3">before you buy more.</span>
+              What actually works,
+              <span className="block text-ink-3">and what to skip.</span>
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-2">
-              Most people taking five supplements are doubling up on two of
-              them, cancelling out a third, and wasting the money they spent on
-              a fourth. Add what you take — we flag the interactions, the
-              duplicate dosing and the timing conflicts, and tell you what to do
-              about each one.
+              {SUPPLEMENTS.length} supplements, each with a straight verdict,
+              the dose that was actually studied, which form to buy, and what
+              it clashes with. Every claim cited to the NIH Office of Dietary
+              Supplements, NCCIH, or a named clinical trial.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-ink-3">
-              <span className="flex items-center gap-2">
-                <span className="h-1.5 w-1.5 rounded-full bg-sev-synergy" aria-hidden />
-                {SUPPLEMENTS.length} supplements
-              </span>
-              <span className="flex items-center gap-2">
-                <span className="h-1.5 w-1.5 rounded-full bg-sev-synergy" aria-hidden />
-                23 medication classes
-              </span>
-              <span className="flex items-center gap-2">
-                <span className="h-1.5 w-1.5 rounded-full bg-sev-synergy" aria-hidden />
-                Every claim cited
-              </span>
-              <span className="flex items-center gap-2">
-                <span className="h-1.5 w-1.5 rounded-full bg-sev-synergy" aria-hidden />
-                No account, no email
-              </span>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link
+                href="/supplements"
+                className="rounded-md bg-accent px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-accent-2"
+              >
+                Browse all {SUPPLEMENTS.length} entries
+              </Link>
+              <Link
+                href="/how-we-rate"
+                className="rounded-md border border-rule bg-white px-5 py-2.5 text-sm font-medium text-ink-2 transition-colors hover:border-accent hover:text-accent"
+              >
+                How we rate evidence
+              </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* the tool */}
-      <section className="mx-auto max-w-6xl px-5 py-14">
-        <div className="mb-8">
-          <ReviewNotice />
-        </div>
-        <Suspense fallback={<div className="h-96" />}>
-          <StackChecker />
-        </Suspense>
-      </section>
-
-      {/* what it catches */}
-      <section className="border-y border-rule bg-paper-2">
-        <div className="mx-auto max-w-6xl px-5 py-16">
-          <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
-            What it catches
-          </h2>
-          <p className="mt-3 max-w-2xl text-ink-2">
-            None of these are exotic. They are the four things that go wrong in
-            almost every stack of more than three products.
-          </p>
-          <div className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2">
-            {CATCHES.map((c) => (
-              <div key={c.title} className="flex gap-5">
-                <span className="shrink-0 font-serif text-3xl font-semibold tabular-nums text-accent">
-                  {c.stat}
-                </span>
-                <div>
-                  <h3 className="font-semibold text-ink">{c.title}</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
-                    {c.body}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* featured entries */}
+      {/* featured */}
       <section className="mx-auto max-w-6xl px-5 py-16">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
-              Straight answers, one supplement at a time
-            </h2>
-            <p className="mt-3 max-w-2xl text-ink-2">
-              Every entry leads with a verdict, not a hedge: who should actually
-              bother, what the trials found, which form to buy and what it
-              clashes with.
-            </p>
-          </div>
-          <Link
-            href="/supplements"
-            className="shrink-0 rounded-md border border-rule bg-white px-3.5 py-2 text-sm font-medium text-ink-2 transition-colors hover:border-accent hover:text-accent"
-          >
-            All {SUPPLEMENTS.length} entries →
-          </Link>
-        </div>
-
+        <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
+          Start here
+        </h2>
+        <p className="mt-3 max-w-2xl text-ink-2">
+          The six people ask about most — two of which we recommend, and one of
+          which has a growing file of liver injury reports.
+        </p>
         <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((s) => (
             <Link
@@ -164,24 +122,72 @@ export default function Home() {
         </div>
       </section>
 
-      {/* positioning */}
+      {/* principles */}
+      <section className="border-y border-rule bg-paper-2">
+        <div className="mx-auto max-w-6xl px-5 py-16">
+          <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
+            How this is different
+          </h2>
+          <div className="mt-10 grid gap-x-10 gap-y-9 sm:grid-cols-2">
+            {PRINCIPLES.map((p, i) => (
+              <div key={p.heading} className="flex gap-5">
+                <span className="shrink-0 font-serif text-2xl font-semibold tabular-nums text-accent">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <div>
+                  <h3 className="font-semibold text-ink">{p.heading}</h3>
+                  <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
+                    {p.body}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* browse by category */}
+      <section className="mx-auto max-w-6xl px-5 py-16">
+        <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
+          Browse by category
+        </h2>
+        <div className="mt-7 flex flex-wrap gap-2.5">
+          {categories.map((c) => (
+            <Link
+              key={c.cat}
+              href={`/supplements#${c.cat}`}
+              className="rounded-full border border-rule bg-white px-4 py-2 text-sm font-medium text-ink-2 transition-colors hover:border-accent hover:text-accent"
+            >
+              {c.label}
+              <span className="ml-2 text-ink-3">{c.count}</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* negative findings */}
       <section className="border-t border-rule bg-accent">
         <div className="mx-auto max-w-3xl px-5 py-16 text-center">
           <h2 className="font-serif text-3xl font-semibold tracking-tight text-white">
             We will tell you to skip things
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-white/85">
-            {negativeCount} of the {SUPPLEMENTS.length} entries here conclude
-            that the evidence is weak or that large trials found nothing. That
-            is the point. A reference that recommends everything is a catalogue,
-            and a catalogue is not worth your trust.
+            {negative.length} of the {SUPPLEMENTS.length} entries here conclude
+            that the evidence is weak or that large trials found nothing. A
+            reference that recommends everything is a catalogue, and a
+            catalogue is not worth your trust.
           </p>
-          <Link
-            href="/how-we-rate"
-            className="mt-7 inline-block rounded-md bg-white px-5 py-2.5 text-sm font-semibold text-accent transition-colors hover:bg-paper-2"
-          >
-            How we rate evidence
-          </Link>
+          <div className="mt-7 flex flex-wrap justify-center gap-2">
+            {negative.slice(0, 8).map((s) => (
+              <Link
+                key={s.slug}
+                href={`/supplements/${s.slug}`}
+                className="rounded-full bg-white/10 px-3.5 py-1.5 text-sm text-white ring-1 ring-inset ring-white/25 transition-colors hover:bg-white/20"
+              >
+                {s.name}
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
     </>

@@ -10,6 +10,11 @@ export const metadata: Metadata = {
   description:
     "Add your supplements and medications and see interactions, duplicate dosing against upper limits, timing conflicts and a schedule. Free, no account, nothing leaves your browser.",
   alternates: { canonical: "/stack-checker" },
+  // Unlisted, not deleted. The tool still works for anyone with the link,
+  // but it stays out of search until the interaction rules behind it have
+  // been reviewed by a clinician. Remove this override and the matching
+  // disallow in app/robots.ts together.
+  robots: { index: false, follow: false },
 };
 
 export default function StackCheckerPage() {

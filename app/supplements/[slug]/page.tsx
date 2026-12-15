@@ -170,14 +170,10 @@ export default async function SupplementPage({
                 What it interacts with
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-ink-3">
-                Run your whole stack through the{" "}
-                <Link
-                  href={`/stack-checker?s=${sup.slug}:${sup.dose.typical}`}
-                  className="text-accent underline underline-offset-2"
-                >
-                  checker
-                </Link>{" "}
-                to see which of these actually apply to you.
+                Compiled from the sources listed at the foot of this page.
+                Not reviewed by a pharmacist — use it to find the question
+                worth asking, then ask someone who can see your full
+                medication list.
               </p>
 
               {interactions.length > 0 && (
@@ -342,12 +338,6 @@ export default async function SupplementPage({
                 </div>
               )}
             </dl>
-            <Link
-              href={`/stack-checker?s=${sup.slug}:${sup.dose.typical}`}
-              className="mt-5 block rounded-md bg-accent px-3 py-2.5 text-center text-sm font-semibold text-white transition-colors hover:bg-accent-2"
-            >
-              Check this against your stack
-            </Link>
           </div>
 
           {/* buy */}

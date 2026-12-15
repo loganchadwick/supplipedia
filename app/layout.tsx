@@ -13,24 +13,22 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Supplipedia — check your supplement stack before you buy more",
+    default: "Supplipedia — what actually works, and what to skip",
     template: "%s · Supplipedia",
   },
   description:
-    "A free stack checker that flags interactions, duplicate dosing and timing conflicts across your supplements and medications — plus straight answers on what each one actually does.",
+    "An independent supplement reference. A straight verdict on each one, the dose that was actually studied, which form to buy, and what it interacts with — every claim cited.",
   openGraph: {
     type: "website",
     siteName: "Supplipedia",
-    title: "Check your supplement stack before you buy more",
+    title: "What actually works, and what to skip",
     description:
-      "Flags interactions, duplicate dosing and timing conflicts across your supplements and medications.",
+      "An independent supplement reference. A verdict on each one, the studied dose, which form to buy, and what it interacts with.",
   },
-  // Deliberately noindex until data/interactions.ts has been reviewed by a
-  // pharmacist. The site stays live and shareable; it just does not collect
-  // people from search who would arrive assuming the output is vetted.
-  // To publish: set index and follow to true here, and remove the matching
-  // disallow in app/robots.ts. Those two must always agree.
-  robots: { index: false, follow: false },
+  // The reference pages are indexable: they are cited descriptive content.
+  // The stack checker is not — it sets its own noindex in
+  // app/stack-checker/page.tsx, and app/robots.ts disallows that one path.
+  robots: { index: true, follow: true },
 };
 
 function Header() {
@@ -59,10 +57,10 @@ function Header() {
             How we rate
           </Link>
           <Link
-            href="/stack-checker"
-            className="ml-1 rounded-md bg-accent px-3 py-1.5 font-medium text-white transition-colors hover:bg-accent-2"
+            href="/disclosure"
+            className="ml-1 rounded-md px-2.5 py-1.5 text-ink-2 transition-colors hover:bg-paper-3 hover:text-ink"
           >
-            Stack checker
+            Disclosure
           </Link>
         </nav>
       </div>
@@ -87,11 +85,6 @@ function Footer() {
           <div className="text-sm">
             <p className="font-medium text-ink">Site</p>
             <ul className="mt-2 space-y-1.5 text-ink-3">
-              <li>
-                <Link href="/stack-checker" className="hover:text-accent">
-                  Stack checker
-                </Link>
-              </li>
               <li>
                 <Link href="/supplements" className="hover:text-accent">
                   All supplements
