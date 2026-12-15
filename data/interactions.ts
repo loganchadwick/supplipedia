@@ -170,6 +170,39 @@ export const INTERACTION_RULES: InteractionRule[] = [
 
   /* ---------------- timing ---------------- */
   {
+    id: "green-tea-iron",
+    a: ["flag:iron-inhibitor"],
+    b: ["iron", "flag:contains-iron"],
+    severity: "timing",
+    title: "Green tea blocks iron absorption",
+    detail:
+      "Tea polyphenols bind non-heme iron in the gut and can cut absorption by more than half when taken in the same sitting. Concentrated extract does this more forcefully than brewed tea.",
+    action:
+      "Keep them at least an hour apart. If you are treating a diagnosed iron deficiency, take the iron fasted with vitamin C and the green tea extract with a different meal.",
+  },
+  {
+    id: "hormonal-stack",
+    a: ["flag:hormonal"],
+    b: ["flag:hormonal"],
+    severity: "caution",
+    title: "Two supplements acting on hormones",
+    detail:
+      "DHEA converts into testosterone and oestrogen; black cohosh and saw palmetto also act on hormonal pathways. Stacking them makes the net effect unpredictable, and none of them is inert.",
+    action:
+      "Take one at most. Anyone with a hormone-sensitive condition — including breast, ovarian or prostate cancer — should not take these without medical advice.",
+  },
+  {
+    id: "niacin-glucose",
+    a: ["niacin"],
+    b: ["flag:glucose-lowering"],
+    severity: "caution",
+    title: "Niacin works against your glucose-lowering supplement",
+    detail:
+      "High-dose niacin raises blood glucose and worsens insulin resistance — it was one of the harms found in HPS2-THRIVE. Pairing it with berberine or alpha-lipoic acid means two supplements pulling in opposite directions.",
+    action:
+      "Drop the high-dose niacin. The small amount in a B-complex is not the issue; standalone gram doses are.",
+  },
+  {
     id: "calcium-iron",
     a: ["calcium", "flag:contains-calcium"],
     b: ["iron", "flag:contains-iron"],
@@ -478,6 +511,17 @@ export const MEDICATION_RULES: MedicationRule[] = [
       "Berberine lowers glucose comparably to metformin itself, and alpha-lipoic acid improves insulin sensitivity. Stacked with metformin, blood sugar can drop further than intended.",
     action:
       "Monitor your blood glucose if you start one, and tell your prescriber — your medication dose may need reducing.",
+  },
+  {
+    id: "diabetes-niacin",
+    medication: "metformin",
+    conflicts: ["niacin", "flag:glucose-raising"],
+    severity: "caution",
+    title: "Niacin raises blood glucose",
+    detail:
+      "High-dose niacin worsens insulin resistance and raised the incidence of diabetes complications in HPS2-THRIVE. On diabetes medication it works directly against what you are treating.",
+    action:
+      "Avoid gram-dose niacin. Tell your prescriber if you take it, and monitor your glucose if you stop.",
   },
   {
     id: "insulin-glucose-lowering",

@@ -1234,6 +1234,429 @@ export const SUPPLEMENTS: Supplement[] = [
     ],
     buyKeys: ["brand-direct"],
   },
+
+  /* ---------------------------------------------------------------- */
+  /* Batch 2 — ported from the original Supplipedia and rewritten       */
+  /* ---------------------------------------------------------------- */
+  {
+    slug: "niacin",
+    name: "Niacin (B3)",
+    aka: ["Nicotinic acid", "Vitamin B3"],
+    category: "vitamin",
+    summary:
+      "Raises HDL impressively and improves no outcome whatsoever. Two large trials settled it.",
+    verdict:
+      "Do not take high-dose niacin for cholesterol. AIM-HIGH and HPS2-THRIVE both found no cardiovascular benefit on top of a statin, and HPS2-THRIVE found real harm. The 35 mg in a B-complex is a different thing and is fine.",
+    evidence: "weak",
+    evidenceNote:
+      "Niacin is the textbook case of a surrogate marker misleading everyone. It raises HDL by 20–25%, which for decades was assumed to mean fewer heart attacks. AIM-HIGH stopped early for futility. HPS2-THRIVE, with 25,673 patients, found no reduction in vascular events and a significant excess of diabetes, infection and bleeding. The HDL went up; the patients did not do better.",
+    dose: { low: 16, high: 35, unit: "mg", typical: 20, note: "Gram doses are a prescription-strength intervention, not a supplement" },
+    timing: "with-meal",
+    timingNote:
+      "With food. The flush — hot, red, itchy skin for 15–30 minutes — is harmless and fades with regular use.",
+    food: "better",
+    forms: [
+      { name: "Nicotinamide / niacinamide", note: "No flush, and no lipid effect either. Fine for meeting the RDA.", rating: "good" },
+      { name: "Nicotinic acid (immediate release)", note: "The flushing form used in the trials.", rating: "fine" },
+      { name: "Sustained-release niacin", note: "Less flushing, more hepatotoxicity. The worst of both.", rating: "avoid" },
+    ],
+    contributes: { niacin: 1 },
+    flags: ["b-vitamin", "hepatotoxic-risk", "glucose-raising"],
+    citations: [
+      ods("Niacin", "Niacin", "UL, flushing, forms"),
+      pubmed("25014686", "HPS2-THRIVE (NEJM 2014)", "No vascular benefit; excess diabetes, infection and bleeding"),
+      pubmed("22085343", "AIM-HIGH (NEJM 2011)", "Stopped early for futility despite raising HDL"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "same",
+    name: "SAMe",
+    aka: ["S-Adenosyl methionine", "Ademetionine"],
+    category: "amino-acid",
+    summary:
+      "One of the better-evidenced supplements for depression, and one of the riskiest to combine.",
+    verdict:
+      "Genuinely active — which is the problem. It raises serotonin, so combining it with an antidepressant risks serotonin syndrome, and it can trigger mania in people with bipolar disorder. Not a casual purchase.",
+    evidence: "moderate",
+    evidenceNote:
+      "Meta-analyses find SAMe superior to placebo for major depression and roughly comparable to tricyclic antidepressants, which is a stronger result than almost any other supplement in psychiatry. The caveats are substantial: trials are mostly short, many used injections rather than tablets, oral SAMe is unstable and poorly absorbed, and it is expensive. It has precipitated mania in people with undiagnosed bipolar disorder.",
+    dose: { low: 400, high: 1600, unit: "mg", typical: 800, note: "Enteric-coated only; plain SAMe degrades" },
+    timing: "empty-stomach",
+    timingNote:
+      "Fasted, and in the morning — it is activating and disrupts sleep for many people.",
+    food: "empty",
+    flags: ["serotonergic", "monoamine-active"],
+    citations: [
+      pubmed("27113121", "SAMe for depression — systematic review and meta-analysis", "Superior to placebo; comparable to tricyclics"),
+      nccih("sam-e", "SAMe", "Safety, interactions, mania risk"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "kava",
+    name: "Kava",
+    aka: ["Piper methysticum"],
+    category: "herb",
+    summary:
+      "It actually works for anxiety. It has also caused liver failure requiring transplant.",
+    verdict:
+      "The rare herb with a real, replicated anxiolytic effect — and a liver safety record bad enough that several countries banned it outright. If you use it, never with alcohol, never with other sedatives, and not for months on end.",
+    evidence: "moderate",
+    evidenceNote:
+      "The Cochrane review of 12 trials found kava significantly better than placebo for anxiety, with a modest effect size. Against that sit dozens of reports of severe hepatotoxicity, including fatalities and transplants, which led to bans or restrictions in Germany, Switzerland, France, Canada and the UK during the 2000s. The risk appears higher with acetone or ethanol extracts than with traditional water-based preparations, but it is not confined to them.",
+    dose: { low: 60, high: 280, unit: "mg", typical: 120, note: "Kavalactones. Water-extracted root only — never aerial parts" },
+    timing: "evening",
+    timingNote:
+      "Evening. Do not drive afterwards, and do not combine with alcohol — that pairing appears in several of the liver injury reports.",
+    food: "either",
+    flags: ["sedative", "hepatotoxic-risk", "anxiolytic"],
+    citations: [
+      pubmed("12535473", "Cochrane — Kava extract for treating anxiety", "Significant reduction versus placebo"),
+      nccih("kava", "Kava", "Hepatotoxicity and regulatory actions"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "green-tea-extract",
+    name: "Green Tea Extract",
+    aka: ["EGCG", "Camellia sinensis extract"],
+    category: "herb",
+    summary:
+      "Drinking green tea is fine. Concentrating it into a capsule is how people end up with liver injury.",
+    verdict:
+      "The fat-loss effect is trivial — a few extra calories a day. The liver risk at supplement doses is not. The EFSA concluded that 800 mg or more of EGCG daily from supplements is associated with liver damage. Drink the tea instead.",
+    evidence: "weak",
+    evidenceNote:
+      "Meta-analyses of green tea catechins for weight loss find reductions on the order of a kilogram over twelve weeks, which is close to noise. Meanwhile green tea extract is one of the most common botanical causes of drug-induced liver injury in Western case series, and the EFSA's 2018 opinion identified 800 mg/day of EGCG as the threshold of concern. Brewed tea has not shown the same signal — the dose and the matrix both differ.",
+    dose: { low: 100, high: 400, unit: "mg", typical: 200, note: "EGCG. Stay well below 800 mg/day, and take with food" },
+    timing: "with-meal",
+    timingNote:
+      "With food — fasted intake raises peak EGCG levels and appears to raise the liver risk. Keep it clear of iron supplements, which it inhibits.",
+    food: "required",
+    flags: ["hepatotoxic-risk", "stimulant-mild", "iron-inhibitor"],
+    citations: [
+      pubmed("30374196", "EFSA scientific opinion on green tea catechins", "Liver injury signal at ≥800 mg EGCG/day from supplements"),
+      pubmed("23235645", "Cochrane — Green tea for weight loss", "Small, not clinically meaningful"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "black-cohosh",
+    name: "Black Cohosh",
+    aka: ["Actaea racemosa", "Cimicifuga"],
+    category: "herb",
+    summary: "Mixed evidence for hot flushes, and a liver safety question that has not gone away.",
+    verdict:
+      "Trials disagree, and the better-designed ones are less positive. Regulators in the EU, UK and Australia require liver warnings on the label. If you try it and feel unwell, stop.",
+    evidence: "limited",
+    evidenceNote:
+      "The Cochrane review found insufficient evidence for menopausal symptoms, with substantial heterogeneity between trials. Case reports of hepatitis and liver failure led the EMA to require a warning, and Australia and the UK followed. Causation is contested — some cases involved misidentified species — but the regulatory consensus has been to warn rather than wait.",
+    dose: { low: 20, high: 80, unit: "mg", typical: 40, note: "Standardised extract" },
+    timing: "anytime",
+    timingNote: "No constraint. Stop at any sign of jaundice, dark urine or unexplained fatigue.",
+    food: "better",
+    flags: ["hepatotoxic-risk", "hormonal"],
+    citations: [
+      pubmed("22895968", "Cochrane — Black cohosh for menopausal symptoms", "Insufficient evidence of benefit"),
+      nccih("blackcohosh", "Black Cohosh", "Liver safety warnings"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "garcinia-cambogia",
+    name: "Garcinia Cambogia",
+    aka: ["Hydroxycitric acid", "HCA"],
+    category: "herb",
+    summary: "A television weight-loss phenomenon that failed in the one well-designed trial.",
+    verdict:
+      "Skip it. A randomised trial in JAMA found no difference from placebo, and it appears repeatedly in liver injury case series — including hepatitis severe enough to require transplant.",
+    evidence: "weak",
+    evidenceNote:
+      "Heymsfield's 1998 JAMA trial randomised 135 people and found garcinia produced no greater fat loss than placebo. Later meta-analyses found at most a kilogram of difference across low-quality studies. Garcinia-containing products are among the most frequently implicated botanicals in the US Drug-Induced Liver Injury Network, and HCA also has serotonergic activity, which adds an interaction risk to a supplement with no demonstrated benefit.",
+    dose: { low: 500, high: 1500, unit: "mg", typical: 1000 },
+    timing: "with-meal",
+    timingNote: "Not recommended at any timing.",
+    food: "better",
+    flags: ["hepatotoxic-risk", "serotonergic"],
+    citations: [
+      pubmed("9820262", "Garcinia cambogia for weight loss — randomised trial (JAMA 1998)", "No difference from placebo"),
+      pubmed("28899970", "Hepatotoxicity associated with garcinia cambogia", "Liver injury case reports"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "dhea",
+    name: "DHEA",
+    aka: ["Dehydroepiandrosterone"],
+    category: "other",
+    summary: "A hormone sold as a supplement, with the side effects a hormone implies.",
+    verdict:
+      "This is not a vitamin. It converts into testosterone and oestrogen, and the effects follow — acne, hair loss, facial hair in women, suppressed natural production. Banned by WADA. Evidence of benefit outside diagnosed adrenal insufficiency is thin.",
+    evidence: "limited",
+    evidenceNote:
+      "DHEA replacement helps in adrenal insufficiency, where there is a genuine deficiency to correct. In healthy older adults, trials of DHEA for strength, cognition and wellbeing have been largely null. Because it is an androgen precursor, it is prohibited in competitive sport and carries theoretical concerns in hormone-sensitive cancers. It is prescription-only in much of Europe for exactly these reasons.",
+    dose: { low: 25, high: 50, unit: "mg", typical: 25 },
+    timing: "morning",
+    timingNote: "Morning, mirroring the natural rhythm.",
+    food: "either",
+    flags: ["hormonal", "hepatotoxic-risk"],
+    citations: [
+      nccih("dhea", "DHEA", "Evidence and safety"),
+      pubmed("17062768", "DHEA in elderly women and men — randomised trial (NEJM 2006)", "No benefit on body composition or quality of life"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "bacopa",
+    name: "Bacopa Monnieri",
+    aka: ["Brahmi"],
+    category: "herb",
+    summary: "One of the few nootropics with replicated human memory data, and it takes three months.",
+    verdict:
+      "Modest but real improvement in memory acquisition, consistently found after 12 weeks — not after one dose. GI upset is common. Take it with food and give it the full course or don't bother.",
+    evidence: "moderate",
+    evidenceNote:
+      "Meta-analyses of randomised trials find Bacopa improves speed of attention and memory acquisition, with effects emerging around the 12-week mark. The effect sizes are small and most trials are modest in size, but the direction is consistent — which is more than most cognitive supplements manage. Cramping, nausea and loose stools affect a meaningful minority.",
+    dose: { low: 300, high: 600, unit: "mg", typical: 300, note: "Standardised to 45–55% bacosides" },
+    timing: "with-meal",
+    timingNote: "With food — the GI side effects are much worse fasted.",
+    food: "required",
+    flags: ["cholinergic", "sedative-mild"],
+    citations: [
+      pubmed("24252493", "Bacopa monnieri and cognition — meta-analysis", "Improved memory acquisition and attention speed"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "lions-mane",
+    name: "Lion's Mane",
+    aka: ["Hericium erinaceus"],
+    category: "herb",
+    summary: "One small Japanese trial, endlessly cited, never properly replicated.",
+    verdict:
+      "Nearly every claim traces back to a 2009 trial of 30 older adults with mild cognitive impairment, where the benefit disappeared once supplementation stopped. Interesting, unproven, and low risk.",
+    evidence: "limited",
+    evidenceNote:
+      "Mori's 2009 trial found improved cognitive scores over 16 weeks in 30 participants, with scores falling back after a four-week washout. The nerve growth factor mechanism is demonstrated in cell culture and rodents, not in humans. Larger trials have not followed in the fifteen years since, which for a supplement this popular is itself informative.",
+    dose: { low: 500, high: 3000, unit: "mg", typical: 1000, note: "Fruiting body extract, not mycelium on grain" },
+    timing: "anytime",
+    timingNote: "No constraint.",
+    food: "either",
+    flags: [],
+    citations: [
+      pubmed("18844328", "Improving effects of Hericium erinaceus on mild cognitive impairment", "Benefit over 16 weeks in 30 subjects; lost after washout"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "resveratrol",
+    name: "Resveratrol",
+    category: "other",
+    summary: "The red wine molecule. The dose in a glass of wine is about a thousandth of what trials use.",
+    verdict:
+      "The lifespan story came from yeast, worms and flies, and did not survive contact with humans. Poorly absorbed, and the field's most cited researcher had papers retracted for data manipulation. Skip it.",
+    evidence: "weak",
+    evidenceNote:
+      "Resveratrol activates sirtuins in model organisms and extends lifespan in some of them. Human trials of metabolic and cardiovascular endpoints have been small and largely null, and a prospective cohort found no association between resveratrol intake and mortality. Oral bioavailability is under 1% because it is conjugated almost immediately. The sirtuin-ageing field was also damaged by the retraction of multiple papers from Dipak Das in 2012.",
+    dose: { low: 150, high: 500, unit: "mg", typical: 250 },
+    timing: "with-meal",
+    timingNote: "With a fat-containing meal, for what little absorption there is.",
+    food: "required",
+    fatSoluble: true,
+    flags: ["fat-soluble", "antiplatelet-mild", "cyp-inhibitor-mild"],
+    citations: [
+      pubmed("24819398", "Resveratrol levels and all-cause mortality in older adults (JAMA Intern Med 2014)", "No association with mortality, cancer or cardiovascular disease"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "quercetin",
+    name: "Quercetin",
+    category: "other",
+    summary: "Impressive in a test tube, barely absorbed in a person.",
+    verdict:
+      "A flavonoid with wide in-vitro activity and bioavailability of a few percent. Trials in humans show small effects on blood pressure at best. It also inhibits CYP3A4, so it raises levels of other drugs.",
+    evidence: "limited",
+    evidenceNote:
+      "Meta-analyses find a reduction in blood pressure of a few mmHg at doses above 500 mg, and little else reliable. The gap between the laboratory literature and the clinical literature is wide, and it is explained mostly by absorption. The COVID-era claims rested on cell culture work that did not translate.",
+    dose: { low: 500, high: 1000, unit: "mg", typical: 500 },
+    timing: "with-meal",
+    timingNote: "With food. Often sold with bromelain or vitamin C to aid absorption.",
+    food: "better",
+    flags: ["cyp-inhibitor", "blood-pressure-lowering"],
+    citations: [
+      pubmed("27405810", "Quercetin and blood pressure — meta-analysis", "Small reduction at doses above 500 mg"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "elderberry",
+    name: "Elderberry",
+    aka: ["Sambucus nigra"],
+    category: "herb",
+    summary: "Small trials suggest shorter colds. The trials are small and mostly industry-funded.",
+    verdict:
+      "Plausible and low risk at normal doses. The evidence is a handful of modest trials, several funded by the manufacturer of the extract being tested. Never eat raw elderberries — they are toxic uncooked.",
+    evidence: "limited",
+    evidenceNote:
+      "A meta-analysis of four randomised trials found elderberry reduced upper respiratory symptom duration, but the total sample was under 200 people and funding ties were common. There is also a theoretical immune-stimulation concern in autoimmune disease and with immunosuppressants, which is poorly studied rather than disproven.",
+    dose: { low: 300, high: 1200, unit: "mg", typical: 600, note: "Standardised extract; syrups vary enormously" },
+    timing: "anytime",
+    timingNote: "At the first sign of symptoms, not continuously.",
+    food: "either",
+    flags: ["immunomodulator"],
+    citations: [
+      pubmed("30670267", "Elderberry supplementation for upper respiratory symptoms — meta-analysis", "Reduced symptom duration across four small trials"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "bcaa",
+    name: "BCAAs",
+    aka: ["Branched-chain amino acids", "Leucine, isoleucine, valine"],
+    category: "performance",
+    summary: "Three of the nine amino acids you need. Muscle requires all nine.",
+    verdict:
+      "Superseded. You cannot build muscle protein from three amino acids any more than you can build a wall from three bricks and a plan. If you already eat enough protein, BCAAs add nothing; if you don't, whole protein fixes it better and cheaper.",
+    evidence: "weak",
+    evidenceNote:
+      "BCAAs raise muscle protein synthesis acutely, which is where the marketing comes from, but the response is lower than with complete protein containing all essential amino acids, because synthesis stalls on whichever amino acid runs out first. Trials against an equivalent dose of whey consistently favour whey. The one remaining niche is fasted training on a very low protein intake.",
+    dose: { low: 5, high: 20, unit: "g", typical: 10 },
+    timing: "anytime",
+    timingNote: "Timing is not the issue; total daily protein is.",
+    food: "either",
+    flags: ["protein"],
+    citations: [
+      pubmed("28852372", "BCAAs do not maximally stimulate muscle protein synthesis", "Submaximal response versus complete protein"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "l-carnitine",
+    name: "L-Carnitine",
+    category: "amino-acid",
+    summary: "Moves fat into mitochondria, which does not mean it makes you lose fat.",
+    verdict:
+      "The fat-burning logic is a mechanism, not a result. Trials show little. Gut bacteria also convert carnitine to TMAO, a metabolite associated with cardiovascular risk — not proven to cause harm, but not nothing either.",
+    evidence: "limited",
+    evidenceNote:
+      "Meta-analyses of carnitine for weight loss find around a kilogram of difference, concentrated in lower-quality studies. There is better evidence in specific clinical contexts — haemodialysis, diagnosed carnitine deficiency, some cardiac settings. The TMAO pathway is a genuine open question: carnitine from red meat and supplements is converted by gut microbiota into a compound linked to atherosclerosis in observational work.",
+    dose: { low: 500, high: 2000, unit: "mg", typical: 1000 },
+    timing: "with-meal",
+    timingNote: "With carbohydrate, which improves muscle uptake.",
+    food: "better",
+    flags: [],
+    citations: [
+      pubmed("23435695", "Intestinal microbiota metabolism of L-carnitine and atherosclerosis (Nat Med 2013)", "TMAO pathway"),
+      pubmed("26813529", "L-carnitine and weight loss — meta-analysis", "Small effect, low-quality studies"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "casein-protein",
+    name: "Casein Protein",
+    category: "performance",
+    summary: "Slow-digesting milk protein. Useful mainly as a way to eat protein before bed.",
+    verdict:
+      "Fine, unremarkable, and not meaningfully better than whey or food. The overnight-recovery angle has modest support. Buy on price and taste.",
+    evidence: "moderate",
+    evidenceNote:
+      "Casein forms a gel in the stomach and releases amino acids over several hours, versus whey's sharper spike. Pre-sleep casein does increase overnight muscle protein synthesis in trials, though whether that translates into more muscle over months is less clear. As with whey, total daily protein dominates.",
+    dose: { low: 20, high: 40, unit: "g", typical: 30 },
+    timing: "evening",
+    timingNote: "Before bed, if you are using it for the slow-release property.",
+    food: "either",
+    flags: ["protein"],
+    citations: [
+      pubmed("22330017", "Pre-sleep protein ingestion and overnight muscle protein synthesis", "Increased overnight synthesis rates"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "mct-oil",
+    name: "MCT Oil",
+    aka: ["Medium-chain triglycerides", "C8", "Caprylic acid"],
+    category: "other",
+    summary: "Absorbed differently from other fats. Still fats, still calories.",
+    verdict:
+      "Raises blood ketones reliably, which matters if you are managing a ketogenic diet or certain neurological conditions. For general fat loss the effect is marginal, and it causes cramping and diarrhoea above a couple of tablespoons.",
+    evidence: "limited",
+    evidenceNote:
+      "MCTs bypass normal fat digestion and go to the liver, where they are converted to ketones. Meta-analyses of MCT for weight loss show about half a kilogram over several weeks versus long-chain fats — real but small, and achieved by replacing other fats rather than adding. GI tolerance is the practical limit.",
+    dose: { low: 5, high: 30, unit: "g", typical: 15, note: "Start at 5 g. Jumping straight to a tablespoon is a memorable mistake" },
+    timing: "morning",
+    timingNote: "With or without food; tolerance is better when split across the day.",
+    food: "either",
+    flags: [],
+    citations: [
+      pubmed("25636220", "MCT versus LCT and body composition — meta-analysis", "Modest reduction in body weight"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "chromium",
+    name: "Chromium Picolinate",
+    category: "mineral",
+    summary: "Marketed for blood sugar and cravings; trials keep coming back empty.",
+    verdict:
+      "Deficiency is essentially unheard of on a normal diet, and supplementation has not reliably improved glucose control or body weight in people who are not deficient. Harmless, pointless.",
+    evidence: "weak",
+    evidenceNote:
+      "Cochrane found no reliable evidence that chromium improves glycaemic control in type 2 diabetes. Weight loss meta-analyses show differences under a kilogram, within the range explained by publication bias. The picolinate form has drawn some theoretical DNA-damage concerns in vitro, which have not been borne out clinically.",
+    dose: { low: 35, high: 200, unit: "mcg", typical: 200 },
+    timing: "with-meal",
+    timingNote: "With food.",
+    food: "better",
+    contributes: { chromium: 1 },
+    flags: ["mineral", "glucose-lowering"],
+    citations: [
+      ods("Chromium", "Chromium", "Requirement, deficiency rarity"),
+      pubmed("23979591", "Chromium for type 2 diabetes — Cochrane review", "No reliable glycaemic benefit"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "chondroitin",
+    name: "Chondroitin",
+    category: "joint",
+    summary: "The other half of the glucosamine tablet, with the same disappointing trial.",
+    verdict:
+      "GAIT tested it alone and with glucosamine and found neither beat placebo overall. Later analyses are split along funding lines. Low risk, low expectation.",
+    evidence: "weak",
+    evidenceNote:
+      "The NIH-funded GAIT trial found chondroitin no better than placebo for knee osteoarthritis pain, including in combination with glucosamine. Some European trials of pharmaceutical-grade chondroitin report structural benefit on joint space narrowing, but those used a regulated preparation unlike most supplements, and independent replication is limited.",
+    dose: { low: 800, high: 1200, unit: "mg", typical: 1200 },
+    timing: "with-meal",
+    timingNote: "With food.",
+    food: "better",
+    flags: ["warfarin-interacting"],
+    citations: [
+      pubmed("16495392", "GAIT trial (NEJM 2006)", "No benefit over placebo, alone or combined"),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "msm",
+    name: "MSM",
+    aka: ["Methylsulfonylmethane"],
+    category: "joint",
+    summary: "A sulphur compound with a handful of small, mostly positive, mostly weak trials.",
+    verdict:
+      "Cheap and well tolerated, with small trials suggesting modest pain reduction in knee osteoarthritis. Nothing large or independent enough to be confident about.",
+    evidence: "limited",
+    evidenceNote:
+      "Several randomised trials of 50–100 participants report reductions in pain and stiffness over 12 weeks at 3–6 g daily. Sample sizes are small, blinding is imperfect given the taste, and no large independent trial has been run. The safety record is good.",
+    dose: { low: 1500, high: 6000, unit: "mg", typical: 3000 },
+    timing: "split",
+    timingNote: "Split into two doses with food.",
+    food: "better",
+    flags: [],
+    citations: [
+      pubmed("16309928", "MSM in knee osteoarthritis — randomised controlled trial", "Reduced pain and physical function impairment"),
+    ],
+    buyKeys: [],
+  },
 ];
 
 export const BY_SLUG: Record<string, Supplement> = Object.fromEntries(
