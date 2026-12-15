@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SUPPLEMENTS } from "@/data/supplements";
-
-const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://supplipedia.com";
+import { SITE_URL as SITE } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
