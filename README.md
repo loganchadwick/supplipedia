@@ -88,9 +88,17 @@ and it inherits every relevant interaction rule automatically.
       (`YOUR-IHERB-CODE`). Set `NEXT_PUBLIC_IHERB_TAG` and
       `NEXT_PUBLIC_AMAZON_TAG`, or edit the file. Set `enabled: false` on any
       programme you have not been accepted into.
-- [ ] **Check the Amazon Associates account.** It was likely closed for
-      inactivity — Amazon terminates accounts with no qualifying sales in 180
-      days.
+- [x] ~~Check the Amazon Associates account.~~ **Confirmed closed.** Amazon
+      rejected/closed `supplipedia-20` on 6 Nov 2024 for not reaching three
+      qualifying purchases, and paid out a final $0.28 in Jan 2025. The Amazon
+      programme is therefore `enabled: false` in `lib/affiliates.ts`.
+      Reapplying is possible, but the clock restarts: three qualifying sales
+      within 180 days of approval or it closes again. Not worth it before
+      there is traffic.
+- [ ] **Confirm the domain still exists.** `supplipedia.com` was registered
+      through WordPress.com on 2024-05-09 and was due to renew 2026-05-09.
+      Whether that renewal went through is unconfirmed — check
+      WordPress.com → Upgrades → Domains before planning anything around it.
 - [ ] **Set `NEXT_PUBLIC_SITE_URL`** so the sitemap and canonicals are right.
 - [ ] **Point the domain.** `supplipedia.com` currently resolves to the private
       WordPress.com blog. Moving it means changing nameservers or A records at

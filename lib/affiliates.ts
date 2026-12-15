@@ -59,9 +59,14 @@ export const PROGRAMS: Program[] = [
     name: "Amazon",
     commission: "~1% on Health & Personal Care — the reason the old site earned nothing",
     tag: env("NEXT_PUBLIC_AMAZON_TAG", "YOUR-AMZN-TAG"),
-    enabled: true,
+    // Off: the supplipedia-20 Associates account was closed by Amazon in
+    // November 2024 for not reaching three qualifying purchases, with a final
+    // payment of $0.28 in January 2025. Links under a closed tag still
+    // resolve but pay nothing, which is worse than no link at all.
+    // Re-enable only after a new application has actually been approved.
+    enabled: false,
     label: "Check price on Amazon",
-    note: "Kept only as a fallback. At 1% you need roughly ten times the traffic for the same revenue.",
+    note: "Disabled. The previous Associates account was closed for inactivity; reapplying requires three qualifying sales within 180 days of approval.",
     buildUrl: (q, tag) =>
       `https://www.amazon.com/s?k=${encodeURIComponent(q)}&tag=${tag}`,
   },
