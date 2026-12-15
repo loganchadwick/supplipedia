@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import StackChecker from "@/components/StackChecker";
+import { ReviewNotice } from "@/components/ReviewNotice";
 import { SUPPLEMENTS } from "@/data/supplements";
 import { INTERACTION_RULES, MEDICATION_RULES } from "@/data/interactions";
 
@@ -69,7 +70,11 @@ export default function StackCheckerPage() {
         </dl>
       </header>
 
-      <div className="mt-12">
+      <div className="mt-8">
+        <ReviewNotice />
+      </div>
+
+      <div className="mt-10">
         <Suspense fallback={<div className="h-96" />}>
           <StackChecker />
         </Suspense>

@@ -25,7 +25,12 @@ export const metadata: Metadata = {
     description:
       "Flags interactions, duplicate dosing and timing conflicts across your supplements and medications.",
   },
-  robots: { index: true, follow: true },
+  // Deliberately noindex until data/interactions.ts has been reviewed by a
+  // pharmacist. The site stays live and shareable; it just does not collect
+  // people from search who would arrive assuming the output is vetted.
+  // To publish: set index and follow to true here, and remove the matching
+  // disallow in app/robots.ts. Those two must always agree.
+  robots: { index: false, follow: false },
 };
 
 function Header() {
@@ -116,8 +121,8 @@ function Footer() {
         </div>
         <div className="hairline mt-10 pt-6 text-xs text-ink-3">
           <p>
-            © Supplipedia. Some links are affiliate links; we earn a
-            commission at no extra cost to you. See the{" "}
+            © Supplipedia. This site carries no affiliate links and earns
+            nothing from what you decide to take. See the{" "}
             <Link href="/disclosure" className="underline hover:text-accent">
               disclosure
             </Link>

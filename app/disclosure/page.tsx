@@ -18,17 +18,28 @@ export default function Disclosure() {
       <div className="prose-entry mt-6">
         <p>
           <strong>
-            Supplipedia earns commission when you buy through some of the links
-            on this site.
+            Right now, Supplipedia carries no affiliate links and earns no
+            money.
           </strong>{" "}
-          It costs you nothing extra — the retailer pays it out of their margin.
-          This is required disclosure under the US Federal Trade
-          Commission&rsquo;s endorsement guidelines, and it is on every page
-          that carries a commercial link, not buried here.
+          There is nothing on this site that pays us if you buy something. No
+          purchase buttons, no tracking codes, no commission.
+        </p>
+        <p>
+          That is a deliberate choice rather than an oversight. A reference
+          site that earns money when you buy supplements has an interest in
+          you buying supplements, and this one is built largely around telling
+          people which ones to skip. Until there is a way to fund it that does
+          not pull against that, it is funded by nobody.
+        </p>
+        <p>
+          If that changes, this page changes first, and every commercial link
+          will be labelled on the page it appears on — not disclosed only
+          here. The plumbing below is switched off; it is listed so you can see
+          exactly what would be turned on, and what it would pay us.
         </p>
 
         <h2 className="mb-3 mt-10 font-serif text-2xl font-semibold tracking-tight text-ink">
-          Programmes we are in
+          Programmes, all currently disabled
         </h2>
       </div>
 
@@ -65,10 +76,9 @@ export default function Disclosure() {
         </h2>
         <p>
           <strong>Links never decide the verdict.</strong> Entries are written
-          first, and the links are attached afterwards to whatever survived.
-          Where we conclude a supplement is not worth taking, there are no
-          purchase links on that page at all — look at the entries for vitamin
-          E, ginkgo or saw palmetto and you will find none.
+          first. If links are ever added, they attach afterwards to whatever
+          survived — and never to an entry that concludes a supplement is not
+          worth taking.
         </p>
         <p>
           <strong>We do not take payment for coverage.</strong> No brand has

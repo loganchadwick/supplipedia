@@ -724,15 +724,27 @@ export default function StackChecker() {
               </div>
             )}
 
-            <p className="mt-6 rounded-xl border border-rule bg-paper-2 px-4 py-3 text-xs leading-relaxed text-ink-3">
-              <strong className="font-semibold text-ink-2">
-                This is not medical advice.
-              </strong>{" "}
-              It does not know your kidney function, your pregnancy status, your
-              full medication list or your blood results. Interaction checks
-              like this one are something a pharmacist will do for you properly,
-              for free, in about five minutes.
-            </p>
+            <div className="mt-6 rounded-xl border border-sev-caution/30 bg-sev-caution-bg px-4 py-3.5">
+              <p className="text-xs font-semibold uppercase tracking-wider text-sev-caution">
+                Not clinically reviewed
+              </p>
+              <p className="mt-1.5 text-xs leading-relaxed text-ink-2">
+                These rules were compiled from published sources — the NIH
+                Office of Dietary Supplements, NCCIH and named trials — but{" "}
+                <strong className="font-semibold">
+                  no pharmacist or clinician has reviewed them
+                </strong>
+                . Citations make the underlying facts checkable; they do not
+                mean this output has been vetted. Treat anything flagged here
+                as a reason to ask someone qualified, not as an answer.
+              </p>
+              <p className="mt-2 text-xs leading-relaxed text-ink-2">
+                It also cannot know your kidney function, liver function,
+                pregnancy status, blood results or full medication list. A
+                pharmacist will run this same check properly, for free, in
+                about five minutes.
+              </p>
+            </div>
           </>
         )}
       </section>

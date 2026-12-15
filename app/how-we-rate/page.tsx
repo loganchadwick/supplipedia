@@ -99,8 +99,9 @@ export default function HowWeRate() {
         </p>
         <p>
           <strong>A negative verdict is a finding, not a gap.</strong> We would
-          rather tell you to keep your money. The affiliate links on entries we
-          recommend against are switched off, not optimised.
+          rather tell you to keep your money — and it costs us nothing to say
+          so, because this site carries no purchase links and earns nothing
+          from what you decide to take.
         </p>
         <p>
           <strong>Every factual claim is sourced.</strong> Upper limits and

@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import StackChecker from "@/components/StackChecker";
+import { ReviewNotice } from "@/components/ReviewNotice";
 import { SUPPLEMENTS } from "@/data/supplements";
 import { EvidenceMeter } from "@/components/Severity";
 
@@ -85,6 +86,9 @@ export default function Home() {
 
       {/* the tool */}
       <section className="mx-auto max-w-6xl px-5 py-14">
+        <div className="mb-8">
+          <ReviewNotice />
+        </div>
         <Suspense fallback={<div className="h-96" />}>
           <StackChecker />
         </Suspense>

@@ -1,15 +1,23 @@
 /**
- * Every outbound commercial link on the site is built here.
+ * Every outbound commercial link on the site would be built here.
  *
- * Why this file exists: the old Supplipedia linked to Amazon, where Health &
- * Personal Care pays roughly 1% commission. Switching a link destination
- * should be a one-line change here, not a find-and-replace across 85 posts.
+ * CURRENTLY THERE ARE NONE. Every programme below is disabled, so no page
+ * renders a purchase link.
  *
- * To go live you need to:
- *   1. Put your real tracking IDs in the `tag` fields below (or in env vars).
- *   2. Delete any program you have not actually been accepted into.
- *   3. Leave `rel` and `sponsored` alone — they are required by Google and
- *      the FTC respectively.
+ * Why: with no traffic, affiliate links earn nothing, while still making a
+ * reference site look like the affiliate content farms it is trying not to
+ * resemble. The cost is real and the revenue is zero, so they are off until
+ * there is an audience worth funding the site for — and until a decision has
+ * been made deliberately about how to do that.
+ *
+ * The plumbing is kept because it works and is tested. To turn commercial
+ * links back on: flip `enabled` to true on a programme you have actually been
+ * accepted into, put the real tracking ID in `tag`, and update
+ * app/disclosure/page.tsx and the footer in app/layout.tsx, which currently
+ * both state that the site carries no affiliate links.
+ *
+ * Do not remove `rel="sponsored nofollow"` from the rendered links: Google
+ * requires the first and the FTC the disclosure that goes with it.
  */
 
 export interface Program {
@@ -42,7 +50,7 @@ export const PROGRAMS: Program[] = [
     // Confirm the real rate in the network dashboard once approved.
     commission: "~5% base, higher during promotions",
     tag: env("NEXT_PUBLIC_IHERB_TAG", "YOUR-IHERB-CODE"),
-    enabled: true,
+    enabled: false,
     label: "Compare on iHerb",
     note: "Wide catalogue, ships internationally, pays on the full basket rather than per item.",
     buildUrl: (q, tag) =>
@@ -103,3 +111,6 @@ export function buyLinks(query: string, keys: string[] = []): BuyLink[] {
 /** Required by the FTC on or near every affiliate link. */
 export const DISCLOSURE_SHORT =
   "We earn a commission if you buy through these links. It does not change what we recommend, and it does not change your price.";
+
+/** True when any programme is live. Drives the footer and disclosure copy. */
+export const HAS_AFFILIATE_LINKS = PROGRAMS.some((p) => p.enabled);
