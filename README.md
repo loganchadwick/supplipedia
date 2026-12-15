@@ -99,7 +99,10 @@ and it inherits every relevant interaction rule automatically.
       through WordPress.com on 2024-05-09 and was due to renew 2026-05-09.
       Whether that renewal went through is unconfirmed — check
       WordPress.com → Upgrades → Domains before planning anything around it.
-- [ ] **Set `NEXT_PUBLIC_SITE_URL`** so the sitemap and canonicals are right.
+- [x] ~~Set `NEXT_PUBLIC_SITE_URL`.~~ No longer used. The canonical host is a
+      constant in `lib/site.ts` (`https://www.supplipedia.com`), so canonicals,
+      the sitemap and robots.txt cannot drift from what Vercel serves. Change
+      that one line to move the site to a different host.
 - [ ] **Point the domain.** `supplipedia.com` currently resolves to the private
       WordPress.com blog. Moving it means changing nameservers or A records at
       the registrar — doing that takes the old site offline, so export the

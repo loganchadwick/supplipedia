@@ -1,35 +1,20 @@
 /**
- * The canonical base URL for this deployment.
+ * The canonical base URL for this site.
  *
- * Order matters. Hard-coding supplipedia.com was wrong while the domain's
- * status is unresolved: it told search engines that every page's real home
- * was an address that may no longer resolve. Canonicals should point at the
- * host actually serving the page until a custom domain is deliberately
- * configured.
+ * This is deliberately a constant rather than an environment variable.
+ * The canonical host is a permanent property of the site, it is public
+ * information, and keeping it in code means the value that search engines
+ * are told cannot silently drift away from the domain Vercel actually
+ * serves — which is exactly what happened when the two were configured in
+ * separate places.
  *
- *   1. NEXT_PUBLIC_SITE_URL  — set this once the domain is live and attached.
- *   2. VERCEL_PROJECT_PRODUCTION_URL — Vercel injects this automatically; it
- *      is the project's stable production host, not the per-deployment URL,
- *      so preview builds still canonicalise to production.
- *   3. localhost — development.
+ * Why www and not the bare domain: Vercel serves the site on
+ * www.supplipedia.com and 308-redirects the apex to it. www resolves via a
+ * CNAME that follows Vercel automatically, whereas the apex is pinned to a
+ * fixed A record that would need manual updating if Vercel ever changed it.
+ *
+ * To change the canonical host, change this one line. The deployment picks
+ * it up on the next push. NEXT_PUBLIC_SITE_URL is no longer read; if one is
+ * still set in the Vercel project it is inert and can be deleted.
  */
-function resolveSiteUrl(): string {
-  const explicit = process.env.NEXT_PUBLIC_SITE_URL?.trim();
-  if (explicit) {
-    return explicit.replace(/\/+$/, "");
-  }
-
-  const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
-  if (vercelHost) {
-    return `https://${vercelHost.replace(/^https?:\/\//, "").replace(/\/+$/, "")}`;
-  }
-
-  return "http://localhost:3000";
-}
-
-export const SITE_URL = resolveSiteUrl();
-
-/** True once a real custom domain has been configured. */
-export const HAS_CUSTOM_DOMAIN = Boolean(
-  process.env.NEXT_PUBLIC_SITE_URL?.trim()
-);
+export const SITE_URL = "https://www.supplipedia.com";
