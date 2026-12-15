@@ -35,7 +35,12 @@ export const PROGRAMS: Program[] = [
   {
     key: "iherb",
     name: "iHerb",
-    commission: "~5–10% — their rewards programme pays on the whole basket",
+    // Base rate is reported as ~5%, with higher promotional periods and an
+    // advertised ceiling of 25%. Treat 5% as the planning number: it is five
+    // times Amazon's Health & Personal Care rate, which is the whole point of
+    // the switch, but it is not the headline figure on their marketing page.
+    // Confirm the real rate in the network dashboard once approved.
+    commission: "~5% base, higher during promotions",
     tag: env("NEXT_PUBLIC_IHERB_TAG", "YOUR-IHERB-CODE"),
     enabled: true,
     label: "Compare on iHerb",
