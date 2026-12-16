@@ -54,7 +54,7 @@ export const INTERACTION_RULES: InteractionRule[] = [
   {
     id: "antiplatelet-stack",
     a: ["flag:antiplatelet"],
-    b: ["flag:antiplatelet"],
+    b: ["flag:antiplatelet", "flag:antiplatelet-mild"],
     severity: "caution",
     title: "Several supplements that each affect platelets",
     detail:
@@ -192,15 +192,15 @@ export const INTERACTION_RULES: InteractionRule[] = [
       "Take one at most. Anyone with a hormone-sensitive condition — including breast, ovarian or prostate cancer — should not take these without medical advice.",
   },
   {
-    id: "niacin-glucose",
-    a: ["niacin"],
+    id: "glucose-opposing",
+    a: ["flag:glucose-raising"],
     b: ["flag:glucose-lowering"],
     severity: "caution",
-    title: "Niacin works against your glucose-lowering supplement",
+    title: "Two supplements pulling blood sugar in opposite directions",
     detail:
-      "High-dose niacin raises blood glucose and worsens insulin resistance — it was one of the harms found in HPS2-THRIVE. Pairing it with berberine or alpha-lipoic acid means two supplements pulling in opposite directions.",
+      "High-dose niacin raises blood glucose and worsens insulin resistance — one of the harms found in HPS2-THRIVE — and CLA has shown the same signal. Pairing either with berberine, alpha-lipoic acid or fenugreek means paying for two supplements that partly cancel.",
     action:
-      "Drop the high-dose niacin. The small amount in a B-complex is not the issue; standalone gram doses are.",
+      "Drop the one raising it. The small amount of niacin in a B-complex is not the issue; standalone gram doses are.",
   },
   {
     id: "calcium-iron",
@@ -362,7 +362,7 @@ export const MEDICATION_RULES: MedicationRule[] = [
   {
     id: "warfarin-antiplatelet",
     medication: "warfarin",
-    conflicts: ["flag:antiplatelet"],
+    conflicts: ["flag:antiplatelet", "flag:antiplatelet-mild"],
     severity: "caution",
     title: "Added bleeding risk on warfarin",
     detail:
@@ -383,7 +383,7 @@ export const MEDICATION_RULES: MedicationRule[] = [
   {
     id: "doac-antiplatelet",
     medication: "doac",
-    conflicts: ["flag:antiplatelet"],
+    conflicts: ["flag:antiplatelet", "flag:antiplatelet-mild"],
     severity: "caution",
     title: "Added bleeding risk on a DOAC",
     detail:
@@ -394,7 +394,7 @@ export const MEDICATION_RULES: MedicationRule[] = [
   {
     id: "aspirin-antiplatelet",
     medication: "aspirin",
-    conflicts: ["flag:antiplatelet"],
+    conflicts: ["flag:antiplatelet", "flag:antiplatelet-mild"],
     severity: "caution",
     title: "Antiplatelet effects add to aspirin",
     detail:
@@ -634,6 +634,17 @@ export const MEDICATION_RULES: MedicationRule[] = [
     detail:
       "St John's Wort substantially reduces protease inhibitor levels, and garlic supplements cut saquinavir levels by about half in a clinical study. Subtherapeutic levels allow resistance to develop.",
     action: "Do not take either. Check every supplement with your HIV pharmacist.",
+  },
+  {
+    id: "anticonvulsant-cbd",
+    medication: "anticonvulsant",
+    conflicts: ["cbd-oil"],
+    severity: "avoid",
+    title: "CBD raises anticonvulsant blood levels",
+    detail:
+      "CBD inhibits CYP3A4 and CYP2C19 and markedly raises levels of clobazam's active metabolite, with valproate co-administration also associated with raised liver enzymes. These were among the main adverse findings in the trials that got CBD approved as a drug.",
+    action:
+      "Do not add CBD to anticonvulsant therapy without your neurologist. Dose adjustment and liver monitoring are part of how it is used clinically.",
   },
   {
     id: "anticonvulsant-ginkgo",
