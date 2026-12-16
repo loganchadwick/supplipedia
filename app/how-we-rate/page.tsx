@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SUPPLEMENTS } from "@/data/supplements";
 import { EvidenceMeter } from "@/components/Severity";
+import { MedicalDisclaimer } from "@/components/MedicalDisclaimer";
 
 export const metadata: Metadata = {
   title: "How we rate evidence",
@@ -116,7 +117,13 @@ export default function HowWeRate() {
           pharmacist, because a pharmacist will check your actual medication list
           against your actual supplements for free.
         </p>
+        <p>
+          Comparison pages — which form, which goal, whether a popular claim
+          holds up — use the same grades. They live in the{" "}
+          <Link href="/guides">guides</Link>.
+        </p>
       </section>
+      <MedicalDisclaimer className="mt-10" />
     </div>
   );
 }

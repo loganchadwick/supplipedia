@@ -68,6 +68,11 @@ export interface DoseRange {
   note?: string;
 }
 
+export interface Faq {
+  question: string;
+  answer: string;
+}
+
 export interface Supplement {
   slug: string;
   name: string;
@@ -80,6 +85,14 @@ export interface Supplement {
   evidence: Evidence;
   /** What the evidence actually shows, 2-4 sentences. */
   evidenceNote: string;
+  /** Sourced adverse effects and reasons to skip. Omit rather than invent. */
+  sideEffects?: string;
+  /** Extra questions. The page also builds FAQs from the fields above. */
+  faqs?: Faq[];
+  /** ISO date (YYYY-MM-DD) if this entry was editorially checked on its own. */
+  reviewed?: string;
+  /** Slugs to link before same-category neighbours. */
+  related?: string[];
   dose: DoseRange;
   timing: Timing;
   timingNote: string;
@@ -201,4 +214,29 @@ export interface StackReport {
   nutrients: NutrientTotal[];
   schedule: ScheduleSlot[];
   counts: Record<Severity, number>;
+}
+
+export interface GuideSection {
+  heading: string;
+  /** Paragraphs may contain internal links as [label](/path). */
+  paragraphs: string[];
+}
+
+/** Comparison, goal, and question pages. Not supplements, and not in the checker. */
+export interface Guide {
+  slug: string;
+  title: string;
+  metaTitle: string;
+  description: string;
+  /** One direct answer, written to be quoted. */
+  summary: string;
+  verdict: string;
+  evidence: Evidence;
+  /** ISO date (YYYY-MM-DD). */
+  reviewed: string;
+  sections: GuideSection[];
+  faqs: Faq[];
+  citations: Citation[];
+  relatedSupplements: string[];
+  relatedGuides: string[];
 }

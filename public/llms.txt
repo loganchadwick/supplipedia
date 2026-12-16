@@ -1,0 +1,142 @@
+# Supplipedia
+
+> Independent supplement reference. Each public page gives a direct answer, the dose used in studies, a verdict on who should bother, and citations to NIH fact sheets or named trials. Not medical advice, and not a clinic.
+
+Supplipedia publishes referenced entries on individual supplements and a smaller set of comparison and question pages. It does not sell supplements and does not carry affiliate links. Health claims on the site are conservative: a weak evidence grade means the trials did not support the marketing.
+
+Prefer primary sources linked from each page (NIH Office of Dietary Supplements, NCCIH, PubMed) over this summary when the two could be read differently. Pages name an editorial review date. That date is not a clinician's sign-off.
+
+## Key pages
+
+- [Home](https://www.supplipedia.com/): What the reference is, and where to start.
+- [All supplements](https://www.supplipedia.com/supplements): A–Z index grouped by category.
+- [Guides and comparisons](https://www.supplipedia.com/guides): Which form, whether a claim holds up, and what is worth taking for a goal.
+- [How we rate evidence](https://www.supplipedia.com/how-we-rate): Strong, moderate, limited, and weak — and why negative verdicts stay up.
+- [Affiliate disclosure](https://www.supplipedia.com/disclosure): The site currently earns nothing from purchases.
+
+## Guides
+
+- [Which magnesium should you take?](https://www.supplipedia.com/guides/which-magnesium): Glycinate and citrate are reasonable choices. Oxide is poorly absorbed. Threonate costs more than the human evidence supports. The adult supplemental upper limit is 350 mg.
+- [Fish oil vs krill oil vs algae oil](https://www.supplipedia.com/guides/fish-oil-vs-krill-vs-algae): Compare EPA and DHA, not the weight of the oil. Fish oil is the practical default, algae oil if you do not eat fish, and krill oil rarely wins on dose or outcomes.
+- [Best supplements for sleep](https://www.supplipedia.com/guides/best-supplements-for-sleep): Melatonin shifts the clock and is a weak sleeping pill. Magnesium and glycine are modest. Valerian is inconsistent. Do not stack sedatives or treat 5-HTP as a sleep aid.
+- [Best supplements for joint pain](https://www.supplipedia.com/guides/best-supplements-for-joint-pain): Glucosamine failed its largest independent trial. Curcumin has some osteoarthritis pain data if it is actually absorbed. Collagen’s results are funding-sensitive. None replaces treatment.
+- [Does creatine cause hair loss?](https://www.supplipedia.com/guides/does-creatine-cause-hair-loss): The hair-loss claim comes from one small 2009 study that measured DHT, not hair. A 2025 trial that measured hair found no difference from placebo.
+- [Vitamin D and K2: should you take both?](https://www.supplipedia.com/guides/vitamin-d-and-k2): Taking vitamin D with K2 is a reasonable idea, not a proven upgrade. No large trial shows the pair prevents fractures or arterial calcium better than vitamin D alone. Skip K if you take warfarin.
+- [Ashwagandha vs rhodiola](https://www.supplipedia.com/guides/ashwagandha-vs-rhodiola): Ashwagandha has more stress and sleep data, and a real liver-injury signal. Rhodiola’s fatigue trials are smaller and more biased. Neither treats anxiety or depression.
+- [Does berberine lower blood sugar?](https://www.supplipedia.com/guides/berberine-for-blood-sugar): Meta-analyses report lower fasting glucose. The trials are mostly small and uneven, and berberine interacts with many drugs. It is not a substitute for diabetes treatment.
+- [How much melatonin should you take?](https://www.supplipedia.com/guides/how-much-melatonin): For shifting the body clock, 0.5–1 mg is enough, taken hours before target bedtime. 5–10 mg products are more than the trials need and more likely to cause grogginess. This is about adults.
+- [Does collagen work for skin and joints?](https://www.supplipedia.com/guides/does-collagen-work): Collagen is digested like other protein. Industry-funded trials report small skin benefits that disappear in independent and high-quality studies. Joint evidence is weaker.
+
+## Supplements
+
+- [5-HTP](https://www.supplipedia.com/supplements/5-htp): A direct serotonin precursor, which is exactly why it is risky to combine. Evidence: weak.
+- [Algae Oil](https://www.supplipedia.com/supplements/algae-oil): The vegetarian source of preformed DHA. Read the milligrams. It is not a low-dose version of a prescription omega-3 trial. Evidence: limited.
+- [Aloe Vera (oral)](https://www.supplipedia.com/supplements/aloe-vera): Fine on sunburn. Taken by mouth, the whole-leaf extract is a different and worse proposition. Evidence: weak.
+- [Alpha-Lipoic Acid](https://www.supplipedia.com/supplements/alpha-lipoic-acid): Reasonable evidence in diabetic neuropathy, and it lowers blood glucose. Evidence: moderate.
+- [Apple Cider Vinegar](https://www.supplipedia.com/supplements/apple-cider-vinegar): A small, real effect on post-meal glucose, and a genuine risk to your teeth. Evidence: limited.
+- [Artichoke Extract](https://www.supplipedia.com/supplements/artichoke-extract): Modest cholesterol reduction and reasonable evidence for functional dyspepsia. Evidence: limited.
+- [Ashwagandha](https://www.supplipedia.com/supplements/ashwagandha): The best-evidenced adaptogen, which is a low bar, plus a growing file of liver injury reports. Evidence: moderate.
+- [B-Complex](https://www.supplipedia.com/supplements/b-complex): Eight B vitamins at once, two of which you can genuinely overdo. Evidence: limited.
+- [Bacopa Monnieri](https://www.supplipedia.com/supplements/bacopa): One of the few nootropics with replicated human memory data, and it takes three months. Evidence: moderate.
+- [BCAAs](https://www.supplipedia.com/supplements/bcaa): Three of the nine amino acids you need. Muscle requires all nine. Evidence: weak.
+- [Beetroot / Dietary Nitrate](https://www.supplipedia.com/supplements/beetroot-nitrate): One of the few genuinely effective endurance aids. Evidence: moderate.
+- [Berberine](https://www.supplipedia.com/supplements/berberine): Lowers blood glucose about as much as a low dose of metformin, with the interaction profile to match. Evidence: moderate.
+- [Beta-Alanine](https://www.supplipedia.com/supplements/beta-alanine): Helps on efforts lasting one to four minutes. Makes your skin tingle. Evidence: moderate.
+- [Biotin](https://www.supplipedia.com/supplements/biotin): Does nothing for hair unless you were deficient, and it corrupts blood tests. Evidence: weak.
+- [Black Cohosh](https://www.supplipedia.com/supplements/black-cohosh): Mixed evidence for hot flushes, and a liver safety question that has not gone away. Evidence: limited.
+- [Bone Broth Protein](https://www.supplipedia.com/supplements/bone-broth-protein): Collagen with a better story and a documented lead problem. Evidence: weak.
+- [Boron](https://www.supplipedia.com/supplements/boron): A trace mineral with a testosterone claim built on very little. Evidence: weak.
+- [Caffeine](https://www.supplipedia.com/supplements/caffeine): The most effective legal performance drug, with a tight dose-response and a long tail into your sleep. Evidence: strong.
+- [Calcium](https://www.supplipedia.com/supplements/calcium): Better from food. Supplemental calcium blocks other minerals and may not help your arteries. Evidence: moderate.
+- [Casein Protein](https://www.supplipedia.com/supplements/casein-protein): Slow-digesting milk protein. Useful mainly as a way to eat protein before bed. Evidence: moderate.
+- [CBD Oil](https://www.supplipedia.com/supplements/cbd-oil): A genuine drug for rare epilepsies, sold as a supplement at doses far below what the trials used. Evidence: limited.
+- [Chaga Mushroom](https://www.supplipedia.com/supplements/chaga): Extremely high in oxalate, and it has put people on dialysis. Evidence: weak.
+- [Chlorella](https://www.supplipedia.com/supplements/chlorella): Green algae sold on a detox story that has no clinical support. Evidence: weak.
+- [Chondroitin](https://www.supplipedia.com/supplements/chondroitin): The other half of the glucosamine tablet, with the same disappointing trial. Evidence: weak.
+- [Chromium Picolinate](https://www.supplipedia.com/supplements/chromium): Marketed for blood sugar and cravings; trials keep coming back empty. Evidence: weak.
+- [CLA](https://www.supplipedia.com/supplements/cla): Works in mice. In humans it shifts body composition slightly and worsens insulin sensitivity. Evidence: weak.
+- [Collagen Peptides](https://www.supplipedia.com/supplements/collagen-peptides): Digested like other protein. The skin results depend on who paid for the trial. Evidence: limited.
+- [Copper](https://www.supplipedia.com/supplements/copper): Mostly relevant as the thing chronic zinc supplementation depletes. Evidence: limited.
+- [CoQ10](https://www.supplipedia.com/supplements/coq10): Mainly worth taking if a statin has depleted it or you have heart failure. Evidence: limited.
+- [Cordyceps](https://www.supplipedia.com/supplements/cordyceps): Nearly every product is a fermented mycelium strain, not the mushroom in the marketing. Evidence: weak.
+- [Creatine Monohydrate](https://www.supplipedia.com/supplements/creatine): The most thoroughly validated sports supplement there is, and it costs almost nothing. Evidence: strong.
+- [Curcumin](https://www.supplipedia.com/supplements/curcumin): Barely absorbed on its own, which is why every product adds something to fix that. Evidence: moderate.
+- [DHEA](https://www.supplipedia.com/supplements/dhea): A hormone sold as a supplement, with the side effects a hormone implies. Evidence: limited.
+- [Echinacea](https://www.supplipedia.com/supplements/echinacea): Tested extensively for colds. The better the trial, the smaller the effect. Evidence: weak.
+- [Elderberry](https://www.supplipedia.com/supplements/elderberry): Small trials suggest shorter colds. The trials are small and mostly industry-funded. Evidence: limited.
+- [Fenugreek](https://www.supplipedia.com/supplements/fenugreek): Lowers blood glucose, raises bleeding risk, and makes you smell like maple syrup. Evidence: limited.
+- [Fish Oil (EPA/DHA)](https://www.supplipedia.com/supplements/fish-oil): Lowers triglycerides reliably. Everything else it was sold for has mostly failed to replicate. Evidence: moderate.
+- [Flaxseed Oil](https://www.supplipedia.com/supplements/flaxseed-oil): Plant omega-3 that your body converts to the useful kind at roughly five percent. Evidence: limited.
+- [Folate](https://www.supplipedia.com/supplements/folate): Non-negotiable before and during pregnancy; largely unnecessary otherwise in a fortified country. Evidence: strong.
+- [Garcinia Cambogia](https://www.supplipedia.com/supplements/garcinia-cambogia): A television weight-loss phenomenon that failed in the one well-designed trial. Evidence: weak.
+- [Garlic Extract](https://www.supplipedia.com/supplements/garlic-extract): A small blood pressure effect and a real antiplatelet effect. Evidence: limited.
+- [Ginger](https://www.supplipedia.com/supplements/ginger): Genuinely works for nausea. One of the few herbs that does what it says. Evidence: moderate.
+- [Ginkgo Biloba](https://www.supplipedia.com/supplements/ginkgo): Failed the large dementia prevention trials. Still thins the blood. Evidence: weak.
+- [Glucosamine](https://www.supplipedia.com/supplements/glucosamine): The largest independent trial found it no better than placebo, except possibly in severe cases. Evidence: weak.
+- [Glycine](https://www.supplipedia.com/supplements/glycine): Three grams before bed improved subjective sleep in small trials, several of them from the company that makes it. Evidence: limited.
+- [Grape Seed Extract](https://www.supplipedia.com/supplements/grape-seed-extract): A small, fairly consistent blood pressure effect and not much else. Evidence: limited.
+- [Green Tea Extract](https://www.supplipedia.com/supplements/green-tea-extract): Drinking green tea is fine. Concentrating it into a capsule is how people end up with liver injury. Evidence: weak.
+- [Hemp Seed Oil](https://www.supplipedia.com/supplements/hemp-oil): Cooking oil. Frequently confused with CBD oil, which it is not. Evidence: weak.
+- [HMB](https://www.supplipedia.com/supplements/hmb): Helps people who are losing muscle. Does little for people already training hard. Evidence: limited.
+- [Holy Basil](https://www.supplipedia.com/supplements/holy-basil): An adaptogen with small trials, lowering blood glucose more reliably than it lowers stress. Evidence: weak.
+- [Horny Goat Weed](https://www.supplipedia.com/supplements/horny-goat-weed): Contains a weak PDE5 inhibitor, which is also what makes it risky with heart medication. Evidence: weak.
+- [Hyaluronic Acid (oral)](https://www.supplipedia.com/supplements/hyaluronic-acid): A very large molecule, taken by mouth, on the hope that some of it survives. Evidence: limited.
+- [Iodine](https://www.supplipedia.com/supplements/iodine): Both too little and too much cause thyroid disease. Kelp supplements routinely deliver too much. Evidence: strong.
+- [Iron](https://www.supplipedia.com/supplements/iron): Only take it if a blood test said to. Otherwise it is the supplement most likely to do you harm. Evidence: strong.
+- [Kava](https://www.supplipedia.com/supplements/kava): It actually works for anxiety. It has also caused liver failure requiring transplant. Evidence: moderate.
+- [Krill Oil](https://www.supplipedia.com/supplements/krill-oil): Omega-3 in phospholipid form, at a fraction of the dose per capsule and several times the price. Evidence: limited.
+- [L-Arginine](https://www.supplipedia.com/supplements/l-arginine): Superseded by citrulline, which survives digestion better. Evidence: limited.
+- [L-Carnitine](https://www.supplipedia.com/supplements/l-carnitine): Moves fat into mitochondria, which does not mean it makes you lose fat. Evidence: limited.
+- [L-Citrulline](https://www.supplipedia.com/supplements/citrulline): Raises nitric oxide more effectively than arginine does. Evidence: limited.
+- [L-Glutamine](https://www.supplipedia.com/supplements/l-glutamine): Essential in intensive care. Unnecessary in a protein shake. Evidence: weak.
+- [L-Theanine](https://www.supplipedia.com/supplements/l-theanine): Takes the edge off caffeine without taking away the alertness. Evidence: limited.
+- [Lion's Mane](https://www.supplipedia.com/supplements/lions-mane): One small Japanese trial, endlessly cited, never properly replicated. Evidence: limited.
+- [Maca Root](https://www.supplipedia.com/supplements/maca): Small trials suggest improved libido, without changing any hormone they measured. Evidence: limited.
+- [Magnesium Glycinate](https://www.supplipedia.com/supplements/magnesium-glycinate): The form to pick if you want magnesium without spending the evening in the bathroom. Evidence: moderate.
+- [Manganese](https://www.supplipedia.com/supplements/manganese): You already get enough, and the upper limit is closer than you think. Evidence: weak.
+- [Matcha](https://www.supplipedia.com/supplements/matcha): Powdered whole green tea leaf. More caffeine and more catechins per cup than brewed. Evidence: limited.
+- [MCT Oil](https://www.supplipedia.com/supplements/mct-oil): Absorbed differently from other fats. Still fats, still calories. Evidence: limited.
+- [Melatonin](https://www.supplipedia.com/supplements/melatonin): A circadian signal, not a sedative. Almost everyone takes far too much, far too late. Evidence: moderate.
+- [Milk Thistle](https://www.supplipedia.com/supplements/milk-thistle): Widely taken for liver health on evidence that does not support it. Evidence: weak.
+- [MSM](https://www.supplipedia.com/supplements/msm): A sulphur compound with a handful of small, mostly positive, mostly weak trials. Evidence: limited.
+- [Multivitamin](https://www.supplipedia.com/supplements/multivitamin): Nutritional insurance that mostly insures against a risk you do not have. Evidence: weak.
+- [Myo-Inositol](https://www.supplipedia.com/supplements/myo-inositol): Widely sold for PCOS. The evidence review written for the 2023 international guideline called it limited and inconclusive. Evidence: limited.
+- [NAC](https://www.supplipedia.com/supplements/nac): A hospital antidote with a long list of off-label supplement claims. Evidence: limited.
+- [Niacin (B3)](https://www.supplipedia.com/supplements/niacin): Raises HDL impressively and improves no outcome whatsoever. Two large trials settled it. Evidence: weak.
+- [Pantothenic Acid (B5)](https://www.supplipedia.com/supplements/pantothenic-acid): Deficiency is so rare it has mostly been produced deliberately in experiments. Evidence: weak.
+- [Peppermint Oil](https://www.supplipedia.com/supplements/peppermint-oil): One of the best-evidenced treatments for irritable bowel syndrome, if it is enteric-coated. Evidence: moderate.
+- [Phosphatidylserine](https://www.supplipedia.com/supplements/phosphatidylserine): The good trials used a bovine source that is no longer sold. Evidence: limited.
+- [Potassium](https://www.supplipedia.com/supplements/potassium): Capped at 99 mg per tablet in the US for a reason — it can stop a heart. Evidence: moderate.
+- [Prebiotics](https://www.supplipedia.com/supplements/prebiotics): Fibre that feeds gut bacteria. Also the reason you are bloated. Evidence: limited.
+- [Probiotics](https://www.supplipedia.com/supplements/probiotics): Strain-specific and condition-specific. 'Probiotics' as a category means almost nothing. Evidence: limited.
+- [Progesterone Cream](https://www.supplipedia.com/supplements/progesterone-cream): Either an unregulated hormone or an inert plant extract, and the label rarely tells you which. Evidence: weak.
+- [Psyllium Husk](https://www.supplipedia.com/supplements/psyllium): A soluble fibre that works for constipation and modestly lowers LDL. Also absorbs your other pills. Evidence: strong.
+- [Quercetin](https://www.supplipedia.com/supplements/quercetin): Impressive in a test tube, barely absorbed in a person. Evidence: limited.
+- [Red Yeast Rice](https://www.supplipedia.com/supplements/red-yeast-rice): Contains lovastatin. It is a statin sold as a supplement, with none of the dose control. Evidence: moderate.
+- [Reishi Mushroom](https://www.supplipedia.com/supplements/reishi): Immune-modulating in the laboratory, barely tested in people, with liver injury reports. Evidence: weak.
+- [Resveratrol](https://www.supplipedia.com/supplements/resveratrol): The red wine molecule. The dose in a glass of wine is about a thousandth of what trials use. Evidence: weak.
+- [Rhodiola Rosea](https://www.supplipedia.com/supplements/rhodiola): Small trials suggest it helps with fatigue. Small trials suggest a lot of things. Evidence: limited.
+- [Saffron](https://www.supplipedia.com/supplements/saffron): Early depression trials at 30 mg a day looked strongly positive. Later reviews found publication bias, and clinician-rated scales have not clearly moved. Evidence: limited.
+- [SAMe](https://www.supplipedia.com/supplements/same): One of the better-evidenced supplements for depression, and one of the riskiest to combine. Evidence: moderate.
+- [Saw Palmetto](https://www.supplipedia.com/supplements/saw-palmetto): The largest, best-controlled trials found it no better than placebo for prostate symptoms. Evidence: weak.
+- [Selenium](https://www.supplipedia.com/supplements/selenium): A narrow window between requirement and toxicity, and two Brazil nuts already fill it. Evidence: limited.
+- [Silica](https://www.supplipedia.com/supplements/silica): Sold for hair, skin and nails on almost no human evidence. Evidence: weak.
+- [Spirulina](https://www.supplipedia.com/supplements/spirulina): Nutritious algae with a contamination problem that depends entirely on the producer. Evidence: limited.
+- [St John's Wort](https://www.supplipedia.com/supplements/st-johns-wort): Genuinely works for mild depression, and wrecks the metabolism of half the pharmacy. Evidence: moderate.
+- [Taurine](https://www.supplipedia.com/supplements/taurine): A 2024 meta-analysis found small drops in blood pressure, fasting glucose and triglycerides. It is not a longevity pill. Evidence: limited.
+- [Valerian Root](https://www.supplipedia.com/supplements/valerian): Smells awful, works inconsistently, interacts with sedatives. Evidence: weak.
+- [Vitamin A (retinol)](https://www.supplipedia.com/supplements/vitamin-a): Easy to overdose, especially if you stack a multivitamin with cod liver oil. Evidence: limited.
+- [Vitamin B12](https://www.supplipedia.com/supplements/vitamin-b12): Essential, and genuinely deficient in vegans, over-60s, and anyone on long-term metformin or acid blockers. Evidence: strong.
+- [Vitamin B6](https://www.supplipedia.com/supplements/vitamin-b6): The B vitamin that can actually hurt you — chronic high doses cause nerve damage. Evidence: moderate.
+- [Vitamin C](https://www.supplipedia.com/supplements/vitamin-c): Will not stop you catching a cold. Shortens one slightly if you were already taking it. Evidence: moderate.
+- [Vitamin D3](https://www.supplipedia.com/supplements/vitamin-d3): The one supplement most people in northern latitudes genuinely run low on. Evidence: strong.
+- [Vitamin E](https://www.supplipedia.com/supplements/vitamin-e): An antioxidant that trials have repeatedly failed to vindicate. Evidence: weak.
+- [Vitamin K2 (MK-7)](https://www.supplipedia.com/supplements/vitamin-k2): Directs calcium into bone rather than arteries — the usual partner to vitamin D. Evidence: moderate.
+- [Whey Protein](https://www.supplipedia.com/supplements/whey-protein): Food in a tub. Convenient, well absorbed, and not magic. Evidence: strong.
+- [Yohimbine](https://www.supplipedia.com/supplements/yohimbine): A genuine alpha-2 antagonist with a genuinely narrow safety margin. Evidence: weak.
+- [Zinc](https://www.supplipedia.com/supplements/zinc): Genuinely shortens colds at lozenge doses. Depletes copper if you take it daily for months. Evidence: moderate.
+
+## Optional
+
+Entries are grouped as vitamins, minerals, omega-3, amino acids, herbs, performance, sleep and mood, joints and skin, gut health, and other. Interaction notes on an entry are compiled from published sources and have not been reviewed by a pharmacist.
+

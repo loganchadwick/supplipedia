@@ -3,8 +3,24 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SUPPLEMENTS, BY_SLUG, CATEGORY_LABELS } from "@/data/supplements";
 import { buyLinks, DISCLOSURE_SHORT } from "@/lib/affiliates";
-import { interactionsFor, medicationsFor, siblingsOf } from "@/lib/related";
+import { doseSentence, EVIDENCE_LABEL, supplementFaqs } from "@/lib/faqs";
+import {
+  guidesForSupplement,
+  interactionsFor,
+  linkedSupplements,
+  medicationsFor,
+} from "@/lib/related";
+import {
+  clip,
+  EDITORIAL_DATE,
+  formatReviewed,
+  referenceGraph,
+} from "@/lib/seo";
 import { EvidenceMeter, SEV_STYLE, SeverityBadge } from "@/components/Severity";
+import { FaqList } from "@/components/FaqList";
+import { JsonLd } from "@/components/JsonLd";
+import { MedicalDisclaimer } from "@/components/MedicalDisclaimer";
+import { RichText } from "@/components/RichText";
 
 export function generateStaticParams() {
   return SUPPLEMENTS.map((s) => ({ slug: s.slug }));
@@ -18,14 +34,22 @@ export async function generateMetadata({
   const { slug } = await params;
   const sup = BY_SLUG[slug];
   if (!sup) return {};
+  const title = `${sup.name}: dose, evidence and verdict`;
+  const description = clip(sup.verdict);
   return {
-    title: `${sup.name}: dose, timing, interactions and whether it is worth it`,
-    description: sup.verdict.slice(0, 155),
+    title,
+    description,
     alternates: { canonical: `/supplements/${sup.slug}` },
     openGraph: {
-      title: `${sup.name} — Supplipedia`,
-      description: sup.summary,
+      title,
+      description: clip(sup.summary, 200),
+      url: `/supplements/${sup.slug}`,
       type: "article",
+    },
+    twitter: {
+      card: "summary",
+      title,
+      description,
     },
   };
 }
@@ -56,36 +80,71 @@ export default async function SupplementPage({
 
   const interactions = interactionsFor(slug);
   const medications = medicationsFor(slug);
-  const siblings = siblingsOf(slug);
+  const siblings = linkedSupplements(slug);
+  const guides = guidesForSupplement(slug);
   const links = buyLinks(sup.name, sup.buyKeys);
+  const reviewed = sup.reviewed ?? EDITORIAL_DATE;
+  const faqs = supplementFaqs(
+    sup,
+    interactions.map((r) => r.title),
+    medications.map((m) => m.medication),
+  );
+  const whatIs = sup.longform?.[0];
+  const detail = sup.longform && sup.longform.length > 1 ? sup.longform.slice(1) : [];
+  const title = `${sup.name}: dose, evidence and verdict`;
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: `${sup.name}: dose, timing, interactions and whether it is worth it`,
+  const toc = [
+    { href: "#what-is", label: "What it is" },
+    { href: "#benefits", label: "Benefits" },
+    { href: "#dosage", label: "Dosage" },
+    { href: "#side-effects", label: "Side effects" },
+    ...(interactions.length > 0 || medications.length > 0
+      ? [{ href: "#interactions", label: "Interactions" }]
+      : []),
+    { href: "#evidence", label: "Evidence" },
+    ...(sup.forms && sup.forms.length > 0
+      ? [{ href: "#forms", label: "Which form" }]
+      : []),
+    { href: "#faq", label: "FAQ" },
+    { href: "#sources", label: "Sources" },
+  ];
+
+  const jsonLd = referenceGraph({
+    path: `/supplements/${sup.slug}`,
+    title,
     description: sup.summary,
-    about: { "@type": "Substance", name: sup.name },
-    citation: sup.citations.map((c) => c.url),
-    publisher: { "@type": "Organization", name: "Supplipedia" },
-  };
+    reviewed,
+    aboutName: sup.name,
+    citations: sup.citations.map((c) => c.url),
+    faqs,
+    breadcrumbs: [
+      { name: "Home", path: "/" },
+      { name: "Supplements", path: "/supplements" },
+      { name: sup.name, path: `/supplements/${sup.slug}` },
+    ],
+  });
 
   return (
     <article className="mx-auto max-w-6xl px-5 py-12">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
+      <JsonLd data={jsonLd} />
 
       <nav aria-label="Breadcrumb" className="text-xs text-ink-3">
+        <Link href="/" className="hover:text-accent">
+          Home
+        </Link>
+        <span className="mx-1.5">/</span>
         <Link href="/supplements" className="hover:text-accent">
           All supplements
         </Link>
         <span className="mx-1.5">/</span>
-        <span>{CATEGORY_LABELS[sup.category]}</span>
+        <Link href={`/supplements#${sup.category}`} className="hover:text-accent">
+          {CATEGORY_LABELS[sup.category]}
+        </Link>
+        <span className="mx-1.5">/</span>
+        <span>{sup.name}</span>
       </nav>
 
       <div className="mt-5 grid gap-10 lg:grid-cols-[minmax(0,1fr)_19rem] lg:gap-14">
-        {/* ----------------------------- main ----------------------------- */}
         <div className="min-w-0">
           <header>
             <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
@@ -96,13 +155,35 @@ export default async function SupplementPage({
                 Also sold as {sup.aka.join(", ")}
               </p>
             )}
-            <p className="mt-5 text-xl leading-relaxed text-ink-2">
+            <p className="mt-3 text-sm text-ink-3">
+              Last reviewed{" "}
+              <time dateTime={reviewed}>{formatReviewed(reviewed)}</time>
+              <span> · Editorial review, not a clinical review</span>
+            </p>
+            <p
+              id="quick-answer"
+              className="mt-5 text-xl leading-relaxed text-ink-2"
+            >
               {sup.summary}
             </p>
           </header>
 
-          {/* verdict */}
-          <section className="mt-8 rounded-xl border border-accent/25 bg-accent-soft p-5">
+          <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-2">
+            {toc.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="rounded-full border border-rule bg-white px-3 py-1 text-xs font-medium text-ink-2 hover:border-accent hover:text-accent"
+              >
+                {item.label}
+              </a>
+            ))}
+          </nav>
+
+          <section
+            id="verdict"
+            className="mt-8 rounded-xl border border-accent/25 bg-accent-soft p-5"
+          >
             <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">
               The verdict
             </h2>
@@ -111,63 +192,63 @@ export default async function SupplementPage({
             </p>
           </section>
 
-          {/* evidence */}
-          <section className="mt-10">
+          <section className="mt-10" id="what-is">
             <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
-              What the evidence actually shows
+              What is {sup.name}?
             </h2>
-            <div className="mt-3">
-              <EvidenceMeter evidence={sup.evidence} showNote />
+            <div className="prose-entry mt-4">
+              <p>{sup.summary}</p>
+              {sup.aka && (
+                <p>It is also sold as {sup.aka.join(", ")}.</p>
+              )}
+              {whatIs && <RichText text={whatIs} />}
             </div>
+          </section>
+
+          <section className="mt-10" id="benefits">
+            <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
+              Benefits
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed text-ink-3">
+              What the trials support, not the claims on the bottle.
+            </p>
             <p className="mt-4 text-[1.0625rem] leading-relaxed text-ink-2">
               {sup.evidenceNote}
             </p>
           </section>
 
-          {/* longform */}
-          {sup.longform && sup.longform.length > 0 && (
-            <section className="prose-entry mt-10 max-w-none">
-              <h2 className="mb-3 font-serif text-2xl font-semibold tracking-tight text-ink">
-                In more detail
-              </h2>
-              {sup.longform.map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
-            </section>
-          )}
+          <section className="mt-10" id="dosage">
+            <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
+              Dosage
+            </h2>
+            <p className="mt-4 text-[1.0625rem] leading-relaxed text-ink-2">
+              {doseSentence(sup)}
+            </p>
+            <p className="mt-3 text-[1.0625rem] leading-relaxed text-ink-2">
+              {FOOD_COPY[sup.food]}. {sup.timingNote}
+            </p>
+            {sup.fatSoluble && (
+              <p className="mt-3 text-[1.0625rem] leading-relaxed text-ink-2">
+                It is fat-soluble, so the meal needs to contain some fat.
+                Taken fasted, much of the dose is wasted.
+              </p>
+            )}
+          </section>
 
-          {/* forms */}
-          {sup.forms && sup.forms.length > 0 && (
-            <section className="mt-10">
-              <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
-                Which form to buy
-              </h2>
-              <ul className="mt-4 space-y-2.5">
-                {sup.forms.map((f) => (
-                  <li
-                    key={f.name}
-                    className="flex flex-wrap items-baseline gap-x-3 gap-y-1.5 rounded-lg border border-rule bg-white px-4 py-3"
-                  >
-                    <span
-                      className={`shrink-0 rounded-full border px-2 py-0.5 text-[0.7rem] font-semibold uppercase tracking-wider ${FORM_STYLE[f.rating]}`}
-                    >
-                      {f.rating}
-                    </span>
-                    <span className="font-semibold text-ink">{f.name}</span>
-                    <span className="w-full text-sm leading-relaxed text-ink-2 sm:w-auto sm:flex-1">
-                      {f.note}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
+          <section className="mt-10" id="side-effects">
+            <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
+              Side effects
+            </h2>
+            <p className="mt-4 text-[1.0625rem] leading-relaxed text-ink-2">
+              {sup.sideEffects ??
+                "This entry does not list a separate adverse-effect profile beyond the verdict, the interaction rules, and the sources below. Those are the places to check before taking it."}
+            </p>
+          </section>
 
-          {/* interactions */}
           {(interactions.length > 0 || medications.length > 0) && (
-            <section className="mt-10">
+            <section className="mt-10" id="interactions">
               <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
-                What it interacts with
+                Interactions
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-ink-3">
                 Compiled from the sources listed at the foot of this page.
@@ -194,10 +275,10 @@ export default async function SupplementPage({
                         <p className="mt-2.5 text-sm leading-relaxed text-ink-2">
                           {r.detail}
                         </p>
-                        <p className={`mt-2.5 rounded-lg ${s.bg} px-3 py-2 text-sm leading-relaxed ${s.fg}`}>
-                          <strong className="font-semibold">
-                            What to do:{" "}
-                          </strong>
+                        <p
+                          className={`mt-2.5 rounded-lg ${s.bg} px-3 py-2 text-sm leading-relaxed ${s.fg}`}
+                        >
+                          <strong className="font-semibold">What to do: </strong>
                           {r.action}
                         </p>
                         <p className="mt-2.5 text-xs text-ink-3">
@@ -222,9 +303,9 @@ export default async function SupplementPage({
 
               {medications.length > 0 && (
                 <>
-                  <h3 className="mt-8 text-sm font-semibold uppercase tracking-[0.12em] text-ink-3">
+                  <p className="mt-8 text-sm font-semibold uppercase tracking-[0.12em] text-ink-3">
                     With prescription medication
-                  </h3>
+                  </p>
                   <ul className="mt-3 space-y-3">
                     {medications.map((m) => {
                       const s = SEV_STYLE[m.severity];
@@ -235,9 +316,9 @@ export default async function SupplementPage({
                         >
                           <div className="flex flex-wrap items-start gap-x-3 gap-y-2">
                             <SeverityBadge severity={m.severity} />
-                            <h4 className="flex-1 font-semibold leading-snug text-ink">
+                            <h3 className="flex-1 font-semibold leading-snug text-ink">
                               {m.medication}
-                            </h4>
+                            </h3>
                           </div>
                           <p className="mt-2 text-sm font-medium text-ink-2">
                             {m.title}
@@ -245,7 +326,9 @@ export default async function SupplementPage({
                           <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
                             {m.detail}
                           </p>
-                          <p className={`mt-2.5 rounded-lg ${s.bg} px-3 py-2 text-sm leading-relaxed ${s.fg}`}>
+                          <p
+                            className={`mt-2.5 rounded-lg ${s.bg} px-3 py-2 text-sm leading-relaxed ${s.fg}`}
+                          >
                             <strong className="font-semibold">
                               What to do:{" "}
                             </strong>
@@ -260,8 +343,101 @@ export default async function SupplementPage({
             </section>
           )}
 
-          {/* citations */}
-          <section className="mt-12 border-t border-rule pt-6">
+          <section className="mt-10" id="evidence">
+            <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
+              Evidence quality
+            </h2>
+            <div className="mt-3">
+              <EvidenceMeter evidence={sup.evidence} showNote />
+            </div>
+            <p className="mt-4 text-[1.0625rem] leading-relaxed text-ink-2">
+              {EVIDENCE_LABEL[sup.evidence]}
+            </p>
+            <p className="mt-3 text-sm leading-relaxed text-ink-3">
+              Grades are defined on{" "}
+              <Link href="/how-we-rate" className="underline underline-offset-2 hover:text-accent">
+                how we rate evidence
+              </Link>
+              .
+            </p>
+          </section>
+
+          {sup.forms && sup.forms.length > 0 && (
+            <section className="mt-10" id="forms">
+              <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
+                Which form to buy
+              </h2>
+              <ul className="mt-4 space-y-2.5">
+                {sup.forms.map((f) => (
+                  <li
+                    key={f.name}
+                    className="flex flex-wrap items-baseline gap-x-3 gap-y-1.5 rounded-lg border border-rule bg-white px-4 py-3"
+                  >
+                    <span
+                      className={`shrink-0 rounded-full border px-2 py-0.5 text-[0.7rem] font-semibold uppercase tracking-wider ${FORM_STYLE[f.rating]}`}
+                    >
+                      {f.rating}
+                    </span>
+                    <span className="font-semibold text-ink">{f.name}</span>
+                    <span className="w-full text-sm leading-relaxed text-ink-2 sm:w-auto sm:flex-1">
+                      {f.note}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {detail.length > 0 && (
+            <section className="prose-entry mt-10 max-w-none" id="detail">
+              <h2 className="mb-3 font-serif text-2xl font-semibold tracking-tight text-ink">
+                In more detail
+              </h2>
+              {detail.map((p) => (
+                <RichText key={p.slice(0, 40)} text={p} />
+              ))}
+            </section>
+          )}
+
+          {(guides.length > 0 || siblings.length > 0) && (
+            <section className="mt-10" id="related">
+              <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
+                Related reading
+              </h2>
+              <ul className="mt-4 space-y-3">
+                {guides.map((g) => (
+                  <li key={g.slug}>
+                    <Link
+                      href={`/guides/${g.slug}`}
+                      className="font-medium text-ink underline decoration-rule underline-offset-2 hover:text-accent hover:decoration-accent"
+                    >
+                      {g.title}
+                    </Link>
+                    <span className="mt-0.5 block text-sm leading-relaxed text-ink-3">
+                      {g.summary}
+                    </span>
+                  </li>
+                ))}
+                {siblings.map((s) => (
+                  <li key={s.slug}>
+                    <Link
+                      href={`/supplements/${s.slug}`}
+                      className="font-medium text-ink underline decoration-rule underline-offset-2 hover:text-accent hover:decoration-accent"
+                    >
+                      {s.name}
+                    </Link>
+                    <span className="mt-0.5 block text-sm leading-relaxed text-ink-3">
+                      {s.summary}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          <FaqList faqs={faqs} />
+
+          <section className="mt-12 border-t border-rule pt-6" id="sources">
             <h2 className="text-sm font-semibold uppercase tracking-[0.12em] text-ink-3">
               Sources
             </h2>
@@ -290,15 +466,15 @@ export default async function SupplementPage({
               ))}
             </ol>
           </section>
+
+          <MedicalDisclaimer className="mt-8" />
         </div>
 
-        {/* ---------------------------- sidebar ---------------------------- */}
         <aside className="space-y-5 lg:sticky lg:top-20 lg:self-start">
-          {/* at a glance */}
           <div className="rounded-xl border border-rule bg-white p-5">
-            <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-3">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-3">
               At a glance
-            </h2>
+            </p>
             <dl className="mt-3.5 space-y-3.5 text-sm">
               <div>
                 <dt className="text-xs font-medium uppercase tracking-wider text-ink-3">
@@ -326,6 +502,14 @@ export default async function SupplementPage({
                   {sup.timingNote}
                 </dd>
               </div>
+              <div className="border-t border-rule pt-3.5">
+                <dt className="text-xs font-medium uppercase tracking-wider text-ink-3">
+                  Evidence
+                </dt>
+                <dd className="mt-1.5">
+                  <EvidenceMeter evidence={sup.evidence} />
+                </dd>
+              </div>
               {sup.fatSoluble && (
                 <div className="border-t border-rule pt-3.5">
                   <dt className="text-xs font-medium uppercase tracking-wider text-ink-3">
@@ -340,12 +524,11 @@ export default async function SupplementPage({
             </dl>
           </div>
 
-          {/* buy */}
           {links.length > 0 && (
             <div className="rounded-xl border border-rule bg-paper-2 p-5">
-              <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-3">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-3">
                 Where to buy
-              </h2>
+              </p>
               <div className="mt-3 space-y-2">
                 {links.map((l) => (
                   <a
@@ -365,24 +548,17 @@ export default async function SupplementPage({
             </div>
           )}
 
-          {/* siblings */}
-          {siblings.length > 0 && (
+          {guides.length > 0 && (
             <div className="rounded-xl border border-rule bg-white p-5">
-              <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-3">
-                More {CATEGORY_LABELS[sup.category].toLowerCase()}
-              </h2>
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-3">
+                Comparisons
+              </p>
               <ul className="mt-3 space-y-2.5">
-                {siblings.map((s) => (
-                  <li key={s.slug}>
-                    <Link
-                      href={`/supplements/${s.slug}`}
-                      className="group block"
-                    >
+                {guides.map((g) => (
+                  <li key={g.slug}>
+                    <Link href={`/guides/${g.slug}`} className="group block">
                       <span className="text-sm font-medium text-ink group-hover:text-accent">
-                        {s.name}
-                      </span>
-                      <span className="block text-xs leading-snug text-ink-3">
-                        {s.summary}
+                        {g.title}
                       </span>
                     </Link>
                   </li>

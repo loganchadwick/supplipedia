@@ -5,27 +5,40 @@ import { SITE_URL as SITE } from "@/lib/site";
 export const dynamic = "force-static";
 
 /**
- * The reference pages are open to search engines. The stack checker is not.
+ * Public reference pages are open to search engines and to the major
+ * answer-engine crawlers. The stack checker is not.
  *
- * The distinction is deliberate. Entry pages describe what the evidence says
- * and cite it, which is ordinary published health reference material. The
- * checker takes a person's own list of supplements and medications and tells
- * them what to do about it — that is closer to advice, the consequences of an
- * error are specific to the individual, and no clinician has reviewed the
- * rules behind it.
+ * A named user-agent group does not inherit the `*` group, so every group
+ * below repeats the /stack-checker disallow. Those groups must stay in
+ * agreement with the noindex on app/stack-checker/page.tsx.
  *
- * To open the checker up once data/interactions.ts has been reviewed: remove
- * the /stack-checker disallow below, and remove the per-page robots override
- * in app/stack-checker/page.tsx. Those two must always agree.
+ * Do not add a nav link, sitemap URL, or llms.txt line for that path.
+ * GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot,
+ * Claude-User and Google-Extended are allowed on the public pages on
+ * purpose: classic search is not the only way this reference gets cited.
  */
+const PRIVATE_PATHS = ["/stack-checker"];
+
+const AI_CRAWLERS = [
+  "GPTBot",
+  "OAI-SearchBot",
+  "ChatGPT-User",
+  "PerplexityBot",
+  "ClaudeBot",
+  "Claude-User",
+  "Google-Extended",
+];
+
 export default function robots(): MetadataRoute.Robots {
+  const publicReference = {
+    allow: "/",
+    disallow: PRIVATE_PATHS,
+  };
+
   return {
     rules: [
-      {
-        userAgent: "*",
-        allow: "/",
-        disallow: ["/stack-checker"],
-      },
+      { userAgent: "*", ...publicReference },
+      { userAgent: AI_CRAWLERS, ...publicReference },
     ],
     sitemap: `${SITE}/sitemap.xml`,
   };

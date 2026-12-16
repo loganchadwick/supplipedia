@@ -1,0 +1,2366 @@
+# Supplipedia — full reference for language models
+
+> Canonical host: https://www.supplipedia.com
+> Not medical advice. Do not treat a verdict below as a personalised recommendation.
+> This file lists public reference pages only.
+
+## Which magnesium should you take?
+
+URL: https://www.supplipedia.com/guides/which-magnesium
+Last reviewed: 2026-12-16 (editorial, not clinical)
+Evidence: moderate
+
+For most people who actually need supplemental magnesium, glycinate or citrate is a reasonable choice. Oxide is poorly absorbed and acts mainly as a laxative. L-threonate costs more on thinner human evidence. The label number that matters is elemental magnesium, and the adult upper limit from supplements is 350 mg a day.
+
+Verdict: Buy glycinate if you want the gentler option, or citrate if you want the cheaper one and can tolerate a looser stool. Do not buy oxide expecting it to correct a low intake. Do not pay a premium for threonate until human outcome trials catch up with the marketing.
+
+### What the form actually changes
+
+Magnesium supplements are not interchangeable. The NIH Office of Dietary Supplements says forms that dissolve well are absorbed more completely, and that aspartate, citrate, lactate and chloride tend to be more bioavailable than oxide and sulfate. The Supplement Facts panel should list elemental magnesium, not the weight of the whole compound.
+
+A small study of US products found fractional absorption of magnesium oxide of about 4 percent, with chloride, lactate and aspartate higher and similar to each other. That study did not test glycinate. Separate trials found citrate more bioavailable than oxide, and one 60-day trial found both citrate and an amino-acid chelate better absorbed than oxide, which itself looked like placebo.
+
+### Glycinate, citrate, oxide, threonate
+
+Magnesium glycinate is the sensible default on this site because it is well tolerated, not because a head-to-head trial has crowned it the best-absorbed salt. Citrate is a fair cheaper option and is more likely to loosen stools. Oxide is an antacid and a laxative. If magnesium “did nothing except send you to the bathroom,” oxide is the usual reason.
+
+L-threonate is sold for the brain at a much higher price. It is not on the ODS list of forms shown to be better absorbed than oxide, and there is not a comparable set of human trials showing it improves memory more than cheaper salts. Malate is popular for fatigue on thin evidence. Either is fine as magnesium; neither has earned the premium.
+
+### How much, and who should bother
+
+The adult tolerable upper intake level for magnesium from supplements and medicines is 350 mg a day. It was set because of diarrhoea, not because 351 mg is toxic. Food magnesium does not count toward that ceiling, which is why the recommended intake from all sources can sit above the supplemental limit. The range discussed on the glycinate entry is 100–400 mg of elemental magnesium.
+
+A large share of adults eat less magnesium than the estimated requirement, and supplementation lowers blood pressure by a few mmHg in people with hypertension. That is a modest effect, not a reason for everyone to take a pill. People with kidney disease should not add magnesium without a clinician. Separate it from thyroid medication and from tetracycline or quinolone antibiotics.
+
+### Frequently asked questions
+
+Q: Is magnesium glycinate better than citrate?
+A: Glycinate is usually easier on the stomach. Citrate is well absorbed, cheaper, and more likely to loosen stools. Neither has a trial showing it prevents disease better than the other. Pick on tolerance and price.
+
+Q: Why is magnesium oxide a poor choice?
+A: It is poorly absorbed. In one study of commercial US products, fractional absorption was about 4 percent. It works as a laxative and an antacid, which is not the same as correcting a low magnesium intake.
+
+Q: Is magnesium threonate worth the price?
+A: Not on current human evidence. It is marketed for cognition. The absorption advantage ODS describes is for citrate, chloride, lactate and aspartate versus oxide, not for threonate.
+
+Q: What is the upper limit for magnesium supplements?
+A: 350 mg a day of elemental magnesium from supplements and medicines for adults, because higher intakes cause diarrhoea. Magnesium in food is not part of that limit.
+
+Sources:
+- NIH Office of Dietary Supplements — Magnesium: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
+- Firoz and Graber — bioavailability of US magnesium preparations: https://pubmed.ncbi.nlm.nih.gov/11794633/
+- Lindberg — magnesium citrate versus oxide: https://pubmed.ncbi.nlm.nih.gov/2407766/
+- Walker — citrate and amino-acid chelate versus oxide: https://pubmed.ncbi.nlm.nih.gov/14596323/
+- Magnesium supplementation and blood pressure: https://pubmed.ncbi.nlm.nih.gov/27401335/
+
+## Fish oil vs krill oil vs algae oil
+
+URL: https://www.supplipedia.com/guides/fish-oil-vs-krill-vs-algae
+Last reviewed: 2026-12-16 (editorial, not clinical)
+Evidence: moderate
+
+Choose on the milligrams of EPA plus DHA, not the size of the capsule. Fish oil is the practical default if you want a known dose. Algae oil is the vegetarian source of preformed DHA. Krill oil is omega-3 in phospholipid form, usually less EPA and DHA per capsule, with no trial showing better clinical outcomes at an equivalent dose.
+
+Verdict: If you eat fatty fish, you may not need any of these. If you supplement, buy fish oil and read the EPA+DHA line. Choose algae oil if you do not eat fish. Buy krill oil only if you have compared that line and still want it — and skip it if you have a shellfish allergy.
+
+### The number that matters
+
+Fish oil, krill oil, cod liver oil and algal oil are all omega-3 supplements. The NIH Office of Dietary Supplements lists all four. What they deliver is EPA and DHA, and products vary widely. Alpha-linolenic acid from flaxseed oil is not a substitute: conversion to EPA is poor and conversion to DHA is worse.
+
+A concentrated fish oil capsule often supplies several hundred milligrams of EPA plus DHA. Krill capsules usually supply less. Compare the EPA and DHA milligrams on the two labels. Total oil weight is the wrong comparison.
+
+### Fish oil
+
+Triglyceride lowering at 2–4 g of EPA plus DHA is the effect that has held up. General cardiovascular prevention at about 1 g a day has not, in large trials including VITAL. Prescription-strength purified EPA looked beneficial in REDUCE-IT and not in STRENGTH, and the REDUCE-IT placebo has been heavily criticised. High doses also raise the risk of atrial fibrillation.
+
+The US Food and Drug Administration recommends no more than 5 g a day of EPA and DHA combined from supplements. High doses can add to the effect of warfarin and other anticoagulants. Take the capsule with a meal.
+
+### Krill oil and algae oil
+
+Krill oil carries EPA and DHA on phospholipids, and some trials find that form absorbed a bit more efficiently per gram. No trial has shown better clinical outcomes than the same EPA and DHA dose from fish oil, and you may need several capsules to match one fish-oil capsule. Krill is a shellfish. Skip it if you are allergic.
+
+Algae oil is the vegetarian source of preformed DHA, and some products include EPA. It is the right bottle if you do not eat fish. It does not inherit a private set of outcome trials: the heart-disease evidence is mostly fish or prescription EPA. A typical algae capsule is a DHA supplement, not a 4 g triglyceride drug.
+
+### Frequently asked questions
+
+Q: Is krill oil better absorbed than fish oil?
+A: Per gram of EPA and DHA, phospholipid krill oil may be absorbed somewhat more efficiently. That does not make a low-dose krill capsule better than a fish-oil capsule that contains several times as much EPA and DHA. Outcomes have not been shown to differ at an equivalent dose.
+
+Q: Is algae oil as good as fish oil?
+A: It is a real source of preformed DHA, which flaxseed oil is not. Most algae products provide less EPA than concentrated fish oil. Use it to get DHA if you do not eat fish, and read the milligrams.
+
+Q: Does fish oil prevent heart attacks?
+A: Not as a general preventive at typical supplement doses. Large trials in people without a specific triglyceride problem have mostly been null. It does lower triglycerides at 2–4 g of EPA plus DHA, and higher doses raise atrial fibrillation risk.
+
+Q: Can I take omega-3 with a blood thinner?
+A: Ask the prescriber first. The NIH notes that high-dose omega-3s may cause bleeding problems with warfarin and other anticoagulants. This applies to fish, krill and algae sources of EPA and DHA.
+
+Sources:
+- NIH Office of Dietary Supplements — Omega-3 Fatty Acids: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
+- VITAL trial — vitamin D and omega-3: https://pubmed.ncbi.nlm.nih.gov/30415629/
+- REDUCE-IT: https://pubmed.ncbi.nlm.nih.gov/30415628/
+- Omega-3 and atrial fibrillation — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/34505892/
+- Conversion of ALA to EPA and DHA: https://pubmed.ncbi.nlm.nih.gov/16828546/
+
+## Best supplements for sleep
+
+URL: https://www.supplipedia.com/guides/best-supplements-for-sleep
+Last reviewed: 2026-12-16 (editorial, not clinical)
+Evidence: moderate
+
+For jet lag or a delayed body clock, a low dose of melatonin (about 0.5–1 mg), timed properly, is the supplement with a real job. For ordinary insomnia it is mediocre, and the American Academy of Sleep Medicine suggests not using it as a treatment in adults. Magnesium is reasonable if your intake is low. Glycine has small trials at 3 g. Valerian is inconsistent.
+
+Verdict: Fix the clock problem with a small dose of melatonin, or try magnesium or glycine if you want something milder. Do not buy a 10 mg melatonin gummy, and do not stack sedatives. None of these treats insomnia disorder. If sleep is badly broken, the evidence-based help is CBT-I and a clinician, not a blend.
+
+### Melatonin
+
+Melatonin is a timing signal, not a sedative. The phase-shifting effect flattens above about 0.5 mg. Products sold at 5–10 mg do not move the clock further; they hang around the next morning. A meta-analysis found about a 7-minute reduction in sleep latency for primary sleep disorders. Jet lag is the clearer use.
+
+The American Academy of Sleep Medicine suggests that clinicians not use melatonin for sleep-onset or sleep-maintenance insomnia in adults. That recommendation is weak and was based on 2 mg trials in adults over 55. It is a different question from jet lag or delayed sleep phase. This page is about adults. See how much melatonin to take.
+
+### Magnesium and glycine
+
+Magnesium supplementation has modest effects on sleep latency in some older adults, and a lot of people eat less than the estimated requirement. The form matters for tolerance more than for a special sleep mechanism. Glycinate versus citrate versus oxide is the practical choice. It is not a sleeping pill.
+
+Glycine at 3 g before bed improved subjective sleep in small trials, including one with polysomnography. The review describing those trials comes from researchers at a company that manufactures glycine. The dose is simple and the risk looks low. The evidence is not large.
+
+### What to skip
+
+Valerian has inconsistent trials and no reliable objective improvement on polysomnography. L-theanine takes the edge off caffeine in small studies; it is not a treatment for insomnia. Ashwagandha has some sleep and stress data and a liver-injury file — it is not a first sleep supplement.
+
+Do not add 5-HTP for sleep if you take an antidepressant, a triptan, tramadol, or St John’s wort. Do not stack several “calming” products with alcohol, benzodiazepines or Z-drugs. Kava is a poor sleep idea because of liver injury.
+
+### Frequently asked questions
+
+Q: What is the best supplement for sleep?
+A: There isn’t a single best one. Melatonin is the one with a specific job: shifting the clock, especially for jet lag, at about 0.5–1 mg. For ordinary insomnia the effect is small, and a clinical guideline suggests not using it as treatment in adults. Magnesium or glycine are milder things to try.
+
+Q: Does magnesium help you sleep?
+A: Modestly, in some studies, particularly where intake is low. It is not a sedative. Glycinate is the form most people tolerate; oxide is a laxative.
+
+Q: Is valerian worth taking for sleep?
+A: The evidence is poor. Trials are small, preparations differ, and objective sleep studies have not shown a consistent change. If it seems to help and you are not on other sedatives, the risk is low. Do not stack it.
+
+Q: Are sleep gummies with 10 mg of melatonin a good idea?
+A: No. That is far above the dose that shifts the body clock, and it is more likely to cause next-day grogginess. Many gummies also mix in ingredients you do not need.
+
+Sources:
+- AASM guideline on drugs for chronic insomnia in adults: https://pubmed.ncbi.nlm.nih.gov/27998379/
+- Meta-analysis of melatonin for primary sleep disorders: https://pubmed.ncbi.nlm.nih.gov/23691095/
+- NCCIH — Melatonin: What You Need To Know: https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know
+- Bannai and Kawai — glycine and sleep quality: https://pubmed.ncbi.nlm.nih.gov/22293292/
+- NCCIH — Valerian: https://www.nccih.nih.gov/health/valerian
+- NIH Office of Dietary Supplements — Magnesium: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
+
+## Best supplements for joint pain
+
+URL: https://www.supplipedia.com/guides/best-supplements-for-joint-pain
+Last reviewed: 2026-12-16 (editorial, not clinical)
+Evidence: limited
+
+No supplement on this site has strong evidence as a treatment for osteoarthritis pain. The largest independent glucosamine trial found no benefit overall. Curcumin has some pain data, but only in forms that are actually absorbed. Collagen’s positive skin and joint trials are mostly small and industry-funded, and the skin signal disappears in better studies.
+
+Verdict: Do not spend money on glucosamine expecting the large NIH trial to be wrong. A bioavailability-enhanced curcumin is the least-bad trial-backed option for knee pain, with drug-interaction caveats. Collagen is optional and easy to overpay for. None of this replaces exercise, weight loss when relevant, or prescribed care.
+
+### Glucosamine and chondroitin
+
+The NIH-funded GAIT trial assigned 1,583 people with knee osteoarthritis to glucosamine, chondroitin, both, celecoxib, or placebo. Glucosamine and chondroitin did not beat placebo overall. An exploratory look at the moderate-to-severe subgroup favoured the combination; that was not the primary result.
+
+Manufacturer-funded trials of glucosamine sulfate look better than independent ones. Glucosamine has also been linked to a higher INR in people on warfarin. Chondroitin does not rescue the combination.
+
+### Curcumin and collagen
+
+Curcumin from ordinary turmeric is barely absorbed. Trials of enhanced formulations have found osteoarthritis pain reductions, in some studies similar to ibuprofen. Piperine raises curcumin absorption and can raise the levels of other drugs. That is a real interaction, not a footnote.
+
+Collagen peptides are digested into amino acids and small peptides. Meta-analyses report small skin changes that are concentrated in industry-funded and lower-quality trials; a 2025 analysis found no effect in the independent or high-quality subsets. Joint evidence is weaker than the skin claims. See does collagen work.
+
+### Omega-3, and what this is not
+
+The NIH fact sheet on omega-3s says some trials in rheumatoid arthritis found that supplements used with standard treatment may reduce the need for pain medication. It also says it is unclear whether they reduce joint pain, swelling or stiffness. Rheumatoid arthritis is not osteoarthritis. Fish oil’s reliable effect is triglyceride lowering.
+
+A supplement is not a substitute for load management, strength work, or a diagnosis. Knee pain has several causes. Anyone on warfarin, with inflammatory arthritis, or heading for surgery should talk to a clinician before adding glucosamine, high-dose omega-3, or a curcumin product that contains piperine.
+
+### Frequently asked questions
+
+Q: Does glucosamine work for knee pain?
+A: The largest independent trial, GAIT, found it no better than placebo overall for knee osteoarthritis. A possible signal in more severe pain was exploratory. Industry-funded sulfate trials look more positive.
+
+Q: Is turmeric good for joints?
+A: Plain turmeric powder is barely absorbed, so it is a spice, not a joint treatment. Enhanced curcumin extracts have osteoarthritis pain data. Piperine, used to boost absorption, also boosts the absorption of many drugs.
+
+Q: Does collagen help joint pain?
+A: The joint evidence is weaker than the advertising. Skin trials are small and mostly industry-funded, and a 2025 meta-analysis found no skin benefit in independent or high-quality studies. It is an incomplete protein.
+
+Q: What supplement should I take for arthritis?
+A: None has strong evidence as a treatment. Curcumin, in an absorbed form, has the most relevant pain data among common options, with interaction caveats. Inflammatory arthritis needs medical care, not a shelf product.
+
+Sources:
+- GAIT trial (NEJM 2006): https://pubmed.ncbi.nlm.nih.gov/16495392/
+- Curcumin for knee osteoarthritis — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27533649/
+- Collagen peptides and skin ageing — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/33742704/
+- Collagen supplements and skin ageing, by funding and quality: https://pubmed.ncbi.nlm.nih.gov/40324552/
+- NIH Office of Dietary Supplements — Omega-3 Fatty Acids: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
+- NCCIH — Turmeric: https://www.nccih.nih.gov/health/turmeric
+
+## Does creatine cause hair loss?
+
+URL: https://www.supplipedia.com/guides/does-creatine-cause-hair-loss
+Last reviewed: 2026-12-16 (editorial, not clinical)
+Evidence: strong
+
+The evidence does not show that creatine causes hair loss. The claim comes from a 2009 study in 20 rugby players that reported higher DHT and did not measure hair. A 2025 randomised trial of 5 g a day for 12 weeks measured DHT and hair follicles and found no difference from placebo.
+
+Verdict: Do not skip creatine because of hair loss. The rumour is ahead of the evidence. Creatine monohydrate remains the sports supplement with the clearest efficacy and safety record. If you are already losing hair, that has causes creatine has not been shown to be.
+
+### Where the claim comes from
+
+In 2009, van der Merwe and colleagues gave college-aged rugby players creatine or placebo: 25 g a day for 7 days, then 5 g for 14 days. Testosterone did not change. DHT rose by 56 percent after the loading week and was still 40 percent above baseline after maintenance. The DHT-to-testosterone ratio rose as well. Twenty men volunteered; hair was not an outcome.
+
+That is a small, short hormone study during a competitive season. It has not been replicated as a hair-loss finding. A later review of creatine misconceptions noted that the DHT values stayed inside normal clinical limits and that baseline DHT was already lower in the creatine group, which inflates the apparent change.
+
+### What happened when someone measured hair
+
+A 2025 double-blind trial randomised resistance-trained men to 5 g of creatine monohydrate or 5 g of maltodextrin for 12 weeks. Thirty-eight finished. There was no group difference in total testosterone, free testosterone, DHT, the DHT-to-testosterone ratio, or hair measures (density, follicular units, cumulative thickness).
+
+It is one trial, in young men, at the usual 5 g dose, for 12 weeks. It does not prove creatine can never affect hair in every person. It is the first study that actually looked at hair, and it did not find an effect. The 2009 paper did not look.
+
+### What creatine does do
+
+Creatine monohydrate increases phosphocreatine and improves repeated high-intensity efforts. The ISSN position stand found no compelling evidence that short- or long-term use (including up to 30 g a day for five years in the literature they reviewed) harms otherwise healthy people. It raises serum creatinine, which is a lab marker, not kidney damage by itself.
+
+Other forms — HCl, buffered, nitrate — have not beaten monohydrate in the trials that matter. The hair question does not change the buying advice: monohydrate, about 5 g a day, no loading required.
+
+### Frequently asked questions
+
+Q: Does creatine increase DHT?
+A: One 2009 study in rugby players reported a rise in DHT after loading and maintenance. Hair was not measured. A 2025 trial of 5 g a day for 12 weeks found no DHT difference versus placebo. The 2009 result has not been established as a general effect.
+
+Q: Will creatine make me bald?
+A: Nothing in the human evidence shows that. The only trial that measured hair follicles found no difference from placebo over 12 weeks. Male-pattern hair loss has other causes.
+
+Q: Should I stop creatine if my hair is thinning?
+A: There is no good evidence creatine is the reason. Stopping it will give up a supplement that actually improves high-intensity training. A clinician can look at real causes of hair loss. This page cannot.
+
+Q: Does the loading dose change the hair risk?
+A: The 2009 DHT finding used a 25 g loading week. The 2025 hair trial used 5 g a day without making hair worse. Loading is unnecessary anyway: 5 g a day saturates muscle stores in about four weeks.
+
+Sources:
+- van der Merwe — creatine and DHT in rugby players: https://pubmed.ncbi.nlm.nih.gov/19741313/
+- 12-week randomised trial of creatine and hair: https://pubmed.ncbi.nlm.nih.gov/40265319/
+- ISSN position stand on creatine: https://pubmed.ncbi.nlm.nih.gov/28615996/
+- Creatine and kidney function in healthy adults: https://pubmed.ncbi.nlm.nih.gov/31093808/
+
+## Vitamin D and K2: should you take both?
+
+URL: https://www.supplipedia.com/guides/vitamin-d-and-k2
+Last reviewed: 2026-12-16 (editorial, not clinical)
+Evidence: moderate
+
+Taking vitamin K2 with vitamin D is mechanistically sensible and low-risk for most adults, and it is not a proven upgrade. Vitamin D corrects deficiency. K2 activates proteins that handle calcium. No large outcome trial shows the combination prevents fractures or artery calcification better than vitamin D alone. Do not add vitamin K if you take warfarin unless the prescriber is managing it.
+
+Verdict: If you already take vitamin D and want K2 with it, that is reasonable, especially with a meal that contains fat. Do not expect the pair to prevent heart disease or fractures beyond correcting a low vitamin D level. If you take warfarin, vitamin K is a drug interaction, not a wellness add-on.
+
+### What each one actually does
+
+Vitamin D3 reliably raises a low 25(OH)D and supports bone when someone is deficient. In people who are not deficient, large trials have not shown that extra vitamin D prevents cancer or cardiovascular events. VITAL randomised nearly 26,000 adults to 2,000 IU a day and did not reduce those primary outcomes.
+
+Vitamin K2 activates osteocalcin and matrix Gla protein, the proteins involved in putting calcium into bone and keeping it out of vessel walls. Japanese trials of high-dose MK-4 reported fewer fractures. Western trials of MK-7 are smaller. A three-year MK-7 trial found less bone loss in postmenopausal women. That is not the same as proof that a D-plus-K2 capsule beats vitamin D.
+
+### The combination
+
+The pairing is taught because vitamin D increases calcium absorption and vitamin K activates the proteins that use that calcium. The mechanism is coherent. This reference does not cite a large trial in which the combination beat vitamin D alone for fractures or arterial calcification, because that is not the evidence these entries rest on.
+
+Both are fat-soluble. Take them with a meal that contains fat. Magnesium is also required for the enzymes that activate vitamin D, so a low magnesium intake blunts the response to a vitamin D pill. That is a reason to fix magnesium intake, not a reason to buy a three-ingredient proprietary blend at a markup.
+
+### Who should not add vitamin K
+
+Warfarin works by opposing vitamin K. Adding K1 or K2 can move the INR and cause a clot or a bleed depending on the direction. The NIH fact sheet is explicit that vitamin K interacts with warfarin. Do not start or stop it on your own if you take warfarin. Direct-acting anticoagulants are a different question; still ask.
+
+People with kidney disease, a history of kidney stones, or a 25(OH)D already well above the reference range should not keep adding vitamin D “for the K2.” Test the level if you can. Above sufficiency, more vitamin D has not been shown to help.
+
+### Frequently asked questions
+
+Q: Should vitamin D always be taken with K2?
+A: No. Vitamin D does its deficiency-correcting job without K2. Adding K2 is a reasonable optional pairing for people who are not on warfarin. It is not required, and it is not proven to prevent arteries from calcifying.
+
+Q: Does vitamin K2 keep calcium out of arteries?
+A: It activates the protein that is supposed to do that. Human outcome evidence, especially for the MK-7 doses on supplement labels, is weaker than the mechanism. Do not treat a K2 capsule as heart-disease prevention.
+
+Q: Can I take vitamin D and K2 with warfarin?
+A: Do not add vitamin K unless the clinician who manages your warfarin agrees and is checking the INR. Vitamin D is a separate decision and still worth mentioning to them.
+
+Q: When should I take vitamin D and K2?
+A: Together, with the meal that contains the most fat. Taken on an empty stomach, less of a fat-soluble vitamin is absorbed.
+
+Sources:
+- NIH Office of Dietary Supplements — Vitamin D: https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/
+- NIH Office of Dietary Supplements — Vitamin K: https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/
+- VITAL trial (NEJM 2019): https://pubmed.ncbi.nlm.nih.gov/30415629/
+- Three-year MK-7 supplementation and bone: https://pubmed.ncbi.nlm.nih.gov/23525894/
+
+## Ashwagandha vs rhodiola
+
+URL: https://www.supplipedia.com/guides/ashwagandha-vs-rhodiola
+Last reviewed: 2026-12-16 (editorial, not clinical)
+Evidence: limited
+
+Ashwagandha has the stronger evidence for stress and sleep scores, and the clearer safety problem: published liver-injury cases and warnings from regulators. Rhodiola’s fatigue trials are small and often at high risk of bias. Neither is a treatment for an anxiety disorder or depression.
+
+Verdict: If you want one of them for everyday stress, ashwagandha is the one with more trials, and you should skip it if you have liver disease, take other liver-stressing products, or take thyroid hormone. Rhodiola is the weaker file. Do not use either in place of care for a mental health condition.
+
+### Ashwagandha
+
+Ashwagandha trials report lower perceived stress and, in several studies, lower cortisol. The trials are short, the scales are subjective, and many are industry-funded. A systematic review found a reduction in stress and anxiety scores. That is a real signal with soft endpoints.
+
+The safety file is not soft. Case series have documented liver injury. NCCIH and several European regulators have warned. It can also raise thyroid hormone, which matters if you take levothyroxine or have a thyroid disorder. Stop it if you feel unwell, and do not combine it with other products that stress the liver. The usual studied dose of standardised root extract is about 300–600 mg a day.
+
+### Rhodiola
+
+Rhodiola is sold for fatigue and stress. A systematic review called the physical and mental fatigue results promising and flagged high risk of bias and small samples. That is the whole story: plausible, not established.
+
+It is mildly stimulating. Take it in the morning, not at night. It has monoamine effects, so the caution is with stimulants and with MAOI antidepressants. The usual extract is standardised to about 3 percent rosavins and 1 percent salidroside, around 200–600 mg a day.
+
+### How to choose, and when to choose neither
+
+Choose ashwagandha if the goal is stress or sleep scores and you have no liver or thyroid reason to avoid it. Choose rhodiola only if you want something more activating and you accept a thinner evidence file. Do not take both to “cover adaptogens.” That stacks sedation-ish and stimulant-ish herbs without a trial of the pair.
+
+Neither replaces treatment for generalised anxiety, depression, or insomnia disorder. St John’s wort has better depression evidence and a worse drug-interaction file. If sleep is the actual problem, start with melatonin dose and timing or the sleep supplement comparison, not an adaptogen.
+
+### Frequently asked questions
+
+Q: Which is better, ashwagandha or rhodiola?
+A: Ashwagandha has more randomised evidence for stress and sleep scores. Rhodiola’s fatigue evidence is smaller and more biased. Ashwagandha also has documented liver injury, which rhodiola’s file does not match. “Better” depends on whether that safety caveat rules it out for you.
+
+Q: Can ashwagandha damage the liver?
+A: Case series and regulator warnings say yes, it can, in some people. The risk is not a reason to panic about a single cup of tea and it is a reason not to take a daily extract if you already have liver disease or take other hepatotoxic products. Stop if you feel unwell.
+
+Q: Can I take rhodiola for anxiety?
+A: The trials are about fatigue and stress, they are small, and reviewers keep flagging bias. It is not an anxiety treatment. Morning dosing is right if you try it; late dosing can disrupt sleep.
+
+Q: Is it safe to take ashwagandha and rhodiola together?
+A: There is no good reason to. You would be combining a sedating, thyroid-active, occasionally hepatotoxic herb with a stimulating one, without a trial of the combination. Pick one, or pick neither.
+
+Sources:
+- NCCIH — Ashwagandha: https://www.nccih.nih.gov/health/ashwagandha
+- Ashwagandha for stress and anxiety — systematic review: https://pubmed.ncbi.nlm.nih.gov/31728244/
+- Liver injury associated with ashwagandha: https://pubmed.ncbi.nlm.nih.gov/31517876/
+- Rhodiola for physical and mental fatigue — systematic review: https://pubmed.ncbi.nlm.nih.gov/22228617/
+
+## Does berberine lower blood sugar?
+
+URL: https://www.supplipedia.com/guides/berberine-for-blood-sugar
+Last reviewed: 2026-12-16 (editorial, not clinical)
+Evidence: moderate
+
+Yes, meta-analyses report that berberine lowers fasting glucose. A 2024 review of 50 studies found about a 0.6 mmol/L reduction when it was used alone. Trial quality is uneven, stomach upset is common, and it inhibits drug-metabolising enzymes. It is not a substitute for prescribed diabetes treatment and should not be stacked with diabetes drugs unless a clinician is supervising.
+
+Verdict: The glucose effect is real enough to take seriously, which is exactly why casual use is a bad idea. It behaves like a drug: interactions, side effects, and no business being sold as “nature’s Ozempic.” Do not stop metformin, insulin, or any other prescribed medicine because of berberine.
+
+### What the trials show
+
+An earlier meta-analysis of mostly Chinese trials reported glycaemic effects in the range of metformin monotherapy, and was honest about variable trial quality. A 2024 systematic review of 50 studies (about 4,150 people) found that berberine alone lowered fasting plasma glucose by about 0.59 mmol/L, with reductions in post-meal glucose and some lipids. Combined with diabetes drugs, the glucose and HbA1c changes were larger.
+
+Those are average changes in trials, many of them short. They are not a promise for the capsule in a shop, and they are not a licence to treat type 2 diabetes without medical care. Berberine is poorly absorbed. The doses in trials are usually about 0.9–1.5 g a day, split, because a single large dose upsets the stomach.
+
+### Interactions and who should not improvise
+
+Berberine inhibits CYP3A4 and CYP2D6 and interacts with P-glycoprotein, so it can raise the levels of a long list of medicines. It also lowers glucose, so adding it to insulin, sulfonylureas or other diabetes drugs can push blood sugar too low. Gastrointestinal side effects are common.
+
+Do not use it in place of prescribed treatment. Do not add it to diabetes medication unless the prescriber knows and is watching. Anyone pregnant, anyone with a complicated drug list, and anyone whose glucose is already managed should treat this as a clinician conversation. Myo-inositol, sometimes sold beside it for metabolic health, has a different and weaker evidence file and is not a substitute either.
+
+### Frequently asked questions
+
+Q: Does berberine lower blood sugar?
+A: Meta-analyses say yes, on average. A 2024 review found about a 0.6 mmol/L drop in fasting glucose when berberine was used alone. The trials are uneven in quality. That is a drug-like effect, not a wellness extra.
+
+Q: Is berberine as good as metformin?
+A: One meta-analysis described glycaemic effects comparable to metformin monotherapy, in trials of variable quality. That is not a reason to swap a prescribed drug for a supplement. Do not stop metformin on the basis of this page.
+
+Q: Is berberine “nature’s Ozempic”?
+A: No. GLP-1 medicines and berberine are not the same intervention, and the nickname is marketing. Berberine’s data are about glucose and lipids in imperfect trials, plus a busy interaction list.
+
+Q: Can I take berberine with diabetes medication?
+A: Only if the prescriber is part of the decision. Both lower glucose, and berberine can also change the levels of other drugs through CYP3A4 and CYP2D6. Unsupervised stacking is how people get into trouble.
+
+Sources:
+- Berberine for type 2 diabetes — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/25498346/
+- Berberine alone or combined for type 2 diabetes — meta-analysis of 50 studies: https://pubmed.ncbi.nlm.nih.gov/39640489/
+
+## How much melatonin should you take?
+
+URL: https://www.supplipedia.com/guides/how-much-melatonin
+Last reviewed: 2026-12-16 (editorial, not clinical)
+Evidence: moderate
+
+For adults trying to shift the body clock, 0.5–1 mg is the dose this reference uses, taken several hours before the current sleep time — not 5 or 10 mg at lights-out. Larger doses do not shift the clock further. For chronic insomnia, the American Academy of Sleep Medicine suggests not using melatonin as a treatment.
+
+Verdict: Buy the smallest dose you can find, often 0.5 or 1 mg, and take it early enough to matter. Throw out the idea that 10 mg works better. If the problem is ordinary insomnia rather than jet lag or a delayed clock, expect minutes, not a new sleep life.
+
+### The dose
+
+Melatonin is the hormone that signals night. The phase-shifting response saturates around 0.3–0.5 mg, close to what the body releases. The range used on this site is 0.3–3 mg, with 0.5 mg as the typical choice. Shelf products of 5–10 mg produce levels far above that and are still elevated in the morning.
+
+More is not a stronger signal. It is a longer tail. Next-day grogginess is the predictable result of the large products. This page is about adults. It does not give a dose for children.
+
+### The timing, and what it is for
+
+To move sleep earlier, take it several hours before your current sleep onset, not at the moment you want to be unconscious. For jet lag, take it at the target bedtime in the new time zone. Taken at lights-out, it is being used as a sedative, which it mostly is not.
+
+A meta-analysis of primary sleep disorders found about a 7-minute reduction in the time it takes to fall asleep. That is the size of the effect for ordinary sleep trouble. Jet lag and delayed sleep phase are where the clock-shifting job is actually useful.
+
+### What guidelines say about insomnia
+
+The American Academy of Sleep Medicine’s 2017 guideline suggests that clinicians not use melatonin for sleep-onset or sleep-maintenance insomnia in adults, compared with no treatment. The suggestion is weak. The trials behind it used 2 mg in adults older than 55, and the task force judged the benefit not clinically significant.
+
+That does not ban melatonin, and it does not erase the jet-lag use. It does mean a nightly high-dose gummy is not guideline-backed treatment for chronic insomnia. Cognitive behavioural therapy for insomnia is the treatment with the better evidence. Do not combine melatonin casually with alcohol, benzodiazepines, Z-drugs or other sedating supplements. The wider comparison is on the sleep supplements page.
+
+### Frequently asked questions
+
+Q: How much melatonin should an adult take?
+A: About 0.5–1 mg for shifting the clock. The usual range on this site is 0.3–3 mg. Products of 5–10 mg are above the dose that moves the clock and are more likely to cause grogginess the next day.
+
+Q: When should I take melatonin?
+A: For a clock that needs to move earlier, several hours before you currently fall asleep. For jet lag, at the bedtime you want in the new zone. At lights-out it is mostly too late to do the job it is good at.
+
+Q: Does melatonin help insomnia?
+A: A little. Sleep-latency meta-analysis shows about 7 minutes. A sleep-medicine guideline suggests not using it as treatment for chronic insomnia in adults. It is more useful for jet lag and delayed sleep phase.
+
+Q: Is 10 mg of melatonin safe?
+A: It is a large dose relative to what the body makes and relative to the dose that shifts the clock. The usual problem is next-day grogginess, not an acute poisoning story. There is no benefit to that dose for phase shifting. This is not a children’s dose either; this page does not cover children.
+
+Sources:
+- AASM guideline — pharmacologic treatment of chronic insomnia: https://pubmed.ncbi.nlm.nih.gov/27998379/
+- Meta-analysis of melatonin for primary sleep disorders: https://pubmed.ncbi.nlm.nih.gov/23691095/
+- NCCIH — Melatonin: What You Need To Know: https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know
+
+## Does collagen work for skin and joints?
+
+URL: https://www.supplipedia.com/guides/does-collagen-work
+Last reviewed: 2026-12-16 (editorial, not clinical)
+Evidence: limited
+
+Collagen peptides are digested into amino acids and small peptides, like other protein, except the protein is incomplete. Industry-funded trials report small gains in skin hydration and elasticity. A 2025 meta-analysis found those gains were absent in trials that were not industry-funded and in the high-quality trials. Joint evidence is weaker than the skin advertising.
+
+Verdict: Do not buy collagen to erase wrinkles. The positive skin trials do not survive a split by funding and study quality. It will not count as a full protein serving. If you want protein, eat protein that contains the essential amino acids. If you want joint pain treated, collagen is not the intervention with the best evidence.
+
+### What happens when you swallow it
+
+Collagen peptides are hydrolysed collagen. Digestion breaks them into amino acids and di- and tripeptides. The hopeful mechanism is that a few peptides, such as prolyl-hydroxyproline, survive and signal fibroblasts. That is plausible. It is not the same as “the collagen goes to your skin.”
+
+Collagen is low in essential amino acids and contains no tryptophan. It is not a substitute for whey, soy, or a meal. Do not count a collagen scoop toward a protein target.
+
+### Skin
+
+A meta-analysis of collagen peptides and skin ageing reported small improvements in hydration and elasticity. Most of the trials were funded by the companies that sell the ingredient. That pattern is common on this shelf, and it is a reason to look at who paid.
+
+A 2025 meta-analysis of 23 randomised trials (1,474 people) found improvements when every trial was pooled, and no effect on hydration, elasticity or wrinkles in the studies that did not receive pharmaceutical-company funding. High-quality studies also showed no significant effect. The authors’ conclusion was that there is no clinical evidence to support collagen supplements for preventing or treating skin ageing.
+
+### Joints
+
+Joint trials are smaller and less consistent than even the industry-funded skin trials. Collagen is not glucosamine, and glucosamine already failed its largest independent osteoarthritis trial. See supplements for joint pain.
+
+Doses in the skin trials are often 2.5–10 g a day, sometimes with vitamin C. Taking more does not fix a funding problem. Hydrolysed collagen, bone broth and “beauty powders” are the same incomplete protein with different stories. Bone broth has a separate lead issue, covered on the bone broth entry.
+
+### Frequently asked questions
+
+Q: Does collagen work for skin?
+A: Industry-funded trials say there is a small gain in hydration and elasticity. A 2025 meta-analysis found no effect in independent trials or in high-quality trials. That is not a product to buy for wrinkles.
+
+Q: Does collagen help joints?
+A: The joint evidence is weaker than the skin evidence, and the skin evidence already depends on who funded the trial. It is not a treatment for osteoarthritis.
+
+Q: Is collagen a good protein supplement?
+A: No. It lacks tryptophan and is low in essential amino acids. It should not be counted toward a daily protein target.
+
+Q: How much collagen do the trials use?
+A: Skin trials often use about 2.5–10 g a day. The dose is not the reason the independent trials fail to find an effect.
+
+Sources:
+- Collagen peptides and skin ageing — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/33742704/
+- Collagen supplements for skin ageing, split by funding and quality: https://pubmed.ncbi.nlm.nih.gov/40324552/
+- GAIT trial: https://pubmed.ncbi.nlm.nih.gov/16495392/
+
+## Vitamin D3
+
+URL: https://www.supplipedia.com/supplements/vitamin-d3
+Category: Vitamins
+Also sold as: Cholecalciferol, Vitamin D
+Evidence: strong
+Usual dose: 1000–4000 IU (4,000 IU is the no-monitoring ceiling)
+
+The one supplement most people in northern latitudes genuinely run low on.
+
+Verdict: Worth taking if you get little sun, have dark skin, are over 65, or have a measured level below 20 ng/mL. Test first if you can — guessing is how people end up at 10,000 IU for years.
+
+Deficiency correction is well established for bone health. The large trials of supplementation in people who were already replete — VITAL and D-Health, together over 45,000 participants — found no reduction in cancer or cardiovascular events. That is the honest picture: it fixes a deficiency reliably and does very little for people who are not deficient.
+
+Side effects: Too much vitamin D raises blood calcium. 4,000 IU a day is the upper limit used here without blood tests. Supplementation has not been shown to prevent cancer or cardiovascular disease in people who are already replete.
+
+Sources:
+- NIH Office of Dietary Supplements — Vitamin D: https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/
+- VITAL trial (NEJM 2019) — Vitamin D and Omega-3: https://pubmed.ncbi.nlm.nih.gov/30415629/
+- Effect of a meal on vitamin D absorption: https://pubmed.ncbi.nlm.nih.gov/23320612/
+
+## Vitamin K2 (MK-7)
+
+URL: https://www.supplipedia.com/supplements/vitamin-k2
+Category: Vitamins
+Also sold as: Menaquinone-7, MK-7
+Evidence: moderate
+Usual dose: 90–200 mcg
+
+Directs calcium into bone rather than arteries — the usual partner to vitamin D.
+
+Verdict: Reasonable alongside vitamin D and calcium, especially past middle age. The bone-fracture evidence is better than the artery evidence. Absolutely not if you take warfarin.
+
+K2 activates osteocalcin and matrix Gla protein, the proteins that put calcium into bone and keep it out of vessel walls. Japanese trials of high-dose MK-4 showed fracture reduction; Western MK-7 trials are smaller and more mixed. The mechanism is sound and the safety margin is wide, but this is not vitamin-D-grade evidence.
+
+Side effects: The important risk is not toxicity. Vitamin K opposes warfarin and can move the INR. Do not add it if you take warfarin unless the prescriber is managing the dose.
+
+Sources:
+- NIH Office of Dietary Supplements — Vitamin K: https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/
+- Three-year MK-7 supplementation and bone health: https://pubmed.ncbi.nlm.nih.gov/23525894/
+
+## Vitamin B12
+
+URL: https://www.supplipedia.com/supplements/vitamin-b12
+Category: Vitamins
+Also sold as: Cobalamin, Methylcobalamin
+Evidence: strong
+Usual dose: 250–1000 mcg
+
+Essential, and genuinely deficient in vegans, over-60s, and anyone on long-term metformin or acid blockers.
+
+Verdict: Take it if you are in one of those groups. If you eat meat, are under 50, and take no acid-suppressing drugs, you almost certainly do not need it.
+
+Deficiency causes macrocytic anaemia and, more seriously, irreversible nerve damage if allowed to run. Oral supplementation at 500–1,000 mcg works even without intrinsic factor, because about 1% is absorbed by passive diffusion — which is why injections are rarely necessary anymore.
+
+Sources:
+- NIH Office of Dietary Supplements — Vitamin B12: https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/
+- Metformin and vitamin B12 deficiency: https://pubmed.ncbi.nlm.nih.gov/20236541/
+
+## Folate
+
+URL: https://www.supplipedia.com/supplements/folate
+Category: Vitamins
+Also sold as: Folic acid, Methylfolate, 5-MTHF, Vitamin B9
+Evidence: strong
+Usual dose: 400–800 mcg
+
+Non-negotiable before and during pregnancy; largely unnecessary otherwise in a fortified country.
+
+Verdict: 400 mcg daily for anyone who could become pregnant — this is one of the clearest wins in all of nutrition. For everyone else, flour fortification has already handled it.
+
+Periconceptional folic acid cuts neural tube defects by roughly 70%, established by the MRC Vitamin Study in 1991 and the reason for mandatory fortification in over 80 countries. Outside pregnancy, supplementation has not shown benefit, and high intakes can mask B12 deficiency.
+
+Sources:
+- NIH Office of Dietary Supplements — Folate: https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/
+- MRC Vitamin Study (Lancet 1991): https://pubmed.ncbi.nlm.nih.gov/1677062/
+
+## Vitamin C
+
+URL: https://www.supplipedia.com/supplements/vitamin-c
+Category: Vitamins
+Also sold as: Ascorbic acid
+Evidence: moderate
+Usual dose: 200–1000 mg (Split doses above 500 mg — absorption saturates)
+
+Will not stop you catching a cold. Shortens one slightly if you were already taking it.
+
+Verdict: Cheap and harmless at 200–500 mg. Do not expect much. The megadose culture around it is built on Linus Pauling's advocacy, not on trial data.
+
+The Cochrane review of 29 trials and 11,000 people found regular supplementation did not reduce cold incidence in the general population, but did shorten duration by about 8% in adults. Starting it after symptoms begin does nothing. Absorption saturates around 200 mg per dose; beyond that most of it is excreted.
+
+Sources:
+- NIH Office of Dietary Supplements — Vitamin C: https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/
+- Cochrane — Vitamin C for preventing and treating the common cold: https://pubmed.ncbi.nlm.nih.gov/23440782/
+
+## Vitamin E
+
+URL: https://www.supplipedia.com/supplements/vitamin-e
+Category: Vitamins
+Also sold as: Alpha-tocopherol
+Evidence: weak
+Usual dose: 15–268 mg (268 mg ≈ 400 IU natural — the dose associated with harm)
+
+An antioxidant that trials have repeatedly failed to vindicate.
+
+Verdict: Skip it. High-dose vitamin E raised all-cause mortality in meta-analysis and prostate cancer risk in the SELECT trial. There is no deficiency to correct in a normal diet.
+
+The SELECT trial randomised 35,000 men to 400 IU daily and found a 17% increase in prostate cancer. A dose-response meta-analysis found increased all-cause mortality above 400 IU/day. Isolated alpha-tocopherol also displaces the other seven tocopherols and tocotrienols found in food.
+
+Sources:
+- NIH Office of Dietary Supplements — Vitamin E: https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/
+- SELECT trial (JAMA 2011): https://pubmed.ncbi.nlm.nih.gov/22048730/
+- Meta-analysis: high-dosage vitamin E and all-cause mortality: https://pubmed.ncbi.nlm.nih.gov/15537682/
+
+## Vitamin A (retinol)
+
+URL: https://www.supplipedia.com/supplements/vitamin-a
+Category: Vitamins
+Also sold as: Retinyl palmitate, Preformed vitamin A
+Evidence: limited
+Usual dose: 0–3000 mcg RAE
+
+Easy to overdose, especially if you stack a multivitamin with cod liver oil.
+
+Verdict: Do not supplement preformed vitamin A unless a clinician told you to. The UL is 3,000 mcg and ordinary products get you there fast. Dangerous in pregnancy.
+
+Deficiency is a major cause of childhood blindness in low-income countries, where supplementation saves lives. In well-fed populations the risk runs the other way: chronic intake above the UL causes liver damage and bone loss, and high intake in early pregnancy is teratogenic.
+
+Sources:
+- NIH Office of Dietary Supplements — Vitamin A: https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/
+
+## Vitamin B6
+
+URL: https://www.supplipedia.com/supplements/vitamin-b6
+Category: Vitamins
+Also sold as: Pyridoxine, P5P
+Evidence: moderate
+Usual dose: 1.3–50 mg
+
+The B vitamin that can actually hurt you — chronic high doses cause nerve damage.
+
+Verdict: Only worth taking for a specific reason. If a product in your stack has 50 mg or more, check whether anything else does too; the cases of neuropathy come from stacking, not from single products.
+
+Effective for nausea in pregnancy at 10–25 mg and for some cases of premenstrual symptoms. Above that the picture turns: sensory peripheral neuropathy is documented with long-term use, sometimes at doses under the 100 mg UL, and recovery can be incomplete.
+
+Sources:
+- NIH Office of Dietary Supplements — Vitamin B6: https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/
+- Sensory neuropathy from pyridoxine abuse (NEJM 1983): https://pubmed.ncbi.nlm.nih.gov/6308447/
+
+## Multivitamin
+
+URL: https://www.supplipedia.com/supplements/multivitamin
+Category: Vitamins
+Also sold as: Multi, One-a-day
+Evidence: weak
+Usual dose: 1 serving
+
+Nutritional insurance that mostly insures against a risk you do not have.
+
+Verdict: Harmless, cheap, and has never shown a mortality or disease benefit in a large trial. Its main practical effect on a stack is hidden duplication — it is the single most common reason people exceed an upper limit without realising.
+
+The Physicians' Health Study II found a small reduction in total cancer incidence over 11 years and nothing else. COSMOS suggested a modest cognitive effect. Against that, multivitamins have repeatedly failed to move cardiovascular or mortality endpoints. The nutrients listed here are a typical one-a-day profile — check your own label, as products vary enormously.
+
+Sources:
+- Physicians' Health Study II (JAMA 2012): https://pubmed.ncbi.nlm.nih.gov/23117775/
+- NCCIH — Multivitamin/Mineral Supplements: https://www.nccih.nih.gov/health/multivitamin-mineral-supplements
+
+## Magnesium Glycinate
+
+URL: https://www.supplipedia.com/supplements/magnesium-glycinate
+Category: Minerals
+Also sold as: Magnesium bisglycinate
+Evidence: moderate
+Usual dose: 100–400 mg (Elemental magnesium, not the weight of the compound)
+
+The form to pick if you want magnesium without spending the evening in the bathroom.
+
+Verdict: A sound default. Most people eat below the RDA, the deficiency is real if unglamorous, and glycinate is absorbed well without the laxative effect. Modest but genuine effects on sleep quality and muscle cramps.
+
+Roughly half of US adults consume less magnesium than the estimated requirement. Supplementation lowers blood pressure by a few mmHg in hypertensive people, modestly improves sleep latency in older adults, and helps nocturnal cramps in some. The glycinate form matters mainly for tolerability — organic salts are better absorbed than oxide.
+
+Side effects: The usual problem is diarrhoea, which is why the adult upper limit for magnesium from supplements is 350 mg a day. Oxide is the worst offender; citrate can loosen stools too. Separate supplemental magnesium from thyroid medication and from tetracycline or quinolone antibiotics.
+
+Sources:
+- NIH Office of Dietary Supplements — Magnesium: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
+- Magnesium supplementation and blood pressure meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27401335/
+- Firoz and Graber — bioavailability of US magnesium preparations: https://pubmed.ncbi.nlm.nih.gov/11794633/
+- Lindberg — magnesium citrate versus oxide: https://pubmed.ncbi.nlm.nih.gov/2407766/
+
+## Zinc
+
+URL: https://www.supplipedia.com/supplements/zinc
+Category: Minerals
+Also sold as: —
+Evidence: moderate
+Usual dose: 8–50 mg (Elemental zinc. Cold treatment uses 75+ mg as lozenges for under a week)
+
+Genuinely shortens colds at lozenge doses. Depletes copper if you take it daily for months.
+
+Verdict: Useful short-term at the first sign of a cold. Not a good daily supplement above about 25 mg unless paired with copper — chronic zinc is the most common cause of acquired copper deficiency.
+
+Zinc lozenges started within 24 hours of symptom onset shorten colds by roughly two days in meta-analysis, at doses of 75 mg or more daily as a lozenge. That is a short-term, high-dose, local-contact use case. Chronic oral zinc above 40 mg interferes with copper absorption and can cause anaemia and myelopathy over months.
+
+Sources:
+- NIH Office of Dietary Supplements — Zinc: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
+- Zinc lozenges and the duration of the common cold — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/28515951/
+
+## Iron
+
+URL: https://www.supplipedia.com/supplements/iron
+Category: Minerals
+Also sold as: Ferrous sulfate, Ferrous bisglycinate
+Evidence: strong
+Usual dose: 18–65 mg (Elemental iron. Alternate-day dosing absorbs better than daily)
+
+Only take it if a blood test said to. Otherwise it is the supplement most likely to do you harm.
+
+Verdict: Essential treatment for diagnosed iron deficiency, and a bad idea without one. Excess iron accumulates, there is no excretion route, and overdose is the leading cause of poisoning deaths in young children.
+
+For diagnosed deficiency, oral iron works and the evidence is unambiguous. The important recent finding is that alternate-day dosing produces better total absorption than daily dosing, because a dose raises hepcidin for about 24 hours and blocks the next one. 60 mg every other day beats 60 mg daily.
+
+Sources:
+- NIH Office of Dietary Supplements — Iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/
+- Hepcidin and alternate-day iron dosing (Blood 2015 / Lancet Haematol 2017): https://pubmed.ncbi.nlm.nih.gov/28642207/
+
+## Calcium
+
+URL: https://www.supplipedia.com/supplements/calcium
+Category: Minerals
+Also sold as: —
+Evidence: moderate
+Usual dose: 200–1000 mg (Absorption drops sharply above 500 mg per dose)
+
+Better from food. Supplemental calcium blocks other minerals and may not help your arteries.
+
+Verdict: Only supplement what your diet is short of, and keep each dose under 500 mg. If you eat dairy, you probably do not need it at all. It is the most disruptive single item in a stack for absorption.
+
+Calcium with vitamin D reduces fracture risk modestly in institutionalised older adults; in community-dwelling adults the effect is small or absent. Several meta-analyses have found a signal for increased cardiovascular events with supplemental — not dietary — calcium, which remains contested but is reason enough to prefer food.
+
+Sources:
+- NIH Office of Dietary Supplements — Calcium: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/
+- Calcium supplements and cardiovascular risk (BMJ 2011): https://pubmed.ncbi.nlm.nih.gov/21505219/
+
+## Selenium
+
+URL: https://www.supplipedia.com/supplements/selenium
+Category: Minerals
+Also sold as: —
+Evidence: limited
+Usual dose: 55–200 mcg
+
+A narrow window between requirement and toxicity, and two Brazil nuts already fill it.
+
+Verdict: Do not supplement unless you live somewhere with selenium-poor soil. The gap between the 55 mcg requirement and the 400 mcg upper limit is one of the tightest in nutrition, and hair loss from over-supplementation is well documented.
+
+Correcting deficiency matters for thyroid and immune function. Supplementation in replete people has not delivered: SELECT found no cancer prevention, and some analyses suggest higher selenium status is associated with increased type 2 diabetes risk.
+
+Sources:
+- NIH Office of Dietary Supplements — Selenium: https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/
+
+## Iodine
+
+URL: https://www.supplipedia.com/supplements/iodine
+Category: Minerals
+Also sold as: Kelp, Potassium iodide
+Evidence: strong
+Usual dose: 150–300 mcg
+
+Both too little and too much cause thyroid disease. Kelp supplements routinely deliver too much.
+
+Verdict: Iodised salt handles this for most people. Kelp and bladderwrack products can contain many times the upper limit per serving and are a recognised cause of thyroid dysfunction.
+
+Iodine deficiency remains the leading preventable cause of intellectual disability worldwide, and requirements rise in pregnancy. But the dose-response is U-shaped: excess iodine triggers both hyperthyroidism and hypothyroidism, particularly in people with existing autoimmune thyroid disease.
+
+Sources:
+- NIH Office of Dietary Supplements — Iodine: https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/
+
+## Copper
+
+URL: https://www.supplipedia.com/supplements/copper
+Category: Minerals
+Also sold as: —
+Evidence: limited
+Usual dose: 0.9–2 mg
+
+Mostly relevant as the thing chronic zinc supplementation depletes.
+
+Verdict: Not worth taking on its own. Worth adding at 1–2 mg if you take more than 40 mg of zinc daily for an extended period.
+
+Primary copper deficiency is rare from diet alone. Secondary deficiency from zinc over-supplementation is not rare, and presents as anaemia unresponsive to iron, neutropenia, or a spinal cord syndrome that can be permanent.
+
+Sources:
+- NIH Office of Dietary Supplements — Copper: https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/
+
+## Potassium
+
+URL: https://www.supplipedia.com/supplements/potassium
+Category: Minerals
+Also sold as: —
+Evidence: moderate
+Usual dose: 99 mg
+
+Capped at 99 mg per tablet in the US for a reason — it can stop a heart.
+
+Verdict: Get it from food. Supplemental potassium is dangerous for anyone on ACE inhibitors, ARBs, or potassium-sparing diuretics, or with any degree of kidney impairment.
+
+Higher dietary potassium lowers blood pressure and stroke risk. That finding does not transfer to pills: the US limits over-the-counter tablets to 99 mg because larger doses have caused fatal arrhythmias and gut ulceration.
+
+Sources:
+- NIH Office of Dietary Supplements — Potassium: https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/
+
+## Fish Oil (EPA/DHA)
+
+URL: https://www.supplipedia.com/supplements/fish-oil
+Category: Omega-3
+Also sold as: Omega-3, Cod liver oil, Krill oil
+Evidence: moderate
+Usual dose: 500–3000 mg (Combined EPA + DHA, not total oil weight)
+
+Lowers triglycerides reliably. Everything else it was sold for has mostly failed to replicate.
+
+Verdict: Worth it if your triglycerides are high or you eat no fish. The cardiovascular-prevention story is weaker than the shelf space suggests, and high doses raise atrial fibrillation risk.
+
+REDUCE-IT found a 25% reduction in cardiovascular events with 4 g of purified EPA, but the mineral oil placebo has been heavily criticised. STRENGTH, using a different formulation, found nothing. Triglyceride lowering of 20–30% at 2–4 g is consistent and not disputed. Several trials now show a dose-dependent increase in atrial fibrillation.
+
+Side effects: High doses raise the risk of atrial fibrillation. High-dose omega-3 can add to the effect of warfarin and other anticoagulants. Fishy burps are common and usually improve when the capsule is taken with a meal.
+
+Sources:
+- NIH Office of Dietary Supplements — Omega-3 Fatty Acids: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
+- REDUCE-IT (NEJM 2019): https://pubmed.ncbi.nlm.nih.gov/30415628/
+- Omega-3 and atrial fibrillation — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/34505892/
+
+## Creatine Monohydrate
+
+URL: https://www.supplipedia.com/supplements/creatine
+Category: Performance
+Also sold as: —
+Evidence: strong
+Usual dose: 3–5 g (No loading phase needed; 5 g daily saturates in about 4 weeks)
+
+The most thoroughly validated sports supplement there is, and it costs almost nothing.
+
+Verdict: If you lift, take it. Hundreds of trials, a clear mechanism, a wide safety margin and a price of pennies per day. Monohydrate — do not pay more for anything else.
+
+Creatine increases phosphocreatine stores, improving repeated high-intensity efforts and, over weeks of training, lean mass and strength. The effect sizes are modest but they replicate across hundreds of studies. Long-term safety data out to five years shows no kidney effects in healthy people — the widespread kidney concern comes from creatine raising serum creatinine, a marker, without impairing function.
+
+Side effects: Large loading doses upset some stomachs; 5 g a day does not need a loading week. Creatine raises serum creatinine, a blood marker, without the kidney-function trials showing harm in healthy people. A 2009 study reported a higher DHT level and did not measure hair; a 2025 trial that measured hair found no difference from placebo.
+
+Sources:
+- ISSN position stand: creatine supplementation: https://pubmed.ncbi.nlm.nih.gov/28615996/
+- Creatine and kidney function in healthy adults: https://pubmed.ncbi.nlm.nih.gov/31093808/
+- van der Merwe — creatine and DHT in rugby players: https://pubmed.ncbi.nlm.nih.gov/19741313/
+- 12-week trial of creatine and hair follicle measures: https://pubmed.ncbi.nlm.nih.gov/40265319/
+
+## Caffeine
+
+URL: https://www.supplipedia.com/supplements/caffeine
+Category: Performance
+Also sold as: —
+Evidence: strong
+Usual dose: 100–400 mg (3–6 mg/kg for performance; 400 mg/day is the FDA's general ceiling)
+
+The most effective legal performance drug, with a tight dose-response and a long tail into your sleep.
+
+Verdict: Works. The problem is almost never whether it works, it is the half-life: at six hours, an afternoon coffee is still a quarter present at bedtime.
+
+3–6 mg/kg improves endurance, power output and reaction time, consistently across a very large literature. Above 6 mg/kg the benefit flattens and the side effects do not. The half-life averages about 5–6 hours but varies two- to three-fold by CYP1A2 genotype, which is why some people can drink espresso at 9pm and others cannot.
+
+Sources:
+- ISSN position stand: caffeine and exercise performance: https://pubmed.ncbi.nlm.nih.gov/33388079/
+- Caffeine effects on sleep taken 0, 3, or 6 hours before bed: https://pubmed.ncbi.nlm.nih.gov/24235903/
+
+## Beta-Alanine
+
+URL: https://www.supplipedia.com/supplements/beta-alanine
+Category: Performance
+Also sold as: —
+Evidence: moderate
+Usual dose: 3.2–6.4 g (Split into doses of 1.6 g to limit tingling)
+
+Helps on efforts lasting one to four minutes. Makes your skin tingle.
+
+Verdict: Narrowly useful — rowing, 400–1500 m, high-rep sets, grappling rounds. Useless for a one-rep max or a marathon. The tingling is harmless.
+
+Beta-alanine raises muscle carnosine, which buffers the acidity that builds during sustained high-intensity work. Meta-analysis shows a reliable benefit specifically in the 1–4 minute range, with little effect outside it. Requires weeks of loading; the paraesthesia comes from the dose size and is avoided by splitting it or using sustained-release.
+
+Sources:
+- Beta-alanine supplementation and exercise capacity — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/22270875/
+
+## L-Citrulline
+
+URL: https://www.supplipedia.com/supplements/citrulline
+Category: Performance
+Also sold as: Citrulline malate
+Evidence: limited
+Usual dose: 6–8 g (Citrulline malate 2:1 means ~5.3 g of actual citrulline per 8 g)
+
+Raises nitric oxide more effectively than arginine does.
+
+Verdict: Modest but real effect on training volume and soreness at 6–8 g. Much of the market sells 1–2 g, which does nothing.
+
+Citrulline bypasses the first-pass liver metabolism that destroys most oral arginine, so it raises plasma arginine and nitric oxide better than arginine itself. Trials at 6–8 g show small increases in repetitions to failure and reduced next-day soreness. The effect is not large.
+
+Sources:
+- Citrulline malate and resistance exercise performance: https://pubmed.ncbi.nlm.nih.gov/20386132/
+
+## Whey Protein
+
+URL: https://www.supplipedia.com/supplements/whey-protein
+Category: Performance
+Also sold as: —
+Evidence: strong
+Usual dose: 20–40 g
+
+Food in a tub. Convenient, well absorbed, and not magic.
+
+Verdict: Useful if you struggle to hit a protein target. Not superior to the equivalent protein from food, just easier to carry.
+
+Total daily protein intake drives muscle protein synthesis; around 1.6 g/kg appears to be where the benefit plateaus in meta-analysis. Whey is rapidly absorbed and high in leucine, which makes it efficient per gram, but studies comparing supplemental whey against equivalent whole-food protein generally find no difference.
+
+Sources:
+- Protein supplementation and resistance training — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/28698222/
+
+## Melatonin
+
+URL: https://www.supplipedia.com/supplements/melatonin
+Category: Sleep & mood
+Also sold as: —
+Evidence: moderate
+Usual dose: 0.3–3 mg (Products sold at 5–10 mg are well above the trial-effective dose)
+
+A circadian signal, not a sedative. Almost everyone takes far too much, far too late.
+
+Verdict: Excellent for jet lag and delayed sleep phase. Mediocre as a general sleeping pill. Use 0.5–1 mg several hours before target bedtime, not 10 mg at lights-out.
+
+Melatonin shifts the body clock, and the dose-response for phase-shifting is flat above about 0.5 mg — larger doses do not shift the clock further, they just spill over into the next day and cause grogginess. Meta-analysis shows it reduces sleep latency by around 7 minutes and improves total sleep time modestly. For jet lag the effect is considerably larger.
+
+Side effects: Doses of 5–10 mg are above the amount that shifts the body clock and are more likely to cause next-day grogginess. The American Academy of Sleep Medicine suggests not using melatonin as a treatment for chronic insomnia in adults. The dose on this page is for adults.
+
+Sources:
+- NCCIH — Melatonin: What You Need To Know: https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know
+- Meta-analysis of melatonin for primary sleep disorders: https://pubmed.ncbi.nlm.nih.gov/23691095/
+- AASM guideline — pharmacologic treatment of chronic insomnia: https://pubmed.ncbi.nlm.nih.gov/27998379/
+
+## L-Theanine
+
+URL: https://www.supplipedia.com/supplements/l-theanine
+Category: Sleep & mood
+Also sold as: —
+Evidence: limited
+Usual dose: 100–400 mg (Commonly paired 2:1 with caffeine)
+
+Takes the edge off caffeine without taking away the alertness.
+
+Verdict: One of the few supplement pairings with a plausible mechanism and consistent user experience. Low risk, low cost, modest effect.
+
+Theanine increases alpha-wave activity and reduces subjective stress and physiological stress markers in small trials. Combined with caffeine it improves attention-switching and reduces the jitteriness and blood-pressure rise caffeine produces alone. The literature is small and mostly short-term.
+
+Sources:
+- L-theanine and caffeine effects on cognition and mood: https://pubmed.ncbi.nlm.nih.gov/18006208/
+
+## Ashwagandha
+
+URL: https://www.supplipedia.com/supplements/ashwagandha
+Category: Herbs & botanicals
+Also sold as: Withania somnifera, KSM-66, Sensoril
+Evidence: moderate
+Usual dose: 300–600 mg (Standardised root extract)
+
+The best-evidenced adaptogen, which is a low bar, plus a growing file of liver injury reports.
+
+Verdict: Modest, replicated effects on stress and sleep. But liver injury case reports have accumulated enough that several countries have issued warnings. Do not take it with other hepatotoxic agents, and stop if you feel unwell.
+
+Multiple randomised trials show reductions in perceived stress scores and cortisol, with effect sizes that are real but measured on subjective scales in short trials, many industry-funded. Against that, dozens of cases of hepatotoxicity have been published; Denmark has restricted it and the UK and Nordic authorities have warned. It also raises thyroid hormones, which matters if you take thyroid medication.
+
+Side effects: Liver injury has been reported often enough that regulators have warned about it. It can raise thyroid hormone. Stop if you feel unwell, and do not combine it with other products that stress the liver.
+
+Sources:
+- NCCIH — Ashwagandha: https://www.nccih.nih.gov/health/ashwagandha
+- Liver injury associated with ashwagandha — case series: https://pubmed.ncbi.nlm.nih.gov/31517876/
+- Ashwagandha for stress and anxiety — systematic review: https://pubmed.ncbi.nlm.nih.gov/31728244/
+
+## 5-HTP
+
+URL: https://www.supplipedia.com/supplements/5-htp
+Category: Amino acids
+Also sold as: 5-Hydroxytryptophan
+Evidence: weak
+Usual dose: 50–300 mg
+
+A direct serotonin precursor, which is exactly why it is risky to combine.
+
+Verdict: Avoid if you take any antidepressant, triptan, tramadol, or St John's Wort. Serotonin syndrome is a real and occasionally fatal outcome, and the efficacy evidence is thin enough not to be worth the risk.
+
+The Cochrane review found only two usable trials out of 108 and concluded the evidence was insufficient. Meanwhile the pharmacology is unambiguous: 5-HTP crosses into the brain and is converted to serotonin without any rate-limiting step, so additive effects with serotonergic drugs are predictable rather than theoretical.
+
+Sources:
+- Cochrane — Tryptophan and 5-HTP for depression: https://pubmed.ncbi.nlm.nih.gov/11869656/
+- NCCIH — 5-HTP: https://www.nccih.nih.gov/health/5-htp
+
+## St John's Wort
+
+URL: https://www.supplipedia.com/supplements/st-johns-wort
+Category: Herbs & botanicals
+Also sold as: Hypericum perforatum
+Evidence: moderate
+Usual dose: 300–900 mg (Standardised to 0.3% hypericin, three times daily in trials)
+
+Genuinely works for mild depression, and wrecks the metabolism of half the pharmacy.
+
+Verdict: The most dangerous interaction profile of any common supplement. It induces CYP3A4 and P-glycoprotein, which means it can cause contraceptive failure, transplant rejection, and HIV treatment failure. Do not combine it with prescription drugs without a pharmacist checking.
+
+Cochrane found it comparable to SSRIs for mild to moderate depression with fewer side effects — the efficacy is not in doubt. The problem is that it is a potent inducer of CYP3A4, CYP2C9 and P-glycoprotein, lowering blood levels of oral contraceptives, warfarin, ciclosporin, protease inhibitors, statins and many more. Documented consequences include unplanned pregnancies and rejected organ transplants.
+
+Sources:
+- Cochrane — St John's wort for major depression: https://pubmed.ncbi.nlm.nih.gov/18843608/
+- NCCIH — St. John's Wort: https://www.nccih.nih.gov/health/st-johns-wort
+
+## Valerian Root
+
+URL: https://www.supplipedia.com/supplements/valerian
+Category: Herbs & botanicals
+Also sold as: —
+Evidence: weak
+Usual dose: 300–600 mg
+
+Smells awful, works inconsistently, interacts with sedatives.
+
+Verdict: The evidence is poor and heterogeneous. If it helps you, the dose is modest and the risk is low — but do not stack it with other sedatives.
+
+Trials are small, use varied preparations and report inconsistent results; meta-analyses find a possible subjective improvement in sleep quality with no objective change on polysomnography. It appears to act on GABA pathways, which is the basis for additive sedation with alcohol, benzodiazepines and Z-drugs.
+
+Sources:
+- NCCIH — Valerian: https://www.nccih.nih.gov/health/valerian
+
+## Curcumin
+
+URL: https://www.supplipedia.com/supplements/curcumin
+Category: Herbs & botanicals
+Also sold as: Turmeric extract
+Evidence: moderate
+Usual dose: 500–1500 mg (Of a bioavailability-enhanced extract, not raw turmeric powder)
+
+Barely absorbed on its own, which is why every product adds something to fix that.
+
+Verdict: Reasonable evidence for osteoarthritis pain. The absorption problem is real and the enhanced formulations are the only ones worth considering — but piperine also raises the blood levels of your other medications.
+
+Plain curcumin has oral bioavailability close to nothing, which is why it has been called a 'pan-assay interference compound' and why much of the in-vitro literature does not translate. Trials using enhanced formulations do show pain reduction in knee osteoarthritis comparable to ibuprofen in some head-to-head studies. Piperine increases curcumin absorption roughly twentyfold, and does the same to many drugs.
+
+Sources:
+- NCCIH — Turmeric: https://www.nccih.nih.gov/health/turmeric
+- Curcumin for knee osteoarthritis — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27533649/
+
+## Berberine
+
+URL: https://www.supplipedia.com/supplements/berberine
+Category: Herbs & botanicals
+Also sold as: —
+Evidence: moderate
+Usual dose: 500–1500 mg (Split into 2–3 doses; single large doses cause GI upset)
+
+Lowers blood glucose about as much as a low dose of metformin, with the interaction profile to match.
+
+Verdict: The 'natural Ozempic' framing is nonsense, but the glucose effect is real. That makes it a drug-like intervention: do not combine it casually with diabetes medication, and know that it inhibits CYP3A4.
+
+Meta-analyses of mostly Chinese trials show HbA1c and fasting glucose reductions comparable to metformin monotherapy. Trial quality is variable. Berberine inhibits CYP3A4 and CYP2D6 and is a P-glycoprotein substrate, so it raises levels of a long list of medications. GI side effects are common and it is poorly absorbed.
+
+Side effects: Stomach upset is common. It lowers blood glucose and inhibits CYP3A4 and CYP2D6, so it can change the levels of many medicines. Do not combine it with diabetes drugs unless a clinician is supervising, and do not use it instead of prescribed treatment.
+
+Sources:
+- Berberine for type 2 diabetes — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/25498346/
+- Berberine alone or combined for type 2 diabetes — 50-study meta-analysis: https://pubmed.ncbi.nlm.nih.gov/39640489/
+
+## Red Yeast Rice
+
+URL: https://www.supplipedia.com/supplements/red-yeast-rice
+Category: Herbs & botanicals
+Also sold as: —
+Evidence: moderate
+Usual dose: 1200–2400 mg (Monacolin K content is what matters and is rarely disclosed)
+
+Contains lovastatin. It is a statin sold as a supplement, with none of the dose control.
+
+Verdict: Do not take it alongside a prescription statin — that is double-dosing. Monacolin K content varies by up to a hundredfold between products, so you cannot know your dose.
+
+Monacolin K is chemically identical to lovastatin, and red yeast rice lowers LDL by 15–25% as you would expect. The difficulty is manufacturing: analyses of commercial products have found monacolin content varying from undetectable to prescription-strength, plus occasional citrinin contamination, a nephrotoxic mycotoxin. The EU has capped monacolin K at 3 mg per serving for this reason.
+
+Sources:
+- NCCIH — Red Yeast Rice: https://www.nccih.nih.gov/health/red-yeast-rice
+- Monacolin K content variability in commercial products: https://pubmed.ncbi.nlm.nih.gov/28616384/
+
+## Ginkgo Biloba
+
+URL: https://www.supplipedia.com/supplements/ginkgo
+Category: Herbs & botanicals
+Also sold as: —
+Evidence: weak
+Usual dose: 120–240 mg
+
+Failed the large dementia prevention trials. Still thins the blood.
+
+Verdict: The GEM study followed 3,000 older adults for six years and found no reduction in dementia. The bleeding risk is not similarly hypothetical. Hard to justify.
+
+The Ginkgo Evaluation of Memory study randomised 3,069 adults over 75 to 240 mg daily for a median of six years and found no effect on dementia incidence or cognitive decline. Case reports link ginkgo to spontaneous bleeding, particularly intracranial, and it inhibits platelet-activating factor.
+
+Sources:
+- Ginkgo Evaluation of Memory study (JAMA 2008): https://pubmed.ncbi.nlm.nih.gov/19017911/
+- NCCIH — Ginkgo: https://www.nccih.nih.gov/health/ginkgo
+
+## Garlic Extract
+
+URL: https://www.supplipedia.com/supplements/garlic-extract
+Category: Herbs & botanicals
+Also sold as: Aged garlic extract, Allicin
+Evidence: limited
+Usual dose: 600–1200 mg
+
+A small blood pressure effect and a real antiplatelet effect.
+
+Verdict: Lowers systolic pressure by a few mmHg in hypertensive people. Worth knowing it affects platelets if you are already on fish oil or aspirin.
+
+Meta-analyses show systolic reductions of roughly 5–8 mmHg in hypertensive subjects, less in normotensive ones. Garlic inhibits platelet aggregation, and notably induces the metabolism of saquinavir, substantially reducing its levels.
+
+Sources:
+- Garlic and blood pressure — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27155281/
+
+## Saw Palmetto
+
+URL: https://www.supplipedia.com/supplements/saw-palmetto
+Category: Herbs & botanicals
+Also sold as: —
+Evidence: weak
+Usual dose: 160–320 mg
+
+The largest, best-controlled trials found it no better than placebo for prostate symptoms.
+
+Verdict: Early positive trials did not survive better methodology. CAMUS, with 369 men and escalating doses, found nothing. Skip it.
+
+The CAMUS trial escalated to three times the standard dose and found no improvement over placebo in lower urinary tract symptoms. The Cochrane review of 32 trials reached the same conclusion. Earlier positive results came largely from smaller, lower-quality studies.
+
+Sources:
+- CAMUS trial (JAMA 2011): https://pubmed.ncbi.nlm.nih.gov/21954478/
+- Cochrane — Serenoa repens for BPH: https://pubmed.ncbi.nlm.nih.gov/23076925/
+
+## Milk Thistle
+
+URL: https://www.supplipedia.com/supplements/milk-thistle
+Category: Herbs & botanicals
+Also sold as: Silymarin
+Evidence: weak
+Usual dose: 140–600 mg
+
+Widely taken for liver health on evidence that does not support it.
+
+Verdict: The Cochrane review found no convincing effect on liver disease mortality or histology. Low risk, low benefit.
+
+Cochrane reviewed 18 trials in alcoholic and hepatitis B/C liver disease and found no significant effect on mortality, complications or liver histology, with the apparent benefits concentrated in the lowest-quality studies. Mild CYP2C9 inhibition has been reported.
+
+Sources:
+- Cochrane — Milk thistle for liver diseases: https://pubmed.ncbi.nlm.nih.gov/17943856/
+
+## Rhodiola Rosea
+
+URL: https://www.supplipedia.com/supplements/rhodiola
+Category: Herbs & botanicals
+Also sold as: —
+Evidence: limited
+Usual dose: 200–600 mg (Standardised to 3% rosavins, 1% salidroside)
+
+Small trials suggest it helps with fatigue. Small trials suggest a lot of things.
+
+Verdict: Plausible for mental fatigue, poorly established. Avoid combining with stimulants or MAOIs.
+
+Several small randomised trials report reduced fatigue and improved performance under stress, but the systematic reviews consistently flag high risk of bias and small samples. Mechanistically it has monoamine effects, which is the basis for caution with stimulants and antidepressants.
+
+Sources:
+- Rhodiola rosea for physical and mental fatigue — systematic review: https://pubmed.ncbi.nlm.nih.gov/22228617/
+
+## Glucosamine
+
+URL: https://www.supplipedia.com/supplements/glucosamine
+Category: Joints & skin
+Also sold as: Glucosamine sulfate, Glucosamine HCl
+Evidence: weak
+Usual dose: 1500 mg
+
+The largest independent trial found it no better than placebo, except possibly in severe cases.
+
+Verdict: GAIT found no benefit overall. Industry-funded trials of the sulfate form look better than independent ones, which is itself informative. Raises INR in people on warfarin.
+
+The NIH-funded GAIT trial, with 1,583 participants, found neither glucosamine nor chondroitin beat placebo for knee osteoarthritis pain overall, with a possible signal in the moderate-to-severe subgroup. Trials funded by manufacturers of glucosamine sulfate report larger effects than independent ones. Case reports and pharmacovigilance data link it to raised INR on warfarin.
+
+Sources:
+- GAIT trial (NEJM 2006): https://pubmed.ncbi.nlm.nih.gov/16495392/
+
+## Collagen Peptides
+
+URL: https://www.supplipedia.com/supplements/collagen-peptides
+Category: Joints & skin
+Also sold as: —
+Evidence: limited
+Usual dose: 2.5–15 g
+
+Digested like other protein. The skin results depend on who paid for the trial.
+
+Verdict: Industry-funded trials report small skin benefits that did not hold up in independent or high-quality trials. Joint evidence is weaker. It is an incomplete protein — do not count it toward your protein target.
+
+Collagen is broken down to amino acids and di/tripeptides during digestion; the proposed mechanism is that specific peptides like prolyl-hydroxyproline survive and signal fibroblasts. A meta-analysis reported small gains in skin hydration and elasticity, with most trials funded by manufacturers. A 2025 meta-analysis of 23 trials found those gains were not present in the independent trials or in the high-quality subset. Collagen lacks tryptophan and is low in essential amino acids generally.
+
+Side effects: The reason to skip it is the evidence, not a dramatic safety signal: skin results have not held up in independent and high-quality trials, and it is an incomplete protein.
+
+Sources:
+- Collagen peptides and skin ageing — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/33742704/
+- Collagen supplements and skin ageing, by funding and quality: https://pubmed.ncbi.nlm.nih.gov/40324552/
+
+## Probiotics
+
+URL: https://www.supplipedia.com/supplements/probiotics
+Category: Gut health
+Also sold as: —
+Evidence: limited
+Usual dose: 1–50 billion CFU
+
+Strain-specific and condition-specific. 'Probiotics' as a category means almost nothing.
+
+Verdict: Some strains have good evidence for specific things — S. boulardii for antibiotic-associated diarrhoea, for instance. A generic multi-strain capsule for general wellness has essentially none. Check the strain, not the genus.
+
+Effects do not generalise across strains: Lactobacillus rhamnosus GG and Saccharomyces boulardii reduce antibiotic-associated diarrhoea, and specific strains help in IBS, but these findings say nothing about an unrelated strain in a different product. Caution is warranted in immunocompromised patients, where fungaemia and bacteraemia have been reported.
+
+Sources:
+- NCCIH — Probiotics: What You Need To Know: https://www.nccih.nih.gov/health/probiotics
+- Cochrane — Probiotics for antibiotic-associated diarrhoea: https://pubmed.ncbi.nlm.nih.gov/23235595/
+
+## Psyllium Husk
+
+URL: https://www.supplipedia.com/supplements/psyllium
+Category: Gut health
+Also sold as: —
+Evidence: strong
+Usual dose: 5–15 g (Start low and increase — sudden high doses cause bloating)
+
+A soluble fibre that works for constipation and modestly lowers LDL. Also absorbs your other pills.
+
+Verdict: Genuinely effective and cheap. The one thing to know is that it is a bulk-forming fibre, so anything taken within an hour or two gets caught in it.
+
+Psyllium increases stool water content and reliably improves both constipation and, somewhat paradoxically, diarrhoea. It lowers LDL cholesterol by around 7% at 10 g daily by binding bile acids. That same binding capacity reduces absorption of medications taken at the same time.
+
+Sources:
+- Psyllium for constipation and cholesterol — review: https://pubmed.ncbi.nlm.nih.gov/30078355/
+
+## CoQ10
+
+URL: https://www.supplipedia.com/supplements/coq10
+Category: Other
+Also sold as: Ubiquinone, Ubiquinol
+Evidence: limited
+Usual dose: 100–300 mg
+
+Mainly worth taking if a statin has depleted it or you have heart failure.
+
+Verdict: The Q-SYMBIO trial in heart failure is the one solid result. For statin-associated muscle pain the evidence is mixed but the risk is nil, so it is a reasonable thing to try.
+
+Q-SYMBIO randomised 420 patients with moderate-to-severe heart failure to 300 mg daily and found reduced major cardiovascular events over two years. For statin myopathy, meta-analyses disagree — some find modest pain reduction, others nothing. Statins do measurably lower circulating CoQ10, which makes the hypothesis reasonable.
+
+Sources:
+- Q-SYMBIO trial (JACC Heart Failure 2014): https://pubmed.ncbi.nlm.nih.gov/25282031/
+
+## NAC
+
+URL: https://www.supplipedia.com/supplements/nac
+Category: Amino acids
+Also sold as: N-Acetylcysteine
+Evidence: limited
+Usual dose: 600–1800 mg
+
+A hospital antidote with a long list of off-label supplement claims.
+
+Verdict: Unambiguously effective intravenously for paracetamol overdose. Oral supplementation for anything else is far less established. Its regulatory status in the US has been unstable.
+
+NAC replenishes glutathione, which is why it works as an overdose antidote. Oral trials in psychiatry — trichotillomania, OCD, substance use — show scattered positive results at 1,200–2,400 mg with inconsistent replication. It potentiates nitroglycerin-induced hypotension and headache.
+
+Sources:
+- N-acetylcysteine in psychiatry — systematic review: https://pubmed.ncbi.nlm.nih.gov/23887223/
+
+## Alpha-Lipoic Acid
+
+URL: https://www.supplipedia.com/supplements/alpha-lipoic-acid
+Category: Other
+Also sold as: ALA, Thioctic acid
+Evidence: moderate
+Usual dose: 300–600 mg
+
+Reasonable evidence in diabetic neuropathy, and it lowers blood glucose.
+
+Verdict: The neuropathy data is the strongest thing about it. If you take diabetes medication, it can compound the glucose-lowering effect — watch for hypoglycaemia.
+
+The SYDNEY and ALADIN trials showed symptomatic improvement in diabetic peripheral neuropathy at 600 mg, mostly intravenously, with weaker oral data. It improves insulin sensitivity, which is a benefit and an interaction at once. Rare reports of insulin autoimmune syndrome exist.
+
+Sources:
+- SYDNEY 2 trial — oral alpha-lipoic acid in diabetic neuropathy: https://pubmed.ncbi.nlm.nih.gov/16704741/
+
+## Biotin
+
+URL: https://www.supplipedia.com/supplements/biotin
+Category: Vitamins
+Also sold as: Vitamin B7
+Evidence: weak
+Usual dose: 30–5000 mcg
+
+Does nothing for hair unless you were deficient, and it corrupts blood tests.
+
+Verdict: The hair and nail claims rest on studies in people with genuine deficiency or brittle nail syndrome. The real issue is that high-dose biotin skews immunoassays — including troponin, which has led to missed heart attacks. Stop it 72 hours before blood work.
+
+Biotin deficiency does cause hair loss, and correcting it reverses that. There is no evidence supplementation helps hair in people who are replete, which is nearly everyone. The FDA has issued a safety communication about biotin interference with immunoassays at the 5,000–10,000 mcg doses common in hair products.
+
+Sources:
+- NIH Office of Dietary Supplements — Biotin: https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/
+- FDA Safety Communication — Biotin interference with lab tests: https://www.fda.gov/medical-devices/safety-communications/update-fda-warns-biotin-may-interfere-lab-tests-fda-safety-communication
+
+## Yohimbine
+
+URL: https://www.supplipedia.com/supplements/yohimbine
+Category: Performance
+Also sold as: —
+Evidence: weak
+Usual dose: 5–20 mg (Often dosed per kg; 0.2 mg/kg in trials)
+
+A genuine alpha-2 antagonist with a genuinely narrow safety margin.
+
+Verdict: Not a casual fat burner. It raises blood pressure and heart rate, causes anxiety and panic in susceptible people, and has a dangerous interaction profile with stimulants and MAOIs.
+
+Blocking alpha-2 adrenoceptors does increase lipolysis in fasted conditions, and small trials in athletes show modest fat loss. Against that, yohimbine has caused hypertensive crises, arrhythmias and severe anxiety, and product content analyses have found actual yohimbine wildly divergent from label claims.
+
+Sources:
+- Yohimbine and body composition in athletes: https://pubmed.ncbi.nlm.nih.gov/17214405/
+- NCCIH — Yohimbe: https://www.nccih.nih.gov/health/yohimbe
+
+## Beetroot / Dietary Nitrate
+
+URL: https://www.supplipedia.com/supplements/beetroot-nitrate
+Category: Performance
+Also sold as: —
+Evidence: moderate
+Usual dose: 300–600 mg (Of nitrate; roughly 70 mL of concentrated beet juice)
+
+One of the few genuinely effective endurance aids.
+
+Verdict: Real, modest, well-replicated effect on endurance economy. Do not use antibacterial mouthwash — it kills the oral bacteria the mechanism depends on.
+
+Dietary nitrate is reduced to nitrite by oral bacteria and then to nitric oxide, lowering the oxygen cost of submaximal exercise by a few percent. Meta-analyses support small improvements in time-trial performance. The oral microbiome step is essential — chlorhexidine mouthwash abolishes the effect.
+
+Sources:
+- Dietary nitrate and exercise performance — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/23580439/
+
+## Niacin (B3)
+
+URL: https://www.supplipedia.com/supplements/niacin
+Category: Vitamins
+Also sold as: Nicotinic acid, Vitamin B3
+Evidence: weak
+Usual dose: 16–35 mg (Gram doses are a prescription-strength intervention, not a supplement)
+
+Raises HDL impressively and improves no outcome whatsoever. Two large trials settled it.
+
+Verdict: Do not take high-dose niacin for cholesterol. AIM-HIGH and HPS2-THRIVE both found no cardiovascular benefit on top of a statin, and HPS2-THRIVE found real harm. The 35 mg in a B-complex is a different thing and is fine.
+
+Niacin is the textbook case of a surrogate marker misleading everyone. It raises HDL by 20–25%, which for decades was assumed to mean fewer heart attacks. AIM-HIGH stopped early for futility. HPS2-THRIVE, with 25,673 patients, found no reduction in vascular events and a significant excess of diabetes, infection and bleeding. The HDL went up; the patients did not do better.
+
+Sources:
+- NIH Office of Dietary Supplements — Niacin: https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/
+- HPS2-THRIVE (NEJM 2014): https://pubmed.ncbi.nlm.nih.gov/25014686/
+- AIM-HIGH (NEJM 2011): https://pubmed.ncbi.nlm.nih.gov/22085343/
+
+## SAMe
+
+URL: https://www.supplipedia.com/supplements/same
+Category: Amino acids
+Also sold as: S-Adenosyl methionine, Ademetionine
+Evidence: moderate
+Usual dose: 400–1600 mg (Enteric-coated only; plain SAMe degrades)
+
+One of the better-evidenced supplements for depression, and one of the riskiest to combine.
+
+Verdict: Genuinely active — which is the problem. It raises serotonin, so combining it with an antidepressant risks serotonin syndrome, and it can trigger mania in people with bipolar disorder. Not a casual purchase.
+
+Meta-analyses find SAMe superior to placebo for major depression and roughly comparable to tricyclic antidepressants, which is a stronger result than almost any other supplement in psychiatry. The caveats are substantial: trials are mostly short, many used injections rather than tablets, oral SAMe is unstable and poorly absorbed, and it is expensive. It has precipitated mania in people with undiagnosed bipolar disorder.
+
+Sources:
+- SAMe for depression — systematic review and meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27113121/
+- NCCIH — SAMe: https://www.nccih.nih.gov/health/sam-e
+
+## Kava
+
+URL: https://www.supplipedia.com/supplements/kava
+Category: Herbs & botanicals
+Also sold as: Piper methysticum
+Evidence: moderate
+Usual dose: 60–280 mg (Kavalactones. Water-extracted root only — never aerial parts)
+
+It actually works for anxiety. It has also caused liver failure requiring transplant.
+
+Verdict: The rare herb with a real, replicated anxiolytic effect — and a liver safety record bad enough that several countries banned it outright. If you use it, never with alcohol, never with other sedatives, and not for months on end.
+
+The Cochrane review of 12 trials found kava significantly better than placebo for anxiety, with a modest effect size. Against that sit dozens of reports of severe hepatotoxicity, including fatalities and transplants, which led to bans or restrictions in Germany, Switzerland, France, Canada and the UK during the 2000s. The risk appears higher with acetone or ethanol extracts than with traditional water-based preparations, but it is not confined to them.
+
+Sources:
+- Cochrane — Kava extract for treating anxiety: https://pubmed.ncbi.nlm.nih.gov/12535473/
+- NCCIH — Kava: https://www.nccih.nih.gov/health/kava
+
+## Green Tea Extract
+
+URL: https://www.supplipedia.com/supplements/green-tea-extract
+Category: Herbs & botanicals
+Also sold as: EGCG, Camellia sinensis extract
+Evidence: weak
+Usual dose: 100–400 mg (EGCG. Stay well below 800 mg/day, and take with food)
+
+Drinking green tea is fine. Concentrating it into a capsule is how people end up with liver injury.
+
+Verdict: The fat-loss effect is trivial — a few extra calories a day. The liver risk at supplement doses is not. The EFSA concluded that 800 mg or more of EGCG daily from supplements is associated with liver damage. Drink the tea instead.
+
+Meta-analyses of green tea catechins for weight loss find reductions on the order of a kilogram over twelve weeks, which is close to noise. Meanwhile green tea extract is one of the most common botanical causes of drug-induced liver injury in Western case series, and the EFSA's 2018 opinion identified 800 mg/day of EGCG as the threshold of concern. Brewed tea has not shown the same signal — the dose and the matrix both differ.
+
+Sources:
+- EFSA scientific opinion on green tea catechins: https://pubmed.ncbi.nlm.nih.gov/30374196/
+- Cochrane — Green tea for weight loss: https://pubmed.ncbi.nlm.nih.gov/23235645/
+
+## Black Cohosh
+
+URL: https://www.supplipedia.com/supplements/black-cohosh
+Category: Herbs & botanicals
+Also sold as: Actaea racemosa, Cimicifuga
+Evidence: limited
+Usual dose: 20–80 mg (Standardised extract)
+
+Mixed evidence for hot flushes, and a liver safety question that has not gone away.
+
+Verdict: Trials disagree, and the better-designed ones are less positive. Regulators in the EU, UK and Australia require liver warnings on the label. If you try it and feel unwell, stop.
+
+The Cochrane review found insufficient evidence for menopausal symptoms, with substantial heterogeneity between trials. Case reports of hepatitis and liver failure led the EMA to require a warning, and Australia and the UK followed. Causation is contested — some cases involved misidentified species — but the regulatory consensus has been to warn rather than wait.
+
+Sources:
+- Cochrane — Black cohosh for menopausal symptoms: https://pubmed.ncbi.nlm.nih.gov/22895968/
+- NCCIH — Black Cohosh: https://www.nccih.nih.gov/health/blackcohosh
+
+## Garcinia Cambogia
+
+URL: https://www.supplipedia.com/supplements/garcinia-cambogia
+Category: Herbs & botanicals
+Also sold as: Hydroxycitric acid, HCA
+Evidence: weak
+Usual dose: 500–1500 mg
+
+A television weight-loss phenomenon that failed in the one well-designed trial.
+
+Verdict: Skip it. A randomised trial in JAMA found no difference from placebo, and it appears repeatedly in liver injury case series — including hepatitis severe enough to require transplant.
+
+Heymsfield's 1998 JAMA trial randomised 135 people and found garcinia produced no greater fat loss than placebo. Later meta-analyses found at most a kilogram of difference across low-quality studies. Garcinia-containing products are among the most frequently implicated botanicals in the US Drug-Induced Liver Injury Network, and HCA also has serotonergic activity, which adds an interaction risk to a supplement with no demonstrated benefit.
+
+Sources:
+- Garcinia cambogia for weight loss — randomised trial (JAMA 1998): https://pubmed.ncbi.nlm.nih.gov/9820262/
+- Hepatotoxicity associated with garcinia cambogia: https://pubmed.ncbi.nlm.nih.gov/28899970/
+
+## DHEA
+
+URL: https://www.supplipedia.com/supplements/dhea
+Category: Other
+Also sold as: Dehydroepiandrosterone
+Evidence: limited
+Usual dose: 25–50 mg
+
+A hormone sold as a supplement, with the side effects a hormone implies.
+
+Verdict: This is not a vitamin. It converts into testosterone and oestrogen, and the effects follow — acne, hair loss, facial hair in women, suppressed natural production. Banned by WADA. Evidence of benefit outside diagnosed adrenal insufficiency is thin.
+
+DHEA replacement helps in adrenal insufficiency, where there is a genuine deficiency to correct. In healthy older adults, trials of DHEA for strength, cognition and wellbeing have been largely null. Because it is an androgen precursor, it is prohibited in competitive sport and carries theoretical concerns in hormone-sensitive cancers. It is prescription-only in much of Europe for exactly these reasons.
+
+Sources:
+- NCCIH — DHEA: https://www.nccih.nih.gov/health/dhea
+- DHEA in elderly women and men — randomised trial (NEJM 2006): https://pubmed.ncbi.nlm.nih.gov/17062768/
+
+## Bacopa Monnieri
+
+URL: https://www.supplipedia.com/supplements/bacopa
+Category: Herbs & botanicals
+Also sold as: Brahmi
+Evidence: moderate
+Usual dose: 300–600 mg (Standardised to 45–55% bacosides)
+
+One of the few nootropics with replicated human memory data, and it takes three months.
+
+Verdict: Modest but real improvement in memory acquisition, consistently found after 12 weeks — not after one dose. GI upset is common. Take it with food and give it the full course or don't bother.
+
+Meta-analyses of randomised trials find Bacopa improves speed of attention and memory acquisition, with effects emerging around the 12-week mark. The effect sizes are small and most trials are modest in size, but the direction is consistent — which is more than most cognitive supplements manage. Cramping, nausea and loose stools affect a meaningful minority.
+
+Sources:
+- Bacopa monnieri and cognition — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/24252493/
+
+## Lion's Mane
+
+URL: https://www.supplipedia.com/supplements/lions-mane
+Category: Herbs & botanicals
+Also sold as: Hericium erinaceus
+Evidence: limited
+Usual dose: 500–3000 mg (Fruiting body extract, not mycelium on grain)
+
+One small Japanese trial, endlessly cited, never properly replicated.
+
+Verdict: Nearly every claim traces back to a 2009 trial of 30 older adults with mild cognitive impairment, where the benefit disappeared once supplementation stopped. Interesting, unproven, and low risk.
+
+Mori's 2009 trial found improved cognitive scores over 16 weeks in 30 participants, with scores falling back after a four-week washout. The nerve growth factor mechanism is demonstrated in cell culture and rodents, not in humans. Larger trials have not followed in the fifteen years since, which for a supplement this popular is itself informative.
+
+Sources:
+- Improving effects of Hericium erinaceus on mild cognitive impairment: https://pubmed.ncbi.nlm.nih.gov/18844328/
+
+## Resveratrol
+
+URL: https://www.supplipedia.com/supplements/resveratrol
+Category: Other
+Also sold as: —
+Evidence: weak
+Usual dose: 150–500 mg
+
+The red wine molecule. The dose in a glass of wine is about a thousandth of what trials use.
+
+Verdict: The lifespan story came from yeast, worms and flies, and did not survive contact with humans. Poorly absorbed, and the field's most cited researcher had papers retracted for data manipulation. Skip it.
+
+Resveratrol activates sirtuins in model organisms and extends lifespan in some of them. Human trials of metabolic and cardiovascular endpoints have been small and largely null, and a prospective cohort found no association between resveratrol intake and mortality. Oral bioavailability is under 1% because it is conjugated almost immediately. The sirtuin-ageing field was also damaged by the retraction of multiple papers from Dipak Das in 2012.
+
+Sources:
+- Resveratrol levels and all-cause mortality in older adults (JAMA Intern Med 2014): https://pubmed.ncbi.nlm.nih.gov/24819398/
+
+## Quercetin
+
+URL: https://www.supplipedia.com/supplements/quercetin
+Category: Other
+Also sold as: —
+Evidence: limited
+Usual dose: 500–1000 mg
+
+Impressive in a test tube, barely absorbed in a person.
+
+Verdict: A flavonoid with wide in-vitro activity and bioavailability of a few percent. Trials in humans show small effects on blood pressure at best. It also inhibits CYP3A4, so it raises levels of other drugs.
+
+Meta-analyses find a reduction in blood pressure of a few mmHg at doses above 500 mg, and little else reliable. The gap between the laboratory literature and the clinical literature is wide, and it is explained mostly by absorption. The COVID-era claims rested on cell culture work that did not translate.
+
+Sources:
+- Quercetin and blood pressure — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27405810/
+
+## Elderberry
+
+URL: https://www.supplipedia.com/supplements/elderberry
+Category: Herbs & botanicals
+Also sold as: Sambucus nigra
+Evidence: limited
+Usual dose: 300–1200 mg (Standardised extract; syrups vary enormously)
+
+Small trials suggest shorter colds. The trials are small and mostly industry-funded.
+
+Verdict: Plausible and low risk at normal doses. The evidence is a handful of modest trials, several funded by the manufacturer of the extract being tested. Never eat raw elderberries — they are toxic uncooked.
+
+A meta-analysis of four randomised trials found elderberry reduced upper respiratory symptom duration, but the total sample was under 200 people and funding ties were common. There is also a theoretical immune-stimulation concern in autoimmune disease and with immunosuppressants, which is poorly studied rather than disproven.
+
+Sources:
+- Elderberry supplementation for upper respiratory symptoms — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/30670267/
+
+## BCAAs
+
+URL: https://www.supplipedia.com/supplements/bcaa
+Category: Performance
+Also sold as: Branched-chain amino acids, Leucine, isoleucine, valine
+Evidence: weak
+Usual dose: 5–20 g
+
+Three of the nine amino acids you need. Muscle requires all nine.
+
+Verdict: Superseded. You cannot build muscle protein from three amino acids any more than you can build a wall from three bricks and a plan. If you already eat enough protein, BCAAs add nothing; if you don't, whole protein fixes it better and cheaper.
+
+BCAAs raise muscle protein synthesis acutely, which is where the marketing comes from, but the response is lower than with complete protein containing all essential amino acids, because synthesis stalls on whichever amino acid runs out first. Trials against an equivalent dose of whey consistently favour whey. The one remaining niche is fasted training on a very low protein intake.
+
+Sources:
+- BCAAs do not maximally stimulate muscle protein synthesis: https://pubmed.ncbi.nlm.nih.gov/28852372/
+
+## L-Carnitine
+
+URL: https://www.supplipedia.com/supplements/l-carnitine
+Category: Amino acids
+Also sold as: —
+Evidence: limited
+Usual dose: 500–2000 mg
+
+Moves fat into mitochondria, which does not mean it makes you lose fat.
+
+Verdict: The fat-burning logic is a mechanism, not a result. Trials show little. Gut bacteria also convert carnitine to TMAO, a metabolite associated with cardiovascular risk — not proven to cause harm, but not nothing either.
+
+Meta-analyses of carnitine for weight loss find around a kilogram of difference, concentrated in lower-quality studies. There is better evidence in specific clinical contexts — haemodialysis, diagnosed carnitine deficiency, some cardiac settings. The TMAO pathway is a genuine open question: carnitine from red meat and supplements is converted by gut microbiota into a compound linked to atherosclerosis in observational work.
+
+Sources:
+- Intestinal microbiota metabolism of L-carnitine and atherosclerosis (Nat Med 2013): https://pubmed.ncbi.nlm.nih.gov/23435695/
+- L-carnitine and weight loss — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/26813529/
+
+## Casein Protein
+
+URL: https://www.supplipedia.com/supplements/casein-protein
+Category: Performance
+Also sold as: —
+Evidence: moderate
+Usual dose: 20–40 g
+
+Slow-digesting milk protein. Useful mainly as a way to eat protein before bed.
+
+Verdict: Fine, unremarkable, and not meaningfully better than whey or food. The overnight-recovery angle has modest support. Buy on price and taste.
+
+Casein forms a gel in the stomach and releases amino acids over several hours, versus whey's sharper spike. Pre-sleep casein does increase overnight muscle protein synthesis in trials, though whether that translates into more muscle over months is less clear. As with whey, total daily protein dominates.
+
+Sources:
+- Pre-sleep protein ingestion and overnight muscle protein synthesis: https://pubmed.ncbi.nlm.nih.gov/22330017/
+
+## MCT Oil
+
+URL: https://www.supplipedia.com/supplements/mct-oil
+Category: Other
+Also sold as: Medium-chain triglycerides, C8, Caprylic acid
+Evidence: limited
+Usual dose: 5–30 g (Start at 5 g. Jumping straight to a tablespoon is a memorable mistake)
+
+Absorbed differently from other fats. Still fats, still calories.
+
+Verdict: Raises blood ketones reliably, which matters if you are managing a ketogenic diet or certain neurological conditions. For general fat loss the effect is marginal, and it causes cramping and diarrhoea above a couple of tablespoons.
+
+MCTs bypass normal fat digestion and go to the liver, where they are converted to ketones. Meta-analyses of MCT for weight loss show about half a kilogram over several weeks versus long-chain fats — real but small, and achieved by replacing other fats rather than adding. GI tolerance is the practical limit.
+
+Sources:
+- MCT versus LCT and body composition — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/25636220/
+
+## Chromium Picolinate
+
+URL: https://www.supplipedia.com/supplements/chromium
+Category: Minerals
+Also sold as: —
+Evidence: weak
+Usual dose: 35–200 mcg
+
+Marketed for blood sugar and cravings; trials keep coming back empty.
+
+Verdict: Deficiency is essentially unheard of on a normal diet, and supplementation has not reliably improved glucose control or body weight in people who are not deficient. Harmless, pointless.
+
+Cochrane found no reliable evidence that chromium improves glycaemic control in type 2 diabetes. Weight loss meta-analyses show differences under a kilogram, within the range explained by publication bias. The picolinate form has drawn some theoretical DNA-damage concerns in vitro, which have not been borne out clinically.
+
+Sources:
+- NIH Office of Dietary Supplements — Chromium: https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/
+- Chromium for type 2 diabetes — Cochrane review: https://pubmed.ncbi.nlm.nih.gov/23979591/
+
+## Chondroitin
+
+URL: https://www.supplipedia.com/supplements/chondroitin
+Category: Joints & skin
+Also sold as: —
+Evidence: weak
+Usual dose: 800–1200 mg
+
+The other half of the glucosamine tablet, with the same disappointing trial.
+
+Verdict: GAIT tested it alone and with glucosamine and found neither beat placebo overall. Later analyses are split along funding lines. Low risk, low expectation.
+
+The NIH-funded GAIT trial found chondroitin no better than placebo for knee osteoarthritis pain, including in combination with glucosamine. Some European trials of pharmaceutical-grade chondroitin report structural benefit on joint space narrowing, but those used a regulated preparation unlike most supplements, and independent replication is limited.
+
+Sources:
+- GAIT trial (NEJM 2006): https://pubmed.ncbi.nlm.nih.gov/16495392/
+
+## MSM
+
+URL: https://www.supplipedia.com/supplements/msm
+Category: Joints & skin
+Also sold as: Methylsulfonylmethane
+Evidence: limited
+Usual dose: 1500–6000 mg
+
+A sulphur compound with a handful of small, mostly positive, mostly weak trials.
+
+Verdict: Cheap and well tolerated, with small trials suggesting modest pain reduction in knee osteoarthritis. Nothing large or independent enough to be confident about.
+
+Several randomised trials of 50–100 participants report reductions in pain and stiffness over 12 weeks at 3–6 g daily. Sample sizes are small, blinding is imperfect given the taste, and no large independent trial has been run. The safety record is good.
+
+Sources:
+- MSM in knee osteoarthritis — randomised controlled trial: https://pubmed.ncbi.nlm.nih.gov/16309928/
+
+## B-Complex
+
+URL: https://www.supplipedia.com/supplements/b-complex
+Category: Vitamins
+Also sold as: —
+Evidence: limited
+Usual dose: 1 serving
+
+Eight B vitamins at once, two of which you can genuinely overdo.
+
+Verdict: Only useful if you have a reason — vegan diet, metformin, heavy drinking, pregnancy. The thing to check is the B6: products carrying 50–100 mg are common, and that is where nerve damage cases come from, especially stacked with another product.
+
+Correcting a B vitamin deficiency works. Supplementing people who are replete has not improved cognition, mood or cardiovascular outcomes in large trials. B-complexes are also the most common hidden source of high-dose B6 and niacin in a stack.
+
+Sources:
+- NIH Office of Dietary Supplements — Vitamin B6: https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/
+
+## Pantothenic Acid (B5)
+
+URL: https://www.supplipedia.com/supplements/pantothenic-acid
+Category: Vitamins
+Also sold as: —
+Evidence: weak
+Usual dose: 5–10 mg
+
+Deficiency is so rare it has mostly been produced deliberately in experiments.
+
+Verdict: No reason to supplement it alone. It is in food, in your multivitamin, and in every B-complex.
+
+Pantothenic acid is ubiquitous in food — the name comes from the Greek for 'from everywhere'. Isolated deficiency is essentially unknown outside of starvation. High-dose use for acne rests on one small unblinded trial.
+
+Sources:
+- NIH Office of Dietary Supplements — Pantothenic Acid: https://ods.od.nih.gov/factsheets/PantothenicAcid-HealthProfessional/
+
+## Boron
+
+URL: https://www.supplipedia.com/supplements/boron
+Category: Minerals
+Also sold as: —
+Evidence: weak
+Usual dose: 3–10 mg (Upper limit is 20 mg/day)
+
+A trace mineral with a testosterone claim built on very little.
+
+Verdict: The hormonal claims come from a handful of tiny studies, several in fewer than a dozen men. Not dangerous below the 20 mg upper limit, not demonstrated either.
+
+Boron influences calcium and magnesium metabolism and may affect sex hormone binding globulin, but the human literature is a scattering of small, short studies with inconsistent results. There is no established requirement.
+
+Sources:
+- NIH ODS — Boron: https://ods.od.nih.gov/factsheets/Boron-HealthProfessional/
+
+## Manganese
+
+URL: https://www.supplipedia.com/supplements/manganese
+Category: Minerals
+Also sold as: —
+Evidence: weak
+Usual dose: 1.8–5 mg
+
+You already get enough, and the upper limit is closer than you think.
+
+Verdict: Dietary deficiency is effectively unknown. Excess manganese is neurotoxic — it causes a parkinsonian syndrome in occupational exposure. Do not supplement it deliberately; just check it isn't stacking across your products.
+
+Manganese is abundant in grains, nuts and tea. The 11 mg upper limit is based on neurological effects, and people with liver disease clear it poorly. Multivitamins commonly contain 2–5 mg, which is already at or above typical requirement.
+
+Sources:
+- NIH Office of Dietary Supplements — Manganese: https://ods.od.nih.gov/factsheets/Manganese-HealthProfessional/
+
+## Silica
+
+URL: https://www.supplipedia.com/supplements/silica
+Category: Other
+Also sold as: Silicon, Horsetail extract
+Evidence: weak
+Usual dose: 5–20 mg
+
+Sold for hair, skin and nails on almost no human evidence.
+
+Verdict: One small trial in women with poor hair quality is the usual citation. Horsetail, the common plant source, also contains thiaminase, which degrades vitamin B1.
+
+Silicon has a plausible role in connective tissue formation. Human supplementation trials are few, small, and mostly industry-funded. There is no established requirement and no deficiency state described in humans.
+
+Sources:
+- NCCIH — Horsetail: https://www.nccih.nih.gov/health/horsetail
+
+## Krill Oil
+
+URL: https://www.supplipedia.com/supplements/krill-oil
+Category: Omega-3
+Also sold as: —
+Evidence: limited
+Usual dose: 500–3000 mg (Of oil — check the EPA+DHA figure, which is much lower)
+
+Omega-3 in phospholipid form, at a fraction of the dose per capsule and several times the price.
+
+Verdict: The phospholipid absorption argument is real but modest, and it does not survive the arithmetic: a krill capsule typically holds 60–120 mg of EPA and DHA against 500–1,000 mg in fish oil. You need several to match one. Avoid with shellfish allergy.
+
+Krill oil delivers omega-3 bound to phospholipids rather than triglycerides, which some trials show is absorbed somewhat more efficiently per gram. No trial has shown krill oil produces better clinical outcomes than an equivalent EPA/DHA dose from fish oil, and cost per gram is far higher.
+
+Sources:
+- NIH Office of Dietary Supplements — Omega-3 Fatty Acids: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
+
+## Flaxseed Oil
+
+URL: https://www.supplipedia.com/supplements/flaxseed-oil
+Category: Omega-3
+Also sold as: Linseed oil, ALA
+Evidence: limited
+Usual dose: 1–10 g
+
+Plant omega-3 that your body converts to the useful kind at roughly five percent.
+
+Verdict: Not a substitute for fish oil. ALA converts to EPA poorly and to DHA barely at all. If you are vegan and want omega-3, algae oil gives you DHA directly.
+
+Conversion of ALA to EPA is estimated at 5–10%, and to DHA at under 1%, with women converting somewhat better than men. ALA has its own modest cardiovascular associations in cohort studies, but it is not interchangeable with marine omega-3. Flaxseed oil also oxidises quickly and should be refrigerated.
+
+Sources:
+- Conversion of ALA to long-chain omega-3 fatty acids: https://pubmed.ncbi.nlm.nih.gov/16828546/
+
+## Ginger
+
+URL: https://www.supplipedia.com/supplements/ginger
+Category: Herbs & botanicals
+Also sold as: Zingiber officinale
+Evidence: moderate
+Usual dose: 500–2000 mg (Divided doses; 1 g/day is the pregnancy nausea dose)
+
+Genuinely works for nausea. One of the few herbs that does what it says.
+
+Verdict: Good evidence for pregnancy nausea, post-operative nausea and motion sickness, at doses around 1 g. The osteoarthritis claims are much weaker. Mild antiplatelet effect worth knowing if you stack it.
+
+Meta-analyses consistently support ginger for nausea and vomiting of pregnancy, where it is one of the few options with both evidence and a good safety record, and for post-operative nausea. Effects on pain and inflammation are smaller and less consistent.
+
+Sources:
+- Ginger for nausea and vomiting of pregnancy — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/24642205/
+
+## Peppermint Oil
+
+URL: https://www.supplipedia.com/supplements/peppermint-oil
+Category: Gut health
+Also sold as: —
+Evidence: moderate
+Usual dose: 180–540 mg (Enteric-coated, divided into 2–3 doses)
+
+One of the best-evidenced treatments for irritable bowel syndrome, if it is enteric-coated.
+
+Verdict: Real evidence here, and it is recommended in IBS guidelines. The coating matters enormously: uncoated peppermint oil releases in the stomach, causes reflux, and never reaches the bowel where it works.
+
+Meta-analyses of randomised trials show enteric-coated peppermint oil significantly improves global IBS symptoms and abdominal pain versus placebo, with a number-needed-to-treat around three to four. It relaxes intestinal smooth muscle via calcium channel blockade. Heartburn is the main side effect and is largely a coating problem.
+
+Sources:
+- Peppermint oil for irritable bowel syndrome — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/30654409/
+
+## Prebiotics
+
+URL: https://www.supplipedia.com/supplements/prebiotics
+Category: Gut health
+Also sold as: Inulin, FOS, GOS
+Evidence: limited
+Usual dose: 2–10 g (Start at 2 g and build over weeks)
+
+Fibre that feeds gut bacteria. Also the reason you are bloated.
+
+Verdict: Reasonable evidence for shifting the microbiome and modest benefit in constipation. Start much lower than the label says — inulin at full dose on day one produces memorable bloating, and it is a FODMAP, so it makes IBS worse in many people.
+
+Inulin and galacto-oligosaccharides reliably increase bifidobacteria. Whether that translates to clinical benefit is less settled outside of constipation and some infant formula work. Fermentable fibres are high-FODMAP by definition, which is why they are specifically excluded on a low-FODMAP diet for IBS.
+
+Sources:
+- Prebiotics and gut microbiota — review: https://pubmed.ncbi.nlm.nih.gov/28165863/
+
+## Aloe Vera (oral)
+
+URL: https://www.supplipedia.com/supplements/aloe-vera
+Category: Gut health
+Also sold as: —
+Evidence: weak
+Usual dose: 50–200 mg (Decolourised inner leaf only; avoid whole-leaf and latex)
+
+Fine on sunburn. Taken by mouth, the whole-leaf extract is a different and worse proposition.
+
+Verdict: Topical aloe is harmless and mildly helpful. Oral whole-leaf aloe is a stimulant laxative, and the US National Toxicology Program found clear evidence of carcinogenic activity in rats. The IARC classifies whole-leaf extract as possibly carcinogenic to humans.
+
+Aloe latex contains anthraquinones, which act as stimulant laxatives and were removed from US over-the-counter laxatives in 2002 for lack of safety data. The NTP two-year study found intestinal tumours in rats fed whole-leaf extract. Decolourised inner-leaf gel carries much less of this concern, but labelling rarely makes the distinction clear.
+
+Sources:
+- NTP — Toxicology of Aloe vera whole leaf extract: https://ntp.niehs.nih.gov/publications/reports/tr/500s/tr577
+- NCCIH — Aloe Vera: https://www.nccih.nih.gov/health/aloevera
+
+## Apple Cider Vinegar
+
+URL: https://www.supplipedia.com/supplements/apple-cider-vinegar
+Category: Other
+Also sold as: —
+Evidence: limited
+Usual dose: 5–30 mL (Always diluted in water. Never swigged neat)
+
+A small, real effect on post-meal glucose, and a genuine risk to your teeth.
+
+Verdict: The glucose effect exists and is modest. The weight loss claims are not supported. Acetic acid erodes dental enamel, and ACV tablets have caused oesophageal burns when they lodge on the way down.
+
+Small crossover trials show vinegar before a carbohydrate meal lowers the post-meal glucose rise, probably by slowing gastric emptying. Weight loss trials are few and small, with differences around a kilogram. The enamel erosion is well documented and irreversible.
+
+Sources:
+- Vinegar improves insulin sensitivity to a high-carbohydrate meal: https://pubmed.ncbi.nlm.nih.gov/14694010/
+
+## CBD Oil
+
+URL: https://www.supplipedia.com/supplements/cbd-oil
+Category: Other
+Also sold as: Cannabidiol
+Evidence: limited
+Usual dose: 10–50 mg (Trial doses for epilepsy are 20–50x this)
+
+A genuine drug for rare epilepsies, sold as a supplement at doses far below what the trials used.
+
+Verdict: Prescription CBD works for Dravet and Lennox-Gastaut syndromes at 10–20 mg/kg — roughly 700–1,400 mg a day for an adult. Retail products contain 10–50 mg. It also inhibits several drug-metabolising enzymes and raises liver enzymes, which is a lot of interaction risk for an unproven dose.
+
+The epilepsy evidence is strong and led to FDA approval of Epidiolex. Evidence for anxiety, pain and sleep at consumer doses is thin and mostly uncontrolled. CBD inhibits CYP3A4 and CYP2C19 and raises clobazam and valproate levels, and transaminase elevations were common in the trials. Product testing repeatedly finds actual content diverging widely from the label.
+
+Sources:
+- Cannabidiol in Dravet syndrome (NEJM 2017): https://pubmed.ncbi.nlm.nih.gov/28538134/
+- NCCIH — Cannabis and Cannabinoids: https://www.nccih.nih.gov/health/cannabis
+
+## Hemp Seed Oil
+
+URL: https://www.supplipedia.com/supplements/hemp-oil
+Category: Other
+Also sold as: —
+Evidence: weak
+Usual dose: 1–15 g
+
+Cooking oil. Frequently confused with CBD oil, which it is not.
+
+Verdict: Hemp seed oil contains essentially no cannabinoids. It is a reasonable source of ALA and linoleic acid, which is to say it is a salad dressing. If you bought it expecting CBD, you bought the wrong thing.
+
+Pressed from hemp seeds, which contain negligible CBD or THC. Its nutritional profile is a favourable omega-6 to omega-3 ratio and nothing else of note. The persistent confusion with CBD oil is a labelling problem the industry has not been in a hurry to fix.
+
+Sources:
+- NCCIH — Cannabis and Cannabinoids: https://www.nccih.nih.gov/health/cannabis
+
+## CLA
+
+URL: https://www.supplipedia.com/supplements/cla
+Category: Other
+Also sold as: Conjugated linoleic acid
+Evidence: weak
+Usual dose: 3–6 g
+
+Works in mice. In humans it shifts body composition slightly and worsens insulin sensitivity.
+
+Verdict: Meta-analyses find under a kilogram of fat loss over months. Against that, trials have reported reduced insulin sensitivity, raised inflammatory markers and raised liver enzymes. A poor trade.
+
+The dramatic effects in rodents did not transfer. Human trials show a small reduction in fat mass with no consistent change in total weight, and several report adverse metabolic effects — the trans-10,cis-12 isomer in particular has been linked to insulin resistance and hepatic steatosis.
+
+Sources:
+- CLA and body composition — meta-analysis of randomised trials: https://pubmed.ncbi.nlm.nih.gov/17490954/
+
+## HMB
+
+URL: https://www.supplipedia.com/supplements/hmb
+Category: Performance
+Also sold as: Beta-hydroxy beta-methylbutyrate
+Evidence: limited
+Usual dose: 3 g (Free acid form absorbs faster than calcium-HMB)
+
+Helps people who are losing muscle. Does little for people already training hard.
+
+Verdict: Reasonable evidence for preserving muscle during bed rest, illness and ageing. In trained lifters the effect is close to nothing, which is the opposite of how it is marketed.
+
+HMB is a leucine metabolite that appears to reduce muscle protein breakdown. Meta-analyses show benefit in untrained and older populations and in catabolic states, with trivial effects in resistance-trained people. Some of the most striking trained-athlete results came from a single research group and have not replicated.
+
+Sources:
+- HMB supplementation and resistance training — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/22830805/
+
+## L-Glutamine
+
+URL: https://www.supplipedia.com/supplements/l-glutamine
+Category: Amino acids
+Also sold as: —
+Evidence: weak
+Usual dose: 5–20 g
+
+Essential in intensive care. Unnecessary in a protein shake.
+
+Verdict: Glutamine matters clinically in burns, trauma and short bowel syndrome. In healthy people eating adequate protein, supplementation has not improved muscle, immunity or recovery.
+
+Glutamine is conditionally essential — the body makes plenty unless severely stressed. Trials in athletes have found no effect on strength, body composition or infection rates. The gut-healing claims rest largely on clinical populations with damaged intestines, not on healthy people.
+
+Sources:
+- Glutamine supplementation in exercise and sport: https://pubmed.ncbi.nlm.nih.gov/18059593/
+
+## L-Arginine
+
+URL: https://www.supplipedia.com/supplements/l-arginine
+Category: Amino acids
+Also sold as: —
+Evidence: limited
+Usual dose: 3–6 g
+
+Superseded by citrulline, which survives digestion better.
+
+Verdict: Most oral arginine is destroyed by the liver before it reaches circulation. Citrulline bypasses that step and raises blood arginine more effectively. If you want the nitric oxide effect, take citrulline.
+
+Arginine undergoes extensive first-pass metabolism by intestinal and hepatic arginase, so large oral doses raise plasma arginine inefficiently and cause GI upset. It modestly lowers blood pressure in some trials. A post-infarction trial was stopped early after more deaths in the arginine arm.
+
+Sources:
+- L-arginine therapy in acute myocardial infarction (VINTAGE MI): https://pubmed.ncbi.nlm.nih.gov/16403929/
+
+## Phosphatidylserine
+
+URL: https://www.supplipedia.com/supplements/phosphatidylserine
+Category: Other
+Also sold as: —
+Evidence: limited
+Usual dose: 100–300 mg
+
+The good trials used a bovine source that is no longer sold.
+
+Verdict: The cognitive benefit was found with bovine cortex-derived PS, withdrawn over BSE concerns. Today's soy-derived product is a different molecule in fatty acid composition, and it has not replicated those results well.
+
+Trials in the 1990s found memory improvement in older adults with bovine-derived phosphatidylserine. Soy-derived PS, which replaced it, has produced weaker and less consistent results. The FDA permits only a qualified health claim, explicitly noting the evidence is limited and inconclusive.
+
+Sources:
+- Soy-derived phosphatidylserine and memory — review: https://pubmed.ncbi.nlm.nih.gov/20523044/
+
+## Spirulina
+
+URL: https://www.supplipedia.com/supplements/spirulina
+Category: Other
+Also sold as: —
+Evidence: limited
+Usual dose: 1–8 g
+
+Nutritious algae with a contamination problem that depends entirely on the producer.
+
+Verdict: A decent protein and micronutrient source with small blood pressure and lipid effects. The real issue is sourcing: spirulina harvested from open ponds can be contaminated with microcystins, which are liver toxins. Buy tested product or skip it.
+
+Meta-analyses show modest reductions in LDL and blood pressure. Spirulina itself does not produce microcystins, but the cyanobacteria that grow alongside it in uncontrolled ponds do, and contaminated product has been found repeatedly in market surveys. It also contains phenylalanine, which matters in phenylketonuria.
+
+Sources:
+- Spirulina and lipid profile — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27651255/
+
+## Chlorella
+
+URL: https://www.supplipedia.com/supplements/chlorella
+Category: Other
+Also sold as: —
+Evidence: weak
+Usual dose: 2–6 g
+
+Green algae sold on a detox story that has no clinical support.
+
+Verdict: Reasonable nutrition, no demonstrated detoxification. The heavy metal binding claims come from animal work, and the irony is that chlorella itself concentrates heavy metals from its growing water. It also contains substantial iodine.
+
+Small trials report modest lipid and blood pressure effects. The chelation claims are extrapolated from rodent studies of cadmium and methylmercury. Market surveys have found heavy metal content varying widely between products, and the iodine content can be high enough to matter in thyroid disease.
+
+Sources:
+- Chlorella supplementation and cardiovascular risk factors: https://pubmed.ncbi.nlm.nih.gov/24965675/
+
+## Matcha
+
+URL: https://www.supplipedia.com/supplements/matcha
+Category: Other
+Also sold as: —
+Evidence: limited
+Usual dose: 1–4 g (Roughly 60–70 mg caffeine per 2 g serving)
+
+Powdered whole green tea leaf. More caffeine and more catechins per cup than brewed.
+
+Verdict: As a drink it is pleasant and fine. Because you consume the whole leaf, caffeine and EGCG intake is several times higher than brewed tea, which matters if you are also taking a green tea extract. Blocks iron absorption.
+
+Matcha delivers the entire leaf rather than an infusion, so catechin and caffeine content per serving is substantially higher than steeped green tea. The l-theanine content gives it a smoother profile than coffee. Health claims largely borrow from the green tea literature.
+
+Sources:
+- Matcha green tea — composition and effects review: https://pubmed.ncbi.nlm.nih.gov/32340392/
+
+## Echinacea
+
+URL: https://www.supplipedia.com/supplements/echinacea
+Category: Herbs & botanicals
+Also sold as: —
+Evidence: weak
+Usual dose: 300–900 mg
+
+Tested extensively for colds. The better the trial, the smaller the effect.
+
+Verdict: Cochrane found weak and inconsistent evidence, with no reliable prevention effect. Different species and plant parts behave differently, which is part of why the literature is a mess.
+
+The Cochrane review of 24 trials concluded echinacea products have not shown consistent benefit for treating colds, with a possible weak preventive effect that did not reach significance across pooled results. Preparations vary enormously — E. purpurea versus E. angustifolia, root versus aerial parts, pressed juice versus extract.
+
+Sources:
+- Cochrane — Echinacea for preventing and treating the common cold: https://pubmed.ncbi.nlm.nih.gov/24554461/
+
+## Reishi Mushroom
+
+URL: https://www.supplipedia.com/supplements/reishi
+Category: Herbs & botanicals
+Also sold as: Ganoderma lucidum
+Evidence: weak
+Usual dose: 1–3 g (Hot-water extract rather than raw powder)
+
+Immune-modulating in the laboratory, barely tested in people, with liver injury reports.
+
+Verdict: The Cochrane review of reishi for cancer found insufficient evidence to justify it as a treatment. Powdered reishi has been linked to fatal fulminant hepatitis in case reports. Not a casual daily supplement.
+
+Reishi polysaccharides have immunomodulatory activity in vitro and in animals. Human trials are small and mostly conducted alongside conventional cancer treatment. Hepatotoxicity reports exist, notably with powdered preparations rather than hot-water extracts, and it may have mild antiplatelet activity.
+
+Sources:
+- Cochrane — Ganoderma lucidum for cancer treatment: https://pubmed.ncbi.nlm.nih.gov/27045603/
+
+## Cordyceps
+
+URL: https://www.supplipedia.com/supplements/cordyceps
+Category: Herbs & botanicals
+Also sold as: —
+Evidence: weak
+Usual dose: 1–3 g
+
+Nearly every product is a fermented mycelium strain, not the mushroom in the marketing.
+
+Verdict: Wild Cordyceps sinensis is one of the most expensive biological substances on earth. What you are buying is almost always CS-4, a cultured strain grown on grain. The exercise performance evidence is small and mixed.
+
+Small trials report modest improvements in VO2 max and time to exhaustion, mostly in older or untrained participants, with several null results in trained athletes. Labelling rarely distinguishes fruiting body from mycelium-on-grain, and the latter is substantially starch.
+
+Sources:
+- Cordyceps and exercise performance — systematic review: https://pubmed.ncbi.nlm.nih.gov/27408987/
+
+## Chaga Mushroom
+
+URL: https://www.supplipedia.com/supplements/chaga
+Category: Herbs & botanicals
+Also sold as: Inonotus obliquus
+Evidence: weak
+Usual dose: 0 g (No dose established; kidney risk is dose-related)
+
+Extremely high in oxalate, and it has put people on dialysis.
+
+Verdict: There is a published case of irreversible kidney failure from chaga, and others of oxalate nephropathy. The human evidence for any benefit is essentially zero. This is the one on the list I would most firmly tell you to skip.
+
+Chaga is among the richest known dietary sources of oxalate. A Japanese case report documented a woman who developed end-stage oxalate nephropathy after months of chaga powder; further cases have followed. Benefit claims rest on antioxidant assays and cell culture work with no clinical trials behind them.
+
+Sources:
+- Oxalate nephropathy caused by Chaga mushroom powder: https://pubmed.ncbi.nlm.nih.gov/25002220/
+
+## Maca Root
+
+URL: https://www.supplipedia.com/supplements/maca
+Category: Herbs & botanicals
+Also sold as: Lepidium meyenii
+Evidence: limited
+Usual dose: 1.5–3 g
+
+Small trials suggest improved libido, without changing any hormone they measured.
+
+Verdict: The libido signal is reasonably consistent across several small trials, and notably it occurs with no change in testosterone or oestrogen — so whatever it does, it is not hormonal in the way it is marketed.
+
+A systematic review of four randomised trials found limited evidence for improved sexual desire in healthy men. Trials measuring sex hormones consistently find no change. Sample sizes are small, durations short, and several trials come from the same group in Peru.
+
+Sources:
+- Maca for improving sexual function — systematic review: https://pubmed.ncbi.nlm.nih.gov/20691074/
+
+## Horny Goat Weed
+
+URL: https://www.supplipedia.com/supplements/horny-goat-weed
+Category: Herbs & botanicals
+Also sold as: Epimedium, Icariin
+Evidence: weak
+Usual dose: 250–1000 mg
+
+Contains a weak PDE5 inhibitor, which is also what makes it risky with heart medication.
+
+Verdict: Icariin acts on the same enzyme as sildenafil, far more weakly. That is enough mechanism to matter with nitrates and blood pressure drugs, and not enough evidence to justify taking it. Human trials are essentially absent.
+
+Icariin inhibits phosphodiesterase type 5 in vitro at roughly a thousandth the potency of sildenafil. There are no adequate human efficacy trials. Adulteration of 'natural' erectile dysfunction products with undeclared sildenafil analogues is common enough that the FDA maintains a running list of them.
+
+Sources:
+- Icariin as a PDE5 inhibitor — in vitro characterisation: https://pubmed.ncbi.nlm.nih.gov/18551025/
+
+## Holy Basil
+
+URL: https://www.supplipedia.com/supplements/holy-basil
+Category: Herbs & botanicals
+Also sold as: Tulsi, Ocimum sanctum
+Evidence: weak
+Usual dose: 300–2000 mg
+
+An adaptogen with small trials, lowering blood glucose more reliably than it lowers stress.
+
+Verdict: Mostly small, short, low-quality trials. The one consistent finding is reduced fasting glucose, which is also the interaction to watch if you take diabetes medication.
+
+A systematic review of 24 studies found reported benefits across metabolic and psychological outcomes, but noted the trials were small, heterogeneous and at high risk of bias. The glucose-lowering effect is the most replicated finding. Mild antiplatelet activity has been reported.
+
+Sources:
+- Clinical studies on Ocimum sanctum — systematic review: https://pubmed.ncbi.nlm.nih.gov/28400848/
+
+## Fenugreek
+
+URL: https://www.supplipedia.com/supplements/fenugreek
+Category: Herbs & botanicals
+Also sold as: —
+Evidence: limited
+Usual dose: 500–2000 mg
+
+Lowers blood glucose, raises bleeding risk, and makes you smell like maple syrup.
+
+Verdict: Reasonable evidence for modest glucose reduction. Three things to know: it affects clotting, it compounds diabetes medication, and the maple syrup body odour is real and surprises people.
+
+Meta-analyses find reductions in fasting glucose and HbA1c, probably through soluble fibre slowing carbohydrate absorption. The testosterone claims rest on a few small industry-funded trials. Fenugreek contains coumarin-like compounds and has been associated with raised bleeding risk, and it is in the same family as peanuts and chickpeas, so cross-reactivity occurs.
+
+Sources:
+- Fenugreek and glycaemic control — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/26502953/
+
+## Artichoke Extract
+
+URL: https://www.supplipedia.com/supplements/artichoke-extract
+Category: Herbs & botanicals
+Also sold as: Cynara scolymus
+Evidence: limited
+Usual dose: 300–1800 mg
+
+Modest cholesterol reduction and reasonable evidence for functional dyspepsia.
+
+Verdict: One of the quieter entries on this list with a real signal. Meta-analyses show small LDL reductions, and it has decent evidence for indigestion. Avoid with gallstones — it stimulates bile flow.
+
+Pooled trials show total cholesterol reductions of roughly 15–20 mg/dL, smaller than any statin but consistent in direction. Separate trials support symptom relief in functional dyspepsia. Because cynarin is choleretic, it is contraindicated in bile duct obstruction.
+
+Sources:
+- Artichoke leaf extract and cholesterol — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/29350470/
+
+## Grape Seed Extract
+
+URL: https://www.supplipedia.com/supplements/grape-seed-extract
+Category: Herbs & botanicals
+Also sold as: OPC, Proanthocyanidins
+Evidence: limited
+Usual dose: 100–800 mg
+
+A small, fairly consistent blood pressure effect and not much else.
+
+Verdict: Meta-analyses find systolic reductions of a few mmHg. Everything else — the antioxidant and anti-ageing claims — is extrapolated from laboratory assays. Mild antiplatelet activity.
+
+Pooled randomised trials show reductions of around 6 mmHg systolic, concentrated in younger participants and those with metabolic syndrome. Effects on lipids and inflammatory markers are inconsistent. Proanthocyanidins inhibit platelet aggregation in vitro.
+
+Sources:
+- Grape seed extract and blood pressure — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/21427277/
+
+## Hyaluronic Acid (oral)
+
+URL: https://www.supplipedia.com/supplements/hyaluronic-acid
+Category: Joints & skin
+Also sold as: —
+Evidence: limited
+Usual dose: 120–240 mg
+
+A very large molecule, taken by mouth, on the hope that some of it survives.
+
+Verdict: Injected hyaluronic acid clearly does things. Swallowed, it is broken down by gut bacteria into fragments, and the trials showing skin hydration benefits are small and mostly manufacturer-funded.
+
+Oral HA is depolymerised by the microbiome and absorbed as smaller fragments, some of which do reach the skin in animal tracing studies. Human trials report improvements in skin hydration and wrinkle depth over 8–12 weeks, with small samples and industry funding the norm. Knee osteoarthritis results are weaker than for injection.
+
+Sources:
+- Oral hyaluronan and skin hydration — randomised trial: https://pubmed.ncbi.nlm.nih.gov/28761304/
+
+## Bone Broth Protein
+
+URL: https://www.supplipedia.com/supplements/bone-broth-protein
+Category: Performance
+Also sold as: —
+Evidence: weak
+Usual dose: 10–20 g
+
+Collagen with a better story and a documented lead problem.
+
+Verdict: Nutritionally this is collagen — incomplete protein, missing tryptophan, not a substitute for whey or food. Bones accumulate lead, and testing of bone broth has found measurably elevated levels.
+
+Bone broth is primarily gelatin, the denatured form of collagen, so it inherits collagen's amino acid profile and its limitations as a protein source. A 2013 analysis found lead concentrations in broth made from chicken bones significantly above the water used to prepare it, since lead deposits in bone over an animal's life.
+
+Sources:
+- The risk of lead contamination in bone broth diets: https://pubmed.ncbi.nlm.nih.gov/23375414/
+
+## Progesterone Cream
+
+URL: https://www.supplipedia.com/supplements/progesterone-cream
+Category: Other
+Also sold as: Wild yam cream
+Evidence: weak
+Usual dose: 0 mg (No supplement dose is established; this is a prescribing decision)
+
+Either an unregulated hormone or an inert plant extract, and the label rarely tells you which.
+
+Verdict: Two different products share this shelf. Wild yam cream contains diosgenin, which the human body cannot convert to progesterone — it does nothing. Creams containing actual progesterone are hormones with no dose control. Neither is a good purchase.
+
+Diosgenin is converted to progesterone industrially, not metabolically; humans lack the enzymes. Products containing real progesterone deliver variable absorption through skin, and unopposed progesterone use has implications for the endometrium that belong under medical supervision.
+
+Sources:
+- NCCIH — Wild Yam: https://www.nccih.nih.gov/health/wildyam
+
+## Glycine
+
+URL: https://www.supplipedia.com/supplements/glycine
+Category: Amino acids
+Also sold as: —
+Evidence: limited
+Usual dose: 3 g (The before-bed dose used in the small sleep trials)
+
+Three grams before bed improved subjective sleep in small trials, several of them from the company that makes it.
+
+Verdict: A low-risk thing to try for sleep quality, with modest evidence and a visible conflict of interest in the main review. It is not a sedative, and it is not a reason to buy a sleep blend.
+
+A randomised crossover trial found that 3 g of glycine before bed improved next-morning fatigue and clear-headedness in people who already slept poorly. A later review from researchers at Ajinomoto, which manufactures glycine, summarised that trial and a small polysomnography study reporting shorter sleep latency. The samples are small. No serious adverse effects were described at 3 g, and a separate note in that review mentioned no serious effects at much higher doses in other work.
+
+Side effects: At the 3 g sleep dose, the published trials did not describe serious adverse effects. Higher doses can upset the stomach. It is not a licence to combine several sedating products.
+
+Sources:
+- Bannai and Kawai — glycine and sleep quality: https://pubmed.ncbi.nlm.nih.gov/22293292/
+- Inagawa et al. — glycine before bedtime and subjective sleep (2006): https://doi.org/10.1111/j.1479-8425.2006.00193.x
+
+## Myo-Inositol
+
+URL: https://www.supplipedia.com/supplements/myo-inositol
+Category: Other
+Also sold as: Inositol, MI
+Evidence: limited
+Usual dose: 2000–4000 mg (The range most often used in PCOS trials, not an established treatment dose. Often given with folic acid in those trials.)
+
+Widely sold for PCOS. The evidence review written for the 2023 international guideline called it limited and inconclusive.
+
+Verdict: Do not buy it as a PCOS treatment on your own. The best summary of the trials, written to inform the international guideline, found limited and inconclusive evidence. Discuss it with the clinician who is already managing the condition, if anyone is.
+
+A systematic review and meta-analysis of 30 trials (2,230 women), prepared for the 2023 international evidence-based PCOS guideline, concluded that evidence for inositol in PCOS is limited and inconclusive. Some metabolic measures may improve, and D-chiro-inositol may help ovulation, but many other outcomes do not clearly change. Metformin may do better for waist-hip ratio and hirsutism. Myo-inositol likely causes fewer gastrointestinal effects than metformin. Trials most often used 2–4 g of myo-inositol a day, frequently with folic acid.
+
+Side effects: Gastrointestinal upset can occur and, in the comparisons that exist, is usually milder than with metformin. That is not the same as the supplement working. Do not use it instead of prescribed PCOS care, and do not combine it with diabetes medication without the prescriber.
+
+Sources:
+- Inositol for PCOS — review for the 2023 international guideline: https://pubmed.ncbi.nlm.nih.gov/38163998/
+
+## Taurine
+
+URL: https://www.supplipedia.com/supplements/taurine
+Category: Amino acids
+Also sold as: —
+Evidence: limited
+Usual dose: 500–3000 mg (Trial doses ranged from 0.5 g to 6 g a day. Not a treatment dose for blood pressure or diabetes.)
+
+A 2024 meta-analysis found small drops in blood pressure, fasting glucose and triglycerides. It is not a longevity pill.
+
+Verdict: The metabolic signal is real and small: about 4 mmHg off systolic pressure across a mixed set of trials. That is not a treatment for high blood pressure or diabetes, and animal research about lifespan is not a human result. Skip it if you are hoping to live longer. Mention it to a clinician if you already take blood-pressure or diabetes drugs and still want to try it.
+
+A 2024 meta-analysis of 25 randomised trials (1,024 people) reported that taurine, at doses from 0.5 g to 6 g a day, lowered systolic blood pressure by about 4 mmHg and diastolic pressure by about 1.5 mmHg, with small reductions in fasting glucose and triglycerides. HDL did not change. The trials did not show a clear excess of adverse effects versus control. A smaller meta-analysis limited to people with diabetes did not find a blood-pressure effect. None of this is an outcome trial of heart attacks, strokes, or lifespan.
+
+Side effects: The pooled trials did not show a clear excess of side effects compared with control, which is not long-term proof of safety. Because average blood pressure and glucose moved a little, people on medication for either should not add taurine to chase that change without a clinician.
+
+Sources:
+- Taurine and metabolic syndrome — meta-analysis of 25 randomised trials: https://pubmed.ncbi.nlm.nih.gov/38755142/
+- Taurine in diabetes — meta-analysis of 5 trials: https://pubmed.ncbi.nlm.nih.gov/35769396/
+
+## Saffron
+
+URL: https://www.supplipedia.com/supplements/saffron
+Category: Herbs & botanicals
+Also sold as: Crocus sativus, affron
+Evidence: limited
+Usual dose: 30 mg (Of a standardised extract, the dose used in the early depression trials. Not a substitute for prescribed treatment.)
+
+Early depression trials at 30 mg a day looked strongly positive. Later reviews found publication bias, and clinician-rated scales have not clearly moved.
+
+Verdict: Interesting, not settled, and not a reason to stop an antidepressant. The early effect sizes were implausibly large and mostly from one research community. A 2026 review of 34 trials found lower self-rated depression and anxiety scores and no significant effect on the Hamilton scales clinicians use.
+
+A 2013 meta-analysis of five randomised trials, all using 30 mg a day for 6–8 weeks, reported a large effect against placebo and no clear difference from fluoxetine or imipramine. The authors asked for larger trials outside Iran before anyone drew a firm conclusion. A 2019 review of 23 studies, most of them also at 30 mg, again found large effects and clear publication bias. A 2026 GRADE review of 34 trials (1,769 adults) found lower Beck Depression Inventory and Beck Anxiety Inventory scores, no significant effect on the Hamilton depression or anxiety scales, high heterogeneity, and moderate certainty.
+
+Side effects: The early trials were only 6–8 weeks long, so they cannot define long-term safety. Do not use saffron instead of prescribed treatment for depression, and tell a clinician if you already take an antidepressant. Stop and get medical help if mood worsens.
+
+Sources:
+- Hausenblas — saffron and major depression, five-trial meta-analysis: https://pubmed.ncbi.nlm.nih.gov/24299602/
+- Saffron for depression and anxiety — 23-study meta-analysis: https://pubmed.ncbi.nlm.nih.gov/31135916/
+- Saffron, depression and anxiety — GRADE review of 34 trials: https://pubmed.ncbi.nlm.nih.gov/41693488/
+
+## Algae Oil
+
+URL: https://www.supplipedia.com/supplements/algae-oil
+Category: Omega-3
+Also sold as: Algal oil, Vegan DHA
+Evidence: limited
+Usual dose: 200–1000 mg (Of DHA, or of DHA plus EPA if both are listed. Not the weight of the oil.)
+
+The vegetarian source of preformed DHA. Read the milligrams. It is not a low-dose version of a prescription omega-3 trial.
+
+Verdict: The right omega-3 if you do not eat fish and want DHA without relying on flax. A typical capsule is a few hundred milligrams of DHA, not the multi-gram EPA dose used for triglycerides. Compare EPA plus DHA on the label, including against fish oil, before you pay for it.
+
+The NIH Office of Dietary Supplements lists algal oil alongside fish oil and krill oil as a supplement source of EPA and DHA. The body converts plant ALA from flax into DHA very poorly, so algae is the practical vegan source of preformed DHA. Outcome trials for heart disease and triglycerides are mostly fish oil or purified EPA, not algae capsules. The FDA recommends no more than 5 g a day of EPA and DHA combined from supplements, which ordinary algae products do not approach.
+
+Side effects: Fish-oil side effects — reflux, a bad taste, loose stools — can occur with algae oil too. High-dose EPA and DHA can add to anticoagulants; a typical algae capsule is well below the doses where that shows up, and it is still worth telling a clinician if you take warfarin. The atrial-fibrillation signal in omega-3 trials comes from higher-dose fish oil and prescription EPA, not from 200–300 mg of algal DHA.
+
+Sources:
+- NIH Office of Dietary Supplements — Omega-3 Fatty Acids: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
+- Conversion of ALA to EPA and DHA: https://pubmed.ncbi.nlm.nih.gov/16828546/
+

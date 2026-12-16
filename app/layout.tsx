@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
+import { JsonLd } from "@/components/JsonLd";
+import { organizationGraph } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -21,13 +23,21 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Supplipedia",
+    locale: "en_US",
+    url: "/",
     title: "What actually works, and what to skip",
     description:
       "An independent supplement reference. A verdict on each one, the studied dose, which form to buy, and what it interacts with.",
   },
-  // The reference pages are indexable: they are cited descriptive content.
-  // The stack checker is not — it sets its own noindex in
-  // app/stack-checker/page.tsx, and app/robots.ts disallows that one path.
+  twitter: {
+    card: "summary",
+    title: "Supplipedia — what actually works, and what to skip",
+    description:
+      "An independent supplement reference. A straight verdict on each one, the dose that was actually studied, which form to buy, and what it interacts with.",
+  },
+  // Public reference pages are indexable. The stack checker sets its own
+  // noindex in app/stack-checker/page.tsx, and app/robots.ts disallows that
+  // path for every user-agent group. Do not link it from this layout.
   robots: { index: true, follow: true },
 };
 
@@ -49,6 +59,12 @@ function Header() {
             className="rounded-md px-2.5 py-1.5 text-ink-2 transition-colors hover:bg-paper-3 hover:text-ink"
           >
             A–Z
+          </Link>
+          <Link
+            href="/guides"
+            className="rounded-md px-2.5 py-1.5 text-ink-2 transition-colors hover:bg-paper-3 hover:text-ink"
+          >
+            Guides
           </Link>
           <Link
             href="/how-we-rate"
@@ -88,6 +104,11 @@ function Footer() {
               <li>
                 <Link href="/supplements" className="hover:text-accent">
                   All supplements
+                </Link>
+              </li>
+              <li>
+                <Link href="/guides" className="hover:text-accent">
+                  Guides and comparisons
                 </Link>
               </li>
               <li>
@@ -138,6 +159,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
+        <JsonLd data={organizationGraph()} />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded-md focus:bg-accent focus:px-3 focus:py-2 focus:text-sm focus:text-white"

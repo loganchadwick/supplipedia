@@ -104,12 +104,13 @@ export default function Disclosure() {
         </h2>
         <p>
           Nothing here is medical advice, diagnosis or treatment, and no part of
-          this site establishes a clinical relationship. The stack checker works
-          from general published data: it cannot know your kidney function, your
-          liver function, your pregnancy status, your blood results or your full
-          medication list. Talk to a doctor or pharmacist before you start,
-          stop or change anything — and in particular before stopping a
-          prescribed medication, which this site will never tell you to do.
+          this site establishes a clinical relationship. The entries are
+          compiled from general published data: they cannot know your kidney
+          function, your liver function, your pregnancy status, your blood
+          results or your full medication list. Talk to a doctor or pharmacist
+          before you start, stop or change anything — and in particular before
+          stopping a prescribed medication, which this site will never tell you
+          to do.
         </p>
       </div>
     </div>

@@ -1,3 +1,4 @@
+import { GUIDES } from "@/data/guides";
 import { SUPPLEMENTS, BY_SLUG } from "@/data/supplements";
 import {
   INTERACTION_RULES,
@@ -99,4 +100,28 @@ export function siblingsOf(slug: string, limit = 4) {
   return SUPPLEMENTS.filter(
     (s) => s.slug !== slug && s.category === sup.category
   ).slice(0, limit);
+}
+
+/**
+ * Explicit `related` slugs first, then same-category neighbours.
+ * Skips any slug that is not a real entry.
+ */
+export function linkedSupplements(slug: string, limit = 4): Supplement[] {
+  const sup = BY_SLUG[slug];
+  if (!sup) return [];
+  const explicit = (sup.related ?? [])
+    .map((s) => BY_SLUG[s])
+    .filter((s): s is Supplement => Boolean(s));
+  const rest = SUPPLEMENTS.filter(
+    (s) =>
+      s.slug !== slug &&
+      s.category === sup.category &&
+      !explicit.some((e) => e.slug === s.slug),
+  );
+  return [...explicit, ...rest].slice(0, limit);
+}
+
+/** Guides that name this supplement. Public pages only. */
+export function guidesForSupplement(slug: string) {
+  return GUIDES.filter((g) => g.relatedSupplements.includes(slug));
 }
