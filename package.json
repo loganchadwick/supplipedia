@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "preview": "npx serve out",
+    "deploy:cf": "npm run build && npx wrangler deploy"
   },
   "dependencies": {
     "next": "16.5.1",

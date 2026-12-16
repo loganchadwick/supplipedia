@@ -1,6 +1,9 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL as SITE } from "@/lib/site";
 
+// Required by output: "export" — these are emitted at build time.
+export const dynamic = "force-static";
+
 /**
  * The reference pages are open to search engines. The stack checker is not.
  *

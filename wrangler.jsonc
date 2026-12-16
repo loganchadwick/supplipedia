@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "supplipedia",
+  "compatibility_date": "2026-12-16",
+
+  // The whole site is a static export (next.config.ts sets output: "export"),
+  // so there is no Worker script and no Next.js runtime adapter — Cloudflare
+  // just serves the files in ./out. Build with `npm run build`, deploy with
+  // `npx wrangler deploy`.
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}

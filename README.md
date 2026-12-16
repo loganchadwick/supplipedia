@@ -31,8 +31,23 @@ So this version changes the product, not the engine:
 ## Stack
 
 Next.js 16 (App Router, Turbopack) · React 19 · Tailwind v4 · TypeScript.
-No database, no API routes, no client-side analytics. 58 statically generated
-pages. The checker runs entirely in the browser.
+No database, no API routes, no server runtime, no client-side analytics.
+
+`next.config.ts` sets `output: "export"`, so `npm run build` emits a plain
+directory of HTML, CSS and JS into `out/` — currently ~110 pages. Every route
+is prerendered; there are no dynamic routes at all. The stack checker is a
+client component, so it works from static files with no backend.
+
+That matters for portability: the site will run on any static host. It is
+currently on Vercel, and `wrangler.jsonc` is set up to deploy the same build
+to Cloudflare Workers static assets with no Next.js adapter — no OpenNext, no
+runtime shims, because there is no server code to adapt.
+
+```bash
+npm run build      # emits out/
+npm run preview    # serve out/ locally
+npm run deploy:cf  # build, then wrangler deploy to Cloudflare
+```
 
 ## Layout
 
