@@ -98,7 +98,7 @@ export default async function GuidePage({
       <JsonLd data={jsonLd} />
 
       <header className="relative overflow-hidden bg-guide-band text-on-cat">
-        <ScaleArt className="pointer-events-none absolute top-6 right-4 h-28 w-28 text-on-cat opacity-35 sm:top-8 sm:right-8 sm:h-36 sm:w-36" />
+        <ScaleArt className="pointer-events-none absolute top-8 right-10 hidden h-32 w-32 text-on-cat opacity-35 lg:block" />
         <div className="relative mx-auto max-w-6xl px-5 py-8 sm:py-12 lg:pr-[22rem]">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-on-cat">
             <Link href="/" className="hover:text-gold">
@@ -111,7 +111,10 @@ export default async function GuidePage({
             <span aria-hidden>/</span>
             <span>{guide.title}</span>
           </nav>
-          <p className="kicker mt-6 text-gold">Guide</p>
+          <div className="mt-6 flex items-center justify-between gap-4">
+            <p className="kicker text-gold">Guide</p>
+            <ScaleArt className="h-10 w-10 shrink-0 text-on-cat opacity-80 lg:hidden" />
+          </div>
           <h1 className="mt-2 max-w-4xl font-serif text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
             {guide.title}
           </h1>

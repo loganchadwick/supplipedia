@@ -142,7 +142,7 @@ export default async function SupplementPage({
       <header className={`relative overflow-hidden ${cat.band}`}>
         <CategoryMark
           category={sup.category}
-          className="pointer-events-none absolute top-6 right-4 h-28 w-28 opacity-30 sm:top-8 sm:right-8 sm:h-36 sm:w-36"
+          className="pointer-events-none absolute top-8 right-10 hidden h-32 w-32 opacity-30 lg:block"
         />
         <div className="relative mx-auto max-w-6xl px-5 py-8 sm:py-12 lg:pr-[22rem]">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-on-cat">
@@ -160,7 +160,10 @@ export default async function SupplementPage({
             <span aria-hidden>/</span>
             <span>{sup.name}</span>
           </nav>
-          <p className="kicker mt-6 text-gold">{CATEGORY_LABELS[sup.category]}</p>
+          <div className="mt-6 flex items-center justify-between gap-4">
+            <p className="kicker text-gold">{CATEGORY_LABELS[sup.category]}</p>
+            <CategoryMark category={sup.category} className="h-10 w-10 shrink-0 opacity-80 lg:hidden" />
+          </div>
           <h1 className="mt-2 max-w-3xl font-serif text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
             {sup.name}
           </h1>
