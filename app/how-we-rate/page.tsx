@@ -41,17 +41,22 @@ export default function HowWeRate() {
   }));
 
   return (
-    <div className="mx-auto max-w-3xl px-5 py-12 sm:py-16">
-      <p className="kicker text-accent">Method</p>
-      <h1 className="mt-3 font-serif text-4xl font-medium tracking-tight text-ink sm:text-5xl">
+    <div>
+      <header className="bg-forest text-on-forest">
+        <div className="mx-auto max-w-3xl px-5 py-12 sm:py-16">
+      <p className="kicker text-gold">Method</p>
+      <h1 className="mt-3 font-serif text-4xl font-medium tracking-tight sm:text-5xl">
         How we rate evidence
       </h1>
-      <p className="mt-4 font-serif text-lg leading-relaxed text-ink-2 sm:text-xl">
+      <p className="mt-4 font-serif text-lg leading-relaxed text-on-forest-muted sm:text-xl">
         Four grades, applied to the question &ldquo;does this do the thing it is
         sold for?&rdquo; — not to whether it is safe, and not to whether it is
         popular.
       </p>
+        </div>
+      </header>
 
+      <div className="mx-auto max-w-3xl px-5">
       <div className="mt-10 border-t border-ink">
         {counts.map((g) => (
           <div key={g.key} className="border-b border-rule py-6">
@@ -127,6 +132,7 @@ export default function HowWeRate() {
         </p>
       </section>
       <MedicalDisclaimer className="mt-10" />
+      </div>
     </div>
   );
 }

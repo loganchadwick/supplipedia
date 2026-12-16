@@ -10,11 +10,16 @@ export const metadata: Metadata = {
 
 export default function Disclosure() {
   return (
-    <div className="mx-auto max-w-3xl px-5 py-14">
-      <p className="kicker text-accent">Money</p>
-      <h1 className="mt-3 font-serif text-4xl font-medium tracking-tight text-ink sm:text-5xl">
+    <div>
+      <header className="bg-forest text-on-forest">
+        <div className="mx-auto max-w-3xl px-5 py-12 sm:py-14">
+      <p className="kicker text-gold">Money</p>
+      <h1 className="mt-3 font-serif text-4xl font-medium tracking-tight sm:text-5xl">
         Affiliate disclosure
       </h1>
+        </div>
+      </header>
+      <div className="mx-auto max-w-3xl px-5 py-10">
 
       <div className="prose-entry mt-6">
         <p>
@@ -113,6 +118,7 @@ export default function Disclosure() {
           stopping a prescribed medication, which this site will never tell you
           to do.
         </p>
+      </div>
       </div>
     </div>
   );

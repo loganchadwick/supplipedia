@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SUPPLEMENTS, CATEGORY_LABELS } from "@/data/supplements";
+import { CATEGORY_STYLE, CategoryMark } from "@/components/CategoryMark";
 import { EvidenceMeter } from "@/components/Severity";
 import type { Category } from "@/lib/types";
 
@@ -42,7 +43,7 @@ export default function SupplementsIndex() {
 
   return (
     <div className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
-      <header className="max-w-3xl">
+      <header className="max-w-3xl border-l-4 border-accent pl-5">
         <p className="kicker text-accent">The reference</p>
         <h1 className="mt-3 font-serif text-4xl font-medium tracking-tight text-ink sm:text-5xl">
           Every supplement, A–Z
@@ -78,11 +79,12 @@ export default function SupplementsIndex() {
       <div className="mt-12 space-y-16">
         {grouped.map((g) => (
           <section key={g.cat} id={g.cat}>
-            <div className="flex items-baseline justify-between gap-4 border-b border-ink pb-2">
+            <div className={`flex items-center gap-3 px-4 py-3 ${CATEGORY_STYLE[g.cat].soft}`}>
+              <CategoryMark category={g.cat} className="h-8 w-8 shrink-0" />
               <h2 className="font-serif text-2xl font-medium tracking-tight text-ink">
                 {g.label}
               </h2>
-              <span className="text-sm tabular-nums text-ink-3">
+              <span className={`ml-auto text-sm font-semibold tabular-nums ${CATEGORY_STYLE[g.cat].mark}`}>
                 {g.items.length}
               </span>
             </div>

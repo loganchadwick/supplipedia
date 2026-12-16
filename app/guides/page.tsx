@@ -19,21 +19,23 @@ export const metadata: Metadata = {
 
 export default function GuidesIndex() {
   return (
-    <div className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
-      <header className="max-w-3xl">
-        <p className="kicker text-accent">Questions</p>
-        <h1 className="mt-3 font-serif text-4xl font-medium tracking-tight text-ink sm:text-5xl">
+    <div>
+      <header className="bg-guide-band text-on-cat">
+        <div className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
+        <p className="kicker text-gold">Questions</p>
+        <h1 className="mt-3 max-w-3xl font-serif text-4xl font-medium tracking-tight sm:text-5xl">
           Guides and comparisons
         </h1>
-        <p className="mt-4 max-w-2xl font-serif text-lg leading-relaxed text-ink-2">
+        <p className="mt-4 max-w-2xl font-serif text-lg leading-relaxed text-on-forest-muted">
           {GUIDES.length} pages for questions a single supplement entry cannot
           answer: which form, whether a claim is true, and what is worth taking
           for a specific goal. Each one opens with a direct answer and cites
           the trials it relies on.
         </p>
+        </div>
       </header>
 
-      <ul className="mt-10 border-t border-ink">
+      <ul className="mx-auto mt-0 max-w-6xl border-t border-transparent px-5">
         {GUIDES.map((g) => (
           <li key={g.slug} className="border-b border-rule">
             <Link

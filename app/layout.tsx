@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Newsreader, Source_Sans_3 } from "next/font/google";
 import Link from "next/link";
+import { Sprig } from "@/components/CategoryMark";
 import { JsonLd } from "@/components/JsonLd";
 import { organizationGraph } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
@@ -57,26 +58,28 @@ const NAV = [
 
 function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-rule bg-paper/92 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b-2 border-gold bg-forest text-on-forest">
       <div className="mx-auto flex max-w-6xl flex-col px-5 sm:h-16 sm:flex-row sm:items-center">
         <Link href="/" className="flex h-14 items-center gap-2.5 sm:h-auto">
-          <span aria-hidden className="h-5 w-[3px] shrink-0 bg-accent" />
-          <span className="font-serif text-[1.35rem] font-medium leading-none tracking-tight text-ink">
+          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-gold/20 text-gold">
+            <Sprig />
+          </span>
+          <span className="font-serif text-[1.35rem] font-medium leading-none tracking-tight">
             Supplipedia
           </span>
-          <span className="hidden text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-ink-3 md:inline">
+          <span className="hidden text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-on-forest-muted md:inline">
             Reference
           </span>
         </Link>
         <nav
           aria-label="Primary"
-          className="-mx-1 flex items-stretch justify-between border-t border-rule sm:ml-auto sm:justify-end sm:border-0"
+          className="-mx-1 flex items-stretch justify-between border-t border-on-forest/15 sm:ml-auto sm:justify-end sm:border-0"
         >
           {NAV.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="inline-flex h-11 flex-1 items-center justify-center px-1 text-[0.8rem] font-medium text-ink-2 transition-colors hover:text-ink sm:h-16 sm:flex-none sm:px-2.5 sm:text-sm"
+              className="inline-flex h-11 flex-1 items-center justify-center px-1 text-[0.8rem] font-medium text-on-forest-muted transition-colors hover:text-on-forest sm:h-16 sm:flex-none sm:px-2.5 sm:text-sm"
             >
               {item.label}
             </Link>
@@ -89,66 +92,64 @@ function Header() {
 
 function Footer() {
   return (
-    <footer className="mt-24">
-      <div className="border-t-2 border-ink" />
-      <div className="mt-[3px] border-t border-ink" />
-      <div className="bg-paper-2">
-        <div className="mx-auto max-w-6xl px-5 py-12">
-          <div className="grid gap-10 sm:grid-cols-3">
-            <div>
-              <p className="font-serif text-xl font-medium text-ink">
-                Supplipedia
-              </p>
-              <p className="mt-2 max-w-xs text-sm leading-relaxed text-ink-3">
-                Plain answers on what supplements do, what they cost you, and
-                which ones should not be in the same glass of water.
-              </p>
-            </div>
-            <div className="text-sm">
-              <p className="font-medium text-ink">Site</p>
-              <ul className="mt-2 space-y-1.5 text-ink-3">
-                <li>
-                  <Link href="/supplements" className="hover:text-accent">
-                    All supplements
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/guides" className="hover:text-accent">
-                    Guides and comparisons
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/how-we-rate" className="hover:text-accent">
-                    How we rate evidence
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/disclosure" className="hover:text-accent">
-                    Affiliate disclosure
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div className="text-sm">
-              <p className="font-medium text-ink">The important bit</p>
-              <p className="mt-2 leading-relaxed text-ink-3">
-                This is reference information, not medical advice. It cannot know
-                your kidney function, your pregnancy status or your full
-                medication list. Talk to a pharmacist before changing anything —
-                they do this check for free.
-              </p>
-            </div>
-          </div>
-          <div className="hairline mt-10 pt-6 text-xs text-ink-3">
-            <p>
-              © Supplipedia. This site carries no affiliate links and earns
-              nothing from what you decide to take. See the{" "}
-              <Link href="/disclosure" className="underline underline-offset-2 hover:text-accent">
-                disclosure
-              </Link>
-              .
+    <footer className="mt-20 bg-forest text-on-forest">
+      <div className="h-1 bg-gold" />
+      <div className="mx-auto max-w-6xl px-5 py-12">
+        <div className="grid gap-10 sm:grid-cols-3">
+          <div>
+            <p className="flex items-center gap-2 font-serif text-xl font-medium">
+              <Sprig className="h-5 w-5 text-gold" />
+              Supplipedia
+            </p>
+            <p className="mt-2 max-w-xs text-sm leading-relaxed text-on-forest-muted">
+              Plain answers on what supplements do, what they cost you, and
+              which ones should not be in the same glass of water.
             </p>
           </div>
+          <div className="text-sm">
+            <p className="font-medium text-gold">Site</p>
+            <ul className="mt-2 space-y-1.5 text-on-forest-muted">
+              <li>
+                <Link href="/supplements" className="hover:text-on-forest">
+                  All supplements
+                </Link>
+              </li>
+              <li>
+                <Link href="/guides" className="hover:text-on-forest">
+                  Guides and comparisons
+                </Link>
+              </li>
+              <li>
+                <Link href="/how-we-rate" className="hover:text-on-forest">
+                  How we rate evidence
+                </Link>
+              </li>
+              <li>
+                <Link href="/disclosure" className="hover:text-on-forest">
+                  Affiliate disclosure
+                </Link>
+              </li>
+            </ul>
+          </div>
+          <div className="text-sm">
+            <p className="font-medium text-gold">The important bit</p>
+            <p className="mt-2 leading-relaxed text-on-forest-muted">
+              This is reference information, not medical advice. It cannot know
+              your kidney function, your pregnancy status or your full
+              medication list. Talk to a pharmacist before changing anything —
+              they do this check for free.
+            </p>
+          </div>
+        </div>
+        <div className="mt-10 border-t border-on-forest/20 pt-6 text-xs text-on-forest-muted">
+          <p>
+            © Supplipedia. This site carries no affiliate links and earns
+            nothing from what you decide to take. See the{" "}
+            <Link href="/disclosure" className="underline underline-offset-2 hover:text-on-forest">
+              disclosure
+            </Link>
+            .
+          </p>
         </div>
       </div>
     </footer>

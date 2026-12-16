@@ -36,6 +36,55 @@
   --sev-synergy-bg: #e3f2e8;
   --sev-info: #4e4942;
   --sev-info-bg: #eeeae3;
+
+  /* Forest frame. Stays dark in both schemes so the masthead, hero, and
+     footer read as a color field, not as another paper surface. */
+  --forest: #0c3b2e;
+  --on-forest: #f4efe4;
+  --on-forest-muted: #c9d6ce;
+  --gold: #e6c56a;
+  --on-gold: #1c1408;
+  --verdict: #f6e7c4;
+  --verdict-bar: #7a4e10;
+  --guide-band: #1c2a4a;
+  --on-cat: #f4efe4;
+  --clay: #5c2a1e;
+
+  --cat-vitamin: #7a4510;
+  --cat-vitamin-soft: #f8ead0;
+  --cat-vitamin-band: #4a2c10;
+  --cat-mineral: #0f4a58;
+  --cat-mineral-soft: #e3f0f3;
+  --cat-mineral-band: #143e4a;
+  --cat-omega: #0c4a5c;
+  --cat-omega-soft: #e2f1f4;
+  --cat-omega-band: #0e3e4e;
+  --cat-amino: #3a3568;
+  --cat-amino-soft: #ebe8f6;
+  --cat-amino-band: #2c2848;
+  --cat-herb: #145c38;
+  --cat-herb-soft: #e3f2e8;
+  --cat-herb-band: #143c28;
+  --cat-performance: #7a321f;
+  --cat-performance-soft: #f8e6df;
+  --cat-performance-band: #5c2a1e;
+  --cat-sleep: #243560;
+  --cat-sleep-soft: #e6e9f4;
+  --cat-sleep-band: #1e2c4a;
+  --cat-joint: #6b332c;
+  --cat-joint-soft: #f6e6e2;
+  --cat-joint-band: #4e2a26;
+  --cat-gut: #3d4e16;
+  --cat-gut-soft: #eef2dc;
+  --cat-gut-band: #2e3c18;
+  --cat-other: #3e3832;
+  --cat-other-soft: #eeeae3;
+  --cat-other-band: #2e2a26;
+
+  --grade-strong-lit: #8dceb0;
+  --grade-moderate-lit: #e6c27a;
+  --grade-limited-lit: #e4d2ae;
+  --grade-weak-lit: #f0b2a8;
   color-scheme: light;
 }
 
@@ -72,6 +121,38 @@
     --sev-synergy-bg: #17261e;
     --sev-info: #d4cdc2;
     --sev-info-bg: #26231e;
+
+    --forest: #071f19;
+    --on-forest: #f4efe4;
+    --on-forest-muted: #c9d6ce;
+    --gold: #e6c56a;
+    --on-gold: #1c1408;
+    --verdict: #3a2c14;
+    --verdict-bar: #e6c56a;
+    --guide-band: #121a30;
+    --on-cat: #f4efe4;
+    --clay: #3a1c16;
+
+    --cat-vitamin: #e6c27a;
+    --cat-vitamin-soft: #3a2a14;
+    --cat-mineral: #9fd4e0;
+    --cat-mineral-soft: #132c34;
+    --cat-omega: #9fd0de;
+    --cat-omega-soft: #102e38;
+    --cat-amino: #c9c4ea;
+    --cat-amino-soft: #26243c;
+    --cat-herb: #9dceb4;
+    --cat-herb-soft: #143028;
+    --cat-performance: #f0b2a4;
+    --cat-performance-soft: #3a221c;
+    --cat-sleep: #c5cce8;
+    --cat-sleep-soft: #1c2438;
+    --cat-joint: #f0c2ba;
+    --cat-joint-soft: #3a2422;
+    --cat-gut: #d4dea0;
+    --cat-gut-soft: #242c14;
+    --cat-other: #d4cdc2;
+    --cat-other-soft: #2a2622;
     color-scheme: dark;
   }
 }
@@ -108,6 +189,50 @@
   --color-sev-synergy-bg: var(--sev-synergy-bg);
   --color-sev-info: var(--sev-info);
   --color-sev-info-bg: var(--sev-info-bg);
+  --color-forest: var(--forest);
+  --color-on-forest: var(--on-forest);
+  --color-on-forest-muted: var(--on-forest-muted);
+  --color-gold: var(--gold);
+  --color-on-gold: var(--on-gold);
+  --color-verdict: var(--verdict);
+  --color-verdict-bar: var(--verdict-bar);
+  --color-guide-band: var(--guide-band);
+  --color-on-cat: var(--on-cat);
+  --color-clay: var(--clay);
+  --color-cat-vitamin: var(--cat-vitamin);
+  --color-cat-vitamin-soft: var(--cat-vitamin-soft);
+  --color-cat-vitamin-band: var(--cat-vitamin-band);
+  --color-cat-mineral: var(--cat-mineral);
+  --color-cat-mineral-soft: var(--cat-mineral-soft);
+  --color-cat-mineral-band: var(--cat-mineral-band);
+  --color-cat-omega: var(--cat-omega);
+  --color-cat-omega-soft: var(--cat-omega-soft);
+  --color-cat-omega-band: var(--cat-omega-band);
+  --color-cat-amino: var(--cat-amino);
+  --color-cat-amino-soft: var(--cat-amino-soft);
+  --color-cat-amino-band: var(--cat-amino-band);
+  --color-cat-herb: var(--cat-herb);
+  --color-cat-herb-soft: var(--cat-herb-soft);
+  --color-cat-herb-band: var(--cat-herb-band);
+  --color-cat-performance: var(--cat-performance);
+  --color-cat-performance-soft: var(--cat-performance-soft);
+  --color-cat-performance-band: var(--cat-performance-band);
+  --color-cat-sleep: var(--cat-sleep);
+  --color-cat-sleep-soft: var(--cat-sleep-soft);
+  --color-cat-sleep-band: var(--cat-sleep-band);
+  --color-cat-joint: var(--cat-joint);
+  --color-cat-joint-soft: var(--cat-joint-soft);
+  --color-cat-joint-band: var(--cat-joint-band);
+  --color-cat-gut: var(--cat-gut);
+  --color-cat-gut-soft: var(--cat-gut-soft);
+  --color-cat-gut-band: var(--cat-gut-band);
+  --color-cat-other: var(--cat-other);
+  --color-cat-other-soft: var(--cat-other-soft);
+  --color-cat-other-band: var(--cat-other-band);
+  --color-grade-strong-lit: var(--grade-strong-lit);
+  --color-grade-moderate-lit: var(--grade-moderate-lit);
+  --color-grade-limited-lit: var(--grade-limited-lit);
+  --color-grade-weak-lit: var(--grade-weak-lit);
 
   --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-newsreader), Georgia, "Iowan Old Style", Palatino,
@@ -149,6 +274,26 @@
   :focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
+  }
+
+  /* The masthead stays a dark field in both schemes, so the accent outline
+     (a dark green in light mode) would disappear on it. */
+  header :focus-visible {
+    outline-color: var(--on-forest);
+  }
+
+  @keyframes float-art {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  .hero-art {
+    animation: float-art 8s ease-in-out infinite;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -209,4 +354,11 @@
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+}
+
+@utility lift {
+  transition: transform 200ms ease;
+  &:hover {
+    transform: translateY(-4px);
+  }
 }

@@ -16,6 +16,7 @@ import {
   formatReviewed,
   referenceGraph,
 } from "@/lib/seo";
+import { CATEGORY_STYLE, CategoryMark } from "@/components/CategoryMark";
 import { EvidenceMeter, SEV_STYLE, SeverityBadge } from "@/components/Severity";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
@@ -101,6 +102,7 @@ export default async function SupplementPage({
   const whatIs = sup.longform?.[0];
   const detail = sup.longform && sup.longform.length > 1 ? sup.longform.slice(1) : [];
   const title = `${sup.name}: dose, evidence and verdict`;
+  const cat = CATEGORY_STYLE[sup.category];
 
   const toc = [
     { href: "#what-is", label: "What it is" },
@@ -134,58 +136,60 @@ export default async function SupplementPage({
   });
 
   return (
-    <article className="mx-auto max-w-6xl px-5 py-10 sm:py-14">
+    <article>
       <JsonLd data={jsonLd} />
 
-      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-3">
-        <Link href="/" className="hover:text-accent">
-          Home
-        </Link>
-        <span aria-hidden className="text-ink-3">
-          /
-        </span>
-        <Link href="/supplements" className="hover:text-accent">
-          All supplements
-        </Link>
-        <span aria-hidden className="text-ink-3">
-          /
-        </span>
-        <Link href={`/supplements#${sup.category}`} className="hover:text-accent">
-          {CATEGORY_LABELS[sup.category]}
-        </Link>
-        <span aria-hidden className="text-ink-3">
-          /
-        </span>
-        <span className="text-ink-2">{sup.name}</span>
-      </nav>
-
-      <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,1fr)_18.5rem] lg:gap-x-14 lg:gap-y-8">
-        <header className="lg:col-span-2">
-          <p className="kicker text-ink-3">{CATEGORY_LABELS[sup.category]}</p>
-          <h1 className="mt-2 font-serif text-4xl font-medium leading-[1.08] tracking-tight text-ink sm:text-5xl">
+      <header className={`relative overflow-hidden ${cat.band}`}>
+        <CategoryMark
+          category={sup.category}
+          className="pointer-events-none absolute top-6 right-4 h-28 w-28 opacity-30 sm:top-8 sm:right-8 sm:h-36 sm:w-36"
+        />
+        <div className="relative mx-auto max-w-6xl px-5 py-8 sm:py-12 lg:pr-[22rem]">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-on-cat">
+            <Link href="/" className="hover:text-gold">
+              Home
+            </Link>
+            <span aria-hidden>/</span>
+            <Link href="/supplements" className="hover:text-gold">
+              All supplements
+            </Link>
+            <span aria-hidden>/</span>
+            <Link href={`/supplements#${sup.category}`} className="hover:text-gold">
+              {CATEGORY_LABELS[sup.category]}
+            </Link>
+            <span aria-hidden>/</span>
+            <span>{sup.name}</span>
+          </nav>
+          <p className="kicker mt-6 text-gold">{CATEGORY_LABELS[sup.category]}</p>
+          <h1 className="mt-2 max-w-3xl font-serif text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
             {sup.name}
           </h1>
           {sup.aka && (
-            <p className="mt-2 text-sm text-ink-3">
+            <p className="mt-2 text-sm text-on-cat">
               Also sold as {sup.aka.join(", ")}
             </p>
           )}
-          <p className="mt-3 text-sm text-ink-3">
+          <p className="mt-3 text-sm text-on-cat">
             Last reviewed{" "}
             <time dateTime={reviewed}>{formatReviewed(reviewed)}</time>
             <span> · Editorial review, not a clinical review</span>
           </p>
           <p
             id="quick-answer"
-            className="mt-5 max-w-3xl font-serif text-xl leading-snug text-ink sm:text-2xl sm:leading-snug"
+            className="mt-5 max-w-3xl font-serif text-xl leading-snug sm:text-2xl sm:leading-snug"
           >
             {sup.summary}
           </p>
-        </header>
+        </div>
+      </header>
 
-        <aside className="lg:col-start-2 lg:row-start-2">
+      <div className="mx-auto max-w-6xl px-5 pb-6">
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_18.5rem] lg:gap-x-14">
+        <aside className="relative z-10 mt-4 lg:col-start-2 lg:row-start-1 lg:-mt-16">
           <div className="space-y-5 lg:sticky lg:top-20">
-            <div className="border border-rule bg-surface p-5">
+            <div className="overflow-hidden border border-rule bg-surface shadow-[0_18px_40px_-28px_rgba(12,59,46,0.55)]">
+              <div className={`h-1.5 ${cat.bar}`} />
+              <div className="p-5">
               <p className="kicker text-ink-3">At a glance</p>
               <dl className="mt-4 divide-y divide-rule">
                 <div className="pb-4">
@@ -222,6 +226,7 @@ export default async function SupplementPage({
                   </div>
                 )}
               </dl>
+              </div>
             </div>
 
             {links.length > 0 && (
@@ -265,7 +270,7 @@ export default async function SupplementPage({
           </div>
         </aside>
 
-        <div className="min-w-0 lg:col-start-1 lg:row-start-2">
+        <div className="min-w-0 lg:col-start-1 lg:row-start-1">
           <OnThisPage items={toc} />
           <Verdict>{sup.verdict}</Verdict>
 
@@ -509,6 +514,7 @@ export default async function SupplementPage({
           <SourceList citations={sup.citations} />
           <MedicalDisclaimer className="mt-8" />
         </div>
+      </div>
       </div>
     </article>
   );

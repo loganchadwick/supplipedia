@@ -96,28 +96,47 @@ const EVIDENCE_COPY: Record<
   },
 };
 
+const LIT_FILL: Record<string, string> = {
+  strong: "bg-grade-strong-lit",
+  moderate: "bg-grade-moderate-lit",
+  limited: "bg-grade-limited-lit",
+  weak: "bg-grade-weak-lit",
+};
+
+const LIT_TEXT: Record<string, string> = {
+  strong: "text-grade-strong-lit",
+  moderate: "text-grade-moderate-lit",
+  limited: "text-grade-limited-lit",
+  weak: "text-grade-weak-lit",
+};
+
 export function EvidenceMeter({
   evidence,
   showNote = false,
+  onDark = false,
 }: {
   evidence: string;
   showNote?: boolean;
+  /** Use the light-on-dark grade colors. For forest sections in either scheme. */
+  onDark?: boolean;
 }) {
   const e = EVIDENCE_COPY[evidence] ?? EVIDENCE_COPY.limited;
+  const fill = onDark ? (LIT_FILL[evidence] ?? LIT_FILL.limited) : e.fill;
+  const text = onDark ? (LIT_TEXT[evidence] ?? LIT_TEXT.limited) : e.text;
   return (
     <div className="flex items-center gap-2.5">
-      <div className="flex gap-[3px]" aria-hidden>
+      <div className="flex shrink-0 gap-[3px]" aria-hidden>
         {[1, 2, 3, 4].map((i) => (
           <span
             key={i}
-            className={`h-2 w-3.5 ${i <= e.bars ? e.fill : "bg-paper-3"}`}
+            className={`h-2 w-3.5 ${i <= e.bars ? fill : onDark ? "bg-on-forest/20" : "bg-paper-3"}`}
           />
         ))}
       </div>
       <div className="min-w-0 leading-tight">
-        <span className={`text-xs font-semibold ${e.text}`}>{e.label}</span>
+        <span className={`text-xs font-semibold ${text}`}>{e.label}</span>
         {showNote && (
-          <span className="mt-0.5 block text-xs font-normal text-ink-3">
+          <span className={`mt-0.5 block text-xs font-normal ${onDark ? "text-on-forest-muted" : "text-ink-3"}`}>
             {e.note}
           </span>
         )}
