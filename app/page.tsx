@@ -3,7 +3,7 @@ import Link from "next/link";
 import { GUIDES } from "@/data/guides";
 import { SUPPLEMENTS, CATEGORY_LABELS } from "@/data/supplements";
 import { EvidenceMeter } from "@/components/Severity";
-import type { Category } from "@/lib/types";
+import type { Category, Evidence } from "@/lib/types";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -51,6 +51,8 @@ const ORDER: Category[] = [
   "other",
 ];
 
+const GRADE_ORDER: Evidence[] = ["strong", "moderate", "limited", "weak"];
+
 export default function Home() {
   const featured = [
     "creatine",
@@ -67,6 +69,7 @@ export default function Home() {
   const guides = FEATURED_GUIDES.map((slug) => GUIDES.find((g) => g.slug === slug)!).filter(
     Boolean,
   );
+  const [lead, ...rest] = featured;
 
   const categories = ORDER.map((cat) => ({
     cat,
@@ -74,103 +77,150 @@ export default function Home() {
     count: SUPPLEMENTS.filter((s) => s.category === cat).length,
   })).filter((c) => c.count > 0);
 
+  const grades = GRADE_ORDER.map((key) => ({
+    key,
+    count: SUPPLEMENTS.filter((s) => s.evidence === key).length,
+  }));
+
   return (
     <>
-      {/* hero */}
-      <section className="border-b border-rule bg-paper-2">
-        <div className="mx-auto max-w-6xl px-5 py-16 sm:py-24">
-          <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent">
-              An independent supplement reference
-            </p>
-            <h1 className="mt-4 font-serif text-4xl font-semibold leading-[1.06] tracking-tight text-ink sm:text-display">
+      <section className="border-b border-rule">
+        <div className="mx-auto grid max-w-6xl items-start gap-12 px-5 py-14 sm:py-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(17rem,20rem)] lg:gap-16 lg:py-24">
+          <div>
+            <p className="kicker text-accent">An independent supplement reference</p>
+            <h1 className="mt-4 font-serif text-[2.65rem] font-medium leading-[1.04] tracking-[-0.03em] text-ink sm:text-display">
               What actually works,
-              <span className="block text-ink-3">and what to skip.</span>
+              <span className="mt-1 block text-ink-3">and what to skip.</span>
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-2">
+            <p className="mt-6 max-w-xl font-serif text-lg leading-relaxed text-ink-2 sm:text-xl">
               {SUPPLEMENTS.length} supplements, each with a straight verdict,
               the dose that was actually studied, which form to buy, and what
               it clashes with. Every claim cited to the NIH Office of Dietary
               Supplements, NCCIH, or a named clinical trial.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link
                 href="/supplements"
-                className="rounded-md bg-accent px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-accent-2"
+                className="inline-flex h-12 items-center justify-center bg-accent-fill px-5 text-sm font-semibold text-on-accent transition-colors hover:bg-accent-fill-hover"
               >
                 Browse all {SUPPLEMENTS.length} entries
               </Link>
               <Link
                 href="/how-we-rate"
-                className="rounded-md border border-rule bg-white px-5 py-2.5 text-sm font-medium text-ink-2 transition-colors hover:border-accent hover:text-accent"
+                className="inline-flex h-12 items-center justify-center border border-rule bg-surface px-5 text-sm font-medium text-ink-2 transition-colors hover:border-ink hover:text-ink"
               >
                 How we rate evidence
               </Link>
             </div>
           </div>
+
+          <aside className="border border-rule bg-surface px-5 py-5 sm:px-6">
+            <div className="flex items-baseline justify-between gap-4 border-b border-rule pb-4">
+              <p className="kicker text-ink-3">The catalog</p>
+              <p className="font-serif text-4xl font-medium tabular-nums leading-none tracking-tight text-ink">
+                {SUPPLEMENTS.length}
+              </p>
+            </div>
+            <ul className="mt-4 space-y-3.5">
+              {grades.map((g) => (
+                <li key={g.key} className="flex items-center justify-between gap-4">
+                  <EvidenceMeter evidence={g.key} />
+                  <span className="font-serif text-lg tabular-nums text-ink">
+                    {g.count}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <Link
+              href="/how-we-rate"
+              className="mt-5 inline-flex text-sm font-medium text-accent underline decoration-accent/30 underline-offset-[3px] hover:decoration-accent"
+            >
+              How the grades are decided
+            </Link>
+          </aside>
         </div>
       </section>
 
-      {/* featured */}
-      <section className="mx-auto max-w-6xl px-5 py-16">
-        <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
+      <section className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
+        <h2 className="font-serif text-3xl font-medium tracking-tight text-ink sm:text-4xl">
           Start here
         </h2>
         <p className="mt-3 max-w-2xl text-ink-2">
           The six people ask about most — two of which we recommend, and one of
           which has a growing file of liver injury reports.
         </p>
-        <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {featured.map((s) => (
+        {lead && (
+          <div className="mt-10">
             <Link
-              key={s.slug}
-              href={`/supplements/${s.slug}`}
-              className="group flex flex-col rounded-xl border border-rule bg-white p-5 transition-colors hover:border-accent"
+              href={`/supplements/${lead.slug}`}
+              className="group block border-t border-ink py-6"
             >
-              <h3 className="font-serif text-xl font-semibold text-ink group-hover:text-accent">
-                {s.name}
+              <EvidenceMeter evidence={lead.evidence} />
+              <h3 className="mt-3 font-serif text-3xl font-medium tracking-tight text-ink group-hover:text-accent sm:text-4xl">
+                {lead.name}
               </h3>
-              <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-2">
-                {s.summary}
+              <p className="mt-3 max-w-2xl font-serif text-lg leading-relaxed text-ink-2">
+                {lead.summary}
               </p>
-              <div className="mt-4 border-t border-rule pt-3">
-                <EvidenceMeter evidence={s.evidence} />
-              </div>
             </Link>
-          ))}
-        </div>
+            <ul className="border-t border-rule">
+              {rest.map((s) => (
+                <li key={s.slug} className="border-b border-rule">
+                  <Link
+                    href={`/supplements/${s.slug}`}
+                    className="group grid gap-2 py-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center sm:gap-8"
+                  >
+                    <span>
+                      <span className="block font-serif text-lg font-medium text-ink group-hover:text-accent">
+                        {s.name}
+                      </span>
+                      <span className="mt-0.5 block text-sm leading-relaxed text-ink-2">
+                        {s.summary}
+                      </span>
+                    </span>
+                    <span className="sm:justify-self-end">
+                      <EvidenceMeter evidence={s.evidence} />
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </section>
 
-      {/* principles */}
       <section className="border-y border-rule bg-paper-2">
-        <div className="mx-auto max-w-6xl px-5 py-16">
-          <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
+        <div className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
+          <h2 className="font-serif text-3xl font-medium tracking-tight text-ink sm:text-4xl">
             How this is different
           </h2>
-          <div className="mt-10 grid gap-x-10 gap-y-9 sm:grid-cols-2">
+          <div className="mt-10 grid sm:grid-cols-2 sm:gap-x-16">
             {PRINCIPLES.map((p, i) => (
-              <div key={p.heading} className="flex gap-5">
-                <span className="shrink-0 font-serif text-2xl font-semibold tabular-nums text-accent">
+              <div key={p.heading} className="border-t border-rule py-6">
+                <span className="font-serif text-sm tabular-nums text-accent">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <div>
-                  <h3 className="font-semibold text-ink">{p.heading}</h3>
-                  <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
-                    {p.body}
-                  </p>
-                </div>
+                <h3 className="mt-2 font-serif text-xl font-medium text-ink">
+                  {p.heading}
+                </h3>
+                <p className="mt-2 max-w-md text-sm leading-relaxed text-ink-2">
+                  {p.body}
+                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-16">
+      <section className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
+          <h2 className="font-serif text-3xl font-medium tracking-tight text-ink sm:text-4xl">
             Comparisons and common questions
           </h2>
-          <Link href="/guides" className="text-sm font-medium text-accent hover:underline">
+          <Link
+            href="/guides"
+            className="text-sm font-medium text-accent underline decoration-accent/30 underline-offset-[3px] hover:decoration-accent"
+          >
             All {GUIDES.length} guides
           </Link>
         </div>
@@ -179,66 +229,70 @@ export default function Home() {
           form to buy, whether a claim holds up, and what is worth taking for
           a specific goal.
         </p>
-        <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-8 grid gap-x-12 sm:grid-cols-2">
           {guides.map((g) => (
-            <Link
-              key={g.slug}
-              href={`/guides/${g.slug}`}
-              className="group flex flex-col rounded-xl border border-rule bg-white p-5 transition-colors hover:border-accent"
-            >
-              <h3 className="font-serif text-xl font-semibold text-ink group-hover:text-accent">
-                {g.title}
-              </h3>
-              <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-2">
-                {g.description}
-              </p>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      {/* browse by category */}
-      <section className="mx-auto max-w-6xl px-5 py-16">
-        <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
-          Browse by category
-        </h2>
-        <div className="mt-7 flex flex-wrap gap-2.5">
-          {categories.map((c) => (
-            <Link
-              key={c.cat}
-              href={`/supplements#${c.cat}`}
-              className="rounded-full border border-rule bg-white px-4 py-2 text-sm font-medium text-ink-2 transition-colors hover:border-accent hover:text-accent"
-            >
-              {c.label}
-              <span className="ml-2 text-ink-3">{c.count}</span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      {/* negative findings */}
-      <section className="border-t border-rule bg-accent">
-        <div className="mx-auto max-w-3xl px-5 py-16 text-center">
-          <h2 className="font-serif text-3xl font-semibold tracking-tight text-white">
-            We will tell you to skip things
-          </h2>
-          <p className="mt-4 text-lg leading-relaxed text-white/85">
-            {negative.length} of the {SUPPLEMENTS.length} entries here conclude
-            that the evidence is weak or that large trials found nothing. A
-            reference that recommends everything is a catalogue, and a
-            catalogue is not worth your trust.
-          </p>
-          <div className="mt-7 flex flex-wrap justify-center gap-2">
-            {negative.slice(0, 8).map((s) => (
-              <Link
-                key={s.slug}
-                href={`/supplements/${s.slug}`}
-                className="rounded-full bg-white/10 px-3.5 py-1.5 text-sm text-white ring-1 ring-inset ring-white/25 transition-colors hover:bg-white/20"
-              >
-                {s.name}
+            <li key={g.slug} className="border-t border-rule">
+              <Link href={`/guides/${g.slug}`} className="group block py-5">
+                <h3 className="font-serif text-xl font-medium text-ink group-hover:text-accent">
+                  {g.title}
+                </h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
+                  {g.description}
+                </p>
               </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="border-t border-rule">
+        <div className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
+          <h2 className="font-serif text-3xl font-medium tracking-tight text-ink sm:text-4xl">
+            Browse by category
+          </h2>
+          <ul className="mt-8 grid sm:grid-cols-2 lg:grid-cols-3">
+            {categories.map((c) => (
+              <li key={c.cat} className="border-t border-rule">
+                <Link
+                  href={`/supplements#${c.cat}`}
+                  className="group flex items-baseline justify-between gap-4 py-4 pr-4"
+                >
+                  <span className="font-serif text-lg font-medium text-ink group-hover:text-accent">
+                    {c.label}
+                  </span>
+                  <span className="tabular-nums text-sm text-ink-3">{c.count}</span>
+                </Link>
+              </li>
             ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="bg-band text-on-band">
+        <div className="mx-auto grid max-w-6xl gap-8 px-5 py-16 sm:py-20 lg:grid-cols-2 lg:gap-16">
+          <div>
+            <h2 className="font-serif text-3xl font-medium tracking-tight sm:text-4xl">
+              We will tell you to skip things
+            </h2>
+            <p className="mt-4 max-w-xl font-serif text-lg leading-relaxed text-on-band-muted">
+              {negative.length} of the {SUPPLEMENTS.length} entries here conclude
+              that the evidence is weak or that large trials found nothing. A
+              reference that recommends everything is a catalogue, and a
+              catalogue is not worth your trust.
+            </p>
           </div>
+          <ul className="flex flex-wrap content-start gap-2">
+            {negative.slice(0, 8).map((s) => (
+              <li key={s.slug}>
+                <Link
+                  href={`/supplements/${s.slug}`}
+                  className="inline-flex h-10 items-center border border-on-band/25 px-3.5 text-sm text-on-band transition-colors hover:border-on-band hover:bg-on-band/10"
+                >
+                  {s.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     </>

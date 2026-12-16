@@ -19,12 +19,13 @@ export const metadata: Metadata = {
 
 export default function GuidesIndex() {
   return (
-    <div className="mx-auto max-w-6xl px-5 py-14">
+    <div className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
       <header className="max-w-3xl">
-        <h1 className="font-serif text-4xl font-semibold tracking-tight text-ink">
+        <p className="kicker text-accent">Questions</p>
+        <h1 className="mt-3 font-serif text-4xl font-medium tracking-tight text-ink sm:text-5xl">
           Guides and comparisons
         </h1>
-        <p className="mt-4 text-lg leading-relaxed text-ink-2">
+        <p className="mt-4 max-w-2xl font-serif text-lg leading-relaxed text-ink-2">
           {GUIDES.length} pages for questions a single supplement entry cannot
           answer: which form, whether a claim is true, and what is worth taking
           for a specific goal. Each one opens with a direct answer and cites
@@ -32,24 +33,24 @@ export default function GuidesIndex() {
         </p>
       </header>
 
-      <ul className="mt-10 divide-y divide-rule border-y border-rule">
+      <ul className="mt-10 border-t border-ink">
         {GUIDES.map((g) => (
-          <li key={g.slug}>
+          <li key={g.slug} className="border-b border-rule">
             <Link
               href={`/guides/${g.slug}`}
-              className="group grid gap-x-6 gap-y-2 py-5 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-start"
+              className="group grid gap-3 py-6 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-start sm:gap-10"
             >
-              <div>
-                <h2 className="font-serif text-xl font-semibold text-ink group-hover:text-accent">
+              <span>
+                <h2 className="font-serif text-2xl font-medium text-ink group-hover:text-accent">
                   {g.title}
                 </h2>
-                <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
+                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-2">
                   {g.summary}
                 </p>
-              </div>
-              <div className="sm:pt-1">
+              </span>
+              <span className="sm:pt-1.5">
                 <EvidenceMeter evidence={g.evidence} />
-              </div>
+              </span>
             </Link>
           </li>
         ))}

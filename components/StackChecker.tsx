@@ -139,7 +139,7 @@ function AddSupplement({
       <label htmlFor="add-supp" className="sr-only">
         Search supplements to add
       </label>
-      <div className="flex items-center gap-2 rounded-lg border border-rule bg-white px-3 py-2.5 shadow-sm focus-within:border-accent">
+      <div className="flex items-center gap-2 rounded-lg border border-rule bg-surface px-3 py-2.5 shadow-sm focus-within:border-accent">
         <svg
           className="h-4 w-4 shrink-0 text-ink-3"
           viewBox="0 0 20 20"
@@ -187,7 +187,7 @@ function AddSupplement({
         <ul
           id="add-supp-list"
           role="listbox"
-          className="absolute z-30 mt-1.5 max-h-80 w-full overflow-y-auto rounded-lg border border-rule bg-white py-1 shadow-lg"
+          className="absolute z-30 mt-1.5 max-h-80 w-full overflow-y-auto rounded-lg border border-rule bg-surface py-1 shadow-lg"
         >
           {results.map((s, i) => (
             <li key={s.slug} role="option" aria-selected={i === activeIndex}>
@@ -312,7 +312,7 @@ export default function StackChecker() {
                     setItems(p.items);
                     setMeds(p.meds);
                   }}
-                  className="group rounded-lg border border-rule bg-white px-3.5 py-3 text-left transition-colors hover:border-accent hover:bg-accent-soft"
+                  className="group rounded-lg border border-rule bg-surface px-3.5 py-3 text-left transition-colors hover:border-accent hover:bg-accent-soft"
                 >
                   <span className="block text-sm font-semibold text-ink">
                     {p.name}
@@ -338,7 +338,7 @@ export default function StackChecker() {
               return (
                 <li
                   key={item.slug}
-                  className={`flex items-center gap-3 rounded-lg border bg-white px-3.5 py-2.5 ${
+                  className={`flex items-center gap-3 rounded-lg border bg-surface px-3.5 py-2.5 ${
                     flagged ? "border-sev-caution/40" : "border-rule"
                   }`}
                 >
@@ -406,7 +406,7 @@ export default function StackChecker() {
         )}
 
         {/* medications */}
-        <div className="mt-6 rounded-xl border border-rule bg-white p-4">
+        <div className="mt-6 rounded-xl border border-rule bg-surface p-4">
           <button
             type="button"
             onClick={() => setMedsOpen((o) => !o)}
@@ -481,7 +481,7 @@ export default function StackChecker() {
             <button
               type="button"
               onClick={share}
-              className="rounded-md border border-rule bg-white px-3 py-1.5 text-xs font-medium text-ink-2 transition-colors hover:border-accent hover:text-accent"
+              className="rounded-md border border-rule bg-surface px-3 py-1.5 text-xs font-medium text-ink-2 transition-colors hover:border-accent hover:text-accent"
             >
               {copied ? "Link copied" : "Copy shareable link"}
             </button>
@@ -491,7 +491,7 @@ export default function StackChecker() {
                 setItems([]);
                 setMeds([]);
               }}
-              className="rounded-md border border-rule bg-white px-3 py-1.5 text-xs font-medium text-ink-2 transition-colors hover:border-sev-avoid hover:text-sev-avoid"
+              className="rounded-md border border-rule bg-surface px-3 py-1.5 text-xs font-medium text-ink-2 transition-colors hover:border-sev-avoid hover:text-sev-avoid"
             >
               Clear
             </button>
@@ -537,7 +537,7 @@ export default function StackChecker() {
                   return (
                     <li
                       key={f.id}
-                      className={`rounded-xl border ${s.border} bg-white p-4`}
+                      className={`rounded-xl border ${s.border} bg-surface p-4`}
                     >
                       <div className="flex flex-wrap items-start gap-x-3 gap-y-2">
                         <SeverityBadge severity={f.severity} label={f.badge} />
@@ -586,7 +586,7 @@ export default function StackChecker() {
 
             {/* nutrient totals */}
             {report.nutrients.length > 0 && (
-              <div className="mt-6 rounded-xl border border-rule bg-white p-4">
+              <div className="mt-6 rounded-xl border border-rule bg-surface p-4">
                 <h3 className="text-[0.95rem] font-semibold text-ink">
                   Daily totals across every product
                 </h3>
@@ -677,7 +677,7 @@ export default function StackChecker() {
 
             {/* schedule */}
             {report.schedule.length > 0 && (
-              <div className="mt-6 rounded-xl border border-rule bg-white p-4">
+              <div className="mt-6 rounded-xl border border-rule bg-surface p-4">
                 <h3 className="text-[0.95rem] font-semibold text-ink">
                   When to take each one
                 </h3>

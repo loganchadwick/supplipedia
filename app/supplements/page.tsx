@@ -41,17 +41,18 @@ export default function SupplementsIndex() {
   })).filter((g) => g.items.length > 0);
 
   return (
-    <div className="mx-auto max-w-6xl px-5 py-14">
+    <div className="mx-auto max-w-6xl px-5 py-12 sm:py-16">
       <header className="max-w-3xl">
-        <h1 className="font-serif text-4xl font-semibold tracking-tight text-ink">
+        <p className="kicker text-accent">The reference</p>
+        <h1 className="mt-3 font-serif text-4xl font-medium tracking-tight text-ink sm:text-5xl">
           Every supplement, A–Z
         </h1>
-        <p className="mt-4 text-lg leading-relaxed text-ink-2">
+        <p className="mt-4 max-w-2xl font-serif text-lg leading-relaxed text-ink-2">
           {SUPPLEMENTS.length} entries. Each one opens with a verdict rather
           than a disclaimer, and names the trial that settled the question where
           one exists. For form-versus-form and “does it work” questions, start
           with the{" "}
-          <Link href="/guides" className="text-accent underline underline-offset-2">
+          <Link href="/guides" className="text-accent underline underline-offset-[3px]">
             guides
           </Link>
           .
@@ -60,47 +61,52 @@ export default function SupplementsIndex() {
 
       <nav
         aria-label="Jump to category"
-        className="mt-8 flex flex-wrap gap-2 border-y border-rule py-4"
+        className="scroll-row sticky top-[6.5rem] z-30 -mx-5 mt-8 flex gap-2 overflow-x-auto border-y border-rule bg-paper/95 px-5 py-3 backdrop-blur-sm sm:top-16 sm:flex-wrap"
       >
         {grouped.map((g) => (
           <a
             key={g.cat}
             href={`#${g.cat}`}
-            className="rounded-full border border-rule bg-white px-3 py-1 text-xs font-medium text-ink-2 transition-colors hover:border-accent hover:text-accent"
+            className="inline-flex h-10 shrink-0 items-center border border-rule bg-surface px-3 text-sm font-medium text-ink-2 transition-colors hover:border-ink hover:text-ink"
           >
             {g.label}
-            <span className="ml-1.5 text-ink-3">{g.items.length}</span>
+            <span className="ml-2 tabular-nums text-ink-3">{g.items.length}</span>
           </a>
         ))}
       </nav>
 
-      <div className="mt-12 space-y-14">
+      <div className="mt-12 space-y-16">
         {grouped.map((g) => (
-          <section key={g.cat} id={g.cat} className="scroll-mt-20">
-            <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
-              {g.label}
-            </h2>
-            <ul className="mt-5 divide-y divide-rule border-y border-rule">
+          <section key={g.cat} id={g.cat}>
+            <div className="flex items-baseline justify-between gap-4 border-b border-ink pb-2">
+              <h2 className="font-serif text-2xl font-medium tracking-tight text-ink">
+                {g.label}
+              </h2>
+              <span className="text-sm tabular-nums text-ink-3">
+                {g.items.length}
+              </span>
+            </div>
+            <ul>
               {g.items.map((s) => (
-                <li key={s.slug}>
+                <li key={s.slug} className="border-b border-rule">
                   <Link
                     href={`/supplements/${s.slug}`}
-                    className="group grid gap-x-6 gap-y-2 py-5 transition-colors hover:bg-paper-2 sm:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_auto] sm:items-start"
+                    className="group grid gap-2 py-5 sm:grid-cols-[minmax(0,14rem)_minmax(0,1fr)_auto] sm:items-start sm:gap-x-8"
                   >
-                    <div>
-                      <h3 className="font-serif text-lg font-semibold text-ink group-hover:text-accent">
+                    <div className="order-1">
+                      <h3 className="font-serif text-lg font-medium text-ink group-hover:text-accent">
                         {s.name}
                       </h3>
                       {s.aka && (
-                        <p className="text-xs text-ink-3">
+                        <p className="mt-0.5 text-xs text-ink-3">
                           {s.aka.slice(0, 2).join(" · ")}
                         </p>
                       )}
                     </div>
-                    <p className="text-sm leading-relaxed text-ink-2">
+                    <p className="order-3 text-sm leading-relaxed text-ink-2 sm:order-2">
                       {s.summary}
                     </p>
-                    <div className="sm:pt-1">
+                    <div className="order-2 sm:order-3 sm:pt-1 sm:justify-self-end">
                       <EvidenceMeter evidence={s.evidence} />
                     </div>
                   </Link>
