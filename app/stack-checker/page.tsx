@@ -5,39 +5,33 @@ import { ReviewNotice } from "@/components/ReviewNotice";
 import { SUPPLEMENTS } from "@/data/supplements";
 import { INTERACTION_RULES, MEDICATION_RULES } from "@/data/interactions";
 
+/**
+ * PRIVATE. Do not link this route from the nav, footer, homepage, guides,
+ * supplement pages, sitemap, llms.txt, or structured data. robots.txt
+ * disallows /stack-checker for every user-agent group, and this page is
+ * noindex. The feature itself stays for anyone who already has the URL.
+ */
+const privateRobots = {
+  index: false,
+  follow: false,
+  noarchive: true,
+  nosnippet: true,
+  noimageindex: true,
+  nocache: true,
+} as const;
+
 export const metadata: Metadata = {
   title: "Supplement stack checker — interactions, doses and timing",
   description:
     "Add your supplements and medications and see interactions, duplicate dosing against upper limits, timing conflicts and a schedule. Free, no account, nothing leaves your browser.",
-  alternates: { canonical: "/stack-checker" },
-  // Unlisted, not deleted. The tool still works for anyone with the link,
-  // but it stays out of search until the interaction rules behind it have
-  // been reviewed by a clinician. Remove this override and the matching
-  // disallow in app/robots.ts together.
-  robots: { index: false, follow: false },
+  robots: { ...privateRobots, googleBot: privateRobots },
 };
 
 export default function StackCheckerPage() {
   const ruleCount = INTERACTION_RULES.length + MEDICATION_RULES.length;
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    name: "Supplipedia Stack Checker",
-    applicationCategory: "HealthApplication",
-    operatingSystem: "Any",
-    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-    description:
-      "Checks supplement stacks for interactions, duplicate dosing against upper intake limits, and timing conflicts with medication.",
-  };
-
   return (
     <div className="mx-auto max-w-6xl px-5 py-12">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-
       <header className="max-w-3xl">
         <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-ink">
           Supplement stack checker

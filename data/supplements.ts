@@ -46,6 +46,9 @@ export const SUPPLEMENTS: Supplement[] = [
     ],
     contributes: { "vitamin-d": 1 },
     flags: ["fat-soluble"],
+    sideEffects:
+      "Too much vitamin D raises blood calcium. 4,000 IU a day is the upper limit used here without blood tests. Supplementation has not been shown to prevent cancer or cardiovascular disease in people who are already replete.",
+    related: ["vitamin-k2", "magnesium-glycinate", "calcium"],
     citations: [
       ods("VitaminD", "Vitamin D", "Upper limit, deficiency thresholds, forms"),
       pubmed("30415629", "VITAL trial (NEJM 2019) — Vitamin D and Omega-3", "No reduction in cancer or CVD in replete adults"),
@@ -82,6 +85,9 @@ export const SUPPLEMENTS: Supplement[] = [
     ],
     contributes: { "vitamin-k": 1 },
     flags: ["fat-soluble", "vitamin-k"],
+    sideEffects:
+      "The important risk is not toxicity. Vitamin K opposes warfarin and can move the INR. Do not add it if you take warfarin unless the prescriber is managing the dose.",
+    related: ["vitamin-d3", "magnesium-glycinate"],
     citations: [
       ods("VitaminK", "Vitamin K", "Forms, requirement, warfarin interaction"),
       pubmed("23525894", "Three-year MK-7 supplementation and bone health", "Reduced bone loss in postmenopausal women"),
@@ -326,9 +332,14 @@ export const SUPPLEMENTS: Supplement[] = [
     ],
     contributes: { magnesium: 1 },
     flags: ["mineral", "chelator", "sedative-mild"],
+    sideEffects:
+      "The usual problem is diarrhoea, which is why the adult upper limit for magnesium from supplements is 350 mg a day. Oxide is the worst offender; citrate can loosen stools too. Separate supplemental magnesium from thyroid medication and from tetracycline or quinolone antibiotics.",
+    related: ["vitamin-d3", "vitamin-k2", "calcium"],
     citations: [
-      ods("Magnesium", "Magnesium", "Intake gap, UL, absorption by form"),
+      ods("Magnesium", "Magnesium", "Intake gap, UL of 350 mg from supplements, absorption by form"),
       pubmed("27401335", "Magnesium supplementation and blood pressure meta-analysis", "Small reduction in hypertensive adults"),
+      pubmed("11794633", "Firoz and Graber — bioavailability of US magnesium preparations", "Oxide about 4% fractional absorption; glycinate was not tested"),
+      pubmed("2407766", "Lindberg — magnesium citrate versus oxide", "Citrate more bioavailable than oxide"),
     ],
     buyKeys: ["iherb", "brand-direct"],
     longform: [
@@ -538,6 +549,9 @@ export const SUPPLEMENTS: Supplement[] = [
     ],
     contributes: { "epa-dha": 1 },
     flags: ["antiplatelet", "fat-soluble"],
+    sideEffects:
+      "High doses raise the risk of atrial fibrillation. High-dose omega-3 can add to the effect of warfarin and other anticoagulants. Fishy burps are common and usually improve when the capsule is taken with a meal.",
+    related: ["krill-oil", "algae-oil", "flaxseed-oil"],
     citations: [
       ods("Omega3FattyAcids", "Omega-3 Fatty Acids", "Dosing, safety, EPA/DHA content"),
       pubmed("30415628", "REDUCE-IT (NEJM 2019)", "25% relative risk reduction with 4 g icosapent ethyl"),
@@ -576,9 +590,13 @@ export const SUPPLEMENTS: Supplement[] = [
       { name: "HCl, buffered, nitrate, etc.", note: "More expensive, no demonstrated advantage over monohydrate.", rating: "poor" },
     ],
     flags: ["performance"],
+    sideEffects:
+      "Large loading doses upset some stomachs; 5 g a day does not need a loading week. Creatine raises serum creatinine, a blood marker, without the kidney-function trials showing harm in healthy people. A 2009 study reported a higher DHT level and did not measure hair; a 2025 trial that measured hair found no difference from placebo.",
     citations: [
       pubmed("28615996", "ISSN position stand: creatine supplementation", "Efficacy, dosing, safety review"),
       pubmed("31093808", "Creatine and kidney function in healthy adults", "No adverse renal effects in healthy individuals"),
+      pubmed("19741313", "van der Merwe — creatine and DHT in rugby players", "Small study; DHT rose, hair was not measured"),
+      pubmed("40265319", "12-week trial of creatine and hair follicle measures", "No difference versus placebo in DHT or hair measures"),
     ],
     buyKeys: ["brand-direct", "iherb", "amazon"],
     longform: [
@@ -696,9 +714,13 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "either",
     contributes: { melatonin: 1 },
     flags: ["sedative", "hormone"],
+    sideEffects:
+      "Doses of 5–10 mg are above the amount that shifts the body clock and are more likely to cause next-day grogginess. The American Academy of Sleep Medicine suggests not using melatonin as a treatment for chronic insomnia in adults. The dose on this page is for adults.",
+    related: ["magnesium-glycinate", "glycine", "valerian"],
     citations: [
       nccih("melatonin-what-you-need-to-know", "Melatonin: What You Need To Know", "Dosing, jet lag, safety"),
       pubmed("23691095", "Meta-analysis of melatonin for primary sleep disorders", "~7 min reduction in sleep latency"),
+      pubmed("27998379", "AASM guideline — pharmacologic treatment of chronic insomnia", "Weak suggestion against melatonin for adult insomnia"),
     ],
     buyKeys: ["iherb", "amazon"],
     longform: [
@@ -747,6 +769,9 @@ export const SUPPLEMENTS: Supplement[] = [
       "Evening suits most people. Take with food to reduce GI upset.",
     food: "better",
     flags: ["sedative-mild", "thyroid-active", "hepatotoxic-risk", "immunomodulator"],
+    sideEffects:
+      "Liver injury has been reported often enough that regulators have warned about it. It can raise thyroid hormone. Stop if you feel unwell, and do not combine it with other products that stress the liver.",
+    related: ["rhodiola", "l-theanine"],
     citations: [
       nccih("ashwagandha", "Ashwagandha", "Evidence summary and liver safety warning"),
       pubmed("31517876", "Liver injury associated with ashwagandha — case series", "Documented hepatotoxicity"),
@@ -868,8 +893,12 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "With meals, 2–3 times daily, because of the short half-life and GI effects.",
     food: "required",
     flags: ["glucose-lowering", "cyp-inhibitor"],
+    sideEffects:
+      "Stomach upset is common. It lowers blood glucose and inhibits CYP3A4 and CYP2D6, so it can change the levels of many medicines. Do not combine it with diabetes drugs unless a clinician is supervising, and do not use it instead of prescribed treatment.",
+    related: ["myo-inositol"],
     citations: [
-      pubmed("25498346", "Berberine for type 2 diabetes — meta-analysis", "Comparable glycaemic effect to metformin"),
+      pubmed("25498346", "Berberine for type 2 diabetes — meta-analysis", "Comparable glycaemic effect to metformin; trial quality variable"),
+      pubmed("39640489", "Berberine alone or combined for type 2 diabetes — 50-study meta-analysis", "About 0.59 mmol/L lower fasting glucose when used alone"),
     ],
     buyKeys: ["iherb"],
   },
@@ -1032,19 +1061,22 @@ export const SUPPLEMENTS: Supplement[] = [
     name: "Collagen Peptides",
     category: "joint",
     summary:
-      "Hydrolysed protein that is digested into amino acids like any other protein.",
+      "Digested like other protein. The skin results depend on who paid for the trial.",
     verdict:
-      "The skin elasticity trials are small and mostly industry-funded, but reasonably consistent. The joint claims are weaker. It is an incomplete protein — do not count it toward your protein target.",
+      "Industry-funded trials report small skin benefits that did not hold up in independent or high-quality trials. Joint evidence is weaker. It is an incomplete protein — do not count it toward your protein target.",
     evidence: "limited",
     evidenceNote:
-      "Collagen is broken down to amino acids and di/tripeptides during digestion; the proposed mechanism is that specific peptides like prolyl-hydroxyproline survive and signal fibroblasts. Meta-analyses of skin hydration and elasticity find small positive effects, with most trials funded by manufacturers. Collagen lacks tryptophan and is low in essential amino acids generally.",
+      "Collagen is broken down to amino acids and di/tripeptides during digestion; the proposed mechanism is that specific peptides like prolyl-hydroxyproline survive and signal fibroblasts. A meta-analysis reported small gains in skin hydration and elasticity, with most trials funded by manufacturers. A 2025 meta-analysis of 23 trials found those gains were not present in the independent trials or in the high-quality subset. Collagen lacks tryptophan and is low in essential amino acids generally.",
+    sideEffects:
+      "The reason to skip it is the evidence, not a dramatic safety signal: skin results have not held up in independent and high-quality trials, and it is an incomplete protein.",
     dose: { low: 2.5, high: 15, unit: "g", typical: 10 },
     timing: "anytime",
     timingNote: "No constraint. Some trials pair it with vitamin C.",
     food: "either",
     flags: ["protein"],
     citations: [
-      pubmed("33742704", "Collagen peptides and skin ageing — meta-analysis", "Small improvements in hydration and elasticity"),
+      pubmed("33742704", "Collagen peptides and skin ageing — meta-analysis", "Small improvements in hydration and elasticity, mostly manufacturer-funded"),
+      pubmed("40324552", "Collagen supplements and skin ageing, by funding and quality", "No effect in independent or high-quality trials"),
     ],
     buyKeys: ["brand-direct", "amazon"],
   },
@@ -1767,6 +1799,7 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "required",
     fatSoluble: true,
     flags: ["antiplatelet", "fat-soluble"],
+    related: ["fish-oil", "algae-oil"],
     citations: [ods("Omega3FattyAcids", "Omega-3 Fatty Acids", "Forms and EPA/DHA content by source")],
     buyKeys: [],
   },
@@ -1787,6 +1820,7 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "required",
     fatSoluble: true,
     flags: ["antiplatelet-mild", "fat-soluble"],
+    related: ["algae-oil", "fish-oil"],
     citations: [pubmed("16828546", "Conversion of ALA to long-chain omega-3 fatty acids", "Low conversion efficiency to EPA and DHA")],
     buyKeys: [],
   },
@@ -2319,6 +2353,219 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "either",
     flags: ["hormonal"],
     citations: [nccih("wildyam", "Wild Yam", "Diosgenin is not converted to progesterone in the body")],
+    buyKeys: [],
+  },
+
+  {
+    slug: "glycine",
+    name: "Glycine",
+    category: "amino-acid",
+    summary:
+      "Three grams before bed improved subjective sleep in small trials, several of them from the company that makes it.",
+    verdict:
+      "A low-risk thing to try for sleep quality, with modest evidence and a visible conflict of interest in the main review. It is not a sedative, and it is not a reason to buy a sleep blend.",
+    evidence: "limited",
+    evidenceNote:
+      "A randomised crossover trial found that 3 g of glycine before bed improved next-morning fatigue and clear-headedness in people who already slept poorly. A later review from researchers at Ajinomoto, which manufactures glycine, summarised that trial and a small polysomnography study reporting shorter sleep latency. The samples are small. No serious adverse effects were described at 3 g, and a separate note in that review mentioned no serious effects at much higher doses in other work.",
+    sideEffects:
+      "At the 3 g sleep dose, the published trials did not describe serious adverse effects. Higher doses can upset the stomach. It is not a licence to combine several sedating products.",
+    dose: {
+      low: 3,
+      high: 3,
+      unit: "g",
+      typical: 3,
+      note: "The before-bed dose used in the small sleep trials",
+    },
+    timing: "evening",
+    timingNote: "About 30–60 minutes before bed in the trials. Not a daytime stimulant and not a sleeping pill.",
+    food: "either",
+    flags: [],
+    related: ["magnesium-glycinate", "melatonin", "l-theanine"],
+    reviewed: "2026-12-16",
+    citations: [
+      pubmed(
+        "22293292",
+        "Bannai and Kawai — glycine and sleep quality",
+        "Review of small human trials of 3 g; authors affiliated with a glycine manufacturer",
+      ),
+      {
+        label: "Inagawa et al. — glycine before bedtime and subjective sleep (2006)",
+        url: "https://doi.org/10.1111/j.1479-8425.2006.00193.x",
+        supports: "Randomised crossover, 3 g, better next-morning fatigue scores",
+      },
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "myo-inositol",
+    name: "Myo-Inositol",
+    aka: ["Inositol", "MI"],
+    category: "other",
+    summary:
+      "Widely sold for PCOS. The evidence review written for the 2023 international guideline called it limited and inconclusive.",
+    verdict:
+      "Do not buy it as a PCOS treatment on your own. The best summary of the trials, written to inform the international guideline, found limited and inconclusive evidence. Discuss it with the clinician who is already managing the condition, if anyone is.",
+    evidence: "limited",
+    evidenceNote:
+      "A systematic review and meta-analysis of 30 trials (2,230 women), prepared for the 2023 international evidence-based PCOS guideline, concluded that evidence for inositol in PCOS is limited and inconclusive. Some metabolic measures may improve, and D-chiro-inositol may help ovulation, but many other outcomes do not clearly change. Metformin may do better for waist-hip ratio and hirsutism. Myo-inositol likely causes fewer gastrointestinal effects than metformin. Trials most often used 2–4 g of myo-inositol a day, frequently with folic acid.",
+    sideEffects:
+      "Gastrointestinal upset can occur and, in the comparisons that exist, is usually milder than with metformin. That is not the same as the supplement working. Do not use it instead of prescribed PCOS care, and do not combine it with diabetes medication without the prescriber.",
+    dose: {
+      low: 2000,
+      high: 4000,
+      unit: "mg",
+      typical: 4000,
+      note: "The range most often used in PCOS trials, not an established treatment dose. Often given with folic acid in those trials.",
+    },
+    timing: "split",
+    timingNote: "Trials often split the daily amount in two. Take it with food if it upsets your stomach.",
+    food: "better",
+    flags: [],
+    related: ["berberine", "folate"],
+    reviewed: "2026-12-16",
+    citations: [
+      pubmed(
+        "38163998",
+        "Inositol for PCOS — review for the 2023 international guideline",
+        "30 trials; evidence limited and inconclusive",
+      ),
+    ],
+    buyKeys: [],
+    faqs: [
+      {
+        question: "Does myo-inositol treat PCOS?",
+        answer:
+          "Not in any way you should act on alone. The review written for the 2023 international PCOS guideline called the evidence limited and inconclusive. Some metabolic numbers move; many outcomes do not. It is a conversation with a clinician, not a basket add-on.",
+      },
+    ],
+  },
+  {
+    slug: "taurine",
+    name: "Taurine",
+    category: "amino-acid",
+    summary:
+      "A 2024 meta-analysis found small drops in blood pressure, fasting glucose and triglycerides. It is not a longevity pill.",
+    verdict:
+      "The metabolic signal is real and small: about 4 mmHg off systolic pressure across a mixed set of trials. That is not a treatment for high blood pressure or diabetes, and animal research about lifespan is not a human result. Skip it if you are hoping to live longer. Mention it to a clinician if you already take blood-pressure or diabetes drugs and still want to try it.",
+    evidence: "limited",
+    evidenceNote:
+      "A 2024 meta-analysis of 25 randomised trials (1,024 people) reported that taurine, at doses from 0.5 g to 6 g a day, lowered systolic blood pressure by about 4 mmHg and diastolic pressure by about 1.5 mmHg, with small reductions in fasting glucose and triglycerides. HDL did not change. The trials did not show a clear excess of adverse effects versus control. A smaller meta-analysis limited to people with diabetes did not find a blood-pressure effect. None of this is an outcome trial of heart attacks, strokes, or lifespan.",
+    sideEffects:
+      "The pooled trials did not show a clear excess of side effects compared with control, which is not long-term proof of safety. Because average blood pressure and glucose moved a little, people on medication for either should not add taurine to chase that change without a clinician.",
+    dose: {
+      low: 500,
+      high: 3000,
+      unit: "mg",
+      typical: 1500,
+      note: "Trial doses ranged from 0.5 g to 6 g a day. Not a treatment dose for blood pressure or diabetes.",
+    },
+    timing: "anytime",
+    timingNote: "No timing constraint in the trials. Split larger amounts if they upset your stomach.",
+    food: "either",
+    flags: [],
+    related: ["magnesium-glycinate", "fish-oil"],
+    reviewed: "2026-12-16",
+    citations: [
+      pubmed(
+        "38755142",
+        "Taurine and metabolic syndrome — meta-analysis of 25 randomised trials",
+        "About 4 mmHg systolic and small reductions in fasting glucose and triglycerides",
+      ),
+      pubmed(
+        "35769396",
+        "Taurine in diabetes — meta-analysis of 5 trials",
+        "Lower HbA1c in a small set of trials; no clear blood-pressure effect in that analysis",
+      ),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "saffron",
+    name: "Saffron",
+    aka: ["Crocus sativus", "affron"],
+    category: "herb",
+    summary:
+      "Early depression trials at 30 mg a day looked strongly positive. Later reviews found publication bias, and clinician-rated scales have not clearly moved.",
+    verdict:
+      "Interesting, not settled, and not a reason to stop an antidepressant. The early effect sizes were implausibly large and mostly from one research community. A 2026 review of 34 trials found lower self-rated depression and anxiety scores and no significant effect on the Hamilton scales clinicians use.",
+    evidence: "limited",
+    evidenceNote:
+      "A 2013 meta-analysis of five randomised trials, all using 30 mg a day for 6–8 weeks, reported a large effect against placebo and no clear difference from fluoxetine or imipramine. The authors asked for larger trials outside Iran before anyone drew a firm conclusion. A 2019 review of 23 studies, most of them also at 30 mg, again found large effects and clear publication bias. A 2026 GRADE review of 34 trials (1,769 adults) found lower Beck Depression Inventory and Beck Anxiety Inventory scores, no significant effect on the Hamilton depression or anxiety scales, high heterogeneity, and moderate certainty.",
+    sideEffects:
+      "The early trials were only 6–8 weeks long, so they cannot define long-term safety. Do not use saffron instead of prescribed treatment for depression, and tell a clinician if you already take an antidepressant. Stop and get medical help if mood worsens.",
+    dose: {
+      low: 30,
+      high: 30,
+      unit: "mg",
+      typical: 30,
+      note: "Of a standardised extract, the dose used in the early depression trials. Not a substitute for prescribed treatment.",
+    },
+    timing: "anytime",
+    timingNote: "Trials generally used a daily extract. With food is reasonable.",
+    food: "better",
+    flags: [],
+    related: ["st-johns-wort", "ashwagandha", "rhodiola"],
+    reviewed: "2026-12-16",
+    citations: [
+      pubmed(
+        "24299602",
+        "Hausenblas — saffron and major depression, five-trial meta-analysis",
+        "All trials used 30 mg/day; authors called for larger trials outside Iran",
+      ),
+      pubmed(
+        "31135916",
+        "Saffron for depression and anxiety — 23-study meta-analysis",
+        "Large effects, with evidence of publication bias",
+      ),
+      pubmed(
+        "41693488",
+        "Saffron, depression and anxiety — GRADE review of 34 trials",
+        "Self-rated scores fell; clinician-rated Hamilton scales did not",
+      ),
+    ],
+    buyKeys: [],
+  },
+  {
+    slug: "algae-oil",
+    name: "Algae Oil",
+    aka: ["Algal oil", "Vegan DHA"],
+    category: "omega",
+    summary:
+      "The vegetarian source of preformed DHA. Read the milligrams. It is not a low-dose version of a prescription omega-3 trial.",
+    verdict:
+      "The right omega-3 if you do not eat fish and want DHA without relying on flax. A typical capsule is a few hundred milligrams of DHA, not the multi-gram EPA dose used for triglycerides. Compare EPA plus DHA on the label, including against fish oil, before you pay for it.",
+    evidence: "limited",
+    evidenceNote:
+      "The NIH Office of Dietary Supplements lists algal oil alongside fish oil and krill oil as a supplement source of EPA and DHA. The body converts plant ALA from flax into DHA very poorly, so algae is the practical vegan source of preformed DHA. Outcome trials for heart disease and triglycerides are mostly fish oil or purified EPA, not algae capsules. The FDA recommends no more than 5 g a day of EPA and DHA combined from supplements, which ordinary algae products do not approach.",
+    sideEffects:
+      "Fish-oil side effects — reflux, a bad taste, loose stools — can occur with algae oil too. High-dose EPA and DHA can add to anticoagulants; a typical algae capsule is well below the doses where that shows up, and it is still worth telling a clinician if you take warfarin. The atrial-fibrillation signal in omega-3 trials comes from higher-dose fish oil and prescription EPA, not from 200–300 mg of algal DHA.",
+    dose: {
+      low: 200,
+      high: 1000,
+      unit: "mg",
+      typical: 300,
+      note: "Of DHA, or of DHA plus EPA if both are listed. Not the weight of the oil.",
+    },
+    timing: "with-meal",
+    timingNote: "With a meal that contains fat, same as other marine omega-3s.",
+    food: "required",
+    fatSoluble: true,
+    contributes: { "epa-dha": 1 },
+    flags: ["antiplatelet", "fat-soluble"],
+    related: ["fish-oil", "krill-oil", "flaxseed-oil"],
+    reviewed: "2026-12-16",
+    citations: [
+      ods(
+        "Omega3FattyAcids",
+        "Omega-3 Fatty Acids",
+        "Algal oil is a vegetarian source of EPA and DHA; bleeding risk and the 5 g ceiling",
+      ),
+      pubmed(
+        "16828546",
+        "Conversion of ALA to EPA and DHA",
+        "Why flaxseed oil is not a substitute for preformed DHA",
+      ),
+    ],
     buyKeys: [],
   },
 ];

@@ -1,7 +1,23 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { GUIDES } from "@/data/guides";
 import { SUPPLEMENTS, CATEGORY_LABELS } from "@/data/supplements";
 import { EvidenceMeter } from "@/components/Severity";
 import type { Category } from "@/lib/types";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  openGraph: { url: "/" },
+};
+
+const FEATURED_GUIDES = [
+  "which-magnesium",
+  "does-creatine-cause-hair-loss",
+  "best-supplements-for-sleep",
+  "fish-oil-vs-krill-vs-algae",
+  "how-much-melatonin",
+  "berberine-for-blood-sugar",
+];
 
 const PRINCIPLES = [
   {
@@ -48,6 +64,9 @@ export default function Home() {
     .filter(Boolean);
 
   const negative = SUPPLEMENTS.filter((s) => s.evidence === "weak");
+  const guides = FEATURED_GUIDES.map((slug) => GUIDES.find((g) => g.slug === slug)!).filter(
+    Boolean,
+  );
 
   const categories = ORDER.map((cat) => ({
     cat,
@@ -143,6 +162,38 @@ export default function Home() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 py-16">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <h2 className="font-serif text-3xl font-semibold tracking-tight text-ink">
+            Comparisons and common questions
+          </h2>
+          <Link href="/guides" className="text-sm font-medium text-accent hover:underline">
+            All {GUIDES.length} guides
+          </Link>
+        </div>
+        <p className="mt-3 max-w-2xl text-ink-2">
+          Direct answers for the questions a single entry cannot settle: which
+          form to buy, whether a claim holds up, and what is worth taking for
+          a specific goal.
+        </p>
+        <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {guides.map((g) => (
+            <Link
+              key={g.slug}
+              href={`/guides/${g.slug}`}
+              className="group flex flex-col rounded-xl border border-rule bg-white p-5 transition-colors hover:border-accent"
+            >
+              <h3 className="font-serif text-xl font-semibold text-ink group-hover:text-accent">
+                {g.title}
+              </h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-2">
+                {g.description}
+              </p>
+            </Link>
+          ))}
         </div>
       </section>
 

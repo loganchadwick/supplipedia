@@ -8,6 +8,14 @@ export const metadata: Metadata = {
   title: "Every supplement, A–Z",
   description:
     "Plain verdicts on every supplement we cover — what the trials found, which form to buy, what it interacts with, and whether it is worth your money.",
+  alternates: { canonical: "/supplements" },
+  openGraph: {
+    title: "Every supplement, A–Z",
+    description:
+      "Plain verdicts on every supplement we cover — what the trials found, which form to buy, and whether it is worth taking.",
+    url: "/supplements",
+    type: "website",
+  },
 };
 
 const ORDER: Category[] = [
@@ -41,7 +49,12 @@ export default function SupplementsIndex() {
         <p className="mt-4 text-lg leading-relaxed text-ink-2">
           {SUPPLEMENTS.length} entries. Each one opens with a verdict rather
           than a disclaimer, and names the trial that settled the question where
-          one exists.
+          one exists. For form-versus-form and “does it work” questions, start
+          with the{" "}
+          <Link href="/guides" className="text-accent underline underline-offset-2">
+            guides
+          </Link>
+          .
         </p>
       </header>
 
