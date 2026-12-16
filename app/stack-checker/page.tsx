@@ -33,7 +33,7 @@ export default function StackCheckerPage() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-12">
       <header className="max-w-3xl">
-        <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-ink">
+        <h1 className="font-serif text-4xl font-medium leading-tight tracking-tight text-ink">
           Supplement stack checker
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-ink-2">
@@ -80,7 +80,7 @@ export default function StackCheckerPage() {
       </div>
 
       <section className="mt-20 max-w-3xl border-t border-rule pt-10">
-        <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
+        <h2 className="font-serif text-2xl font-medium tracking-tight text-ink">
           How the check works
         </h2>
         <div className="prose-entry mt-4">

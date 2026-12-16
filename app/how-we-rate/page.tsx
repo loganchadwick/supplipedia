@@ -41,26 +41,34 @@ export default function HowWeRate() {
   }));
 
   return (
-    <div className="mx-auto max-w-3xl px-5 py-14">
-      <h1 className="font-serif text-4xl font-semibold tracking-tight text-ink">
+    <div>
+      <header className="bg-forest text-on-forest">
+        <div className="mx-auto max-w-3xl px-5 py-12 sm:py-16">
+      <p className="kicker text-gold">Method</p>
+      <h1 className="mt-3 font-serif text-4xl font-medium tracking-tight sm:text-5xl">
         How we rate evidence
       </h1>
-      <p className="mt-4 text-lg leading-relaxed text-ink-2">
+      <p className="mt-4 font-serif text-lg leading-relaxed text-on-forest-muted sm:text-xl">
         Four grades, applied to the question &ldquo;does this do the thing it is
         sold for?&rdquo; — not to whether it is safe, and not to whether it is
         popular.
       </p>
+        </div>
+      </header>
 
-      <div className="mt-10 space-y-5">
+      <div className="mx-auto max-w-3xl px-5">
+      <div className="mt-10 border-t border-ink">
         {counts.map((g) => (
-          <div key={g.key} className="rounded-xl border border-rule bg-white p-5">
+          <div key={g.key} className="border-b border-rule py-6">
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <EvidenceMeter evidence={g.key} />
-              <span className="text-xs tabular-nums text-ink-3">
+              <EvidenceMeter evidence={g.key} showNote />
+              <span className="text-sm tabular-nums text-ink-3">
                 {g.count} of {SUPPLEMENTS.length} entries
               </span>
             </div>
-            <p className="mt-3 text-sm leading-relaxed text-ink-2">{g.when}</p>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-2">
+              {g.when}
+            </p>
             <p className="mt-3 text-xs text-ink-3">
               For example:{" "}
               {g.examples.map((slug, i) => {
@@ -84,7 +92,7 @@ export default function HowWeRate() {
       </div>
 
       <section className="prose-entry mt-14">
-        <h2 className="mb-3 font-serif text-2xl font-semibold tracking-tight text-ink">
+        <h2 className="mb-3 font-serif text-2xl font-medium tracking-tight text-ink">
           The rules we hold ourselves to
         </h2>
         <p>
@@ -124,6 +132,7 @@ export default function HowWeRate() {
         </p>
       </section>
       <MedicalDisclaimer className="mt-10" />
+      </div>
     </div>
   );
 }

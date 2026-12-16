@@ -3,11 +3,15 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BY_SLUG } from "@/data/supplements";
 import { BY_GUIDE, GUIDES } from "@/data/guides";
+import { ScaleArt } from "@/components/HeroArt";
 import { EvidenceMeter } from "@/components/Severity";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { MedicalDisclaimer } from "@/components/MedicalDisclaimer";
+import { OnThisPage } from "@/components/OnThisPage";
 import { RichText } from "@/components/RichText";
+import { SourceList } from "@/components/SourceList";
+import { Verdict } from "@/components/Verdict";
 import { clip, formatReviewed, referenceGraph } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -41,6 +45,13 @@ export async function generateMetadata({
   };
 }
 
+function sectionId(heading: string) {
+  return heading
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+}
+
 export default async function GuidePage({
   params,
 }: {
@@ -56,6 +67,15 @@ export default async function GuidePage({
   const related = guide.relatedGuides
     .map((s) => BY_GUIDE[s])
     .filter((g) => Boolean(g));
+
+  const toc = [
+    ...guide.sections.map((section) => ({
+      href: `#${sectionId(section.heading)}`,
+      label: section.heading,
+    })),
+    { href: "#faq", label: "FAQ" },
+    { href: "#sources", label: "Sources" },
+  ];
 
   const jsonLd = referenceGraph({
     path: `/guides/${guide.slug}`,
@@ -74,118 +94,134 @@ export default async function GuidePage({
   });
 
   return (
-    <article className="mx-auto max-w-6xl px-5 py-12">
+    <article>
       <JsonLd data={jsonLd} />
 
-      <nav aria-label="Breadcrumb" className="text-xs text-ink-3">
-        <Link href="/" className="hover:text-accent">
-          Home
-        </Link>
-        <span className="mx-1.5">/</span>
-        <Link href="/guides" className="hover:text-accent">
-          Guides
-        </Link>
-        <span className="mx-1.5">/</span>
-        <span>{guide.title}</span>
-      </nav>
-
-      <div className="mt-5 grid gap-10 lg:grid-cols-[minmax(0,1fr)_19rem] lg:gap-14">
-        <div className="min-w-0">
-          <header>
-            <h1 className="font-serif text-4xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
-              {guide.title}
-            </h1>
-            <p className="mt-3 text-sm text-ink-3">
-              Last reviewed{" "}
-              <time dateTime={guide.reviewed}>{formatReviewed(guide.reviewed)}</time>
-              <span> · Editorial review, not a clinical review</span>
-            </p>
-            <p
-              id="quick-answer"
-              className="mt-5 text-xl leading-relaxed text-ink-2"
-            >
-              {guide.summary}
-            </p>
-          </header>
-
-          <nav aria-label="On this page" className="mt-6 flex flex-wrap gap-2">
-            {guide.sections.map((section) => (
-              <a
-                key={section.heading}
-                href={`#${section.heading.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")}`}
-                className="rounded-full border border-rule bg-white px-3 py-1 text-xs font-medium text-ink-2 hover:border-accent hover:text-accent"
-              >
-                {section.heading}
-              </a>
-            ))}
-            <a
-              href="#faq"
-              className="rounded-full border border-rule bg-white px-3 py-1 text-xs font-medium text-ink-2 hover:border-accent hover:text-accent"
-            >
-              FAQ
-            </a>
-            <a
-              href="#sources"
-              className="rounded-full border border-rule bg-white px-3 py-1 text-xs font-medium text-ink-2 hover:border-accent hover:text-accent"
-            >
-              Sources
-            </a>
+      <header className="relative overflow-hidden bg-guide-band text-on-cat">
+        <ScaleArt className="pointer-events-none absolute top-8 right-10 hidden h-32 w-32 text-on-cat opacity-35 lg:block" />
+        <div className="relative mx-auto max-w-6xl px-5 py-8 sm:py-12 lg:pr-[22rem]">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-on-cat">
+            <Link href="/" className="hover:text-gold">
+              Home
+            </Link>
+            <span aria-hidden>/</span>
+            <Link href="/guides" className="hover:text-gold">
+              Guides
+            </Link>
+            <span aria-hidden>/</span>
+            <span>{guide.title}</span>
           </nav>
-
-          <section
-            id="verdict"
-            className="mt-8 rounded-xl border border-accent/25 bg-accent-soft p-5"
+          <div className="mt-6 flex items-center justify-between gap-4">
+            <p className="kicker text-gold">Guide</p>
+            <ScaleArt className="h-10 w-10 shrink-0 text-on-cat opacity-80 lg:hidden" />
+          </div>
+          <h1 className="mt-2 max-w-4xl font-serif text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
+            {guide.title}
+          </h1>
+          <p className="mt-3 text-sm text-on-cat">
+            Last reviewed{" "}
+            <time dateTime={guide.reviewed}>{formatReviewed(guide.reviewed)}</time>
+            <span> · Editorial review, not a clinical review</span>
+          </p>
+          <p
+            id="quick-answer"
+            className="mt-5 max-w-3xl font-serif text-xl leading-snug sm:text-2xl sm:leading-snug"
           >
-            <h2 className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">
-              The verdict
-            </h2>
-            <p className="mt-2.5 text-[1.0625rem] leading-relaxed text-ink">
-              {guide.verdict}
-            </p>
-          </section>
+            {guide.summary}
+          </p>
+        </div>
+      </header>
 
-          {guide.sections.map((section) => {
-            const id = section.heading
-              .toLowerCase()
-              .replace(/[^a-z0-9]+/g, "-")
-              .replace(/(^-|-$)/g, "");
-            return (
-              <section key={section.heading} id={id} className="prose-entry mt-10">
-                <h2 className="mb-3 font-serif text-2xl font-semibold tracking-tight text-ink">
-                  {section.heading}
-                </h2>
-                {section.paragraphs.map((p) => (
-                  <RichText key={p.slice(0, 48)} text={p} />
-                ))}
-              </section>
-            );
-          })}
+      <div className="mx-auto max-w-6xl px-5 pb-6">
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_18.5rem] lg:gap-x-14">
+        <aside className="relative z-10 mt-4 lg:col-start-2 lg:row-start-1 lg:-mt-16">
+          <div className="space-y-5 lg:sticky lg:top-20">
+            <div className="overflow-hidden border border-rule bg-surface shadow-[0_18px_40px_-28px_rgba(28,42,74,0.45)]">
+              <div className="h-1.5 bg-gold" />
+              <div className="p-5">
+              <p className="kicker text-ink-3">At a glance</p>
+              <div className="mt-4">
+                <EvidenceMeter evidence={guide.evidence} showNote />
+              </div>
+              <p className="mt-3 text-xs leading-relaxed text-ink-3">
+                The grade is for the question in the title, not for every
+                supplement named on the page.{" "}
+                <Link
+                  href="/how-we-rate"
+                  className="underline underline-offset-2 hover:text-accent"
+                >
+                  How we rate evidence
+                </Link>
+                .
+              </p>
+              </div>
+            </div>
+            {supplements.length > 0 && (
+              <div className="hidden border border-rule bg-surface p-5 lg:block">
+                <p className="kicker text-ink-3">Entries mentioned</p>
+                <ul className="mt-3 space-y-3">
+                  {supplements.map((s) => (
+                    <li key={s.slug}>
+                      <Link href={`/supplements/${s.slug}`} className="group block">
+                        <span className="text-sm font-medium text-ink group-hover:text-accent">
+                          {s.name}
+                        </span>
+                        <span className="mt-0.5 block text-xs leading-snug text-ink-3">
+                          {s.summary}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
+        </aside>
+
+        <div className="min-w-0 lg:col-start-1 lg:row-start-1">
+          <OnThisPage items={toc} />
+          <Verdict>{guide.verdict}</Verdict>
+
+          {guide.sections.map((section) => (
+            <section
+              key={section.heading}
+              id={sectionId(section.heading)}
+              className="prose-entry mt-12 border-t border-rule pt-8"
+            >
+              <h2 className="mb-4 font-serif text-2xl font-medium tracking-tight text-ink">
+                {section.heading}
+              </h2>
+              {section.paragraphs.map((p) => (
+                <RichText key={p.slice(0, 48)} text={p} />
+              ))}
+            </section>
+          ))}
 
           {(supplements.length > 0 || related.length > 0) && (
-            <section className="mt-10" id="related">
-              <h2 className="font-serif text-2xl font-semibold tracking-tight text-ink">
+            <section className="mt-12 border-t border-rule pt-8" id="related">
+              <h2 className="font-serif text-2xl font-medium tracking-tight text-ink">
                 Related reading
               </h2>
-              <ul className="mt-4 space-y-3">
+              <ul className="mt-4 border-t border-rule">
                 {related.map((g) => (
-                  <li key={g.slug}>
+                  <li key={g.slug} className="border-b border-rule py-4">
                     <Link
                       href={`/guides/${g.slug}`}
-                      className="font-medium text-ink underline decoration-rule underline-offset-2 hover:text-accent hover:decoration-accent"
+                      className="font-serif text-lg font-medium text-ink underline decoration-rule underline-offset-[3px] hover:text-accent hover:decoration-accent"
                     >
                       {g.title}
                     </Link>
                   </li>
                 ))}
                 {supplements.map((s) => (
-                  <li key={s.slug}>
+                  <li key={s.slug} className="border-b border-rule py-4">
                     <Link
                       href={`/supplements/${s.slug}`}
-                      className="font-medium text-ink underline decoration-rule underline-offset-2 hover:text-accent hover:decoration-accent"
+                      className="font-serif text-lg font-medium text-ink underline decoration-rule underline-offset-[3px] hover:text-accent hover:decoration-accent"
                     >
                       {s.name}
                     </Link>
-                    <span className="mt-0.5 block text-sm leading-relaxed text-ink-3">
+                    <span className="mt-1 block text-sm leading-relaxed text-ink-3">
                       {s.summary}
                     </span>
                   </li>
@@ -195,77 +231,10 @@ export default async function GuidePage({
           )}
 
           <FaqList faqs={guide.faqs} />
-
-          <section className="mt-12 border-t border-rule pt-6" id="sources">
-            <h2 className="text-sm font-semibold uppercase tracking-[0.12em] text-ink-3">
-              Sources
-            </h2>
-            <ol className="mt-3 space-y-2.5">
-              {guide.citations.map((c, i) => (
-                <li key={c.url} className="flex gap-3 text-sm">
-                  <span className="shrink-0 tabular-nums text-ink-3">{i + 1}.</span>
-                  <span>
-                    <a
-                      href={c.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-accent underline underline-offset-2"
-                    >
-                      {c.label}
-                    </a>
-                    {c.supports && (
-                      <span className="block text-xs leading-relaxed text-ink-3">
-                        {c.supports}
-                      </span>
-                    )}
-                  </span>
-                </li>
-              ))}
-            </ol>
-          </section>
-
+          <SourceList citations={guide.citations} />
           <MedicalDisclaimer className="mt-8" />
         </div>
-
-        <aside className="space-y-5 lg:sticky lg:top-20 lg:self-start">
-          <div className="rounded-xl border border-rule bg-white p-5">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-3">
-              At a glance
-            </p>
-            <div className="mt-3">
-              <EvidenceMeter evidence={guide.evidence} showNote />
-            </div>
-            <p className="mt-3 text-xs leading-relaxed text-ink-3">
-              The grade is for the question in the title, not for every
-              supplement named on the page.{" "}
-              <Link href="/how-we-rate" className="underline underline-offset-2 hover:text-accent">
-                How we rate evidence
-              </Link>
-              .
-            </p>
-          </div>
-          {supplements.length > 0 && (
-            <div className="rounded-xl border border-rule bg-white p-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-3">
-                Entries mentioned
-              </p>
-              <ul className="mt-3 space-y-2.5">
-                {supplements.map((s) => (
-                  <li key={s.slug}>
-                    <Link href={`/supplements/${s.slug}`} className="group block">
-                      <span className="text-sm font-medium text-ink group-hover:text-accent">
-                        {s.name}
-                      </span>
-                      <span className="block text-xs leading-snug text-ink-3">
-                        {s.summary}
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </aside>
+      </div>
       </div>
     </article>
   );

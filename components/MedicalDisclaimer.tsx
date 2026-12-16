@@ -5,7 +5,7 @@ export function MedicalDisclaimer({ className = "" }: { className?: string }) {
     <aside
       role="note"
       id="disclaimer"
-      className={`rounded-xl border border-rule bg-paper-2 px-4 py-3.5 ${className}`}
+      className={`border-l-[3px] border-rule bg-paper-2 px-4 py-4 ${className}`}
     >
       <p className="text-sm leading-relaxed text-ink-2">
         <strong className="font-semibold text-ink">Not medical advice. </strong>

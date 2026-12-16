@@ -11,7 +11,7 @@ export function ReviewNotice() {
   return (
     <aside
       role="note"
-      className="flex gap-3 rounded-xl border border-sev-caution/30 bg-sev-caution-bg px-4 py-3.5"
+      className="flex gap-3 border-l-[3px] border-sev-caution bg-sev-caution-bg px-4 py-3.5"
     >
       <svg
         className="mt-0.5 h-4 w-4 shrink-0 text-sev-caution"

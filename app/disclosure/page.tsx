@@ -10,10 +10,16 @@ export const metadata: Metadata = {
 
 export default function Disclosure() {
   return (
-    <div className="mx-auto max-w-3xl px-5 py-14">
-      <h1 className="font-serif text-4xl font-semibold tracking-tight text-ink">
+    <div>
+      <header className="bg-forest text-on-forest">
+        <div className="mx-auto max-w-3xl px-5 py-12 sm:py-14">
+      <p className="kicker text-gold">Money</p>
+      <h1 className="mt-3 font-serif text-4xl font-medium tracking-tight sm:text-5xl">
         Affiliate disclosure
       </h1>
+        </div>
+      </header>
+      <div className="mx-auto max-w-3xl px-5 py-10">
 
       <div className="prose-entry mt-6">
         <p>
@@ -38,7 +44,7 @@ export default function Disclosure() {
           exactly what would be turned on, and what it would pay us.
         </p>
 
-        <h2 className="mb-3 mt-10 font-serif text-2xl font-semibold tracking-tight text-ink">
+        <h2 className="mb-3 mt-10 font-serif text-2xl font-medium tracking-tight text-ink">
           Programmes, all currently disabled
         </h2>
       </div>
@@ -47,7 +53,7 @@ export default function Disclosure() {
         {PROGRAMS.map((p) => (
           <li
             key={p.key}
-            className="rounded-xl border border-rule bg-white px-4 py-3.5"
+            className="border border-rule bg-surface px-4 py-3.5"
           >
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
               <span className="font-semibold text-ink">{p.name}</span>
@@ -71,7 +77,7 @@ export default function Disclosure() {
       </ul>
 
       <div className="prose-entry mt-10">
-        <h2 className="mb-3 font-serif text-2xl font-semibold tracking-tight text-ink">
+        <h2 className="mb-3 font-serif text-2xl font-medium tracking-tight text-ink">
           The rules we follow
         </h2>
         <p>
@@ -99,7 +105,7 @@ export default function Disclosure() {
           recommendations stop meaning anything.
         </p>
 
-        <h2 className="mb-3 mt-10 font-serif text-2xl font-semibold tracking-tight text-ink">
+        <h2 className="mb-3 mt-10 font-serif text-2xl font-medium tracking-tight text-ink">
           Not medical advice
         </h2>
         <p>
@@ -112,6 +118,7 @@ export default function Disclosure() {
           stopping a prescribed medication, which this site will never tell you
           to do.
         </p>
+      </div>
       </div>
     </div>
   );
