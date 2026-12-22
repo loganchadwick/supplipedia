@@ -1,0 +1,266 @@
+import assert from "node:assert/strict";
+import { describe, it } from "node:test";
+import worker from "./index.ts";
+import type { AnalyticsEnv } from "./log.ts";
+
+interface Recorded {
+  sql: string;
+  args: unknown[];
+}
+
+function mockEnv(options: {
+  asset?: Response;
+  failDb?: boolean;
+} = {}): { env: AnalyticsEnv; recorded: Recorded[]; waits: Promise<unknown>[] } {
+  const recorded: Recorded[] = [];
+  const waits: Promise<unknown>[] = [];
+  const env: AnalyticsEnv = {
+    ASSETS: {
+      fetch: async () =>
+        options.asset ??
+        new Response("<html>ok</html>", {
+          status: 200,
+          headers: { "content-type": "text/html; charset=utf-8" },
+        }),
+    } as unknown as Fetcher,
+    DB: {
+      prepare(sql: string) {
+        return {
+          bind(...args: unknown[]) {
+            return {
+              async run() {
+                if (options.failDb) throw new Error("d1 unavailable");
+                recorded.push({ sql, args });
+                return { success: true };
+              },
+            };
+          },
+        };
+      },
+    } as unknown as D1Database,
+  };
+  return { env, recorded, waits };
+}
+
+function mockCtx(waits: Promise<unknown>[]): ExecutionContext {
+  return {
+    waitUntil(promise: Promise<unknown>) {
+      waits.push(promise);
+    },
+    passThroughOnException() {},
+  } as unknown as ExecutionContext;
+}
+
+async function flush(waits: Promise<unknown>[]): Promise<void> {
+  await Promise.all(waits);
+}
+
+describe("worker fetch", () => {
+  it("returns the asset response and logs HTML page hits", async () => {
+    const { env, recorded, waits } = mockEnv();
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/supplements/magnesium", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+          Referer: "https://chatgpt.com/",
+        },
+      }),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(response.status, 200);
+    assert.equal(await response.text(), "<html>ok</html>");
+    await flush(waits);
+    assert.equal(recorded.length, 2);
+    assert.match(recorded[0].sql, /INSERT INTO page_hits/);
+    assert.equal(recorded[0].args[1], "/supplements/magnesium");
+    assert.equal(recorded[0].args[7], "chatgpt");
+    assert.equal(recorded[0].args[8], 1);
+    assert.match(recorded[1].sql, /INSERT INTO bot_daily_counts/);
+  });
+
+  it("does not log Next.js static assets", async () => {
+    const { env, recorded, waits } = mockEnv({
+      asset: new Response("body{}", {
+        headers: { "content-type": "text/css" },
+      }),
+    });
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/_next/static/app.css"),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(response.status, 200);
+    await flush(waits);
+    assert.equal(recorded.length, 0);
+  });
+
+  it("still returns the page when D1 logging fails", async () => {
+    const { env, waits } = mockEnv({ failDb: true });
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+        },
+      }),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(response.status, 200);
+    await flush(waits);
+  });
+
+  it("preserves asset 404 status codes", async () => {
+    const { env, waits } = mockEnv({
+      asset: new Response("missing", {
+        status: 404,
+        headers: { "content-type": "text/html" },
+      }),
+    });
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/no-such-page"),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(response.status, 404);
+    await flush(waits);
+  });
+});
+
+describe("POST /api/event", () => {
+  const humanHeaders = {
+    "User-Agent":
+      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+    Origin: "https://www.supplipedia.com",
+    "Content-Type": "application/json",
+  };
+
+  it("records a same-origin outbound click", async () => {
+    const { env, recorded, waits } = mockEnv();
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/api/event", {
+        method: "POST",
+        headers: humanHeaders,
+        body: JSON.stringify({
+          event_type: "outbound_click",
+          path: "/supplements/magnesium",
+          target_url: "https://ods.od.nih.gov/",
+          target_host: "ods.od.nih.gov",
+          label: "NIH",
+          visitor_id: "visitor-1",
+          visit_id: "visit-1",
+        }),
+      }),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(response.status, 204);
+    await flush(waits);
+    assert.equal(recorded.length, 2);
+    assert.match(recorded[0].sql, /INSERT INTO click_events/);
+    assert.equal(recorded[0].args[0], "outbound_click");
+    assert.match(recorded[1].sql, /INSERT INTO bot_daily_counts/);
+    assert.equal(recorded[1].args[0], "click");
+  });
+
+  it("rejects cross-origin posts", async () => {
+    const { env, recorded, waits } = mockEnv();
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/api/event", {
+        method: "POST",
+        headers: {
+          ...humanHeaders,
+          Origin: "https://evil.example",
+        },
+        body: JSON.stringify({
+          event_type: "outbound_click",
+          path: "/",
+        }),
+      }),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(response.status, 403);
+    await flush(waits);
+    assert.equal(recorded.length, 0);
+  });
+
+  it("skips logging when DNT or GPC is set", async () => {
+    const { env, recorded, waits } = mockEnv();
+    const dnt = await worker.fetch(
+      new Request("https://www.supplipedia.com/api/event", {
+        method: "POST",
+        headers: { ...humanHeaders, DNT: "1" },
+        body: JSON.stringify({ event_type: "outbound_click", path: "/" }),
+      }),
+      env,
+      mockCtx(waits),
+    );
+    const gpc = await worker.fetch(
+      new Request("https://www.supplipedia.com/api/event", {
+        method: "POST",
+        headers: { ...humanHeaders, "Sec-GPC": "1" },
+        body: JSON.stringify({ event_type: "outbound_click", path: "/" }),
+      }),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(dnt.status, 204);
+    assert.equal(gpc.status, 204);
+    await flush(waits);
+    assert.equal(recorded.length, 0);
+  });
+
+  it("allows workers.dev preview origins", async () => {
+    const { env, recorded, waits } = mockEnv();
+    const response = await worker.fetch(
+      new Request("https://supplipedia.example.workers.dev/api/event", {
+        method: "POST",
+        headers: {
+          ...humanHeaders,
+          Origin: "https://supplipedia.example.workers.dev",
+        },
+        body: JSON.stringify({
+          event_type: "internal_click",
+          path: "/",
+          target_url: "https://supplipedia.example.workers.dev/guides",
+          target_host: "supplipedia.example.workers.dev",
+        }),
+      }),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(response.status, 204);
+    await flush(waits);
+    assert.equal(recorded.length, 2);
+  });
+
+  it("rejects oversized or invalid payloads", async () => {
+    const { env, waits } = mockEnv();
+    const invalid = await worker.fetch(
+      new Request("https://www.supplipedia.com/api/event", {
+        method: "POST",
+        headers: humanHeaders,
+        body: JSON.stringify({ event_type: "nope", path: "/" }),
+      }),
+      env,
+      mockCtx(waits),
+    );
+    const huge = await worker.fetch(
+      new Request("https://www.supplipedia.com/api/event", {
+        method: "POST",
+        headers: {
+          ...humanHeaders,
+          "Content-Length": "9000",
+        },
+        body: JSON.stringify({ event_type: "custom", path: "/" }),
+      }),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(invalid.status, 400);
+    assert.equal(huge.status, 413);
+  });
+});

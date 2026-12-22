@@ -1,0 +1,45 @@
+const CONTENT_PATHS = new Set([
+  "/llms.txt",
+  "/llms-full.txt",
+  "/sitemap.xml",
+  "/robots.txt",
+]);
+
+const STATIC_EXT =
+  /\.(?:js|css|map|png|jpe?g|webp|gif|svg|ico|woff2?|ttf|eot|txt|xml|json|webmanifest)$/i;
+
+export function isApiEventPath(pathname: string): boolean {
+  return pathname === "/api/event" || pathname === "/api/event/";
+}
+
+export function isContentPath(pathname: string): boolean {
+  return CONTENT_PATHS.has(pathname);
+}
+
+export function isStaticAssetPath(pathname: string): boolean {
+  if (pathname.startsWith("/_next/")) return true;
+  if (isContentPath(pathname)) return false;
+  return STATIC_EXT.test(pathname);
+}
+
+export function shouldLogPageHit(
+  request: Request,
+  response: Response,
+): boolean {
+  if (request.method !== "GET" && request.method !== "HEAD") return false;
+  const url = new URL(request.url);
+  if (isApiEventPath(url.pathname) || isStaticAssetPath(url.pathname)) {
+    return false;
+  }
+  if (isContentPath(url.pathname)) return true;
+  const contentType = response.headers.get("content-type") || "";
+  return contentType.toLowerCase().includes("text/html");
+}
+
+export function dailyCountKind(
+  evidenceIsBot: boolean,
+  pathname: string,
+): "crawler_fetch" | "page_hit" {
+  if (evidenceIsBot || isContentPath(pathname)) return "crawler_fetch";
+  return "page_hit";
+}
