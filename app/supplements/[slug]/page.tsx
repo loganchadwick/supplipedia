@@ -15,6 +15,7 @@ import {
   EDITORIAL_DATE,
   formatReviewed,
   referenceGraph,
+  SHARE_IMAGES,
 } from "@/lib/seo";
 import { CATEGORY_STYLE, CategoryMark } from "@/components/CategoryMark";
 import { EvidenceMeter, SEV_STYLE, SeverityBadge } from "@/components/Severity";
@@ -49,11 +50,13 @@ export async function generateMetadata({
       description: clip(sup.summary, 200),
       url: `/supplements/${sup.slug}`,
       type: "article",
+      images: SHARE_IMAGES,
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title,
       description,
+      images: SHARE_IMAGES,
     },
   };
 }

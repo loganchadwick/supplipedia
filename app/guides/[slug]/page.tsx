@@ -12,7 +12,7 @@ import { OnThisPage } from "@/components/OnThisPage";
 import { RichText } from "@/components/RichText";
 import { SourceList } from "@/components/SourceList";
 import { Verdict } from "@/components/Verdict";
-import { clip, formatReviewed, referenceGraph } from "@/lib/seo";
+import { clip, formatReviewed, referenceGraph, SHARE_IMAGES } from "@/lib/seo";
 
 export function generateStaticParams() {
   return GUIDES.map((g) => ({ slug: g.slug }));
@@ -36,11 +36,13 @@ export async function generateMetadata({
       description,
       url: `/guides/${guide.slug}`,
       type: "article",
+      images: SHARE_IMAGES,
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: guide.metaTitle,
       description,
+      images: SHARE_IMAGES,
     },
   };
 }

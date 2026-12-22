@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { GUIDES } from "@/data/guides";
 import { EvidenceMeter } from "@/components/Severity";
+import { SHARE_IMAGES } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Guides and comparisons",
@@ -14,6 +15,11 @@ export const metadata: Metadata = {
       "Which magnesium, fish oil versus algae, melatonin dose, creatine and hair loss, and other cited comparisons.",
     url: "/guides",
     type: "website",
+    images: SHARE_IMAGES,
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: SHARE_IMAGES,
   },
 };
 

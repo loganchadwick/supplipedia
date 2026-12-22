@@ -7,10 +7,21 @@ import { EvidenceSpectrum } from "@/components/EvidenceSpectrum";
 import { HeroArt } from "@/components/HeroArt";
 import { EvidenceMeter } from "@/components/Severity";
 import type { Category, Evidence } from "@/lib/types";
+import { SHARE_IMAGES } from "@/lib/seo";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  openGraph: { url: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "Supplipedia",
+    locale: "en_US",
+    url: "/",
+    images: SHARE_IMAGES,
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: SHARE_IMAGES,
+  },
 };
 
 const FEATURED_GUIDES = [
