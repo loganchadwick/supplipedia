@@ -1,3 +1,5 @@
+import { looksAutomatedVisit } from "./hosting.ts";
+
 export type DateRange = "today" | "7d" | "30d" | "all";
 
 export interface DashboardQuery {
@@ -80,7 +82,7 @@ const SOURCE_LABELS: Record<string, string> = {
   yahoo: "Yahoo",
   reddit: "Reddit",
   x: "X",
-  direct: "Direct or unknown",
+  direct: "No referring site",
   internal: "Another page on this site",
   other: "Other websites",
 };
@@ -104,6 +106,9 @@ interface HitRow {
   is_bot: number;
   bot_family: string;
   bot_name: string | null;
+  user_agent: string | null;
+  asn: number | null;
+  as_organization: string | null;
 }
 
 interface ClickEventRow {
@@ -243,7 +248,27 @@ function familyLabel(family: string): string {
 function sourceLabel(source: string | null, host: string): string {
   if (source && SOURCE_LABELS[source]) return SOURCE_LABELS[source];
   if (host) return host;
-  return "Direct or unknown";
+  return "No referring site";
+}
+
+function effectiveHit(row: HitRow): HitRow {
+  if (row.traffic_class !== "human") return row;
+  if (
+    !looksAutomatedVisit({
+      userAgent: row.user_agent,
+      asOrganization: row.as_organization,
+      asn: row.asn,
+    })
+  ) {
+    return row;
+  }
+  return {
+    ...row,
+    traffic_class: "suspected_bot",
+    is_bot: 1,
+    bot_family: row.bot_family || "browser_automation",
+    bot_name: row.bot_name?.trim() || "Hosting network",
+  };
 }
 
 function clickKindLabel(kind: string): string {
@@ -268,7 +293,8 @@ async function loadHits(
 ): Promise<HitRow[]> {
   const sql = startUtc
     ? `SELECT created_at, path, visitor_id, referrer_source, referrer_host,
-              is_ai_referral, traffic_class, is_bot, bot_family, bot_name
+              is_ai_referral, traffic_class, is_bot, bot_family, bot_name,
+              user_agent, asn, as_organization
        FROM page_hits
        WHERE created_at >= ? AND created_at < ?
          AND path NOT LIKE '/admin%'
@@ -276,7 +302,8 @@ async function loadHits(
          AND status_code = 200
          AND content_type LIKE '%text/html%'`
     : `SELECT created_at, path, visitor_id, referrer_source, referrer_host,
-              is_ai_referral, traffic_class, is_bot, bot_family, bot_name
+              is_ai_referral, traffic_class, is_bot, bot_family, bot_name,
+              user_agent, asn, as_organization
        FROM page_hits
        WHERE created_at < ?
          AND path NOT LIKE '/admin%'
@@ -334,10 +361,11 @@ export async function loadDashboard(
   now = new Date(),
 ): Promise<DashboardData> {
   const bounds = rangeBounds(query.range, now);
-  const [pageHits, clickRows] = await Promise.all([
+  const [storedHits, clickRows] = await Promise.all([
     loadHits(db, bounds.startUtc, bounds.endUtc),
     loadClicks(db, bounds.startUtc, bounds.endUtc),
   ]);
+  const pageHits = storedHits.map(effectiveHit);
   const allHits = pageHits;
 
   const viewsByDay = new Map<string, number>();
