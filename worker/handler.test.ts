@@ -136,7 +136,7 @@ describe("worker fetch", () => {
                   return { success: true };
                 },
                 async all() {
-                  if (sql.includes("FROM page_hits")) return { results: recent };
+                  if (sql.includes("user_agent = ?")) return { results: recent };
                   return { results: [] };
                 },
               };
@@ -162,6 +162,76 @@ describe("worker fetch", () => {
     assert.equal(insert?.args[13], 1);
     assert.equal(insert?.args[16], "suspected_bot");
     assert.equal(insert?.args[17], "rapid_page_burst");
+  });
+
+  it("stores a same-second distributed fan-out as a suspected bot", async () => {
+    const recorded: Recorded[] = [];
+    const waits: Promise<unknown>[] = [];
+    const now = new Date().toISOString().slice(0, 19).replace("T", " ");
+    const recent = [
+      [213541, "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Safari/605.1.15"],
+      [25697, "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"],
+      [7849, "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"],
+      [203020, "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Safari/605.1.15"],
+    ].map(([asn, userAgent]) => ({
+      created_at: now,
+      path: "/supplements/l-theanine",
+      user_agent: userAgent,
+      asn,
+      as_organization: null,
+    }));
+    const env: AnalyticsEnv = {
+      ASSETS: {
+        fetch: async () =>
+          new Response("<html>ok</html>", {
+            status: 200,
+            headers: { "content-type": "text/html; charset=utf-8" },
+          }),
+      } as unknown as Fetcher,
+      DB: {
+        prepare(sql: string) {
+          return {
+            bind(...args: unknown[]) {
+              return {
+                async run() {
+                  recorded.push({ sql, args });
+                  return { success: true };
+                },
+                async all() {
+                  if (sql.includes("AND path = ?")) return { results: recent };
+                  return { results: [] };
+                },
+              };
+            },
+          };
+        },
+      } as unknown as D1Database,
+    };
+    const request = new Request(
+      "https://www.supplipedia.com/supplements/l-theanine",
+      {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        },
+      },
+    );
+    Object.defineProperty(request, "cf", {
+      value: {
+        asn: 7849,
+        asOrganization: "CROCKER COMMUNICATIONS, INCORPORATED",
+        country: "US",
+        city: "Springfield",
+      },
+    });
+    const response = await worker.fetch(request, env, mockCtx(waits));
+    assert.equal(response.status, 200);
+    await flush(waits);
+    const insert = recorded.find((row) => row.sql.includes("INSERT INTO page_hits"));
+    assert.ok(insert);
+    assert.equal(insert?.args[13], 1);
+    assert.equal(insert?.args[16], "suspected_bot");
+    assert.equal(insert?.args[17], "distributed_page_fanout");
   });
 
   it("still returns the page when D1 logging fails", async () => {

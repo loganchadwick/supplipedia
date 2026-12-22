@@ -65,10 +65,13 @@ const HOSTING_ASNS = new Set<number>([
   403005, // Blatant Technologies
   10031, // WebSatMedia cloud
   396099, // Subnet Digital
+  207990, 203020, // HostRoyale
+  25697, // UpCloud
+  213541, 209372, // WS Telecom / Singularity proxy space
 ]);
 
 const HOSTING_ORG =
-  /\b(?:digitalocean|hetzner|linode|vultr|ovh|contabo|leaseweb|choopa|scaleway|m247|egihosting|code200|tencent cloud|google cloud|amazon(?:\.com| technologies| data services)?|aws|aceville|collyer quay|palo alto networks|servers\.com|beget|techoff srv|dedik services|3xk tech|glesys|granslosa system|virtual systems|blatant technologies|subnet digital|element ip management|iic rail|ace data centers?|data ?centers?|datacenter|hosting)\b/i;
+  /\b(?:digitalocean|hetzner|linode|vultr|ovh|contabo|leaseweb|choopa|scaleway|m247|egihosting|code200|tencent cloud|google cloud|amazon(?:\.com| technologies| data services)?|aws|aceville|collyer quay|palo alto networks|servers\.com|beget|techoff srv|dedik services|3xk tech|glesys|granslosa system|virtual systems|blatant technologies|subnet digital|element ip management|iic rail|ace data centers?|data ?centers?|datacenter|hosting|hostroyale|upcloud|cloud servers|wookra|singularity telecom|ws telecom)\b/i;
 
 const SCANNER_UA = /(?:^|[\s;])(?:[\w.-]+\/)?scan\b/i;
 
