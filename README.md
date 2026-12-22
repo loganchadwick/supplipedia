@@ -31,22 +31,25 @@ So this version changes the product, not the engine:
 ## Stack
 
 Next.js 16 (App Router, Turbopack) · React 19 · Tailwind v4 · TypeScript.
-No database, no API routes, and no server runtime. Vercel Web Analytics is
-mounted in the root layout; it does not change the static export.
+The public site is a static export. Vercel Web Analytics is mounted in the
+root layout; it does not change that export. On Cloudflare, a Worker in front
+of the same files records page hits, crawler fetches and click events in D1.
 
 `next.config.ts` sets `output: "export"`, so `npm run build` emits a plain
 directory of HTML, CSS and JS into `out/` — currently ~110 pages. Every route
-is prerendered; there are no dynamic routes at all. The stack checker is a
-client component, so it works from static files with no backend.
+is prerendered; there are no dynamic routes at all. Interactive tools on the
+site are client components, so they work from static files with no backend.
 
 That matters for portability: the site will run on any static host. It is
-currently on Vercel, and `wrangler.jsonc` is set up to deploy the same build
-to Cloudflare Workers static assets with no Next.js adapter — no OpenNext, no
-runtime shims, because there is no server code to adapt.
+currently on Vercel, and `wrangler.jsonc` deploys the same build to
+Cloudflare Workers static assets with no Next.js adapter. The Worker logs
+HTML pages plus `/llms.txt`, `/llms-full.txt`, `/sitemap.xml` and
+`/robots.txt`, and accepts `POST /api/event` from the click tracker.
 
 ```bash
 npm run build      # emits out/
 npm run preview    # serve out/ locally
+npm test           # classifier and Worker request handling
 npm run deploy:cf  # build, then wrangler deploy to Cloudflare
 ```
 

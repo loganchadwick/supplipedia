@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Newsreader, Source_Sans_3 } from "next/font/google";
 import Link from "next/link";
 import { Analytics } from "@vercel/analytics/next";
+import { ClickTracker } from "@/components/ClickTracker";
 import { Sprig } from "@/components/CategoryMark";
 import { JsonLd } from "@/components/JsonLd";
 import { organizationGraph, SHARE_IMAGES } from "@/lib/seo";
@@ -82,6 +83,7 @@ function Header() {
             <Link
               key={item.href}
               href={item.href}
+              data-track-click={`nav:${item.label}`}
               className="inline-flex h-11 flex-1 items-center justify-center px-1 text-[0.8rem] font-medium text-on-forest-muted transition-colors hover:text-on-forest sm:h-16 sm:flex-none sm:px-2.5 sm:text-sm"
             >
               {item.label}
@@ -113,22 +115,38 @@ function Footer() {
             <p className="font-medium text-gold">Site</p>
             <ul className="mt-2 space-y-1.5 text-on-forest-muted">
               <li>
-                <Link href="/supplements" className="hover:text-on-forest">
+                <Link
+                  href="/supplements"
+                  data-track-click="footer:supplements"
+                  className="hover:text-on-forest"
+                >
                   All supplements
                 </Link>
               </li>
               <li>
-                <Link href="/guides" className="hover:text-on-forest">
+                <Link
+                  href="/guides"
+                  data-track-click="footer:guides"
+                  className="hover:text-on-forest"
+                >
                   Guides and comparisons
                 </Link>
               </li>
               <li>
-                <Link href="/how-we-rate" className="hover:text-on-forest">
+                <Link
+                  href="/how-we-rate"
+                  data-track-click="footer:how-we-rate"
+                  className="hover:text-on-forest"
+                >
                   How we rate evidence
                 </Link>
               </li>
               <li>
-                <Link href="/disclosure" className="hover:text-on-forest">
+                <Link
+                  href="/disclosure"
+                  data-track-click="footer:disclosure"
+                  className="hover:text-on-forest"
+                >
                   Affiliate disclosure
                 </Link>
               </li>
@@ -182,6 +200,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <ClickTracker />
         <Analytics />
       </body>
     </html>

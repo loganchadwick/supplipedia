@@ -1,14 +1,64 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "supplipedia",
+  "main": "./worker/index.ts",
   "compatibility_date": "2026-12-16",
 
-  // The whole site is a static export (next.config.ts sets output: "export"),
-  // so there is no Worker script and no Next.js runtime adapter — Cloudflare
-  // just serves the files in ./out. Build with `npm run build`, deploy with
-  // `npx wrangler deploy`.
+  // The site is a static export (next.config.ts sets output: "export").
+  // The Worker sits in front of ./out so it can log HTML/content fetches
+  // and accept POST /api/event, then returns the asset response unchanged.
+  // Build with `npm run build`, deploy with `npx wrangler deploy`.
   "assets": {
     "directory": "./out",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Negative patterns win. hashed JS/CSS/images skip the Worker; HTML
+    // pages, /api/event, llms.txt, sitemap.xml and robots.txt do not.
+    "run_worker_first": [
+      "/*",
+      "!/_next/*",
+      "!/*.js",
+      "!/*.css",
+      "!/*.map",
+      "!/*.png",
+      "!/*.jpg",
+      "!/*.jpeg",
+      "!/*.webp",
+      "!/*.gif",
+      "!/*.svg",
+      "!/*.ico",
+      "!/*.woff",
+      "!/*.woff2",
+      "!/*.ttf",
+      "!/*.eot"
+    ]
+  },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "supplipedia-analytics",
+      "database_id": "1cda319a-1f92-4d63-8909-5060bc6830d0"
+    }
+  ],
+
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "head_sampling_rate": 1 },
+    "traces": { "enabled": true, "head_sampling_rate": 0.01 }
+  },
+
+  // PR builds run `npx wrangler preview`, which requires this block once D1
+  // is bound. Preview traffic writes to a separate database so it cannot
+  // mix with production analytics. Preview URLs are public unless Access
+  // is enabled on the Worker.
+  "previews": {
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "supplipedia-analytics-preview",
+        "database_id": "c3b42743-13fa-43b0-a65a-faee162ed303"
+      }
+    ]
   }
 }
