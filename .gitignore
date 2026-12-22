@@ -9,3 +9,5 @@ next-env.d.ts
 
 out/
 .wrangler/
+.dev.vars
+.dev.vars.*

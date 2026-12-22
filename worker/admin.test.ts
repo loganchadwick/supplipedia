@@ -1,0 +1,334 @@
+import assert from "node:assert/strict";
+import { describe, it } from "node:test";
+import worker from "./index.ts";
+import { loadDashboard, pacificDay, rangeBounds } from "./admin-data.ts";
+import type { AnalyticsEnv } from "./log.ts";
+
+interface HitSeed {
+  created_at: string;
+  path: string;
+  visitor_id: string | null;
+  referrer_source: string | null;
+  referrer_host: string;
+  is_ai_referral: number;
+  traffic_class: string;
+  is_bot: number;
+  bot_family: string;
+  bot_name: string | null;
+  status_code?: number;
+  content_type?: string;
+}
+
+interface ClickSeed {
+  created_at: string;
+  event_type: string;
+  path: string;
+  target_url: string | null;
+  target_host: string | null;
+  label: string | null;
+  traffic_class: string;
+  is_bot: number;
+}
+
+function mockEnv(options: {
+  password?: string;
+  hits?: HitSeed[];
+  clicks?: ClickSeed[];
+  asset?: Response;
+} = {}): AnalyticsEnv {
+  const hits = options.hits ?? [];
+  const clicks = options.clicks ?? [];
+  return {
+    ADMIN_PASSWORD: options.password,
+    ASSETS: {
+      fetch: async () =>
+        options.asset ??
+        new Response("<html>ok</html>", {
+          status: 200,
+          headers: { "content-type": "text/html; charset=utf-8" },
+        }),
+    } as unknown as Fetcher,
+    DB: {
+      prepare(sql: string) {
+        return {
+          bind() {
+            return {
+              async run() {
+                return { success: true };
+              },
+              async all() {
+                if (sql.includes("FROM click_events")) {
+                  return { results: clicks };
+                }
+                if (sql.includes("status_code = 200")) {
+                  return {
+                    results: hits.filter(
+                      (hit) =>
+                        (hit.status_code ?? 200) === 200 &&
+                        (hit.content_type ?? "text/html").includes("text/html"),
+                    ),
+                  };
+                }
+                return { results: hits };
+              },
+            };
+          },
+          async run() {
+            return { success: true };
+          },
+        };
+      },
+    } as unknown as D1Database,
+  };
+}
+
+function mockCtx(): ExecutionContext {
+  return {
+    waitUntil() {},
+    passThroughOnException() {},
+  } as unknown as ExecutionContext;
+}
+
+async function loginCookie(password: string): Promise<string> {
+  const env = mockEnv({ password });
+  const response = await worker.fetch(
+    new Request("https://www.supplipedia.com/admin/login", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: `password=${encodeURIComponent(password)}`,
+    }),
+    env,
+    mockCtx(),
+  );
+  assert.equal(response.status, 303);
+  const cookie = response.headers.get("Set-Cookie") || "";
+  assert.match(cookie, /sp_admin=/);
+  assert.match(cookie, /HttpOnly/);
+  return cookie.split(";")[0];
+}
+
+describe("admin dashboard access", () => {
+  it("asks for a password and does not leak analytics", async () => {
+    const env = mockEnv({ password: "correct-horse" });
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/admin"),
+      env,
+      mockCtx(),
+    );
+    const body = await response.text();
+    assert.equal(response.status, 200);
+    assert.match(body, /Password/);
+    assert.doesNotMatch(body, /Page views/);
+    assert.equal(response.headers.get("X-Robots-Tag")?.includes("noindex"), true);
+    assert.equal(response.headers.get("Cache-Control"), "no-store");
+  });
+
+  it("rejects a wrong password", async () => {
+    const env = mockEnv({ password: "correct-horse" });
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/admin/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: "password=nope",
+      }),
+      env,
+      mockCtx(),
+    );
+    assert.equal(response.status, 200);
+    assert.match(await response.text(), /did not work/);
+    assert.equal(response.headers.get("Set-Cookie"), null);
+  });
+
+  it("keeps the summary API private", async () => {
+    const env = mockEnv({ password: "correct-horse" });
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/admin/api/summary"),
+      env,
+      mockCtx(),
+    );
+    assert.equal(response.status, 401);
+  });
+
+  it("opens the dashboard after a signed session cookie", async () => {
+    const password = "correct-horse";
+    const cookie = await loginCookie(password);
+    const env = mockEnv({ password });
+    const page = await worker.fetch(
+      new Request("https://www.supplipedia.com/admin", {
+        headers: { Cookie: cookie },
+      }),
+      env,
+      mockCtx(),
+    );
+    assert.equal(page.status, 200);
+    const html = await page.text();
+    assert.match(html, /Show people only/);
+    assert.match(html, /Link clicks/);
+    assert.match(html, /Pacific Time/);
+
+    const summary = await worker.fetch(
+      new Request(
+        "https://www.supplipedia.com/admin/api/summary?range=7d&humans=1",
+        { headers: { Cookie: cookie } },
+      ),
+      env,
+      mockCtx(),
+    );
+    assert.equal(summary.status, 200);
+    const data = (await summary.json()) as { humansOnly: boolean };
+    assert.equal(data.humansOnly, true);
+  });
+
+  it("does not log dashboard visits as public traffic", async () => {
+    const recorded: string[] = [];
+    const env = mockEnv({ password: "correct-horse" });
+    env.DB = {
+      prepare(sql: string) {
+        return {
+          bind() {
+            return {
+              async run() {
+                recorded.push(sql);
+                return { success: true };
+              },
+              async all() {
+                return { results: [] };
+              },
+            };
+          },
+        };
+      },
+    } as unknown as D1Database;
+    await worker.fetch(
+      new Request("https://www.supplipedia.com/admin"),
+      env,
+      mockCtx(),
+    );
+    assert.equal(recorded.length, 0);
+  });
+});
+
+describe("dashboard numbers", () => {
+  const hits: HitSeed[] = [
+    {
+      created_at: "2026-12-22 18:00:00",
+      path: "/supplements/magnesium",
+      visitor_id: "11111111-1111-4111-8111-111111111111",
+      referrer_source: "chatgpt",
+      referrer_host: "chatgpt.com",
+      is_ai_referral: 1,
+      traffic_class: "human",
+      is_bot: 0,
+      bot_family: "",
+      bot_name: null,
+    },
+    {
+      created_at: "2026-12-22 18:05:00",
+      path: "/supplements/magnesium",
+      visitor_id: "11111111-1111-4111-8111-111111111111",
+      referrer_source: "direct",
+      referrer_host: "",
+      is_ai_referral: 0,
+      traffic_class: "human",
+      is_bot: 0,
+      bot_family: "",
+      bot_name: null,
+    },
+    {
+      created_at: "2026-12-22 18:06:00",
+      path: "/",
+      visitor_id: null,
+      referrer_source: "direct",
+      referrer_host: "",
+      is_ai_referral: 0,
+      traffic_class: "confirmed_bot",
+      is_bot: 1,
+      bot_family: "ai_search",
+      bot_name: "OAI-SearchBot",
+    },
+  ];
+  const clicks: ClickSeed[] = [
+    {
+      created_at: "2026-12-22 18:07:00",
+      event_type: "outbound_click",
+      path: "/supplements/magnesium",
+      target_url: "https://ods.od.nih.gov/",
+      target_host: "ods.od.nih.gov",
+      label: "NIH",
+      traffic_class: "human",
+      is_bot: 0,
+    },
+    {
+      created_at: "2026-12-22 18:08:00",
+      event_type: "outbound_click",
+      path: "/",
+      target_url: "https://example.com/",
+      target_host: "example.com",
+      label: "bot",
+      traffic_class: "suspected_bot",
+      is_bot: 1,
+    },
+  ];
+
+  it("defaults to people-only totals and still reports bots", async () => {
+    const env = mockEnv({ hits, clicks });
+    const data = await loadDashboard(
+      env.DB,
+      { range: "today", humansOnly: true },
+      new Date("2026-12-22T20:00:00Z"),
+    );
+    assert.equal(data.totals.pageViews, 2);
+    assert.equal(data.totals.visitors, 1);
+    assert.equal(data.totals.clicks, 1);
+    assert.equal(data.audience.bots, 1);
+    assert.equal(data.botNames[0]?.name, "OAI-SearchBot");
+    assert.equal(data.aiReferrals.find((row) => row.name === "ChatGPT")?.count, 1);
+    assert.equal(data.clicks.rows[0]?.target, "ods.od.nih.gov");
+  });
+
+  it("can include bots in traffic and clicks", async () => {
+    const env = mockEnv({ hits, clicks });
+    const data = await loadDashboard(
+      env.DB,
+      { range: "today", humansOnly: false },
+      new Date("2026-12-22T20:00:00Z"),
+    );
+    assert.equal(data.totals.pageViews, 3);
+    assert.equal(data.totals.clicks, 2);
+  });
+
+  it("groups days in Pacific time", () => {
+    assert.equal(pacificDay("2026-12-22 07:30:00"), "2026-12-21");
+    assert.equal(pacificDay("2026-12-22 08:30:00"), "2026-12-22");
+    const bounds = rangeBounds("today", new Date("2026-12-22T20:00:00Z"));
+    assert.equal(bounds.days[0], "2026-12-22");
+    assert.equal(bounds.startUtc, "2026-12-22 08:00:00");
+  });
+});
+
+describe("visitor cookie", () => {
+  it("sets a private visitor id on a successful human page view", async () => {
+    const env = mockEnv();
+    const waits: Promise<unknown>[] = [];
+    const ctx = {
+      waitUntil(promise: Promise<unknown>) {
+        waits.push(promise);
+      },
+      passThroughOnException() {},
+    } as unknown as ExecutionContext;
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/supplements/magnesium", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+        },
+      }),
+      env,
+      ctx,
+    );
+    await Promise.all(waits);
+    assert.equal(response.status, 200);
+    assert.match(response.headers.get("Set-Cookie") || "", /sp_vid=/);
+    assert.match(response.headers.get("Set-Cookie") || "", /HttpOnly/);
+  });
+});

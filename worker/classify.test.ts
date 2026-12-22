@@ -237,4 +237,16 @@ describe("page hit filters", () => {
     assert.equal(dailyCountKind(false, "/"), "page_hit");
     assert.equal(dailyCountKind(false, "/robots.txt"), "crawler_fetch");
   });
+
+  it("does not log private dashboard requests", () => {
+    assert.equal(
+      shouldLogPageHit(
+        new Request("https://www.supplipedia.com/admin"),
+        new Response("<html>login</html>", {
+          headers: { "content-type": "text/html" },
+        }),
+      ),
+      false,
+    );
+  });
 });

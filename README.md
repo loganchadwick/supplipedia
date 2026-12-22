@@ -45,12 +45,21 @@ currently on Vercel, and `wrangler.jsonc` deploys the same build to
 Cloudflare Workers static assets with no Next.js adapter. The Worker logs
 HTML pages plus `/llms.txt`, `/llms-full.txt`, `/sitemap.xml` and
 `/robots.txt`, and accepts `POST /api/event` from the click tracker.
+The same Worker serves a private owner dashboard at `/admin`. That path
+is password-protected with the Cloudflare secret `ADMIN_PASSWORD`, marked
+noindex, and disallowed in robots.txt. It is not linked from the site.
 
 ```bash
 npm run build      # emits out/
 npm run preview    # serve out/ locally
 npm test           # classifier and Worker request handling
 npm run deploy:cf  # build, then wrangler deploy to Cloudflare
+```
+
+Set the dashboard password once per Worker, without committing it:
+
+```bash
+npx wrangler secret put ADMIN_PASSWORD
 ```
 
 ## Layout
