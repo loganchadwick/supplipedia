@@ -1,8 +1,9 @@
 -- Supplipedia analytics schema.
--- These tables already exist on D1 database supplipedia-analytics
--- (id 1cda319a-1f92-4d63-8909-5060bc6830d0). This file is the
--- version-controlled copy of that schema; do not apply it blindly
--- against production.
+-- Production D1: supplipedia-analytics
+--   (id 1cda319a-1f92-4d63-8909-5060bc6830d0) — already initialized.
+-- Preview D1: supplipedia-analytics-preview
+--   (id c3b42743-13fa-43b0-a65a-faee162ed303).
+-- This file is the version-controlled copy of that schema.
 
 CREATE TABLE IF NOT EXISTS page_hits (
   id INTEGER PRIMARY KEY AUTOINCREMENT,

@@ -46,5 +46,19 @@
     "enabled": true,
     "logs": { "enabled": true, "head_sampling_rate": 1 },
     "traces": { "enabled": true, "head_sampling_rate": 0.01 }
+  },
+
+  // PR builds run `npx wrangler preview`, which requires this block once D1
+  // is bound. Preview traffic writes to a separate database so it cannot
+  // mix with production analytics. Preview URLs are public unless Access
+  // is enabled on the Worker.
+  "previews": {
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "supplipedia-analytics-preview",
+        "database_id": "c3b42743-13fa-43b0-a65a-faee162ed303"
+      }
+    ]
   }
 }
