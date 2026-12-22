@@ -5,9 +5,10 @@
   "compatibility_date": "2026-12-16",
 
   // The site is a static export (next.config.ts sets output: "export").
-  // The Worker sits in front of ./out so it can log HTML/content fetches
-  // and accept POST /api/event, then returns the asset response unchanged.
+  // The Worker sits in front of ./out so it can log HTML/content fetches,
+  // accept POST /api/event, and serve the private /admin dashboard.
   // Build with `npm run build`, deploy with `npx wrangler deploy`.
+  // The dashboard password is the Worker secret ADMIN_PASSWORD.
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",

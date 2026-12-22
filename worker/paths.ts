@@ -12,6 +12,10 @@ export function isApiEventPath(pathname: string): boolean {
   return pathname === "/api/event" || pathname === "/api/event/";
 }
 
+export function isAdminPath(pathname: string): boolean {
+  return pathname === "/admin" || pathname.startsWith("/admin/");
+}
+
 export function isContentPath(pathname: string): boolean {
   return CONTENT_PATHS.has(pathname);
 }
@@ -28,7 +32,11 @@ export function shouldLogPageHit(
 ): boolean {
   if (request.method !== "GET" && request.method !== "HEAD") return false;
   const url = new URL(request.url);
-  if (isApiEventPath(url.pathname) || isStaticAssetPath(url.pathname)) {
+  if (
+    isApiEventPath(url.pathname) ||
+    isAdminPath(url.pathname) ||
+    isStaticAssetPath(url.pathname)
+  ) {
     return false;
   }
   if (isContentPath(url.pathname)) return true;

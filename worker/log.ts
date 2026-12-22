@@ -10,6 +10,7 @@ import { dailyCountKind } from "./paths.ts";
 export interface AnalyticsEnv {
   DB: D1Database;
   ASSETS: Fetcher;
+  ADMIN_PASSWORD?: string;
 }
 
 const MAX_UA = 500;
@@ -46,6 +47,7 @@ export async function logPageHit(
   env: AnalyticsEnv,
   request: Request,
   response: Response,
+  visitorId: string | null = null,
 ): Promise<void> {
   const url = new URL(request.url);
   const evidence = classifyTraffic(request);
@@ -89,7 +91,7 @@ export async function logPageHit(
       cfField(cf.colo ?? null),
       typeof cf.asn === "number" ? cf.asn : null,
       cfField(cf.asOrganization ?? null),
-      null,
+      clip(visitorId, 80),
       clip(contentType, 200),
     )
     .run();
