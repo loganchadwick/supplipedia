@@ -20,6 +20,7 @@ interface HitSeed {
   as_organization?: string | null;
   country?: string | null;
   city?: string | null;
+  traffic_reason?: string | null;
   status_code?: number;
   content_type?: string;
 }
@@ -323,8 +324,8 @@ describe("dashboard numbers", () => {
           created_at: "2026-12-22 18:10:00",
           path: "/",
           visitor_id: "22222222-2222-4222-8222-222222222222",
-          referrer_source: "direct",
-          referrer_host: "",
+          referrer_source: "google",
+          referrer_host: "www.google.com",
           is_ai_referral: 0,
           traffic_class: "human",
           is_bot: 0,
@@ -495,6 +496,177 @@ describe("dashboard numbers", () => {
       true,
     );
     assert.equal(people.totals.clicks, 1);
+  });
+
+  it("counts stored setup checks as internal tests, not people", async () => {
+    const env = mockEnv({
+      hits: [
+        ...hits,
+        {
+          created_at: "2026-12-22 13:48:02",
+          path: "/",
+          visitor_id: "49631bef-d134-4ba9-958d-5fe5439839d2",
+          referrer_source: "direct",
+          referrer_host: "",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent:
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          asn: 13335,
+          as_organization: "SpaceX Services, Inc.",
+          country: "US",
+          city: "San Francisco",
+        },
+        {
+          created_at: "2026-12-22 18:40:00",
+          path: "/supplements/magnesium",
+          visitor_id: "44444444-4444-4444-8444-444444444444",
+          referrer_source: "google",
+          referrer_host: "www.google.com",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent:
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          asn: 14593,
+          as_organization: "SpaceX Services, Inc.",
+          country: "US",
+          city: "San Francisco",
+        },
+      ],
+      clicks,
+    });
+    const people = await loadDashboard(
+      env.DB,
+      { range: "all", humansOnly: true },
+      new Date("2026-12-22T20:00:00Z"),
+    );
+    const everyone = await loadDashboard(
+      env.DB,
+      { range: "all", humansOnly: false },
+      new Date("2026-12-22T20:00:00Z"),
+    );
+    assert.equal(people.totals.pageViews, 3);
+    assert.equal(people.audience.people, 3);
+    assert.equal(people.audience.other, 1);
+    assert.equal(everyone.totals.pageViews, 5);
+  });
+
+  it("moves isolated single-page visits with no referring site out of people", async () => {
+    const env = mockEnv({
+      hits: [
+        ...hits,
+        {
+          created_at: "2026-12-22 18:44:45",
+          path: "/",
+          visitor_id: null,
+          referrer_source: "direct",
+          referrer_host: "",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent:
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+          asn: 7552,
+          as_organization: "Viettel Group",
+          country: "VN",
+          city: "Hanoi",
+        },
+        {
+          created_at: "2026-12-22 18:42:09",
+          path: "/",
+          visitor_id: null,
+          referrer_source: "internal",
+          referrer_host: "supplipedia.com",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent:
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+          asn: 212238,
+          as_organization: "VPN Consumer Berlin, Germany",
+          country: "DE",
+          city: "Berlin",
+        },
+        {
+          created_at: "2026-12-22 18:20:00",
+          path: "/supplements/fish-oil",
+          visitor_id: "33333333-3333-4333-8333-333333333333",
+          referrer_source: "google",
+          referrer_host: "www.google.com",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent:
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          asn: 7922,
+          as_organization: "Comcast Cable Communications, LLC",
+          country: "US",
+          city: "Seattle",
+        },
+        {
+          created_at: "2026-12-22 18:50:00",
+          path: "/",
+          visitor_id: "55555555-5555-4555-8555-555555555555",
+          referrer_source: "direct",
+          referrer_host: "",
+          is_ai_referral: 0,
+          traffic_class: "unknown",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          traffic_reason: "isolated_single_page",
+          user_agent:
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          asn: 7922,
+          as_organization: "Comcast Cable Communications, LLC",
+          country: "US",
+          city: "Portland",
+        },
+        {
+          created_at: "2026-12-22 18:51:00",
+          path: "/guides",
+          visitor_id: "55555555-5555-4555-8555-555555555555",
+          referrer_source: "internal",
+          referrer_host: "www.supplipedia.com",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent:
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          asn: 7922,
+          as_organization: "Comcast Cable Communications, LLC",
+          country: "US",
+          city: "Portland",
+        },
+      ],
+      clicks,
+    });
+    const people = await loadDashboard(
+      env.DB,
+      { range: "today", humansOnly: true },
+      new Date("2026-12-22T20:00:00Z"),
+    );
+    assert.equal(people.totals.pageViews, 5);
+    assert.equal(people.audience.people, 5);
+    assert.equal(people.audience.other, 2);
+    assert.equal(
+      people.referrers.some((row) => row.name === "Google"),
+      true,
+    );
   });
 
   it("can include bots in traffic and clicks", async () => {

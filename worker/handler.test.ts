@@ -81,7 +81,96 @@ describe("worker fetch", () => {
     assert.equal(recorded[0].args[1], "/supplements/magnesium");
     assert.equal(recorded[0].args[7], "chatgpt");
     assert.equal(recorded[0].args[8], 1);
+    assert.equal(recorded[0].args[16], "human");
     assert.match(recorded[1].sql, /INSERT INTO bot_daily_counts/);
+  });
+
+  it("stores a first no-referrer page as unidentified until the visit continues", async () => {
+    const { env, recorded, waits } = mockEnv();
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+        },
+      }),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(response.status, 200);
+    await flush(waits);
+    const insert = recorded.find((row) => row.sql.includes("INSERT INTO page_hits"));
+    assert.ok(insert);
+    assert.equal(insert?.args[13], 0);
+    assert.equal(insert?.args[16], "unknown");
+    assert.equal(insert?.args[17], "isolated_single_page");
+  });
+
+  it("stores a later page from the same visitor as a person", async () => {
+    const recorded: Recorded[] = [];
+    const waits: Promise<unknown>[] = [];
+    const visitorId = "22222222-2222-4222-8222-222222222222";
+    const env: AnalyticsEnv = {
+      ASSETS: {
+        fetch: async () =>
+          new Response("<html>ok</html>", {
+            status: 200,
+            headers: { "content-type": "text/html; charset=utf-8" },
+          }),
+      } as unknown as Fetcher,
+      DB: {
+        prepare(sql: string) {
+          return {
+            bind(...args: unknown[]) {
+              return {
+                async run() {
+                  recorded.push({ sql, args });
+                  return { success: true };
+                },
+                async all() {
+                  if (sql.includes("visitor_id = ?")) {
+                    return {
+                      results: [
+                        {
+                          created_at: "2026-12-22 18:00:00",
+                          path: "/",
+                          visitor_id: visitorId,
+                          referrer_source: "direct",
+                          referrer_host: "",
+                          user_agent:
+                            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+                          asn: 7922,
+                          country: "US",
+                          city: "Seattle",
+                        },
+                      ],
+                    };
+                  }
+                  return { results: [] };
+                },
+              };
+            },
+          };
+        },
+      } as unknown as D1Database,
+    };
+    const request = new Request("https://www.supplipedia.com/guides", {
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+        Cookie: `sp_vid=${visitorId}`,
+        Referer: "https://www.supplipedia.com/",
+      },
+    });
+    Object.defineProperty(request, "cf", {
+      value: { asn: 7922, country: "US", city: "Seattle" },
+    });
+    const response = await worker.fetch(request, env, mockCtx(waits));
+    assert.equal(response.status, 200);
+    await flush(waits);
+    const insert = recorded.find((row) => row.sql.includes("INSERT INTO page_hits"));
+    assert.ok(insert);
+    assert.equal(insert?.args[16], "human");
   });
 
   it("does not log Next.js static assets", async () => {

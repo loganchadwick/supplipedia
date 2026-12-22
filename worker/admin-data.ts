@@ -2,6 +2,8 @@ import { burstIndexes, parseHitTime } from "./burst.ts";
 import { hasImpossibleBrowserVersion } from "./browser.ts";
 import { fanoutIndexes } from "./fanout.ts";
 import { looksAutomatedVisit } from "./hosting.ts";
+import { isolatedIndexes, ISOLATED_REASON } from "./isolated.ts";
+import { isInternalCheckHit } from "./internal-checks.ts";
 
 export type DateRange = "today" | "7d" | "30d" | "all";
 
@@ -114,6 +116,7 @@ interface HitRow {
   as_organization: string | null;
   country: string | null;
   city: string | null;
+  traffic_reason: string | null;
 }
 
 interface ClickEventRow {
@@ -328,6 +331,90 @@ function applyFanoutRule(rows: HitRow[]): HitRow[] {
   });
 }
 
+function markInternal(row: HitRow): HitRow {
+  return {
+    ...row,
+    traffic_class: "internal_test",
+    is_bot: 0,
+    bot_family: "",
+    bot_name: row.bot_name?.trim() || "Internal test",
+    traffic_reason: "internal_setup_check",
+  };
+}
+
+function markUnidentified(row: HitRow): HitRow {
+  return {
+    ...row,
+    traffic_class: "unknown",
+    is_bot: 0,
+    bot_family: "",
+    bot_name: null,
+    traffic_reason: ISOLATED_REASON,
+  };
+}
+
+function markPerson(row: HitRow): HitRow {
+  return {
+    ...row,
+    traffic_class: "human",
+    is_bot: 0,
+    bot_family: "",
+    bot_name: null,
+  };
+}
+
+function isAudienceCandidate(row: HitRow): boolean {
+  return (
+    row.traffic_class === "human" ||
+    (row.traffic_class === "unknown" && row.traffic_reason === ISOLATED_REASON)
+  );
+}
+
+function applyInternalCheckRule(rows: HitRow[]): HitRow[] {
+  return rows.map((row) => {
+    if (!isAudienceCandidate(row)) return row;
+    if (
+      !isInternalCheckHit({
+        createdAt: row.created_at,
+        path: row.path,
+        visitorId: row.visitor_id,
+        userAgent: row.user_agent,
+        asOrganization: row.as_organization,
+        city: row.city,
+      })
+    ) {
+      return row;
+    }
+    return markInternal(row);
+  });
+}
+
+function applyIsolatedVisitRule(rows: HitRow[]): HitRow[] {
+  const candidateIndexes = rows
+    .map((row, index) => (isAudienceCandidate(row) ? index : -1))
+    .filter((index) => index >= 0);
+  const flagged = isolatedIndexes(
+    candidateIndexes.map((index) => ({
+      createdAt: rows[index].created_at,
+      path: rows[index].path,
+      visitorId: rows[index].visitor_id,
+      referrerSource: rows[index].referrer_source,
+      referrerHost: rows[index].referrer_host,
+      userAgent: rows[index].user_agent,
+      asn: rows[index].asn,
+      country: rows[index].country,
+      city: rows[index].city,
+    })),
+  );
+  return rows.map((row, index) => {
+    const candidateOffset = candidateIndexes.indexOf(index);
+    if (candidateOffset === -1) return row;
+    if (flagged.has(candidateOffset)) return markUnidentified(row);
+    if (row.traffic_class === "unknown") return markPerson(row);
+    return row;
+  });
+}
+
 function clickKindLabel(kind: string): string {
   return CLICK_LABELS[kind] || kind;
 }
@@ -351,7 +438,7 @@ async function loadHits(
   const sql = startUtc
     ? `SELECT created_at, path, visitor_id, referrer_source, referrer_host,
               is_ai_referral, traffic_class, is_bot, bot_family, bot_name,
-              user_agent, asn, as_organization, country, city
+              user_agent, asn, as_organization, country, city, traffic_reason
        FROM page_hits
        WHERE created_at >= ? AND created_at < ?
          AND path NOT LIKE '/admin%'
@@ -360,7 +447,7 @@ async function loadHits(
          AND content_type LIKE '%text/html%'`
     : `SELECT created_at, path, visitor_id, referrer_source, referrer_host,
               is_ai_referral, traffic_class, is_bot, bot_family, bot_name,
-              user_agent, asn, as_organization, country, city
+              user_agent, asn, as_organization, country, city, traffic_reason
        FROM page_hits
        WHERE created_at < ?
          AND path NOT LIKE '/admin%'
@@ -422,7 +509,11 @@ export async function loadDashboard(
     loadHits(db, bounds.startUtc, bounds.endUtc),
     loadClicks(db, bounds.startUtc, bounds.endUtc),
   ]);
-  const pageHits = applyFanoutRule(applyBurstRule(storedHits.map(effectiveHit)));
+  const pageHits = applyIsolatedVisitRule(
+    applyInternalCheckRule(
+      applyFanoutRule(applyBurstRule(storedHits.map(effectiveHit))),
+    ),
+  );
   const allHits = pageHits;
 
   const viewsByDay = new Map<string, number>();

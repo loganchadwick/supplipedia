@@ -7,6 +7,13 @@ import {
   readCf,
   type TrafficEvidence,
 } from "./classify.ts";
+import {
+  hasRealReferringSite,
+  isIsolatedWithHistory,
+  ISOLATED_REASON,
+  type IsolatedHit,
+} from "./isolated.ts";
+import { isInternalCheckHit } from "./internal-checks.ts";
 import { dailyCountKind } from "./paths.ts";
 
 export interface AnalyticsEnv {
@@ -45,6 +52,27 @@ function fanoutEvidence(evidence: TrafficEvidence): TrafficEvidence {
     trafficReason: "distributed_page_fanout",
     botFamily: evidence.botFamily || "browser_automation",
     isBot: true,
+  };
+}
+
+function internalEvidence(evidence: TrafficEvidence): TrafficEvidence {
+  return {
+    ...evidence,
+    trafficClass: "internal_test",
+    trafficReason: "internal_setup_check",
+    botFamily: "",
+    botName: evidence.botName || "Internal test",
+    isBot: false,
+  };
+}
+
+function isolatedEvidence(evidence: TrafficEvidence): TrafficEvidence {
+  return {
+    ...evidence,
+    trafficClass: "unknown",
+    trafficReason: ISOLATED_REASON,
+    botFamily: "",
+    isBot: false,
   };
 }
 
@@ -112,18 +140,73 @@ async function recentFanoutHits(
   }));
 }
 
+async function recentVisitorHits(
+  db: D1Database,
+  visitorId: string,
+): Promise<IsolatedHit[]> {
+  const result = await db
+    .prepare(
+      `SELECT created_at, path, visitor_id, referrer_source, referrer_host,
+              user_agent, asn, country, city
+       FROM page_hits
+       WHERE visitor_id = ?
+         AND status_code = 200
+         AND content_type LIKE '%text/html%'`,
+    )
+    .bind(visitorId)
+    .all<{
+      created_at: string;
+      path: string;
+      visitor_id: string | null;
+      referrer_source: string | null;
+      referrer_host: string | null;
+      user_agent: string | null;
+      asn: number | null;
+      country: string | null;
+      city: string | null;
+    }>();
+  return (result.results ?? []).map((row) => ({
+    createdAt: row.created_at,
+    path: row.path,
+    visitorId: row.visitor_id,
+    referrerSource: row.referrer_source,
+    referrerHost: row.referrer_host,
+    userAgent: row.user_agent,
+    asn: row.asn,
+    country: row.country,
+    city: row.city,
+  }));
+}
+
 async function classifyLoggedHit(
   db: D1Database,
   request: Request,
   path: string,
+  visitorId: string | null,
 ): Promise<TrafficEvidence> {
   const evidence = classifyTraffic(request);
   if (evidence.isBot || evidence.trafficClass !== "human") return evidence;
   const userAgent = request.headers.get("User-Agent") || "";
-  if (!userAgent) return evidence;
   const now = new Date();
   const cf = readCf(request);
   const secondUtc = sqliteUtc(now);
+  const url = new URL(request.url);
+  const referral = classifyReferrer(url, request.headers.get("Referer"));
+
+  if (
+    isInternalCheckHit({
+      createdAt: secondUtc,
+      path,
+      visitorId,
+      userAgent,
+      asOrganization: cf.asOrganization ?? null,
+      city: cf.city ?? null,
+    })
+  ) {
+    return internalEvidence(evidence);
+  }
+
+  if (!userAgent) return evidence;
   try {
     const recent = await recentBurstHits(
       db,
@@ -169,6 +252,31 @@ async function classifyLoggedHit(
     const message = error instanceof Error ? error.message : String(error);
     console.error(JSON.stringify({ message: "fanout_lookup_failed", error: message }));
   }
+
+  if (hasRealReferringSite(referral)) return evidence;
+
+  const current: IsolatedHit = {
+    createdAt: secondUtc,
+    path,
+    visitorId,
+    referrerSource: referral.referrerSource,
+    referrerHost: referral.referrerHost,
+    userAgent,
+    asn: typeof cf.asn === "number" ? cf.asn : null,
+    country: cf.country ?? null,
+    city: cf.city ?? null,
+  };
+  try {
+    const recent = visitorId ? await recentVisitorHits(db, visitorId) : [];
+    if (isIsolatedWithHistory(current, recent)) {
+      return isolatedEvidence(evidence);
+    }
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    console.error(
+      JSON.stringify({ message: "isolated_lookup_failed", error: message }),
+    );
+  }
   return evidence;
 }
 
@@ -200,7 +308,12 @@ export async function logPageHit(
   visitorId: string | null = null,
 ): Promise<void> {
   const url = new URL(request.url);
-  const evidence = await classifyLoggedHit(env.DB, request, url.pathname);
+  const evidence = await classifyLoggedHit(
+    env.DB,
+    request,
+    url.pathname,
+    visitorId,
+  );
   const referral = classifyReferrer(url, request.headers.get("Referer"));
   const cf = readCf(request);
   const contentType = response.headers.get("content-type");
