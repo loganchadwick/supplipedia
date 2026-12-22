@@ -430,6 +430,73 @@ describe("dashboard numbers", () => {
     assert.equal(people.totals.clicks, 1);
   });
 
+  it("reclassifies stored same-second fan-out and missed hosting networks", async () => {
+    const fanoutHits = [
+      [213541, "SIA Singularity Telecom", "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Safari/605.1.15"],
+      [25697, "UpCloud Cloud Servers", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"],
+      [7849, "CROCKER COMMUNICATIONS, INCORPORATED", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"],
+      [203020, "NTT America, Inc.", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"],
+      [207990, "HostRoyale Technologies Pvt Ltd", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"],
+      [6079, "Wookra, LLC", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"],
+    ] as const;
+    const env = mockEnv({
+      hits: [
+        ...hits,
+        {
+          created_at: "2026-12-22 18:20:00",
+          path: "/supplements/fish-oil",
+          visitor_id: "33333333-3333-4333-8333-333333333333",
+          referrer_source: "google",
+          referrer_host: "www.google.com",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent:
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          asn: 7922,
+          as_organization: "Comcast Cable Communications, LLC",
+          country: "US",
+          city: "Seattle",
+        },
+        ...fanoutHits.map(([asn, org, userAgent]) => ({
+          created_at: "2026-12-22 18:18:43",
+          path: "/supplements/l-theanine",
+          visitor_id: null,
+          referrer_source: "direct",
+          referrer_host: "",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent: userAgent,
+          asn,
+          as_organization: org,
+          country: "US",
+          city: "Newark",
+        })),
+      ],
+      clicks,
+    });
+    const people = await loadDashboard(
+      env.DB,
+      { range: "today", humansOnly: true },
+      new Date("2026-12-22T20:00:00Z"),
+    );
+    assert.equal(people.totals.pageViews, 3);
+    assert.equal(people.audience.people, 3);
+    assert.equal(
+      people.botNames.some(
+        (row) =>
+          row.name === "Hosting network" || row.name === "Distributed page fan-out",
+      ),
+      true,
+    );
+    assert.equal(people.totals.clicks, 1);
+  });
+
   it("can include bots in traffic and clicks", async () => {
     const env = mockEnv({ hits, clicks });
     const data = await loadDashboard(

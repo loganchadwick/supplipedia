@@ -160,6 +160,20 @@ describe("classifyTraffic", () => {
     assert.equal(evidence.isBot, true);
   });
 
+  it("labels HostRoyale browser traffic as a suspected bot", () => {
+    const evidence = classifyTraffic(
+      request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+        },
+        cf: { asn: 207990, asOrganization: "HostRoyale Technologies Pvt Ltd" },
+      }),
+    );
+    assert.equal(evidence.trafficClass, "suspected_bot");
+    assert.equal(evidence.trafficReason, "hosting_network");
+  });
+
   it("labels DigitalOcean browser traffic as a suspected bot", () => {
     const evidence = classifyTraffic(
       request("https://www.supplipedia.com/", {

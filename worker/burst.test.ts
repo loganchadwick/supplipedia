@@ -90,6 +90,25 @@ describe("burst detection", () => {
     assert.equal(burstIndexes(hits).size, 0);
   });
 
+  it("flags the China Mobile burst of six pages in four seconds", () => {
+    const extras = {
+      userAgent:
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+      asn: 9808,
+      country: "CN",
+      city: "Zhengzhou",
+    };
+    const hits = [
+      hit("2026-12-22 14:40:58", "/supplements/beetroot-nitrate", extras),
+      hit("2026-12-22 14:41:01", "/", extras),
+      hit("2026-12-22 14:41:01", "/how-we-rate", extras),
+      hit("2026-12-22 14:41:01", "/guides", extras),
+      hit("2026-12-22 14:41:01", "/supplements", extras),
+      hit("2026-12-22 14:41:02", "/disclosure", extras),
+    ];
+    assert.equal(burstIndexes(hits).size, 6);
+  });
+
   it("treats a fifth distinct path in the write-time window as a burst", () => {
     const recent = [
       hit("2026-12-22 10:32:00", "/"),

@@ -15,6 +15,14 @@ describe("hosting network detection", () => {
     assert.equal(isHostingNetwork("EGIHosting", 18779), true);
     assert.equal(isHostingNetwork("GTT - EMEA Ltd.", 18779), true);
     assert.equal(isHostingNetwork(null, 9009), true);
+    assert.equal(isHostingNetwork("HostRoyale Technologies Pvt Ltd", 207990), true);
+    assert.equal(isHostingNetwork("NTT America, Inc.", 203020), true);
+    assert.equal(isHostingNetwork("UpCloud Cloud Servers", 25697), true);
+    assert.equal(isHostingNetwork("3xK Tech GmbH", 200373), true);
+    assert.equal(isHostingNetwork("16 COLLYER QUAY", 132203), true);
+    assert.equal(isHostingNetwork("SIA Singularity Telecom", 213541), true);
+    assert.equal(isHostingNetwork("Alexander Sbezhnev", 213541), true);
+    assert.equal(isHostingNetwork("Wookra, LLC", 6079), true);
   });
 
   it("leaves consumer ISPs and unfamiliar home networks as people", () => {
@@ -35,6 +43,16 @@ describe("hosting network detection", () => {
     assert.equal(isHostingNetwork("SpaceX Services, Inc.", 13335), false);
     assert.equal(
       isHostingNetwork("VPN Consumer Berlin, Germany", 212238),
+      false,
+    );
+    assert.equal(
+      isHostingNetwork("CROCKER COMMUNICATIONS, INCORPORATED", 7849),
+      false,
+    );
+    assert.equal(isHostingNetwork("RCN", 6079), false);
+    assert.equal(isHostingNetwork("NTT America, Inc.", 2914), false);
+    assert.equal(
+      isHostingNetwork("China Mobile Communications Corporation", 9808),
       false,
     );
   });

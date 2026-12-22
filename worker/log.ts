@@ -1,4 +1,5 @@
 import { isBurstWithHistory, type BurstHit } from "./burst.ts";
+import { isFanoutWithHistory, type FanoutHit } from "./fanout.ts";
 import {
   cfField,
   classifyReferrer,
@@ -37,6 +38,16 @@ function burstEvidence(evidence: TrafficEvidence): TrafficEvidence {
   };
 }
 
+function fanoutEvidence(evidence: TrafficEvidence): TrafficEvidence {
+  return {
+    ...evidence,
+    trafficClass: "suspected_bot",
+    trafficReason: "distributed_page_fanout",
+    botFamily: evidence.botFamily || "browser_automation",
+    isBot: true,
+  };
+}
+
 async function recentBurstHits(
   db: D1Database,
   userAgent: string,
@@ -70,6 +81,37 @@ async function recentBurstHits(
   }));
 }
 
+async function recentFanoutHits(
+  db: D1Database,
+  path: string,
+  secondUtc: string,
+): Promise<FanoutHit[]> {
+  const result = await db
+    .prepare(
+      `SELECT created_at, path, user_agent, asn, as_organization
+       FROM page_hits
+       WHERE created_at = ?
+         AND path = ?
+         AND status_code = 200
+         AND content_type LIKE '%text/html%'`,
+    )
+    .bind(secondUtc, path)
+    .all<{
+      created_at: string;
+      path: string;
+      user_agent: string | null;
+      asn: number | null;
+      as_organization: string | null;
+    }>();
+  return (result.results ?? []).map((row) => ({
+    createdAt: row.created_at,
+    path: row.path,
+    userAgent: row.user_agent,
+    asn: row.asn,
+    asOrganization: row.as_organization,
+  }));
+}
+
 async function classifyLoggedHit(
   db: D1Database,
   request: Request,
@@ -79,9 +121,10 @@ async function classifyLoggedHit(
   if (evidence.isBot || evidence.trafficClass !== "human") return evidence;
   const userAgent = request.headers.get("User-Agent") || "";
   if (!userAgent) return evidence;
+  const now = new Date();
+  const cf = readCf(request);
+  const secondUtc = sqliteUtc(now);
   try {
-    const now = new Date();
-    const cf = readCf(request);
     const recent = await recentBurstHits(
       db,
       userAgent,
@@ -90,7 +133,7 @@ async function classifyLoggedHit(
     if (
       isBurstWithHistory(
         {
-          createdAt: sqliteUtc(now),
+          createdAt: secondUtc,
           path,
           userAgent,
           asn: typeof cf.asn === "number" ? cf.asn : null,
@@ -105,6 +148,26 @@ async function classifyLoggedHit(
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
     console.error(JSON.stringify({ message: "burst_lookup_failed", error: message }));
+  }
+  try {
+    const recent = await recentFanoutHits(db, path, secondUtc);
+    if (
+      isFanoutWithHistory(
+        {
+          createdAt: secondUtc,
+          path,
+          userAgent,
+          asn: typeof cf.asn === "number" ? cf.asn : null,
+          asOrganization: cf.asOrganization ?? null,
+        },
+        recent,
+      )
+    ) {
+      return fanoutEvidence(evidence);
+    }
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    console.error(JSON.stringify({ message: "fanout_lookup_failed", error: message }));
   }
   return evidence;
 }

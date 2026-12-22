@@ -1,5 +1,6 @@
 import { burstIndexes, parseHitTime } from "./burst.ts";
 import { hasImpossibleBrowserVersion } from "./browser.ts";
+import { fanoutIndexes } from "./fanout.ts";
 import { looksAutomatedVisit } from "./hosting.ts";
 
 export type DateRange = "today" | "7d" | "30d" | "all";
@@ -310,6 +311,23 @@ function applyBurstRule(rows: HitRow[]): HitRow[] {
   });
 }
 
+function applyFanoutRule(rows: HitRow[]): HitRow[] {
+  const flagged = fanoutIndexes(
+    rows.map((row) => ({
+      createdAt: row.created_at,
+      path: row.path,
+      userAgent: row.user_agent,
+      asn: row.asn,
+      asOrganization: row.as_organization,
+    })),
+  );
+  if (flagged.size === 0) return rows;
+  return rows.map((row, index) => {
+    if (!flagged.has(index) || row.traffic_class !== "human") return row;
+    return markBot(row, row.bot_name?.trim() || "Distributed page fan-out");
+  });
+}
+
 function clickKindLabel(kind: string): string {
   return CLICK_LABELS[kind] || kind;
 }
@@ -404,7 +422,7 @@ export async function loadDashboard(
     loadHits(db, bounds.startUtc, bounds.endUtc),
     loadClicks(db, bounds.startUtc, bounds.endUtc),
   ]);
-  const pageHits = applyBurstRule(storedHits.map(effectiveHit));
+  const pageHits = applyFanoutRule(applyBurstRule(storedHits.map(effectiveHit)));
   const allHits = pageHits;
 
   const viewsByDay = new Map<string, number>();
