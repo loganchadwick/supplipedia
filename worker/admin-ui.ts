@@ -238,7 +238,7 @@ export function dashboardPage(): Response {
     <div class="grid">
       <div class="card">
         <h2>People and bots</h2>
-        <p class="muted note">This split always includes bots, even when the totals above show people only.</p>
+        <p class="muted note">This split always includes bots and unidentified visits, even when the totals above show people only.</p>
         <div class="bars" id="audience"></div>
       </div>
       <div class="card">
@@ -383,15 +383,15 @@ export function dashboardPage(): Response {
         note.textContent = "Visitor counts use a private browser ID. Older visits without that ID still count as page views.";
       } else {
         note.textContent = data.humansOnly
-          ? "These totals leave out bots and automated visits."
-          : "These totals include people and bots.";
+          ? "These totals count visits that came from another site, or that continued onto other pages. Isolated single-page visits with no referring site, internal tests, and bots are left out."
+          : "These totals include people, unidentified visits, internal tests, and bots.";
       }
       status.textContent = "Updated " + data.generatedAt + (data.humansOnly ? " · showing people only" : " · showing everyone");
       drawChart(data.series);
       bars(document.getElementById("audience"), [
         { name: "People", count: data.audience.people },
         { name: "Bots", count: data.audience.bots },
-        { name: "Unclear", count: data.audience.other },
+        { name: "Unidentified or internal", count: data.audience.other },
       ]);
       bars(document.getElementById("botFamilies"), data.botFamilies);
       bars(document.getElementById("botNames"), data.botNames);
