@@ -1,3 +1,5 @@
+import { isHostingNetwork, isScannerUserAgent } from "./hosting.ts";
+
 /**
  * Traffic classification shared with the other Cloudflare site:
  * traffic_class is human | suspected_bot | confirmed_bot | internal_test | unknown
@@ -300,6 +302,13 @@ export function classifyTraffic(
           ? "webdriver"
           : "cloudflare_low_score";
     return finish("suspected_bot", reason);
+  }
+
+  if (isScannerUserAgent(ua)) {
+    return finish("suspected_bot", "scanner_user_agent", "browser_automation");
+  }
+  if (isHostingNetwork(cf.asOrganization, cf.asn)) {
+    return finish("suspected_bot", "hosting_network", "browser_automation");
   }
 
   const browser = BROWSER_UA.test(ua);

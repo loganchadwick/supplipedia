@@ -15,6 +15,9 @@ interface HitSeed {
   is_bot: number;
   bot_family: string;
   bot_name: string | null;
+  user_agent?: string | null;
+  asn?: number | null;
+  as_organization?: string | null;
   status_code?: number;
   content_type?: string;
 }
@@ -284,6 +287,73 @@ describe("dashboard numbers", () => {
     assert.equal(data.botNames[0]?.name, "OAI-SearchBot");
     assert.equal(data.aiReferrals.find((row) => row.name === "ChatGPT")?.count, 1);
     assert.equal(data.clicks.rows[0]?.target, "ods.od.nih.gov");
+    assert.equal(
+      data.referrers.find((row) => row.name === "No referring site")?.count,
+      1,
+    );
+    assert.equal(
+      data.referrers.some((row) => row.name === "Direct or unknown"),
+      false,
+    );
+  });
+
+  it("reclassifies stored hosting-network hits at read time", async () => {
+    const env = mockEnv({
+      hits: [
+        ...hits,
+        {
+          created_at: "2026-12-22 18:09:00",
+          path: "/guides",
+          visitor_id: null,
+          referrer_source: "direct",
+          referrer_host: "",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent:
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+          asn: 47007,
+          as_organization: "code200 UAB",
+        },
+        {
+          created_at: "2026-12-22 18:10:00",
+          path: "/",
+          visitor_id: "22222222-2222-4222-8222-222222222222",
+          referrer_source: "direct",
+          referrer_host: "",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent:
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          asn: 7922,
+          as_organization: "Comcast Cable Communications, LLC",
+        },
+      ],
+      clicks,
+    });
+    const people = await loadDashboard(
+      env.DB,
+      { range: "today", humansOnly: true },
+      new Date("2026-12-22T20:00:00Z"),
+    );
+    const everyone = await loadDashboard(
+      env.DB,
+      { range: "today", humansOnly: false },
+      new Date("2026-12-22T20:00:00Z"),
+    );
+    assert.equal(people.totals.pageViews, 3);
+    assert.equal(people.audience.people, 3);
+    assert.equal(people.audience.bots, 2);
+    assert.equal(everyone.totals.pageViews, 5);
+    assert.equal(
+      people.botNames.some((row) => row.name === "Hosting network"),
+      true,
+    );
   });
 
   it("can include bots in traffic and clicks", async () => {

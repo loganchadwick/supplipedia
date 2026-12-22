@@ -104,6 +104,90 @@ describe("classifyTraffic", () => {
     assert.equal(evidence.botFamily, "");
   });
 
+  it("keeps a normal browser on a home ISP as human", () => {
+    const evidence = classifyTraffic(
+      request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        },
+        cf: { asn: 7922, asOrganization: "Comcast Cable Communications, LLC" },
+      }),
+    );
+    assert.equal(evidence.trafficClass, "human");
+    assert.equal(evidence.isBot, false);
+  });
+
+  it("does not treat an unfamiliar consumer network name as a bot", () => {
+    const evidence = classifyTraffic(
+      request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        },
+        cf: { asn: 51995, asOrganization: "Toroptsev Igor" },
+      }),
+    );
+    assert.equal(evidence.trafficClass, "human");
+  });
+
+  it("keeps Cox traffic as human even if the network label is unfamiliar", () => {
+    const evidence = classifyTraffic(
+      request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        },
+        cf: { asn: 22773, asOrganization: "TODAY Communication Co., Ltd" },
+      }),
+    );
+    assert.equal(evidence.trafficClass, "human");
+  });
+
+  it("labels a browser on a hosting network as a suspected bot", () => {
+    const evidence = classifyTraffic(
+      request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+        },
+        cf: { asn: 47007, asOrganization: "code200 UAB" },
+      }),
+    );
+    assert.equal(evidence.trafficClass, "suspected_bot");
+    assert.equal(evidence.trafficReason, "hosting_network");
+    assert.equal(evidence.botFamily, "browser_automation");
+    assert.equal(evidence.isBot, true);
+  });
+
+  it("labels DigitalOcean browser traffic as a suspected bot", () => {
+    const evidence = classifyTraffic(
+      request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+        },
+        cf: { asn: 14061, asOrganization: "DigitalOcean, LLC" },
+      }),
+    );
+    assert.equal(evidence.trafficClass, "suspected_bot");
+    assert.equal(evidence.trafficReason, "hosting_network");
+  });
+
+  it("labels scanner user agents as suspected bots", () => {
+    const evidence = classifyTraffic(
+      request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "visionheight.com/scan Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Chrome/126.0.0.0 Safari/537.36",
+        },
+        cf: { asn: 16509, asOrganization: "Amazon.com, Inc." },
+      }),
+    );
+    assert.equal(evidence.trafficClass, "suspected_bot");
+    assert.equal(evidence.isBot, true);
+  });
+
   it("labels the internal test user-agent as internal_test", () => {
     const evidence = classifyTraffic(
       request("https://www.supplipedia.com/", {
