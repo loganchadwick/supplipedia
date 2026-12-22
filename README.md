@@ -31,7 +31,8 @@ So this version changes the product, not the engine:
 ## Stack
 
 Next.js 16 (App Router, Turbopack) · React 19 · Tailwind v4 · TypeScript.
-No database, no API routes, no server runtime, no client-side analytics.
+No database, no API routes, and no server runtime. Vercel Web Analytics is
+mounted in the root layout; it does not change the static export.
 
 `next.config.ts` sets `output: "export"`, so `npm run build` emits a plain
 directory of HTML, CSS and JS into `out/` — currently ~110 pages. Every route
@@ -139,7 +140,8 @@ npm run build   # static generation of all 58 pages
 
 ## What is deliberately not here
 
-No newsletter popup, no cookie banner, no analytics, no "Shop now" grid, no
-house supplement brand. A reference whose recommendations are for sale is not
+No newsletter popup, no cookie banner, no "Shop now" grid, no house
+supplement brand. Vercel Web Analytics records page views on the deployed
+site; it does not sell recommendations. A reference whose recommendations are for sale is not
 a reference, and the whole position of this version is that it will tell you
 to skip things.

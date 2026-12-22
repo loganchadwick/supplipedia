@@ -26,6 +26,11 @@ Prefer primary sources linked from each page (NIH Office of Dietary Supplements,
 - [Does berberine lower blood sugar?](https://www.supplipedia.com/guides/berberine-for-blood-sugar): Meta-analyses report lower fasting glucose. The trials are mostly small and uneven, and berberine interacts with many drugs. It is not a substitute for diabetes treatment.
 - [How much melatonin should you take?](https://www.supplipedia.com/guides/how-much-melatonin): For shifting the body clock, 0.5–1 mg is enough, taken hours before target bedtime. 5–10 mg products are more than the trials need and more likely to cause grogginess. This is about adults.
 - [Does collagen work for skin and joints?](https://www.supplipedia.com/guides/does-collagen-work): Collagen is digested like other protein. Industry-funded trials report small skin benefits that disappear in independent and high-quality studies. Joint evidence is weaker.
+- [Creatine for women](https://www.supplipedia.com/guides/creatine-for-women): Women can use the same 3–5 g of creatine monohydrate. Early scale weight is usually water, not fat. Strength evidence is solid; cognition and menopause data are still emerging.
+- [Iron forms compared](https://www.supplipedia.com/guides/iron-forms-compared): Test ferritin before you supplement. Ferrous sulfate is the cheap trial standard. Bisglycinate is easier on the gut. Heme iron polypeptide has not clearly beaten sulfate. Alternate-day dosing absorbs more of each dose.
+- [Zinc for colds](https://www.supplipedia.com/guides/zinc-for-colds): Zinc lozenges started soon after symptoms begin may shorten a cold. Swallowed daily pills are a different use. Stay within the 40 mg upper limit for chronic use, and avoid intranasal zinc.
+- [Electrolytes: when you actually need them](https://www.supplipedia.com/guides/electrolytes-when-you-need-them): Plain water is enough for ordinary days. Sodium, potassium, and magnesium matter more with heavy sweat, long endurance work, heat, vomiting, or diarrhoea. High-sodium packets are a poor default if you have high blood pressure or kidney disease.
+- [Tongkat Ali: what the trials actually show](https://www.supplipedia.com/guides/tongkat-ali): Small trials of standardised Eurycoma longifolia extract report stress, mood, or testosterone signals. Marketing claims run ahead of that file. Liver injury and heavy-metal contamination are real caveats.
 
 ## Supplements
 
@@ -124,6 +129,7 @@ Prefer primary sources linked from each page (NIH Office of Dietary Supplements,
 - [Spirulina](https://www.supplipedia.com/supplements/spirulina): Nutritious algae with a contamination problem that depends entirely on the producer. Evidence: limited.
 - [St John's Wort](https://www.supplipedia.com/supplements/st-johns-wort): Genuinely works for mild depression, and wrecks the metabolism of half the pharmacy. Evidence: moderate.
 - [Taurine](https://www.supplipedia.com/supplements/taurine): A 2024 meta-analysis found small drops in blood pressure, fasting glucose and triglycerides. It is not a longevity pill. Evidence: limited.
+- [Tongkat Ali](https://www.supplipedia.com/supplements/tongkat-ali): Small trials, mixed testosterone results, and a safety file that includes liver injury and contaminated products. Evidence: limited.
 - [Valerian Root](https://www.supplipedia.com/supplements/valerian): Smells awful, works inconsistently, interacts with sedatives. Evidence: weak.
 - [Vitamin A (retinol)](https://www.supplipedia.com/supplements/vitamin-a): Easy to overdose, especially if you stack a multivitamin with cod liver oil. Evidence: limited.
 - [Vitamin B12](https://www.supplipedia.com/supplements/vitamin-b12): Essential, and genuinely deficient in vegans, over-60s, and anyone on long-term metformin or acid blockers. Evidence: strong.

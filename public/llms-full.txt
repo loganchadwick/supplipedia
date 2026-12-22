@@ -480,6 +480,260 @@ Sources:
 - Collagen supplements for skin ageing, split by funding and quality: https://pubmed.ncbi.nlm.nih.gov/40324552/
 - GAIT trial: https://pubmed.ncbi.nlm.nih.gov/16495392/
 
+## Creatine for women
+
+URL: https://www.supplipedia.com/guides/creatine-for-women
+Last reviewed: 2026-12-22 (editorial, not clinical)
+Evidence: moderate
+
+Creatine monohydrate at 3–5 g a day is the same evidence-based dose for women as for men. The first kilos on the scale are usually water drawn into muscle, not fat. Strength and training quality improve when creatine is paired with resistance work. Cognitive and perimenopause findings are promising and still thinner than the sports literature. It is not a steroid, and it does not masculinise women.
+
+Verdict: If you lift, or you are losing strength with age, 3–5 g of creatine monohydrate a day is a reasonable, cheap trial. Skip the loading week if your stomach complains. Do not buy a “women’s creatine” blend for a different molecule. Talk to a clinician first if you are pregnant, breastfeeding, or have kidney disease.
+
+### Dose, form, and the loading question
+
+Creatine monohydrate is the form used in essentially every positive trial. The International Society of Sports Nutrition position stand treats 3–5 g a day as the practical maintenance dose. A loading week of about 20 g a day, split across the day, fills muscle stores faster. It is optional. Daily 3–5 g reaches the same end state in about four weeks, with less stomach upset.
+
+Women were under-represented in the early creatine literature, which is why the question still gets asked as if the molecule were male. A 2021 review of creatine across the female lifespan notes that women typically have lower endogenous creatine stores than men, and that the same monohydrate dose used in mixed or male trials is the dose studied in women. There is no separate “female creatine.” HCl, buffered, and gummy products cost more and have not beaten monohydrate.
+
+### Bloating, the scale, and body composition
+
+Creatine is osmotically active. Early supplementation can pull water into muscle, and the ISSN review describes a short-term fluid gain on the order of half a litre to a litre, tracking the early bump on the scale. A 2003 trial that included women found higher total body water after loading and maintenance, without a shift in how that water was split between the inside and outside of cells. That is not subcutaneous bloating in the diet-culture sense, and it is not fat gain.
+
+Longer training studies are mixed on whether total body water stays elevated once muscle mass itself has changed. The practical point is the same: a 1 kg jump in the first fortnight is a poor reason to stop. Waist measurement, how clothes fit, and strength in the gym are better readouts than the scale. If you need a weigh-in for a sport, know that creatine can move that number without changing body fat.
+
+### Strength, ageing, cognition, and safety
+
+The clearest benefit is the same as in men: more phosphocreatine, a few more high-quality repetitions, and, over weeks of resistance training, more strength and lean mass. A meta-analysis of creatine plus resistance training in adults with a mean age of 50 or older found greater gains in lean tissue and in chest-press and leg-press strength than training alone. That file includes women. Low daily doses around 1 g have not done the same job in postmenopausal trials; the studied range is still 3–5 g, sometimes higher in research protocols.
+
+Brain and menopause claims are a step behind the gym claims. A systematic review of creatine and cognition in healthy people found possible gains in short-term memory and reasoning, with conflicting results on other domains and little change in young adults. Perimenopause and menopause reviews treat creatine as a plausible support for muscle, and possibly bone when it is combined with lifting, not as a hormone therapy. Safety in healthy people is well described: creatine raises serum creatinine, a lab marker, without the kidney-function trials showing harm. Pregnancy and breastfeeding data are too thin for a casual yes. The hair-loss rumour is addressed separately in does creatine cause hair loss.
+
+### Frequently asked questions
+
+Q: How much creatine should a woman take?
+A: 3–5 g of creatine monohydrate a day. Loading is optional. There is no evidence-based women’s dose that differs from the dose used in the trials.
+
+Q: Does creatine make women bulky or bloated?
+A: It does not masculinise women. Early scale weight is often water held in muscle. Visible “bulk” from creatine alone is not what the trials show; strength and lean mass change when creatine is paired with resistance training.
+
+Q: Does creatine help in perimenopause or menopause?
+A: The better evidence is for muscle and strength when creatine is combined with resistance training in older adults, including women. Bone and cognition findings are emerging, not settled. Creatine is not a substitute for menopause care.
+
+Q: Is creatine safe for women?
+A: In healthy adults the safety record is strong, including trials that enrolled women. It raises serum creatinine without the kidney studies showing damage in healthy people. Avoid self-prescribing in pregnancy, breastfeeding, or kidney disease.
+
+Sources:
+- ISSN position stand: creatine supplementation: https://pubmed.ncbi.nlm.nih.gov/28615996/
+- Smith-Ryan — creatine supplementation in women’s health: https://pubmed.ncbi.nlm.nih.gov/33800439/
+- Creatine misconceptions — ISSN review: https://pubmed.ncbi.nlm.nih.gov/33557850/
+- Powers — creatine, body water, and fluid distribution: https://pubmed.ncbi.nlm.nih.gov/12937471/
+- Chilibeck — creatine and resistance training in older adults: https://pubmed.ncbi.nlm.nih.gov/29138605/
+- Avgerinos — creatine and cognition in healthy people: https://pubmed.ncbi.nlm.nih.gov/29704637/
+- Creatine and kidney function in healthy adults: https://pubmed.ncbi.nlm.nih.gov/31093808/
+
+## Iron forms compared
+
+URL: https://www.supplipedia.com/guides/iron-forms-compared
+Last reviewed: 2026-12-22 (editorial, not clinical)
+Evidence: strong
+
+Do not start iron because you are tired. Serum ferritin, read with the rest of an iron panel, is the usual first test, and inflammation can make ferritin look falsely reassuring. If a clinician has diagnosed iron deficiency, ferrous sulfate is the cheap, well-studied salt. Ferrous bisglycinate is a reasonable choice when sulfate upsets the gut. Heme iron polypeptide costs more and has not clearly outperformed ferrous salts in treatment trials. Alternate-day dosing absorbs more of each dose than daily dosing, because a dose raises hepcidin for about a day.
+
+Verdict: Get the blood test first. If you need iron, pick the form you will actually keep taking: sulfate if you tolerate it, bisglycinate if you do not. Take it away from coffee, tea, calcium, and zinc, and consider a source of vitamin C. Do not invent a daily high-dose regimen without a diagnosis — iron overload is real, and children can be poisoned by adult tablets.
+
+### Test before you swallow anything
+
+The NIH Office of Dietary Supplements notes that haemoglobin and haematocrit are common screens and are neither sensitive nor specific. Serum ferritin is the most efficient first look at iron stores. ODS cites a ferritin below 30 mcg/L as suggesting iron deficiency and below 10 mcg/L as suggesting iron-deficiency anaemia, with the caveat that inflammation can raise ferritin. A proper work-up often adds transferrin saturation and a clinical history: heavy periods, pregnancy, blood donation, gut disease, or a vegetarian diet.
+
+Iron is stored, not excreted in any useful way. People with hereditary haemochromatosis can overload. Men and postmenopausal women are not the usual iron-supplement customers. Fatigue has many causes. A bottle of iron is the wrong first move.
+
+### Sulfate, bisglycinate, and heme iron
+
+Supplemental iron is labelled as elemental iron, not as the weight of the salt. Ferrous sulfate is about 20 percent elemental iron and is the form used in most treatment trials. It works. It also commonly causes nausea, constipation, and black stools. Ferrous bisglycinate is an amino-acid chelate. In a pregnancy trial, 25 mg of iron as bisglycinate prevented iron deficiency about as well as 50 mg as sulfate, with fewer gastrointestinal complaints. A later comparison of low-dose prophylactic salts again found bisglycinate the gentlest of the three tested.
+
+Heme iron in meat is better absorbed than nonheme iron, and diet still matters. Supplemental heme iron polypeptide is a different product. ODS lists it among forms that might cause fewer gut effects. A 2024 meta-analysis of heme versus nonheme supplements found the evidence very uncertain, with a possible reduction in side effects and no reliable win on iron-status markers in most groups. After gastric bypass, one small trial found ferrous sulfate corrected iron deficiency and heme iron polypeptide did not. Paying more for heme is not the default.
+
+### Alternate-day dosing, vitamin C, and timing
+
+A dose of oral iron raises hepcidin, the hormone that blocks iron absorption, for about 24 hours. In iron-depleted women, 60 mg of iron as ferrous sulfate on alternate days produced higher fractional and total absorption than the same dose every day. A later study in women with iron-deficiency anaemia found the same pattern: absorption the day after a dose was substantially lower than absorption after a day off. Guidelines have not all caught up. If daily iron is what your clinician prescribed, follow that plan. If you are choosing a schedule with advice, alternate days are the better-absorption option.
+
+Take iron away from coffee, tea, calcium, zinc, and high-phytate meals. Vitamin C keeps nonheme iron in a more absorbable form; classic meal studies show a clear bump when ascorbic acid is present. Over a whole mixed diet the effect is smaller than in single-meal experiments, so vitamin C is a helper, not a substitute for treating deficiency. Keep iron four hours from levothyroxine. The adult upper level is 45 mg a day from food and supplements combined, set for gut effects; prescribed treatment doses are higher and belong with a diagnosis and follow-up bloods.
+
+### Frequently asked questions
+
+Q: Should I take iron if I feel tired?
+A: Not without a blood test. Ferritin and an iron panel tell you whether iron is the problem. Unnecessary iron stores up, and fatigue has many other causes.
+
+Q: Is ferrous bisglycinate better than ferrous sulfate?
+A: Sulfate is the cheap, proven salt. Bisglycinate is often easier on the stomach and can work at a lower elemental dose in prevention trials. “Better” usually means the one you can tolerate for long enough to refill stores.
+
+Q: Is heme iron better than ferrous sulfate?
+A: Heme iron from food is well absorbed. Supplemental heme iron polypeptide is expensive, and treatment trials have not shown it clearly beats ferrous sulfate. It is an option if salts fail, not the first bottle.
+
+Q: Should iron be taken every day or every other day?
+A: Alternate-day dosing absorbs more of each dose because hepcidin stays up for about a day after iron. Daily dosing is still widely prescribed. Ask the clinician who ordered the iron, and do not change a pregnancy or anaemia plan on your own.
+
+Sources:
+- NIH Office of Dietary Supplements — Iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/
+- Stoffel — consecutive versus alternate-day iron in iron-depleted women: https://pubmed.ncbi.nlm.nih.gov/29032957/
+- Alternate-day iron in women with iron-deficiency anaemia: https://pubmed.ncbi.nlm.nih.gov/31413088/
+- Ferrous bisglycinate versus sulfate in pregnancy: https://pubmed.ncbi.nlm.nih.gov/24152889/
+- Hallberg — ascorbic acid and nonheme iron absorption: https://pubmed.ncbi.nlm.nih.gov/3700141/
+- Cook and Reddy — vitamin C and iron absorption from a complete diet: https://pubmed.ncbi.nlm.nih.gov/11124756/
+- Heme versus non-heme iron supplements — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/39708071/
+- Ferrous sulfate versus heme iron polypeptide after gastric bypass: https://pubmed.ncbi.nlm.nih.gov/28779269/
+
+## Zinc for colds
+
+URL: https://www.supplipedia.com/guides/zinc-for-colds
+Last reviewed: 2026-12-22 (editorial, not clinical)
+Evidence: moderate
+
+If you try zinc for a cold, use acetate or gluconate lozenges, start soon after symptoms begin, and stop when the cold ends. A 2024 Cochrane review found zinc may shorten an ongoing cold, with low certainty, and found little or no preventive effect. Swallowed zinc tablets are not the same intervention as a lozenge dissolved in the mouth. The adult upper limit for zinc is 40 mg a day; chronic intakes above that deplete copper. Do not put zinc up the nose: intranasal products have been linked to lasting loss of smell.
+
+Verdict: A short course of zinc acetate or gluconate lozenges at the first sign of a cold is a reasonable experiment if you can tolerate the taste. Do not take high-dose zinc every day through the winter. Do not use zinc nasal sprays or gels. If you already take a daily zinc supplement, count it toward the 40 mg ceiling.
+
+### Lozenges versus swallowed pills
+
+The NIH Office of Dietary Supplements summarises the cold literature this way: zinc in lozenge or syrup form, started shortly after a cold begins, appears to shorten duration and does not reliably change severity. The proposed local action is ionic zinc in the mouth and throat, which is why a lozenge that dissolves slowly is the product used in the better-known trials. A swallowed tablet that never lingers in the oropharynx is a different exposure.
+
+Zinc acetate and zinc gluconate are the salts in those lozenge trials. A 2017 meta-analysis limited to placebo-controlled lozenge trials above 75 mg of zinc a day found colds about a third shorter, with acetate and gluconate performing similarly. Lozenges that also contain citric acid or other binders that lock zinc away are a known reason some products fail. Read the inactive ingredients, not just the milligrams.
+
+### How large the effect actually is
+
+The 2024 Cochrane review of zinc for prevention and treatment of the common cold included 34 trials and 8,526 people. For prevention, zinc made little or no difference. For treatment, colds lasted on average about two days less, with low certainty, and non-serious side effects such as bad taste and nausea were more common. ODS also cites that review. An earlier Cochrane review of zinc for colds was withdrawn in 2015 after errors were identified; it is not a source to lean on.
+
+Start early. ODS describes benefit when zinc is taken shortly after symptoms begin; the existing zinc entry on this site uses within 24 hours, which matches how the lozenge trials were run. Zinc does not replace rest, fluids, or medical care for breathing difficulty, chest pain, or a high fever that is not behaving like a cold. It is also not a daily immune vitamin. People who are zinc-deficient are a separate clinical problem.
+
+### The 40 mg ceiling, copper, and the nose
+
+The adult Tolerable Upper Intake Level for zinc from food and supplements is 40 mg a day. ODS set that ceiling because of copper. Intakes of 50 mg or more for weeks can block copper absorption, lower HDL cholesterol, and impair immune function. Acquired copper deficiency can look like anaemia that does not respond to iron, low white cells, or a spinal-cord syndrome. Cold-lozenge doses are high on purpose and are meant to last days, not months. Do not run a 75–100 mg lozenge regimen as a winter habit. See copper for what deficiency looks like.
+
+Intranasal zinc is a different product and a different risk. By 2009 the US Food and Drug Administration had more than 130 reports of anosmia — loss of smell, sometimes lasting — linked to certain zinc nasal gels and swabs, and it warned people not to use them. FDA later noted that oral zinc tablets and lozenges had not been implicated in those anosmia reports. If a product is sprayed or swabbed into the nose, skip it. Separate oral zinc from iron, calcium, and tetracycline or quinolone antibiotics, as described on the zinc entry.
+
+### Frequently asked questions
+
+Q: Do zinc lozenges shorten a cold?
+A: They may. Cochrane’s 2024 review found about a two-day reduction in duration, with low certainty, and more taste and nausea complaints. Start soon after symptoms begin, and use a lozenge, not a swallowed tablet.
+
+Q: Should I take zinc every day to prevent colds?
+A: The prevention evidence is weak: Cochrane found little or no reduction in the risk of catching a cold. Daily high-dose zinc also runs into the 40 mg upper limit and copper depletion.
+
+Q: What is the upper limit for zinc?
+A: 40 mg a day for adults, from food and supplements combined. Short cold-lozenge courses use higher daily amounts for a few days. That is not a licence for chronic high-dose zinc.
+
+Q: Is zinc nasal spray safe for colds?
+A: No. Intranasal zinc has been linked to long-lasting or permanent loss of smell. Use oral lozenges if you use zinc at all, and stop if you lose your sense of smell for any reason and seek care.
+
+Sources:
+- NIH Office of Dietary Supplements — Zinc: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
+- Cochrane 2024 — zinc for prevention and treatment of the common cold: https://pubmed.ncbi.nlm.nih.gov/38719213/
+- Hemilä — zinc acetate versus gluconate lozenges: https://pubmed.ncbi.nlm.nih.gov/28515951/
+- FDA — homeopathic drug products guidance, including intranasal zinc anosmia reports: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/homeopathic-drug-products-guidance-fda-staff-and-industry
+- NIH Office of Dietary Supplements — Copper: https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/
+
+## Electrolytes: when you actually need them
+
+URL: https://www.supplipedia.com/guides/electrolytes-when-you-need-them
+Last reviewed: 2026-12-22 (editorial, not clinical)
+Evidence: moderate
+
+For a normal day and a workout under about an hour, plain water and meals cover electrolyte needs. Sodium is the electrolyte you lose in sweat in meaningful amounts. Potassium and magnesium matter more as diet gaps and, for potassium, as losses in diarrhoea. Endurance sessions, heavy sweat, heat, and illness are the situations where a sodium-containing drink earns its place. High-sodium packets can push daily sodium well above the 2,300 mg chronic-disease reduction target, which is the wrong direction if you have high blood pressure or kidney disease.
+
+Verdict: Drink water unless you are sweating heavily for a long time, training in heat, or losing fluid through vomiting or diarrhoea. If you buy an electrolyte mix, read the sodium milligrams first. Do not use high-sodium sports packets as a daily wellness drink. Get potassium from food. People with kidney disease, or who take ACE inhibitors, ARBs, or potassium-sparing diuretics, should not improvise electrolyte supplements.
+
+### What sodium, potassium, and magnesium actually do
+
+Sodium is the main electrolyte in sweat and the main regulator of extracellular fluid, including plasma volume. The American College of Sports Medicine position stand on exercise and fluid replacement puts average sweat sodium around 35 mmol per litre, with a wide range, and notes that sweat potassium, calcium, and magnesium losses are much smaller. Potassium sits mostly inside cells and is abundant in fruit, vegetables, and dairy. The NIH Office of Dietary Supplements notes that most US adults fall short of potassium intake, and that higher potassium intake is linked to lower blood pressure — from food, not from high-dose pills.
+
+Magnesium is a different problem. The gap is usually diet, not a Tuesday spin class. The adult upper limit for magnesium from supplements is 350 mg a day because of diarrhoea. An electrolyte powder that also dumps magnesium oxide into the bottle is not a clever two-for-one. See which magnesium to take if the actual question is a magnesium supplement.
+
+### When water is enough, and when it is not
+
+ACSM’s practical line is to start exercise hydrated, drink to limit body-mass loss from sweat to less than about 2 percent, and replace remaining losses afterwards. For activity that is not prolonged, water plus a normal meal is enough. Sodium-containing drinks become more useful as sessions stretch, especially past an hour, in heat, or when sweat losses are large. Sweat rate and sweat sodium vary widely by person and sport; football and endurance athletes sit at the high end of measured sodium loss.
+
+Illness is the other clear case. WHO recommends oral rehydration salts — clean water, glucose, and salts including sodium and potassium — for diarrhoea, because stool losses take water and electrolytes with them. A sports drink is not the same formula as WHO ORS, and severe dehydration needs medical care. Vomiting, high fever, and inability to keep fluid down are not occasions for a flavoured sodium packet from a gym bag.
+
+### Reading a high-sodium packet, and who should not
+
+The National Academies set a chronic disease risk reduction intake for sodium at 2,300 mg a day for adults: intakes above that are the ones to reduce. Many “electrolyte” sticks are built for salty sweaters and list several hundred to 1,000 mg of sodium per serving. One packet can be a large fraction of a day’s sodium before breakfast. That can make sense after two hours in the heat. It is a poor daily habit for someone whose blood pressure is already high, or whose clinician has asked them to limit sodium.
+
+Potassium supplements in the US are typically capped at 99 mg per tablet because larger pharmaceutical doses have caused gut injury, and because high potassium can cause dangerous heart rhythms when kidneys cannot clear it. ODS warns that potassium salt substitutes and high-potassium products are a problem in kidney disease. ACE inhibitors, ARBs, and potassium-sparing diuretics raise the same issue. Magnesium is unsafe to add freely in kidney disease as well. If any of that applies, electrolyte products are a medication question, not a wellness aisle question.
+
+### Frequently asked questions
+
+Q: Do I need electrolytes if I just drink water?
+A: On an ordinary day, yes, water and meals are enough. Electrolyte drinks earn their keep with prolonged sweat, heat, endurance work, or fluid losses from illness.
+
+Q: Which electrolyte matters most in sweat?
+A: Sodium. Sweat potassium and magnesium losses are much smaller. That is why rehydration advice focuses on fluid plus sodium, not on megadose magnesium powders.
+
+Q: Are high-sodium electrolyte packets healthy?
+A: They are a tool for heavy sweat losses. They are not a health drink. Check the sodium milligrams against the 2,300 mg daily reduction target, especially if you have high blood pressure.
+
+Q: Who should be careful with electrolyte supplements?
+A: People with kidney disease, heart failure, or high blood pressure, and anyone taking ACE inhibitors, ARBs, or potassium-sparing diuretics. Potassium and magnesium can accumulate when kidneys cannot clear them.
+
+Sources:
+- ACSM position stand — exercise and fluid replacement: https://pubmed.ncbi.nlm.nih.gov/17277604/
+- Baker — sweat rate and sweat sodium norms by sport: https://pubmed.ncbi.nlm.nih.gov/31230518/
+- NIH Office of Dietary Supplements — Potassium: https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/
+- NIH Office of Dietary Supplements — Magnesium: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
+- National Academies — Dietary Reference Intakes for sodium and potassium: https://nap.nationalacademies.org/catalog/25353/dietary-reference-intakes-for-sodium-and-potassium
+- WHO — Diarrhoeal disease: https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease
+
+## Tongkat Ali: what the trials actually show
+
+URL: https://www.supplipedia.com/guides/tongkat-ali
+Last reviewed: 2026-12-22 (editorial, not clinical)
+Evidence: limited
+
+Tongkat ali (Eurycoma longifolia) is a Southeast Asian root sold for testosterone, libido, and stress. The human trials are small, short, and often use one branded water extract. Some studies report lower cortisol or higher testosterone; others, including a 12-week trial in healthy men, found no testosterone change versus placebo. That is not a proven testosterone therapy. Standardisation, liver injury reports, and heavy-metal contamination of some products are the safety issues that matter more than the marketing.
+
+Verdict: Do not buy tongkat ali expecting a reliable rise in testosterone or a treatment for low libido, infertility, or depression. If you still want to try it, use a labelled water extract with a known milligram dose, stop if you feel unwell, and skip it in pregnancy, breastfeeding, hormone-sensitive conditions, or liver disease. Get a product with third-party testing if you can: some tongkat ali preparations have failed heavy-metal limits.
+
+### Stress, cortisol, and the small human trials
+
+Tongkat ali is the root of Eurycoma longifolia. A 2013 placebo-controlled trial gave 200 mg a day of a standardised hot-water extract to 63 moderately stressed adults for four weeks. The extract group reported less tension, anger, and confusion, with lower salivary cortisol and higher salivary testosterone. That is one short trial, with industry-linked authorship, measuring hormones in saliva. It is a signal, not a treatment guideline for anxiety or burnout.
+
+Ashwagandha has a larger stress literature and its own liver warning; see ashwagandha versus rhodiola. Tongkat ali should not be stacked on ashwagandha “for cortisol.” There is no trial of that combination, and both botanicals already carry safety caveats.
+
+### Testosterone claims versus what was measured
+
+A 2012 randomised trial in 109 men aged 30–55 used 300 mg a day of a freeze-dried water extract for 12 weeks. Quality-of-life and some sexual-function scores improved. Total and free testosterone did not differ from placebo. That result is inconvenient for the “testosterone booster” label, and it is part of the actual file.
+
+A 2022 systematic review pooled five randomised trials and reported higher total testosterone with Eurycoma longifolia, with a stronger signal in men classed as hypogonadal. The authors still said more research is needed before clinical use. A 2023 review of purported testosterone boosters rated Eurycoma as possibly effective, which is a low bar. Extracts, doses, and assays differ. A rise in a lab number, when it happens, is not the same as treating diagnosed hypogonadism, which is a medical diagnosis.
+
+### Standardisation, liver injury, metals, and who should avoid it
+
+Trials that found anything used characterised water extracts, often 100–300 mg a day of a branded powder, not mystery root powder. A label that does not say the extract ratio or the daily milligrams is a guess. “200:1” on a tub is not a clinical dose.
+
+NIH LiverTox lists tongkat ali as a possible rare cause of clinically apparent liver injury, with the caveat that some cases involved bodybuilding products and possible unacknowledged steroid use. A 2024 case report described acute liver injury after tongkat ali. Stop the product and seek care for jaundice, dark urine, or severe fatigue. Separately, a Malaysian survey found mercury above the national limit in 26 percent of sampled tongkat ali hitam products. Lead and cadmium have also been measured in some supplements. Pregnancy, breastfeeding, children, hormone-sensitive cancers, and liver disease are reasons to skip it. Anyone on hormone therapy or with prostate disease should ask a clinician first.
+
+### Frequently asked questions
+
+Q: Does tongkat ali increase testosterone?
+A: Some small trials and one meta-analysis report higher total testosterone. A 12-week trial in healthy men found no difference from placebo. It is not a proven treatment for low testosterone.
+
+Q: Does tongkat ali lower cortisol or help stress?
+A: One four-week trial in moderately stressed adults reported lower salivary cortisol and better mood scores. That is thin evidence, not a substitute for care for an anxiety disorder.
+
+Q: Is tongkat ali safe for the liver?
+A: Short trials usually found no liver-enzyme signal. Isolated liver-injury cases exist, and LiverTox rates it a possible rare cause. Avoid it if you already have liver disease, and stop it if you become jaundiced or unwell.
+
+Q: Who should not take tongkat ali?
+A: People who are pregnant or breastfeeding, children, anyone with liver disease or a hormone-sensitive cancer, and anyone who cannot get a product with credible identity and contaminant testing. Ask a clinician if you take hormone therapy.
+
+Sources:
+- Talbott — tongkat ali, stress hormones, and mood: https://pubmed.ncbi.nlm.nih.gov/23705671/
+- Ismail — Eurycoma longifolia in men, 12-week RCT: https://pubmed.ncbi.nlm.nih.gov/23243445/
+- Leisegang — Eurycoma longifolia and testosterone meta-analysis: https://pubmed.ncbi.nlm.nih.gov/36013514/
+- Testosterone boosters — systematic review: https://pubmed.ncbi.nlm.nih.gov/37697053/
+- Natural Standard — tongkat ali evidence review: https://pubmed.ncbi.nlm.nih.gov/23419023/
+- LiverTox — Tongkat Ali: https://www.ncbi.nlm.nih.gov/books/NBK609015/
+- Tongkat ali-associated liver injury — case report: https://pubmed.ncbi.nlm.nih.gov/38646387/
+- Mercury contamination in tongkat Ali hitam products: https://pubmed.ncbi.nlm.nih.gov/16567029/
+
 ## Vitamin D3
 
 URL: https://www.supplipedia.com/supplements/vitamin-d3
@@ -2363,4 +2617,27 @@ Side effects: Fish-oil side effects — reflux, a bad taste, loose stools — ca
 Sources:
 - NIH Office of Dietary Supplements — Omega-3 Fatty Acids: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
 - Conversion of ALA to EPA and DHA: https://pubmed.ncbi.nlm.nih.gov/16828546/
+
+## Tongkat Ali
+
+URL: https://www.supplipedia.com/supplements/tongkat-ali
+Category: Herbs & botanicals
+Also sold as: Eurycoma longifolia, Longjack, Malaysian ginseng
+Evidence: limited
+Usual dose: 200–400 mg (Standardised water extract; trials often used 200–300 mg a day)
+
+Small trials, mixed testosterone results, and a safety file that includes liver injury and contaminated products.
+
+Verdict: Skip it if you want a reliable testosterone therapy. The human trials are small, often use one branded water extract, and do not all find a hormone change. Liver injury has been reported, and some products have failed heavy-metal limits.
+
+A four-week trial in stressed adults reported lower salivary cortisol and higher salivary testosterone with 200 mg of a standardised water extract. A 12-week trial in healthy men found better quality-of-life scores and no testosterone difference versus placebo. A 2022 meta-analysis pooled a testosterone rise across five randomised trials and still called for more research. That is a limited file, not a proven endocrine treatment.
+
+Side effects: Isolated liver-injury cases have been reported. Some tongkat ali products have contained mercury or other heavy metals above permitted limits. Avoid in pregnancy, breastfeeding, liver disease, and hormone-sensitive conditions.
+
+Sources:
+- Talbott — tongkat ali, stress hormones, and mood: https://pubmed.ncbi.nlm.nih.gov/23705671/
+- Ismail — Eurycoma longifolia 12-week RCT in men: https://pubmed.ncbi.nlm.nih.gov/23243445/
+- Eurycoma longifolia and testosterone — systematic review: https://pubmed.ncbi.nlm.nih.gov/36013514/
+- LiverTox — Tongkat Ali: https://www.ncbi.nlm.nih.gov/books/NBK609015/
+- Mercury contamination in tongkat Ali hitam products: https://pubmed.ncbi.nlm.nih.gov/16567029/
 

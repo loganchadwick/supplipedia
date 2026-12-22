@@ -4,6 +4,7 @@ import { SUPPLEMENTS, CATEGORY_LABELS } from "@/data/supplements";
 import { CATEGORY_STYLE, CategoryMark } from "@/components/CategoryMark";
 import { EvidenceMeter } from "@/components/Severity";
 import type { Category } from "@/lib/types";
+import { SHARE_IMAGES } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Every supplement, A–Z",
@@ -16,6 +17,11 @@ export const metadata: Metadata = {
       "Plain verdicts on every supplement we cover — what the trials found, which form to buy, and whether it is worth taking.",
     url: "/supplements",
     type: "website",
+    images: SHARE_IMAGES,
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: SHARE_IMAGES,
   },
 };
 

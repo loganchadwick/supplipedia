@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Newsreader, Source_Sans_3 } from "next/font/google";
 import Link from "next/link";
+import { Analytics } from "@vercel/analytics/next";
 import { Sprig } from "@/components/CategoryMark";
 import { JsonLd } from "@/components/JsonLd";
-import { organizationGraph } from "@/lib/seo";
+import { organizationGraph, SHARE_IMAGES } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -36,12 +37,14 @@ export const metadata: Metadata = {
     title: "What actually works, and what to skip",
     description:
       "An independent supplement reference. A verdict on each one, the studied dose, which form to buy, and what it interacts with.",
+    images: SHARE_IMAGES,
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Supplipedia — what actually works, and what to skip",
     description:
       "An independent supplement reference. A straight verdict on each one, the dose that was actually studied, which form to buy, and what it interacts with.",
+    images: SHARE_IMAGES,
   },
   // Public reference pages are indexable. The stack checker sets its own
   // noindex in app/stack-checker/page.tsx, and app/robots.ts disallows that
@@ -179,6 +182,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );

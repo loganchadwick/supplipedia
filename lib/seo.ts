@@ -11,6 +11,16 @@ export const EDITORIAL_DATE = "2026-12-16";
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const SITE_ID = `${SITE_URL}/#website`;
 
+/** Default Open Graph / Twitter share image. 1200×630 PNG in /public. */
+export const SHARE_IMAGE = {
+  url: "/og-image.png",
+  width: 1200,
+  height: 630,
+  alt: "Supplipedia — Evidence-Based Supplement Reference",
+} as const;
+
+export const SHARE_IMAGES = [SHARE_IMAGE];
+
 export const MEDICAL_DISCLAIMER =
   "Supplipedia is a reference compiled from published sources. It is not medical advice, a diagnosis, or a treatment plan, and it does not know your medications, kidney or liver function, pregnancy status, or lab results. Do not start, stop, or combine supplements with prescription drugs without a pharmacist or doctor. Do not stop a prescribed medicine because of something you read here.";
 

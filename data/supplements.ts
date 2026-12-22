@@ -2568,6 +2568,62 @@ export const SUPPLEMENTS: Supplement[] = [
     ],
     buyKeys: [],
   },
+  {
+    slug: "tongkat-ali",
+    name: "Tongkat Ali",
+    aka: ["Eurycoma longifolia", "Longjack", "Malaysian ginseng"],
+    category: "herb",
+    summary:
+      "Small trials, mixed testosterone results, and a safety file that includes liver injury and contaminated products.",
+    verdict:
+      "Skip it if you want a reliable testosterone therapy. The human trials are small, often use one branded water extract, and do not all find a hormone change. Liver injury has been reported, and some products have failed heavy-metal limits.",
+    evidence: "limited",
+    evidenceNote:
+      "A four-week trial in stressed adults reported lower salivary cortisol and higher salivary testosterone with 200 mg of a standardised water extract. A 12-week trial in healthy men found better quality-of-life scores and no testosterone difference versus placebo. A 2022 meta-analysis pooled a testosterone rise across five randomised trials and still called for more research. That is a limited file, not a proven endocrine treatment.",
+    dose: {
+      low: 200,
+      high: 400,
+      unit: "mg",
+      typical: 200,
+      note: "Standardised water extract; trials often used 200–300 mg a day",
+    },
+    timing: "morning",
+    timingNote: "Morning, with food. Do not stack it with other hormone-active herbs.",
+    food: "better",
+    flags: ["hormonal", "hepatotoxic-risk"],
+    reviewed: "2026-12-22",
+    sideEffects:
+      "Isolated liver-injury cases have been reported. Some tongkat ali products have contained mercury or other heavy metals above permitted limits. Avoid in pregnancy, breastfeeding, liver disease, and hormone-sensitive conditions.",
+    related: ["ashwagandha", "maca", "fenugreek"],
+    citations: [
+      pubmed(
+        "23705671",
+        "Talbott — tongkat ali, stress hormones, and mood",
+        "200 mg/day for 4 weeks; cortisol and mood signals",
+      ),
+      pubmed(
+        "23243445",
+        "Ismail — Eurycoma longifolia 12-week RCT in men",
+        "Sexual and quality-of-life scores; testosterone unchanged versus placebo",
+      ),
+      pubmed(
+        "36013514",
+        "Eurycoma longifolia and testosterone — systematic review",
+        "Pooled testosterone rise; authors call for more research",
+      ),
+      {
+        label: "LiverTox — Tongkat Ali",
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK609015/",
+        supports: "Possible rare cause of clinically apparent liver injury",
+      },
+      pubmed(
+        "16567029",
+        "Mercury contamination in tongkat Ali hitam products",
+        "26% of sampled products exceeded the Malaysian mercury limit",
+      ),
+    ],
+    buyKeys: [],
+  },
 ];
 
 export const BY_SLUG: Record<string, Supplement> = Object.fromEntries(
