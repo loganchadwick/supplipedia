@@ -18,6 +18,8 @@ interface HitSeed {
   user_agent?: string | null;
   asn?: number | null;
   as_organization?: string | null;
+  country?: string | null;
+  city?: string | null;
   status_code?: number;
   content_type?: string;
 }
@@ -354,6 +356,78 @@ describe("dashboard numbers", () => {
       people.botNames.some((row) => row.name === "Hosting network"),
       true,
     );
+  });
+
+  it("reclassifies stored rapid page bursts on a home ISP", async () => {
+    const coxUa =
+      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36";
+    const burstPaths = [
+      "/",
+      "/supplements",
+      "/guides",
+      "/how-we-rate",
+      "/disclosure",
+      "/supplements/creatine",
+      "/supplements/vitamin-d3",
+      "/supplements/magnesium-glycinate",
+    ];
+    const env = mockEnv({
+      hits: [
+        ...hits,
+        {
+          created_at: "2026-12-22 18:20:00",
+          path: "/supplements/fish-oil",
+          visitor_id: "33333333-3333-4333-8333-333333333333",
+          referrer_source: "google",
+          referrer_host: "www.google.com",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent:
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+          asn: 7922,
+          as_organization: "Comcast Cable Communications, LLC",
+          country: "US",
+          city: "Seattle",
+        },
+        ...burstPaths.map((path, index) => ({
+          created_at: index === 0 ? "2026-12-22 18:31:58" : "2026-12-22 18:32:00",
+          path,
+          visitor_id: null,
+          referrer_source: index === 0 ? "direct" : "internal",
+          referrer_host: index === 0 ? "" : "www.supplipedia.com",
+          is_ai_referral: 0,
+          traffic_class: "human",
+          is_bot: 0,
+          bot_family: "",
+          bot_name: null,
+          user_agent: coxUa,
+          asn: 22773,
+          as_organization: "TODAY Communication Co., Ltd",
+          country: "US",
+          city: "Charleston",
+        })),
+      ],
+      clicks,
+    });
+    const people = await loadDashboard(
+      env.DB,
+      { range: "today", humansOnly: true },
+      new Date("2026-12-22T20:00:00Z"),
+    );
+    assert.equal(people.totals.pageViews, 3);
+    assert.equal(people.audience.people, 3);
+    assert.equal(
+      people.botNames.some((row) => row.name === "Rapid page burst"),
+      true,
+    );
+    assert.equal(
+      people.referrers.some((row) => row.name === "No referring site"),
+      true,
+    );
+    assert.equal(people.totals.clicks, 1);
   });
 
   it("can include bots in traffic and clicks", async () => {

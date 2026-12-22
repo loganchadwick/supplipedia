@@ -1,3 +1,5 @@
+import { burstIndexes, parseHitTime } from "./burst.ts";
+import { hasImpossibleBrowserVersion } from "./browser.ts";
 import { looksAutomatedVisit } from "./hosting.ts";
 
 export type DateRange = "today" | "7d" | "30d" | "all";
@@ -109,6 +111,8 @@ interface HitRow {
   user_agent: string | null;
   asn: number | null;
   as_organization: string | null;
+  country: string | null;
+  city: string | null;
 }
 
 interface ClickEventRow {
@@ -251,6 +255,24 @@ function sourceLabel(source: string | null, host: string): string {
   return "No referring site";
 }
 
+function automatedBotName(row: HitRow): string {
+  if (row.bot_name?.trim()) return row.bot_name.trim();
+  if (hasImpossibleBrowserVersion(row.user_agent, new Date(parseHitTime(row.created_at)))) {
+    return "Impossible browser version";
+  }
+  return "Hosting network";
+}
+
+function markBot(row: HitRow, botName: string): HitRow {
+  return {
+    ...row,
+    traffic_class: "suspected_bot",
+    is_bot: 1,
+    bot_family: row.bot_family || "browser_automation",
+    bot_name: botName,
+  };
+}
+
 function effectiveHit(row: HitRow): HitRow {
   if (row.traffic_class !== "human") return row;
   if (
@@ -258,17 +280,34 @@ function effectiveHit(row: HitRow): HitRow {
       userAgent: row.user_agent,
       asOrganization: row.as_organization,
       asn: row.asn,
+      at: new Date(parseHitTime(row.created_at)),
     })
   ) {
     return row;
   }
-  return {
-    ...row,
-    traffic_class: "suspected_bot",
-    is_bot: 1,
-    bot_family: row.bot_family || "browser_automation",
-    bot_name: row.bot_name?.trim() || "Hosting network",
-  };
+  return markBot(row, automatedBotName(row));
+}
+
+function applyBurstRule(rows: HitRow[]): HitRow[] {
+  const humanIndexes = rows
+    .map((row, index) => (row.traffic_class === "human" ? index : -1))
+    .filter((index) => index >= 0);
+  const flagged = burstIndexes(
+    humanIndexes.map((index) => ({
+      createdAt: rows[index].created_at,
+      path: rows[index].path,
+      userAgent: rows[index].user_agent,
+      asn: rows[index].asn,
+      country: rows[index].country,
+      city: rows[index].city,
+    })),
+  );
+  if (flagged.size === 0) return rows;
+  return rows.map((row, index) => {
+    const humanOffset = humanIndexes.indexOf(index);
+    if (humanOffset === -1 || !flagged.has(humanOffset)) return row;
+    return markBot(row, row.bot_name?.trim() || "Rapid page burst");
+  });
 }
 
 function clickKindLabel(kind: string): string {
@@ -294,7 +333,7 @@ async function loadHits(
   const sql = startUtc
     ? `SELECT created_at, path, visitor_id, referrer_source, referrer_host,
               is_ai_referral, traffic_class, is_bot, bot_family, bot_name,
-              user_agent, asn, as_organization
+              user_agent, asn, as_organization, country, city
        FROM page_hits
        WHERE created_at >= ? AND created_at < ?
          AND path NOT LIKE '/admin%'
@@ -303,7 +342,7 @@ async function loadHits(
          AND content_type LIKE '%text/html%'`
     : `SELECT created_at, path, visitor_id, referrer_source, referrer_host,
               is_ai_referral, traffic_class, is_bot, bot_family, bot_name,
-              user_agent, asn, as_organization
+              user_agent, asn, as_organization, country, city
        FROM page_hits
        WHERE created_at < ?
          AND path NOT LIKE '/admin%'
@@ -365,7 +404,7 @@ export async function loadDashboard(
     loadHits(db, bounds.startUtc, bounds.endUtc),
     loadClicks(db, bounds.startUtc, bounds.endUtc),
   ]);
-  const pageHits = storedHits.map(effectiveHit);
+  const pageHits = applyBurstRule(storedHits.map(effectiveHit));
   const allHits = pageHits;
 
   const viewsByDay = new Map<string, number>();

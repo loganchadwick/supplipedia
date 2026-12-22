@@ -1,3 +1,5 @@
+import { hasImpossibleBrowserVersion } from "./browser.ts";
+
 /**
  * Conservative hosting / cloud / datacenter detection.
  *
@@ -94,9 +96,11 @@ export function looksAutomatedVisit(input: {
   userAgent?: string | null;
   asOrganization?: string | null;
   asn?: number | null;
+  at?: Date;
 }): boolean {
   return (
     isScannerUserAgent(input.userAgent) ||
-    isHostingNetwork(input.asOrganization, input.asn)
+    isHostingNetwork(input.asOrganization, input.asn) ||
+    hasImpossibleBrowserVersion(input.userAgent, input.at)
   );
 }

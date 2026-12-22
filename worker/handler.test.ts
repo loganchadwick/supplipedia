@@ -33,6 +33,10 @@ function mockEnv(options: {
                 recorded.push({ sql, args });
                 return { success: true };
               },
+              async all() {
+                if (options.failDb) throw new Error("d1 unavailable");
+                return { results: [] };
+              },
             };
           },
         };
@@ -94,6 +98,70 @@ describe("worker fetch", () => {
     assert.equal(response.status, 200);
     await flush(waits);
     assert.equal(recorded.length, 0);
+  });
+
+  it("stores a rapid multi-page burst as a suspected bot", async () => {
+    const recorded: Recorded[] = [];
+    const waits: Promise<unknown>[] = [];
+    const now = new Date().toISOString().slice(0, 19).replace("T", " ");
+    const recent = [
+      "/",
+      "/supplements",
+      "/guides",
+      "/how-we-rate",
+    ].map((path) => ({
+      created_at: now,
+      path,
+      user_agent:
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+      asn: 22773,
+      country: "US",
+      city: "Charleston",
+    }));
+    const env: AnalyticsEnv = {
+      ASSETS: {
+        fetch: async () =>
+          new Response("<html>ok</html>", {
+            status: 200,
+            headers: { "content-type": "text/html; charset=utf-8" },
+          }),
+      } as unknown as Fetcher,
+      DB: {
+        prepare(sql: string) {
+          return {
+            bind(...args: unknown[]) {
+              return {
+                async run() {
+                  recorded.push({ sql, args });
+                  return { success: true };
+                },
+                async all() {
+                  if (sql.includes("FROM page_hits")) return { results: recent };
+                  return { results: [] };
+                },
+              };
+            },
+          };
+        },
+      } as unknown as D1Database,
+    };
+    const request = new Request("https://www.supplipedia.com/disclosure", {
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+      },
+    });
+    Object.defineProperty(request, "cf", {
+      value: { asn: 22773, country: "US", city: "Charleston" },
+    });
+    const response = await worker.fetch(request, env, mockCtx(waits));
+    assert.equal(response.status, 200);
+    await flush(waits);
+    const insert = recorded.find((row) => row.sql.includes("INSERT INTO page_hits"));
+    assert.ok(insert);
+    assert.equal(insert?.args[13], 1);
+    assert.equal(insert?.args[16], "suspected_bot");
+    assert.equal(insert?.args[17], "rapid_page_burst");
   });
 
   it("still returns the page when D1 logging fails", async () => {
