@@ -1,3 +1,4 @@
+import { hasImpossibleBrowserVersion } from "./browser.ts";
 import { isHostingNetwork, isScannerUserAgent } from "./hosting.ts";
 
 /**
@@ -309,6 +310,13 @@ export function classifyTraffic(
   }
   if (isHostingNetwork(cf.asOrganization, cf.asn)) {
     return finish("suspected_bot", "hosting_network", "browser_automation");
+  }
+  if (hasImpossibleBrowserVersion(ua)) {
+    return finish(
+      "suspected_bot",
+      "impossible_browser_version",
+      "browser_automation",
+    );
   }
 
   const browser = BROWSER_UA.test(ua);

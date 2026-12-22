@@ -200,6 +200,34 @@ describe("classifyTraffic", () => {
     assert.equal(evidence.trafficClass, "internal_test");
   });
 
+  it("keeps Chrome 157 as human because that version exists", () => {
+    const evidence = classifyTraffic(
+      request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+        },
+        cf: { asn: 139879, asOrganization: "National Wimax/IMS environment" },
+      }),
+    );
+    assert.equal(evidence.trafficClass, "human");
+  });
+
+  it("labels an impossible Chrome version as a suspected bot", () => {
+    const evidence = classifyTraffic(
+      request("https://www.supplipedia.com/", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/999.0.0.0 Safari/537.36",
+        },
+        cf: { asn: 7922, asOrganization: "Comcast Cable Communications, LLC" },
+      }),
+    );
+    assert.equal(evidence.trafficClass, "suspected_bot");
+    assert.equal(evidence.trafficReason, "impossible_browser_version");
+    assert.equal(evidence.isBot, true);
+  });
+
   it("uses a low Cloudflare bot score as suspected_bot", () => {
     const evidence = classifyTraffic(
       request("https://www.supplipedia.com/", {

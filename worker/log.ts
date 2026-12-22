@@ -1,3 +1,4 @@
+import { isBurstWithHistory, type BurstHit } from "./burst.ts";
 import {
   cfField,
   classifyReferrer,
@@ -20,6 +21,92 @@ const MAX_QUERY = 500;
 function clip(value: string | null | undefined, max: number): string | null {
   if (!value) return null;
   return value.length > max ? value.slice(0, max) : value;
+}
+
+function sqliteUtc(date: Date): string {
+  return date.toISOString().slice(0, 19).replace("T", " ");
+}
+
+function burstEvidence(evidence: TrafficEvidence): TrafficEvidence {
+  return {
+    ...evidence,
+    trafficClass: "suspected_bot",
+    trafficReason: "rapid_page_burst",
+    botFamily: evidence.botFamily || "browser_automation",
+    isBot: true,
+  };
+}
+
+async function recentBurstHits(
+  db: D1Database,
+  userAgent: string,
+  sinceUtc: string,
+): Promise<BurstHit[]> {
+  const result = await db
+    .prepare(
+      `SELECT created_at, path, user_agent, asn, country, city
+       FROM page_hits
+       WHERE created_at >= ?
+         AND user_agent = ?
+         AND status_code = 200
+         AND content_type LIKE '%text/html%'`,
+    )
+    .bind(sinceUtc, userAgent)
+    .all<{
+      created_at: string;
+      path: string;
+      user_agent: string | null;
+      asn: number | null;
+      country: string | null;
+      city: string | null;
+    }>();
+  return (result.results ?? []).map((row) => ({
+    createdAt: row.created_at,
+    path: row.path,
+    userAgent: row.user_agent,
+    asn: row.asn,
+    country: row.country,
+    city: row.city,
+  }));
+}
+
+async function classifyLoggedHit(
+  db: D1Database,
+  request: Request,
+  path: string,
+): Promise<TrafficEvidence> {
+  const evidence = classifyTraffic(request);
+  if (evidence.isBot || evidence.trafficClass !== "human") return evidence;
+  const userAgent = request.headers.get("User-Agent") || "";
+  if (!userAgent) return evidence;
+  try {
+    const now = new Date();
+    const cf = readCf(request);
+    const recent = await recentBurstHits(
+      db,
+      userAgent,
+      sqliteUtc(new Date(now.getTime() - 5_000)),
+    );
+    if (
+      isBurstWithHistory(
+        {
+          createdAt: sqliteUtc(now),
+          path,
+          userAgent,
+          asn: typeof cf.asn === "number" ? cf.asn : null,
+          country: cf.country ?? null,
+          city: cf.city ?? null,
+        },
+        recent,
+      )
+    ) {
+      return burstEvidence(evidence);
+    }
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    console.error(JSON.stringify({ message: "burst_lookup_failed", error: message }));
+  }
+  return evidence;
 }
 
 async function upsertDailyCount(
@@ -50,7 +137,7 @@ export async function logPageHit(
   visitorId: string | null = null,
 ): Promise<void> {
   const url = new URL(request.url);
-  const evidence = classifyTraffic(request);
+  const evidence = await classifyLoggedHit(env.DB, request, url.pathname);
   const referral = classifyReferrer(url, request.headers.get("Referer"));
   const cf = readCf(request);
   const contentType = response.headers.get("content-type");
