@@ -76,13 +76,13 @@ describe("worker fetch", () => {
     assert.equal(response.status, 200);
     assert.equal(await response.text(), "<html>ok</html>");
     await flush(waits);
-    assert.equal(recorded.length, 2);
+    assert.equal(recorded.length, 1);
     assert.match(recorded[0].sql, /INSERT INTO page_hits/);
     assert.equal(recorded[0].args[1], "/supplements/magnesium");
     assert.equal(recorded[0].args[7], "chatgpt");
     assert.equal(recorded[0].args[8], 1);
     assert.equal(recorded[0].args[16], "human");
-    assert.match(recorded[1].sql, /INSERT INTO bot_daily_counts/);
+    assert.equal(recorded[0].args.length, 28);
   });
 
   it("stores a first no-referrer page as unidentified until the visit continues", async () => {
@@ -385,11 +385,11 @@ describe("POST /api/event", () => {
     );
     assert.equal(response.status, 204);
     await flush(waits);
-    assert.equal(recorded.length, 2);
+    assert.equal(recorded.length, 1);
     assert.match(recorded[0].sql, /INSERT INTO click_events/);
     assert.equal(recorded[0].args[0], "outbound_click");
-    assert.match(recorded[1].sql, /INSERT INTO bot_daily_counts/);
-    assert.equal(recorded[1].args[0], "click");
+    assert.equal(recorded[0].args[14], "visitor-1");
+    assert.equal(recorded[0].args[15], "visit-1");
   });
 
   it("rejects cross-origin posts", async () => {
@@ -461,7 +461,7 @@ describe("POST /api/event", () => {
     );
     assert.equal(response.status, 204);
     await flush(waits);
-    assert.equal(recorded.length, 2);
+    assert.equal(recorded.length, 1);
   });
 
   it("rejects oversized or invalid payloads", async () => {

@@ -48,6 +48,14 @@ HTML pages plus `/llms.txt`, `/llms-full.txt`, `/sitemap.xml` and
 The same Worker serves a private owner dashboard at `/admin`. That path
 is password-protected with the Cloudflare secret `ADMIN_PASSWORD`, marked
 noindex, and disallowed in robots.txt. It is not linked from the site.
+The dashboard keeps every page-hit row, including visitor ID, bot status,
+referrer, and time on each page. It does not roll visits up into daily
+tallies only.
+
+Each `page_hits` insert writes one table row, one `sqlite_sequence` row,
+and one row per remaining index. Production still has unused indexes from
+the first schema; apply `migrations/0002_drop_unused_indexes.sql` to drop
+those unused indexes. Do not delete analytics rows.
 
 ```bash
 npm run build      # emits out/

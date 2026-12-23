@@ -168,9 +168,13 @@ describe("admin dashboard access", () => {
     );
     assert.equal(page.status, 200);
     const html = await page.text();
-    assert.match(html, /Show people only/);
+    assert.match(html, /Overview/);
+    assert.match(html, /Visitors/);
+    assert.match(html, /Sources/);
+    assert.match(html, /Traffic quality/);
     assert.match(html, /Link clicks/);
     assert.match(html, /Pacific Time/);
+    assert.match(html, /Primary traffic/);
 
     const summary = await worker.fetch(
       new Request(
@@ -298,6 +302,11 @@ describe("dashboard numbers", () => {
       data.referrers.some((row) => row.name === "Direct or unknown"),
       false,
     );
+    assert.equal(data.visits.length, 1);
+    assert.equal(data.visits[0]?.visitorId, "11111111-1111-4111-8111-111111111111");
+    assert.equal(data.visits[0]?.source, "ChatGPT");
+    assert.equal(data.visits[0]?.pages[0]?.durationSeconds, 300);
+    assert.equal(data.visits[0]?.isBot, false);
   });
 
   it("reclassifies stored hosting-network hits at read time", async () => {

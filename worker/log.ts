@@ -14,7 +14,6 @@ import {
   type IsolatedHit,
 } from "./isolated.ts";
 import { isInternalCheckHit } from "./internal-checks.ts";
-import { dailyCountKind } from "./paths.ts";
 
 export interface AnalyticsEnv {
   DB: D1Database;
@@ -280,27 +279,6 @@ async function classifyLoggedHit(
   return evidence;
 }
 
-async function upsertDailyCount(
-  db: D1Database,
-  kind: string,
-  evidence: TrafficEvidence,
-): Promise<void> {
-  await db
-    .prepare(
-      `INSERT INTO bot_daily_counts (day, kind, traffic_class, bot_family, bot_name, requests)
-       VALUES (date('now'), ?, ?, ?, ?, 1)
-       ON CONFLICT(day, kind, traffic_class, bot_family, bot_name)
-       DO UPDATE SET requests = requests + 1`,
-    )
-    .bind(
-      kind,
-      evidence.trafficClass,
-      evidence.botFamily,
-      evidence.botName || "",
-    )
-    .run();
-}
-
 export async function logPageHit(
   env: AnalyticsEnv,
   request: Request,
@@ -358,12 +336,6 @@ export async function logPageHit(
       clip(contentType, 200),
     )
     .run();
-
-  await upsertDailyCount(
-    env.DB,
-    dailyCountKind(evidence.isBot, url.pathname),
-    evidence,
-  );
 }
 
 export async function logClickEvent(
@@ -412,8 +384,6 @@ export async function logClickEvent(
       clip(payload.visitId, 80),
     )
     .run();
-
-  await upsertDailyCount(env.DB, "click", evidence);
 }
 
 export async function safeLog(

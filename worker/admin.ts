@@ -12,8 +12,11 @@ import {
 } from "./admin-auth.ts";
 import {
   loadDashboard,
+  parseDay,
   parseHumansOnly,
   parseRange,
+  parseTab,
+  parseTraffic,
 } from "./admin-data.ts";
 import {
   dashboardPage,
@@ -102,15 +105,31 @@ export async function handleAdmin(
     });
   }
 
+  const traffic = parseTraffic(
+    url.searchParams.get("traffic"),
+    url.searchParams.get("humans"),
+  );
+  const startDay = parseDay(url.searchParams.get("from"));
+  const endDay = parseDay(url.searchParams.get("to"));
+  const query = {
+    range: parseRange(url.searchParams.get("range")),
+    humansOnly: traffic !== "all" && parseHumansOnly(url.searchParams.get("humans")),
+    tab: parseTab(url.searchParams.get("tab")),
+    traffic,
+    startDay,
+    endDay,
+  };
+  if (traffic === "all") query.humansOnly = false;
+  if (startDay && endDay && !url.searchParams.get("range")) {
+    query.range = "all";
+  }
+
   if (path === "/admin/api/summary") {
     if (!signedIn) return jsonResponse({ error: "Sign in required" }, 401);
     if (request.method !== "GET") {
       return jsonResponse({ error: "Method not allowed" }, 405);
     }
-    const data = await loadDashboard(env.DB, {
-      range: parseRange(url.searchParams.get("range")),
-      humansOnly: parseHumansOnly(url.searchParams.get("humans")),
-    });
+    const data = await loadDashboard(env.DB, query);
     return jsonResponse(data);
   }
 
@@ -119,7 +138,8 @@ export async function handleAdmin(
       return new Response("Method Not Allowed", { status: 405 });
     }
     if (!signedIn) return loginPage({ configured });
-    return dashboardPage();
+    const data = await loadDashboard(env.DB, query);
+    return dashboardPage(data);
   }
 
   return new Response("Not Found", {

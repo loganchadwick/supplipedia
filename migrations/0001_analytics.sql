@@ -38,12 +38,11 @@ CREATE TABLE IF NOT EXISTS page_hits (
   content_type TEXT
 );
 
+-- Only indexes used by Worker reads. Extra indexes multiply D1 rows written
+-- on every INSERT. See migrations/0002_drop_unused_indexes.sql for databases
+-- that already have the unused indexes.
 CREATE INDEX IF NOT EXISTS page_hits_created_at ON page_hits(created_at);
 CREATE INDEX IF NOT EXISTS page_hits_path ON page_hits(path);
-CREATE INDEX IF NOT EXISTS page_hits_is_bot ON page_hits(is_bot);
-CREATE INDEX IF NOT EXISTS page_hits_bot_name ON page_hits(bot_name);
-CREATE INDEX IF NOT EXISTS page_hits_traffic_class ON page_hits(traffic_class);
-CREATE INDEX IF NOT EXISTS page_hits_referrer_host ON page_hits(referrer_host);
 
 CREATE TABLE IF NOT EXISTS click_events (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -67,10 +66,6 @@ CREATE TABLE IF NOT EXISTS click_events (
 );
 
 CREATE INDEX IF NOT EXISTS click_events_created_at ON click_events(created_at);
-CREATE INDEX IF NOT EXISTS click_events_event_type ON click_events(event_type);
-CREATE INDEX IF NOT EXISTS click_events_path ON click_events(path);
-CREATE INDEX IF NOT EXISTS click_events_is_bot ON click_events(is_bot);
-CREATE INDEX IF NOT EXISTS click_events_target_host ON click_events(target_host);
 
 CREATE TABLE IF NOT EXISTS bot_daily_counts (
   day TEXT NOT NULL DEFAULT (date('now')),
