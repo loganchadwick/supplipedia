@@ -210,11 +210,16 @@ function fmt(value: number): string {
 
 function durationLabel(seconds: number | null): string {
   if (seconds == null) return "—";
+  if (seconds <= 0) return "<1s";
   if (seconds < 60) return `${seconds}s`;
   const minutes = Math.floor(seconds / 60);
   return minutes < 60
     ? `${minutes}m ${seconds % 60}s`
     : `${Math.floor(minutes / 60)}h ${minutes % 60}m`;
+}
+
+function pathLabel(path: string): string {
+  return path === "/" ? "Home (/)" : path;
 }
 
 function whenLabel(value: string): string {
@@ -390,7 +395,7 @@ function visitList(visits: VisitRow[], data: DashboardData): string {
 
 function sessionBlock(visit: VisitRow): string {
   const path = visit.path
-    .map((page) => `<code>${escapeHtml(page)}</code>`)
+    .map((page) => `<code>${escapeHtml(pathLabel(page))}</code>`)
     .join('<i aria-hidden="true">→</i>');
   const detail = `<ol class="timeline">${visit.pages
     .map((page) => {
@@ -401,7 +406,7 @@ function sessionBlock(visit: VisitRow): string {
             ? "Viewed the page"
             : `Viewed the page · ${escapeHtml(durationLabel(page.durationSeconds))} on this page`
         }</span>
-        <code>${escapeHtml(page.path)}</code></li>`;
+        <code>${escapeHtml(pathLabel(page.path))}</code></li>`;
     })
     .join("")}</ol>`;
   const place = [visit.city, visit.country].filter(Boolean).join(", ") || "—";
@@ -417,7 +422,7 @@ function sessionBlock(visit: VisitRow): string {
     <div class="session-detail"><dl class="session-facts">${[
       ["Visitor", visit.visitorId || "No browser ID"],
       ["Browser tag", `${visit.visitorTag}${visit.visitNumber > 1 ? ` · visit ${visit.visitNumber}` : ""}`],
-      ["Landed on", visit.entryPage],
+      ["Landed on", pathLabel(visit.entryPage)],
       ["Came from", visit.source],
       ["Referrer", visit.referrer || "none sent (direct, or stripped)"],
       ["Bot status", `${CLASS_LABELS[visit.trafficClass] || visit.trafficClass}${visit.isBot ? " · bot" : " · not a bot"}${visit.botName ? ` · ${visit.botName}` : ""}`],
