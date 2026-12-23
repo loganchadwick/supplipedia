@@ -87,6 +87,13 @@ for (const g of GUIDES) {
       full.push(p.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"));
       full.push("");
     }
+    if (section.table) {
+      const { headers, rows } = section.table;
+      full.push(`| ${headers.join(" | ")} |`);
+      full.push(`| ${headers.map(() => "---").join(" | ")} |`);
+      for (const row of rows) full.push(`| ${row.join(" | ")} |`);
+      full.push("");
+    }
   }
   full.push("### Frequently asked questions");
   full.push("");

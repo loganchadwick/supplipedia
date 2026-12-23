@@ -468,7 +468,7 @@ export const MEDICATION_RULES: MedicationRule[] = [
     severity: "avoid",
     title: "Red yeast rice is a statin",
     detail:
-      "Monacolin K is lovastatin. Taking red yeast rice alongside a prescription statin is taking two statins, raising the risk of muscle breakdown and liver injury — with no control over the extra dose, since product content varies up to a hundredfold.",
+      "Monacolin K is lovastatin. Taking red yeast rice alongside a prescription statin is taking two statins, raising the risk of muscle breakdown and liver injury — with no control over the extra dose, since one US study found product content varying more than sixtyfold.",
     action: "Stop the red yeast rice. If you want a higher statin dose, ask your prescriber.",
   },
   {

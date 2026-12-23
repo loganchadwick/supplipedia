@@ -30,7 +30,7 @@ L-threonate is sold for the brain at a much higher price. It is not on the ODS l
 
 The adult tolerable upper intake level for magnesium from supplements and medicines is 350 mg a day. It was set because of diarrhoea, not because 351 mg is toxic. Food magnesium does not count toward that ceiling, which is why the recommended intake from all sources can sit above the supplemental limit. The range discussed on the glycinate entry is 100–400 mg of elemental magnesium.
 
-A large share of adults eat less magnesium than the estimated requirement, and supplementation lowers blood pressure by a few mmHg in people with hypertension. That is a modest effect, not a reason for everyone to take a pill. People with kidney disease should not add magnesium without a clinician. Separate it from thyroid medication and from tetracycline or quinolone antibiotics.
+A large share of adults eat less magnesium than the estimated requirement, and supplementation lowers blood pressure by about 2 mmHg on average. That is a modest effect, not a reason for everyone to take a pill. People with kidney disease should not add magnesium without a clinician. Separate it from thyroid medication and from tetracycline or quinolone antibiotics.
 
 ### Frequently asked questions
 
@@ -51,7 +51,7 @@ Sources:
 - Firoz and Graber — bioavailability of US magnesium preparations: https://pubmed.ncbi.nlm.nih.gov/11794633/
 - Lindberg — magnesium citrate versus oxide: https://pubmed.ncbi.nlm.nih.gov/2407766/
 - Walker — citrate and amino-acid chelate versus oxide: https://pubmed.ncbi.nlm.nih.gov/14596323/
-- Magnesium supplementation and blood pressure: https://pubmed.ncbi.nlm.nih.gov/27401335/
+- Magnesium and blood pressure — meta-analysis (Hypertension 2016): https://pubmed.ncbi.nlm.nih.gov/27402922/
 
 ## Fish oil vs krill oil vs algae oil
 
@@ -99,7 +99,7 @@ Sources:
 - NIH Office of Dietary Supplements — Omega-3 Fatty Acids: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
 - VITAL trial — vitamin D and omega-3: https://pubmed.ncbi.nlm.nih.gov/30415629/
 - REDUCE-IT: https://pubmed.ncbi.nlm.nih.gov/30415628/
-- Omega-3 and atrial fibrillation — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/34505892/
+- Omega-3 and atrial fibrillation — meta-analysis (Circulation 2021): https://pubmed.ncbi.nlm.nih.gov/34612056/
 - Conversion of ALA to EPA and DHA: https://pubmed.ncbi.nlm.nih.gov/16828546/
 
 ## Best supplements for sleep
@@ -248,7 +248,7 @@ Sources:
 - van der Merwe — creatine and DHT in rugby players: https://pubmed.ncbi.nlm.nih.gov/19741313/
 - 12-week randomised trial of creatine and hair: https://pubmed.ncbi.nlm.nih.gov/40265319/
 - ISSN position stand on creatine: https://pubmed.ncbi.nlm.nih.gov/28615996/
-- Creatine and kidney function in healthy adults: https://pubmed.ncbi.nlm.nih.gov/31093808/
+- Creatine and kidney function — meta-analysis of randomised trials (2026): https://pubmed.ncbi.nlm.nih.gov/42035842/
 
 ## Vitamin D and K2: should you take both?
 
@@ -316,7 +316,7 @@ The safety file is not soft. Case series have documented liver injury. NCCIH and
 
 ### Rhodiola
 
-Rhodiola is sold for fatigue and stress. A systematic review called the physical and mental fatigue results promising and flagged high risk of bias and small samples. That is the whole story: plausible, not established.
+Rhodiola is sold for fatigue and stress. A systematic review called the physical and mental fatigue results contradictory and found bias or reporting problems in every trial. That is the whole story: plausible, not established.
 
 It is mildly stimulating. Take it in the morning, not at night. It has monoamine effects, so the caution is with stimulants and with MAOI antidepressants. The usual extract is standardised to about 3 percent rosavins and 1 percent salidroside, around 200–600 mg a day.
 
@@ -342,9 +342,9 @@ A: There is no good reason to. You would be combining a sedating, thyroid-active
 
 Sources:
 - NCCIH — Ashwagandha: https://www.nccih.nih.gov/health/ashwagandha
-- Ashwagandha for stress and anxiety — systematic review: https://pubmed.ncbi.nlm.nih.gov/31728244/
-- Liver injury associated with ashwagandha: https://pubmed.ncbi.nlm.nih.gov/31517876/
-- Rhodiola for physical and mental fatigue — systematic review: https://pubmed.ncbi.nlm.nih.gov/22228617/
+- Ashwagandha for anxiety and stress — meta-analysis (2022): https://pubmed.ncbi.nlm.nih.gov/36017529/
+- Ashwagandha-induced liver injury — case series (2020): https://pubmed.ncbi.nlm.nih.gov/31991029/
+- Rhodiola rosea for physical and mental fatigue — systematic review (2012): https://pubmed.ncbi.nlm.nih.gov/22643043/
 
 ## Does berberine lower blood sugar?
 
@@ -529,7 +529,7 @@ Sources:
 - Powers — creatine, body water, and fluid distribution: https://pubmed.ncbi.nlm.nih.gov/12937471/
 - Chilibeck — creatine and resistance training in older adults: https://pubmed.ncbi.nlm.nih.gov/29138605/
 - Avgerinos — creatine and cognition in healthy people: https://pubmed.ncbi.nlm.nih.gov/29704637/
-- Creatine and kidney function in healthy adults: https://pubmed.ncbi.nlm.nih.gov/31093808/
+- Creatine and kidney function — meta-analysis of randomised trials (2026): https://pubmed.ncbi.nlm.nih.gov/42035842/
 
 ## Iron forms compared
 
@@ -734,6 +734,388 @@ Sources:
 - Tongkat ali-associated liver injury — case report: https://pubmed.ncbi.nlm.nih.gov/38646387/
 - Mercury contamination in tongkat Ali hitam products: https://pubmed.ncbi.nlm.nih.gov/16567029/
 
+## What supplements should you take on Zepbound, Wegovy, or another GLP-1?
+
+URL: https://www.supplipedia.com/guides/supplements-on-glp-1
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: limited
+
+Nobody has shown that everyone on tirzepatide (Zepbound, Mounjaro) or semaglutide (Wegovy, Ozempic) needs a supplement. The real problem is that you are eating much less. Start with protein, using a powder only if food does not get you there. Add psyllium if you are constipated. A standard multivitamin and vitamin D are sensible if your meals have become very small. Take iron or B12 when a blood test or your history points to it.
+
+Verdict: Spend money on protein first and fibre second. A plain once-daily multivitamin is a reasonable backup when you are eating little. Skip anything sold as a “GLP-1 support” blend unless its label beats a multivitamin and a tub of protein on dose and price. If you cannot keep food or fluids down, call your prescriber. That is a medication problem, and a supplement will not fix it.
+
+### What people on these drugs run short of
+
+A 2025 study collected three-day food records from adults taking a GLP-1 drug. On average they fell short on fibre, calcium, iron, magnesium, potassium, choline, and vitamins A, C, D, and E. Their protein was also too low for their body weight. They got enough B vitamins, zinc, selenium, and copper from food. The study had no comparison group, and plenty of adults who take no medication miss the same targets.
+
+A separate review of medical records found a nutritional deficiency diagnosed in 12.7 percent of patients within six months of starting a GLP-1 drug and in 22.4 percent within a year. Vitamin D was the most common. Most of those patients had type 2 diabetes, and people who are tested more often are diagnosed more often, so this does not prove that the drug caused the deficiency.
+
+### Protein, and why lifting matters as much
+
+In the body-scan part of the SURMOUNT-1 trial, people on tirzepatide lost about 21 percent of their body weight over 72 weeks. Roughly three quarters of that was fat and one quarter was lean mass. The split was the same in the placebo group, so this is what weight loss does in general. A 2026 meta-analysis found that the smallest share of lean mass was lost when people combined lifestyle changes with resistance training.
+
+A 2025 joint advisory from four US medical and nutrition societies suggests 1.2 to 1.6 g of protein per kilogram a day during active weight loss, or more simply 80 to 120 g a day. It warns that using your actual weight can overstate the target if you have obesity. Whey or another powder is a convenient way to close a gap. It has no special effect beyond the protein in it. People with kidney disease should agree a target with their clinician first.
+
+### Constipation: fibre first, then magnesium
+
+Constipation affected 11 to 17 percent of people on Zepbound in its trials, compared with 5 percent on placebo. For chronic constipation in general, a meta-analysis of 16 trials found that fibre supplements helped, that psyllium was one of the types that worked, and that it took more than 10 g a day for at least four weeks. Those trials were not done in people on GLP-1 drugs. Start with a small dose, increase it slowly, and take it with a full glass of water.
+
+The joint advisory also lists daily magnesium for constipation. Citrate loosens stools more than glycinate does, as explained in which magnesium to take. Do not add magnesium without asking if you have kidney disease. Severe stomach pain, or constipation with vomiting, needs medical attention.
+
+### Multivitamin, vitamin D, B12, and iron
+
+The joint advisory says supplements can be considered for nutrients at risk, naming vitamin D, calcium, B12, or a multivitamin with minerals. That is expert advice about filling gaps. We did not find a trial showing that a multivitamin improves health or weight loss in people on these drugs.
+
+Vitamin B12 deserves a blood test if you also take metformin, which is known to lower it, or if you eat no animal foods. Take iron only when a test shows you need it. It can worsen both nausea and constipation, which you may already have.
+
+### What to skip or check first
+
+Hair loss was reported by about 5 percent of people on Zepbound and 1 percent on placebo, and the label links it to losing weight. Biotin has not been shown to prevent it, and high doses can distort some blood tests, including thyroid and heart tests.
+
+Be careful with supplements that lower blood sugar, such as berberine, if you also take insulin or a sulfonylurea. The combination of those medicines with tirzepatide already raises the risk of low blood sugar. The Zepbound label also says that the drug slows stomach emptying, which can change how oral medicines are absorbed. It specifically warns that birth control pills may work less well for four weeks after starting and after each dose increase.
+
+### Frequently asked questions
+
+Q: Do I need a multivitamin on Zepbound or Wegovy?
+A: It is reasonable if you are eating much less than usual, but it is not required for everyone. Expert groups suggest considering one. We did not find a trial showing better outcomes from taking one with a GLP-1 drug.
+
+Q: How much protein should I eat on a GLP-1?
+A: A 2025 joint advisory suggests 80 to 120 g a day for most adults who are actively losing weight, or 1.2 to 1.6 g per kilogram. Ask your clinician for a personal target if you have kidney disease.
+
+Q: Can I take creatine on a GLP-1?
+A: There is no known interaction, and creatine helps strength when you lift. We did not find a trial showing that it protects muscle in people on these drugs. Drink enough, and tell your clinician before a kidney test, because creatine raises creatinine.
+
+Q: What helps constipation on Zepbound?
+A: Fluids, fibre from food, and psyllium increased slowly are a sensible start. Magnesium citrate is another option if your kidneys are healthy. Get medical help for severe pain or vomiting.
+
+Sources:
+- Joint advisory — nutritional priorities to support GLP-1 therapy for obesity (2025): https://pubmed.ncbi.nlm.nih.gov/40450457/
+- Nutrient intake during GLP-1 receptor agonist use (2025): https://pubmed.ncbi.nlm.nih.gov/40352260/
+- Nutritional deficiencies in adults using GLP-1 receptor agonists (2025): https://pubmed.ncbi.nlm.nih.gov/40584822/
+- SURMOUNT-1 body composition substudy (2025): https://pubmed.ncbi.nlm.nih.gov/39996356/
+- Lean mass changes with incretin therapy versus lifestyle — meta-analysis (2026): https://pubmed.ncbi.nlm.nih.gov/41877354/
+- Fibre supplements for chronic constipation — meta-analysis (2022): https://pubmed.ncbi.nlm.nih.gov/35816465/
+- Zepbound (tirzepatide) prescribing information: https://pi.lilly.com/us/zepbound-uspi.pdf
+- NIH Office of Dietary Supplements — Vitamin B12: https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/
+- NIH Office of Dietary Supplements — Biotin: https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/
+
+## What vitamins and supplements should not be taken together?
+
+URL: https://www.supplipedia.com/guides/supplements-not-to-take-together
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: moderate
+
+The main pairs to separate are calcium with iron, calcium with zinc, and higher-dose iron with zinc, because they compete for absorption. Taking them at different meals solves that. High-dose zinc for weeks is a bigger problem, because it can cause a copper deficiency. A few pairs should not be combined at all, such as St John’s wort with 5-HTP. Vitamin D with magnesium, vitamin C with iron, and vitamin C with B12 are all fine together.
+
+Verdict: If you take one multivitamin and nothing else, you do not need a schedule. If you take separate iron, calcium, or zinc, put them at different meals. Check your labels for the same nutrient appearing in two products, because that is an easy mistake to miss. If you take a prescription, check the medicine before you worry about the vitamins.
+
+### Chart: which supplements to separate
+
+Taking a pair marked “separate” together will not usually hurt you. You will just absorb less of one of them. No study has set an exact gap in hours for these pairs, so different meals is a practical rule.
+
+| Combination | What to do | Why |
+| --- | --- | --- |
+| Calcium + iron | Separate | Calcium taken with food reduces iron absorption |
+| Calcium + zinc | Separate | 600 mg of calcium halved zinc absorption from a test meal |
+| Iron (25 mg or more) + zinc | Separate | Iron at this dose can reduce zinc absorption |
+| Zinc (50 mg or more a day) for weeks | Avoid without medical advice | Can cause copper deficiency |
+| St John’s wort + 5-HTP | Avoid | Both act on serotonin |
+| Ashwagandha + kava | Avoid | Both have been linked to liver injury |
+| Several sleep aids at once | Avoid | Drowsiness adds up |
+| Vitamin D + magnesium | Fine together | No absorption conflict listed by the NIH |
+| Vitamin D + calcium | Fine together | Vitamin D helps you absorb calcium |
+| Vitamin C + iron | Fine together | Vitamin C helps absorption of iron from plants and supplements |
+| Vitamin C + B12 | Fine together | 1 g of vitamin C did not reduce B12 absorption |
+| Magnesium + zinc | Fine at normal doses | Interference was seen at 142 mg of zinc a day |
+
+### Calcium, iron, and zinc
+
+In a 1991 study of 61 volunteers, every calcium supplement tested reduced absorption of an iron supplement when the two were taken with food. On an empty stomach, calcium carbonate did not. The NIH describes the long-term effect as unsettled, but separating them costs you nothing. If you take iron because you are deficient, give it its own time of day.
+
+In a 1997 study, a 600 mg calcium supplement cut zinc absorption from a meal by half. The NIH says that 25 mg or more of elemental iron taken at the same time as zinc can also reduce zinc absorption. A multivitamin contains all three by design. You absorb a bit less of each, and for most people that does not matter.
+
+### When the problem is dose
+
+Zinc at 50 mg or more a day for weeks can block copper absorption, and taking the two at different times is not a proven fix. The adult upper limit for zinc is 40 mg a day from food and supplements combined. Count the zinc in your multivitamin, your cold lozenges, and any “immune” product together.
+
+The same check applies to vitamin A, vitamin D, vitamin B6, and iron, which often appear in more than one bottle. Calcium is also absorbed best at 500 mg or less at a time, so split a larger dose.
+
+### If you take medication
+
+These gaps matter more than any vitamin pair. Take levothyroxine at least four hours apart from calcium carbonate and iron. Take tetracycline and quinolone antibiotics at least two hours before, or four to six hours after, magnesium or zinc. Take magnesium at least two hours apart from bone drugs such as alendronate.
+
+St John’s wort weakens many medicines, including birth control pills, warfarin, and some HIV and cancer drugs, and it can cause serious serotonin-related effects with antidepressants. Spacing the doses does not solve that. Show your pharmacist the full list of what you take.
+
+### Frequently asked questions
+
+Q: Can I take vitamin D and magnesium together?
+A: Yes. The NIH lists no absorption conflict between them. Take them with a meal, which helps vitamin D absorption and is gentler on the stomach.
+
+Q: Can I take zinc and magnesium together?
+A: Yes, at normal doses. Zinc reduced magnesium absorption in a study that used 142 mg of zinc a day, which is more than three times the adult upper limit of 40 mg.
+
+Q: Can I take iron and vitamin C together?
+A: Yes. Vitamin C helps your body absorb the type of iron found in plants and most supplements. Keep calcium and coffee or tea away from the same dose.
+
+Q: Can I take all my vitamins at once?
+A: Usually, if they do not include separate iron, calcium, or high-dose zinc. A single multivitamin is fine. If you take those minerals on their own, put them at different meals.
+
+Sources:
+- Calcium supplementation — effect on iron absorption (1991): https://pubmed.ncbi.nlm.nih.gov/1984334/
+- High calcium intakes and zinc absorption (1997): https://pubmed.ncbi.nlm.nih.gov/9174476/
+- Zinc and magnesium balance (1994): https://pubmed.ncbi.nlm.nih.gov/7836627/
+- Megadose vitamin C and B12 absorption (1982): https://pubmed.ncbi.nlm.nih.gov/7112085/
+- St John’s wort drug interactions — review (2009): https://pubmed.ncbi.nlm.nih.gov/19859815/
+- NIH Office of Dietary Supplements — Iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/
+- NIH Office of Dietary Supplements — Zinc: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
+- NIH Office of Dietary Supplements — Calcium: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/
+- NIH Office of Dietary Supplements — Magnesium: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
+- NCCIH — St. John’s Wort: https://www.nccih.nih.gov/health/st-johns-wort
+- LiverTox — Ashwagandha: https://www.ncbi.nlm.nih.gov/books/NBK548536/
+
+## Creatine gummies vs powder: do gummies work?
+
+URL: https://www.supplipedia.com/guides/creatine-gummies-vs-powder
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: moderate
+
+Creatine works the same way in a gummy as in a powder, provided the gummy actually contains it. That is the problem. In three separate rounds of testing between 2024 and 2025, roughly half or more of the gummy brands fell short of their labels, and several had almost no creatine at all. All five powders in one of those tests passed. Buy plain monohydrate powder unless a gummy brand publishes a recent test for the batch you are buying.
+
+Verdict: Buy the powder. It is the form used in almost all of the research, and it is much harder to get wrong. Choose gummies only if you know you will not take powder, and only from a brand that shows an independent test of the finished gummy. Then count how many gummies make up 3 to 5 g, because it is often a handful.
+
+### What the lab tests found
+
+None of these tests was a peer-reviewed study, and each covered only a few brands. They still point the same way.
+
+| Test | Gummies tested | Result |
+| --- | --- | --- |
+| NOW, 2024 | 12 brands | Five or six failed, depending on the report |
+| SuppCo, 2025 | 6 brands | Four failed; two had no detectable creatine |
+| Eurofins lab tests reported by NutraIngredients, 2025 | 9 brands | Five had less than 2 percent of the claimed creatine |
+
+### How far to trust those tests
+
+NOW makes supplements, including creatine powder, so it has a reason to prefer that gummies look bad. One company that failed its test, Con-Cret, disputed the result and pointed to its own accredited lab. Gummies are also harder to test than powder, because the gel can interfere with the measurement.
+
+Brands change, too. Create failed in NOW’s 2024 test and passed in SuppCo’s 2025 test, with 4.59 g measured against a 4.5 g claim. A pass or a fail applies to the batch that was tested, so look for a recent result.
+
+### Why gummies lose creatine
+
+Making a gummy involves water, heat, and usually acid. Creatine that dissolves in water gradually turns into creatinine, a waste product that does nothing for your muscles. Several of the failed gummies contained creatinine, which suggests that some of the creatine broke down. Products with no detectable creatine and no explanation are a different problem.
+
+One industry formulator says a perfectly clear gummy can be a warning sign, because intact creatine leaves a slightly gritty, chalky texture. That is a useful hint, and it is not a test.
+
+### When a gummy has the full dose
+
+A 10-week trial published in 2026 gave 17 female beach volleyball players 5 g a day of creatine in gummies and compared them with 15 players in a control group. Jump height and change-of-direction speed improved in the creatine group. Muscle mass did not differ. It is one small trial, but it supports the obvious point that creatine in a gummy still works when it is really there.
+
+The daily target is the same in any form: 3 to 5 g of creatine monohydrate, every day, at whatever time suits you. You do not need a loading phase. If grittiness is what puts you off powder, stir it into a warm drink and finish it straight away.
+
+### Frequently asked questions
+
+Q: Are creatine gummies as good as powder?
+A: Only if they contain the full dose. Independent tests found that about half or more of the brands checked did not. Powder has been far more reliable.
+
+Q: How many creatine gummies should I take a day?
+A: Enough to reach 3 to 5 g of creatine. Read the amount per gummy, not only per serving. Brands in one test ranged from 250 to 1,700 mg per gummy, so 5 g could mean anywhere from 3 to 20 gummies.
+
+Q: How can I tell if creatine gummies are real?
+A: Ask for a certificate of analysis for your batch from an independent lab, showing creatine and creatinine in the finished gummy. A certificate for the raw powder that went into it does not answer the question.
+
+Q: Do creatine gummies cause bloating?
+A: Creatine can add some water weight in any form, mostly with large loading doses. Gummies may also contain sugar or sugar alcohols, and sugar alcohols upset some stomachs.
+
+Sources:
+- SuppCo — creatine testing results (June 2025): https://supp.co/articles/suppco-tested-creatine-testing-results-gummies-failed-lab-analysis.md
+- Nutraceuticals World — NOW creatine gummy tests (February 2024): https://www.nutraceuticalsworld.com/breaking-news/now-reports-widespread-failings-in-creatine-gummy-tests/
+- SupplySide Supplement Journal — NOW creatine gummy tests: https://supplysidesj.com/supplement-regulations/now-tests-creatine-gummies-finding-almost-half-to-be-severely-understrength-
+- NutraIngredients — are creatine gummies a viable format? (July 2025): https://www.nutraingredients.com/Article/2025/07/08/are-creatine-gummies-a-viable-delivery-format/
+- Creatine gummies in female beach volleyball athletes (2026): https://pubmed.ncbi.nlm.nih.gov/41900512/
+- ISSN position stand — creatine (2017): https://pubmed.ncbi.nlm.nih.gov/28615996/
+- Muscle creatine loading in men (1996): https://pubmed.ncbi.nlm.nih.gov/8828669/
+
+## Does creatine raise creatinine on a kidney blood test?
+
+URL: https://www.supplipedia.com/guides/creatine-and-kidney-tests
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: moderate
+
+Yes. Your body turns creatine into creatinine, so supplements raise the number that labs use to estimate kidney function. The average rise in trials is about 0.13 mg/dL. That can make your eGFR look lower even when your kidneys are filtering normally. Tell whoever ordered the test that you take creatine, and ask whether a cystatin C test would help. Muscle creatine takes about 30 days to return to normal after you stop.
+
+Verdict: If you are healthy and your creatinine came back slightly high while you were taking creatine, the supplement is a likely reason, but do not assume it. Tell your clinician and get it checked properly. If you have kidney disease, or a condition or medicine that affects your kidneys, ask before you take creatine at all.
+
+### Why the number goes up
+
+Creatine and creatinine are different things with confusingly similar names. Creatine is stored in muscle and used for energy. Creatinine is the waste left when creatine breaks down, and your kidneys clear it. Labs measure creatinine because it builds up when kidneys fail. Taking more creatine gives you more creatinine to clear, even when nothing is wrong.
+
+A 2026 meta-analysis of 20 randomised trials found that creatine raised creatinine by an average of 0.13 mg/dL. Urea did not change, and neither did estimated kidney function to a statistically reliable degree. The eGFR result was imprecise, and the authors asked for trials longer than a year.
+
+### What it can do to your eGFR
+
+The eGFR on your report is usually calculated from creatinine, your age, and your sex. Here is an example using the standard 2021 equation. A 40-year-old man with a creatinine of 1.0 mg/dL has an eGFR of about 98. Add 0.13 and it reads about 84. His kidneys have not changed.
+
+Large muscles, a recent hard workout, and a big serving of cooked meat can push creatinine up as well. The National Kidney Foundation lists all of these, along with creatine supplements.
+
+### What to ask for
+
+Cystatin C is another blood marker of kidney function, and it does not come from creatine. The National Kidney Foundation says an eGFR that uses both creatinine and cystatin C is more accurate than one based on either alone. Untreated thyroid disease and steroid medicines can throw off cystatin C, so mention those too.
+
+In a small placebo-controlled trial, 18 men took either about 10 g of creatine a day or a placebo for three months while doing aerobic training. Cystatin C did not get worse in the creatine group. A urine albumin test is also useful, because it looks for kidney damage directly.
+
+### Should you stop creatine before a blood test?
+
+Ask the person who ordered it. There is no official waiting period. In a 1996 study, muscle creatine was back to its starting level 30 days after people stopped, and they passed extra creatinine in their urine during that time. Stopping the day before is therefore unlikely to give you a clean result.
+
+If you do pause, about a month is a sensible length based on that study. If a repeat test is still high after that, creatine is a poor explanation and the result needs a proper look. Do not delay an urgent test to clear creatine from your system.
+
+### Frequently asked questions
+
+Q: Is creatine bad for your kidneys?
+A: Trials in healthy people have not shown harm at normal doses. Evidence in people who already have kidney disease is limited, so they should ask a clinician before using it.
+
+Q: How long does creatine affect creatinine levels?
+A: Expect up to about a month after you stop. In one study, muscle creatine took 30 days to return to its starting level, and extra creatinine was passed in urine during that period.
+
+Q: Should I tell my doctor I take creatine?
+A: Yes, before any kidney blood test. It can prevent a false alarm, and it lets them order a cystatin C test if the result looks odd.
+
+Q: Can creatine hide a real kidney problem?
+A: It can confuse the picture if a high result is blamed on the supplement without checking. That is why a cystatin C or urine albumin test is worth asking for.
+
+Sources:
+- Creatine and kidney function — meta-analysis of randomised trials (2026): https://pubmed.ncbi.nlm.nih.gov/42035842/
+- Creatine and kidney function — systematic review (2025): https://pubmed.ncbi.nlm.nih.gov/41199218/
+- Creatine and renal function — placebo-controlled trial (2008): https://pubmed.ncbi.nlm.nih.gov/18188581/
+- Muscle creatine loading in men (1996): https://pubmed.ncbi.nlm.nih.gov/8828669/
+- New creatinine- and cystatin C-based equations to estimate GFR (2021): https://pubmed.ncbi.nlm.nih.gov/34554658/
+- National Kidney Foundation — Creatinine: https://www.kidney.org/kidney-topics/creatinine
+- National Kidney Foundation — Cystatin C: https://www.kidney.org/kidney-topics/cystatin-c
+
+## Supplements with Adderall or Vyvanse: what helps and what to avoid
+
+URL: https://www.supplipedia.com/guides/supplements-with-adderall-or-vyvanse
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: limited
+
+No supplement has been proven to make Adderall or Vyvanse work better or to prevent a crash. A few can cause trouble. The labels warn against St John’s wort and tryptophan because of serotonin syndrome, and against alkalinizing products such as sodium bicarbonate because they raise amphetamine levels. Vitamin C works the other way and can lower them. Magnesium and omega-3 are popular, but the evidence that they treat ADHD is weak.
+
+Verdict: Do not take St John’s wort, 5-HTP, tryptophan, or sodium bicarbonate with these medicines unless your prescriber agrees. Keep large vitamin C doses away from your medication. Go easy on caffeine and skip yohimbine. If appetite loss means you are missing meals, fix the meals first. If the medicine wears off badly, talk to your prescriber about the dose or timing.
+
+### Quick chart
+
+This covers amphetamine medicines: Adderall, Vyvanse, and their generics. Ritalin and Concerta contain methylphenidate, which is a different drug with a different label.
+
+| Supplement | With Adderall or Vyvanse | Why |
+| --- | --- | --- |
+| St John’s wort | Avoid | Named on the labels for serotonin syndrome |
+| Tryptophan, 5-HTP | Avoid | Tryptophan is named on the labels; 5-HTP also raises serotonin |
+| Sodium bicarbonate | Avoid | Raises amphetamine levels |
+| Yohimbine | Avoid | Another stimulant that can raise blood pressure and anxiety |
+| Antacids, including magnesium or calcium types | Ask a pharmacist | The labels warn about alkalinizing products |
+| Vitamin C, large doses | Keep apart | Can lower amphetamine levels |
+| Caffeine | Limit | Adds to a faster heart rate and poor sleep |
+| Omega-3 | No known conflict | Little or no effect on ADHD symptoms |
+| Melatonin | Ask first for children | Helps some children with ADHD fall asleep sooner |
+
+### Vitamin C and antacids change the dose you get
+
+Amphetamine leaves the body faster when urine is acidic and slower when it is alkaline. The Vyvanse label uses vitamin C as its example of a product that lowers blood levels, and sodium bicarbonate as its example of one that raises them. The Adderall label says to avoid taking it with alkalinizing agents that act in the gut.
+
+We did not find a trial that measured what an ordinary vitamin C tablet or a glass of orange juice does to these medicines in people with ADHD. The effect may be small. Taking vitamin C in the evening is an easy way to avoid the question. Do not use either product to stretch or shorten a dose.
+
+### Serotonin: the combination to take seriously
+
+Both labels list serotonin syndrome as a risk when amphetamines are combined with other drugs that raise serotonin, and both name St John’s wort and tryptophan. 5-HTP is the next step after tryptophan in the body’s own serotonin production, so treat it the same way. The risk matters more if you also take an antidepressant.
+
+Agitation, sweating, a racing heart, fever, twitching, or stiff muscles after adding one of these is an emergency. Get medical help straight away.
+
+### Magnesium, omega-3, zinc, and iron
+
+Omega-3 has been studied the most. A 2023 Cochrane review found high-certainty evidence that it did not improve children’s total ADHD symptoms as rated by parents. Fish oil is not known to interfere with these medicines, but it is not a treatment for ADHD.
+
+For magnesium, zinc, and iron, a 2015 review of 11 trials in children found no convincing evidence of benefit. Correcting a real deficiency is different, and iron should follow a blood test. The popular claim that magnesium prevents tolerance to Adderall has not been tested in a proper human trial that we could find. If you take magnesium for sleep, glycinate in the evening is a sensible choice, because magnesium oxide is also an antacid.
+
+### Frequently asked questions
+
+Q: Can I take magnesium with Adderall?
+A: Many people do, but ask your pharmacist about the form and timing. Magnesium oxide and hydroxide are antacids, and the Adderall label warns against alkalinizing products. There is no good evidence that magnesium prevents tolerance.
+
+Q: How long should I wait between vitamin C and Adderall?
+A: The current labels do not give a number of hours. Taking vitamin C in the evening, well away from a morning dose, is a cautious approach. Your pharmacist can advise on your specific product.
+
+Q: Can I take L-theanine with Adderall or Vyvanse?
+A: No known serious interaction is listed on the labels, but we did not find a trial of the combination. It is not proven to smooth out side effects. Tell your prescriber if side effects are bad enough that you are looking for a fix.
+
+Q: What supplements help with the Adderall crash?
+A: None has been shown to work. Eating regularly, drinking enough, and sleeping matter more. A bad crash is worth raising with your prescriber, because the dose or the formulation can be changed.
+
+Sources:
+- FDA — Adderall prescribing information: https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/011522s045lbl.pdf
+- FDA — Vyvanse prescribing information (2026): https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021977s052lbl.pdf
+- Clinical pharmacokinetics of amphetamines used for ADHD (2017): https://pubmed.ncbi.nlm.nih.gov/28910145/
+- Cochrane — polyunsaturated fatty acids for ADHD (2023): https://pubmed.ncbi.nlm.nih.gov/37058600/
+- Magnesium, iron, and zinc for ADHD — systematic review (2015): https://pubmed.ncbi.nlm.nih.gov/26445630/
+- NCCIH — ADHD and complementary health approaches: https://www.nccih.nih.gov/health/providers/digest/adhd-science
+
+## Can you take ashwagandha with Lexapro or Zoloft?
+
+URL: https://www.supplipedia.com/guides/ashwagandha-with-antidepressants
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: limited
+
+Possibly, but only with your prescriber’s agreement. One small trial gave ashwagandha to people already taking an SSRI for anxiety. Their symptoms improved more than with placebo, and no side effects were reported in six weeks. With only 40 people, it could not detect uncommon problems. Doctors have separately reported side effects in patients who took ashwagandha with escitalopram (Lexapro), sertraline (Zoloft), or paroxetine. Never replace an antidepressant with ashwagandha or stop one suddenly.
+
+Verdict: Do not add it on your own. If your medicine is not controlling your anxiety, the better conversation is about the dose or the drug, because those options are far better studied. If your prescriber agrees to a trial of ashwagandha, change nothing else at the same time, and stop it if you notice itching, dark urine, yellow skin, or a new racing heart.
+
+### The one trial that tested the combination
+
+Researchers in Iran studied 40 people with generalized anxiety disorder who were all taking an SSRI. For six weeks, 22 of them added 1 g a day of ashwagandha root extract and 18 added a placebo. Anxiety scores fell by 14 points with ashwagandha and 8 points with placebo. The authors reported no adverse effects.
+
+That is encouraging and thin. A side effect that hits one person in 50 would easily be missed in a group of 22. Six weeks is also short, given that liver injury from ashwagandha has appeared up to 12 weeks after starting.
+
+### Side effects reported by doctors
+
+A 2023 review of patient charts looked for problems in people who took herbal “adaptogens” with antidepressants. For ashwagandha, it described severe diarrhoea with sertraline, and nausea, vomiting, muscle pain, and restless legs with escitalopram. It also described muscle and eye pain with paroxetine.
+
+Chart reviews cannot prove what caused a symptom, and they cannot tell you how often it happens. Several of these are also known side effects of the antidepressants on their own. They are a reason to pay attention, and they do not show that the combination is always harmful.
+
+### Is serotonin syndrome a risk?
+
+Some health sites warn about it because ashwagandha may affect serotonin. We did not find a confirmed case caused by ashwagandha with an SSRI. The evidence is much stronger for St John’s wort, which should not be combined with these medicines.
+
+Whether ashwagandha changes antidepressant levels is unsettled. One 2025 laboratory study found that extracts did not block the main drug-processing enzymes in the liver. Another found that an alcohol-based root extract changed the activity of one of them, CYP3A4. Neither was done in people.
+
+### Who should not combine them
+
+Avoid ashwagandha if you are pregnant or breastfeeding, or if you have a thyroid disorder, an autoimmune condition, or liver disease. It may raise thyroid hormones, and too much thyroid hormone can feel a lot like anxiety. It can also cause drowsiness, which matters if you take a sleep medicine, a benzodiazepine, or a sedating antidepressant such as trazodone or mirtazapine.
+
+LiverTox, the NIH’s database on liver injury, rates ashwagandha a likely cause of liver injury. It is rare and usually clears after stopping, but severe cases have occurred, mostly in people who already had liver disease.
+
+### Frequently asked questions
+
+Q: Can I take ashwagandha with Lexapro?
+A: Only if your prescriber agrees. One small trial combined ashwagandha with SSRIs, the group that includes Lexapro, without reported side effects. A chart review described nausea, vomiting, and restless legs with the pair.
+
+Q: Can I take ashwagandha with Zoloft?
+A: Ask first. Zoloft (sertraline) is an SSRI, and the evidence for the combination is one six-week trial of 40 people taking SSRIs. A case of severe diarrhoea has been reported with sertraline and ashwagandha.
+
+Q: Can I take ashwagandha with Wellbutrin?
+A: We did not find a trial of that combination. Wellbutrin (bupropion) is not an SSRI, so the SSRI trial does not apply to it. Ask your prescriber.
+
+Q: Can ashwagandha replace my antidepressant?
+A: No. It has not been shown to work as well as one, and stopping an SSRI suddenly can cause withdrawal symptoms and a relapse. Any change should be planned with your prescriber.
+
+Sources:
+- Fuladi — ashwagandha added to SSRIs for generalized anxiety disorder (2021): https://pubmed.ncbi.nlm.nih.gov/32282308/
+- Adaptogens with antidepressants — chart review of adverse events (2023): https://pubmed.ncbi.nlm.nih.gov/37829299/
+- Ashwagandha and cytochrome P450 inhibition (2025): https://pubmed.ncbi.nlm.nih.gov/40023576/
+- Ashwagandha extracts in human liver cells (2025): https://pubmed.ncbi.nlm.nih.gov/40551718/
+- Ashwagandha-induced liver injury — case series (2020): https://pubmed.ncbi.nlm.nih.gov/31991029/
+- St John’s wort drug interactions — review (2009): https://pubmed.ncbi.nlm.nih.gov/19859815/
+- LiverTox — Ashwagandha: https://www.ncbi.nlm.nih.gov/books/NBK548536/
+- NCCIH — Ashwagandha: https://www.nccih.nih.gov/health/ashwagandha
+- NIH Office of Dietary Supplements — Ashwagandha: https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional/
+
 ## Vitamin D3
 
 URL: https://www.supplipedia.com/supplements/vitamin-d3
@@ -753,7 +1135,7 @@ Side effects: Too much vitamin D raises blood calcium. 4,000 IU a day is the upp
 Sources:
 - NIH Office of Dietary Supplements — Vitamin D: https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/
 - VITAL trial (NEJM 2019) — Vitamin D and Omega-3: https://pubmed.ncbi.nlm.nih.gov/30415629/
-- Effect of a meal on vitamin D absorption: https://pubmed.ncbi.nlm.nih.gov/23320612/
+- Dietary fat and vitamin D3 absorption — trial (2015): https://pubmed.ncbi.nlm.nih.gov/25441954/
 
 ## Vitamin K2 (MK-7)
 
@@ -791,7 +1173,7 @@ Deficiency causes macrocytic anaemia and, more seriously, irreversible nerve dam
 
 Sources:
 - NIH Office of Dietary Supplements — Vitamin B12: https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/
-- Metformin and vitamin B12 deficiency: https://pubmed.ncbi.nlm.nih.gov/20236541/
+- de Jager — metformin and vitamin B12, randomised trial (BMJ 2010): https://pubmed.ncbi.nlm.nih.gov/20488910/
 
 ## Folate
 
@@ -845,7 +1227,7 @@ The SELECT trial randomised 35,000 men to 400 IU daily and found a 17% increase 
 
 Sources:
 - NIH Office of Dietary Supplements — Vitamin E: https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/
-- SELECT trial (JAMA 2011): https://pubmed.ncbi.nlm.nih.gov/22048730/
+- SELECT trial (JAMA 2011): https://pubmed.ncbi.nlm.nih.gov/21990298/
 - Meta-analysis: high-dosage vitamin E and all-cause mortality: https://pubmed.ncbi.nlm.nih.gov/15537682/
 
 ## Vitamin A (retinol)
@@ -913,13 +1295,13 @@ The form to pick if you want magnesium without spending the evening in the bathr
 
 Verdict: A sound default. Most people eat below the RDA, the deficiency is real if unglamorous, and glycinate is absorbed well without the laxative effect. Modest but genuine effects on sleep quality and muscle cramps.
 
-Roughly half of US adults consume less magnesium than the estimated requirement. Supplementation lowers blood pressure by a few mmHg in hypertensive people, modestly improves sleep latency in older adults, and helps nocturnal cramps in some. The glycinate form matters mainly for tolerability — organic salts are better absorbed than oxide.
+Roughly half of US adults consume less magnesium than the estimated requirement. Supplementation lowers blood pressure by about 2 mmHg on average, modestly improves sleep latency in older adults, and helps nocturnal cramps in some. The glycinate form matters mainly for tolerability — organic salts are better absorbed than oxide.
 
 Side effects: The usual problem is diarrhoea, which is why the adult upper limit for magnesium from supplements is 350 mg a day. Oxide is the worst offender; citrate can loosen stools too. Separate supplemental magnesium from thyroid medication and from tetracycline or quinolone antibiotics.
 
 Sources:
 - NIH Office of Dietary Supplements — Magnesium: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
-- Magnesium supplementation and blood pressure meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27401335/
+- Magnesium and blood pressure — meta-analysis (Hypertension 2016): https://pubmed.ncbi.nlm.nih.gov/27402922/
 - Firoz and Graber — bioavailability of US magnesium preparations: https://pubmed.ncbi.nlm.nih.gov/11794633/
 - Lindberg — magnesium citrate versus oxide: https://pubmed.ncbi.nlm.nih.gov/2407766/
 
@@ -957,7 +1339,7 @@ For diagnosed deficiency, oral iron works and the evidence is unambiguous. The i
 
 Sources:
 - NIH Office of Dietary Supplements — Iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/
-- Hepcidin and alternate-day iron dosing (Blood 2015 / Lancet Haematol 2017): https://pubmed.ncbi.nlm.nih.gov/28642207/
+- Stoffel — consecutive versus alternate-day iron (Lancet Haematology 2017): https://pubmed.ncbi.nlm.nih.gov/29032957/
 
 ## Calcium
 
@@ -1064,7 +1446,7 @@ Side effects: High doses raise the risk of atrial fibrillation. High-dose omega-
 Sources:
 - NIH Office of Dietary Supplements — Omega-3 Fatty Acids: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
 - REDUCE-IT (NEJM 2019): https://pubmed.ncbi.nlm.nih.gov/30415628/
-- Omega-3 and atrial fibrillation — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/34505892/
+- Omega-3 and atrial fibrillation — meta-analysis (Circulation 2021): https://pubmed.ncbi.nlm.nih.gov/34612056/
 
 ## Creatine Monohydrate
 
@@ -1084,7 +1466,7 @@ Side effects: Large loading doses upset some stomachs; 5 g a day does not need a
 
 Sources:
 - ISSN position stand: creatine supplementation: https://pubmed.ncbi.nlm.nih.gov/28615996/
-- Creatine and kidney function in healthy adults: https://pubmed.ncbi.nlm.nih.gov/31093808/
+- Creatine and kidney function — meta-analysis of randomised trials (2026): https://pubmed.ncbi.nlm.nih.gov/42035842/
 - van der Merwe — creatine and DHT in rugby players: https://pubmed.ncbi.nlm.nih.gov/19741313/
 - 12-week trial of creatine and hair follicle measures: https://pubmed.ncbi.nlm.nih.gov/40265319/
 
@@ -1213,8 +1595,8 @@ Side effects: Liver injury has been reported often enough that regulators have w
 
 Sources:
 - NCCIH — Ashwagandha: https://www.nccih.nih.gov/health/ashwagandha
-- Liver injury associated with ashwagandha — case series: https://pubmed.ncbi.nlm.nih.gov/31517876/
-- Ashwagandha for stress and anxiety — systematic review: https://pubmed.ncbi.nlm.nih.gov/31728244/
+- Ashwagandha-induced liver injury — case series (2020): https://pubmed.ncbi.nlm.nih.gov/31991029/
+- Ashwagandha for anxiety and stress — meta-analysis (2022): https://pubmed.ncbi.nlm.nih.gov/36017529/
 
 ## 5-HTP
 
@@ -1317,13 +1699,13 @@ Usual dose: 1200–2400 mg (Monacolin K content is what matters and is rarely di
 
 Contains lovastatin. It is a statin sold as a supplement, with none of the dose control.
 
-Verdict: Do not take it alongside a prescription statin — that is double-dosing. Monacolin K content varies by up to a hundredfold between products, so you cannot know your dose.
+Verdict: Do not take it alongside a prescription statin — that is double-dosing. Monacolin K content varied more than sixtyfold across 28 US brands in one study, so you cannot know your dose.
 
 Monacolin K is chemically identical to lovastatin, and red yeast rice lowers LDL by 15–25% as you would expect. The difficulty is manufacturing: analyses of commercial products have found monacolin content varying from undetectable to prescription-strength, plus occasional citrinin contamination, a nephrotoxic mycotoxin. The EU has capped monacolin K at 3 mg per serving for this reason.
 
 Sources:
 - NCCIH — Red Yeast Rice: https://www.nccih.nih.gov/health/red-yeast-rice
-- Monacolin K content variability in commercial products: https://pubmed.ncbi.nlm.nih.gov/28616384/
+- Red yeast rice strength — 28 US brands tested (2017): https://pubmed.ncbi.nlm.nih.gov/28641460/
 
 ## Ginkgo Biloba
 
@@ -1353,12 +1735,12 @@ Usual dose: 600–1200 mg
 
 A small blood pressure effect and a real antiplatelet effect.
 
-Verdict: Lowers systolic pressure by a few mmHg in hypertensive people. Worth knowing it affects platelets if you are already on fish oil or aspirin.
+Verdict: Lowers systolic pressure by several mmHg in people with hypertension. Worth knowing it affects platelets if you are already on fish oil or aspirin.
 
-Meta-analyses show systolic reductions of roughly 5–8 mmHg in hypertensive subjects, less in normotensive ones. Garlic inhibits platelet aggregation, and notably induces the metabolism of saquinavir, substantially reducing its levels.
+Meta-analyses show systolic reductions of roughly 5 mmHg across all trials and 8 to 9 mmHg in people with hypertension. Garlic inhibits platelet aggregation, and notably induces the metabolism of saquinavir, substantially reducing its levels.
 
 Sources:
-- Garlic and blood pressure — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27155281/
+- Ried — garlic, blood pressure, and cholesterol meta-analysis (2016): https://pubmed.ncbi.nlm.nih.gov/26764326/
 
 ## Saw Palmetto
 
@@ -1372,11 +1754,11 @@ The largest, best-controlled trials found it no better than placebo for prostate
 
 Verdict: Early positive trials did not survive better methodology. CAMUS, with 369 men and escalating doses, found nothing. Skip it.
 
-The CAMUS trial escalated to three times the standard dose and found no improvement over placebo in lower urinary tract symptoms. The Cochrane review of 32 trials reached the same conclusion. Earlier positive results came largely from smaller, lower-quality studies.
+The CAMUS trial escalated to three times the standard dose and found no improvement over placebo in lower urinary tract symptoms. A 2023 Cochrane review reached the same conclusion. Earlier positive results came largely from smaller, lower-quality studies.
 
 Sources:
 - CAMUS trial (JAMA 2011): https://pubmed.ncbi.nlm.nih.gov/21954478/
-- Cochrane — Serenoa repens for BPH: https://pubmed.ncbi.nlm.nih.gov/23076925/
+- Cochrane — Serenoa repens for enlarged prostate (2023): https://pubmed.ncbi.nlm.nih.gov/37345871/
 
 ## Milk Thistle
 
@@ -1393,7 +1775,7 @@ Verdict: The Cochrane review found no convincing effect on liver disease mortali
 Cochrane reviewed 18 trials in alcoholic and hepatitis B/C liver disease and found no significant effect on mortality, complications or liver histology, with the apparent benefits concentrated in the lowest-quality studies. Mild CYP2C9 inhibition has been reported.
 
 Sources:
-- Cochrane — Milk thistle for liver diseases: https://pubmed.ncbi.nlm.nih.gov/17943856/
+- Cochrane — milk thistle for liver diseases (2007): https://pubmed.ncbi.nlm.nih.gov/17943794/
 
 ## Rhodiola Rosea
 
@@ -1410,7 +1792,7 @@ Verdict: Plausible for mental fatigue, poorly established. Avoid combining with 
 Several small randomised trials report reduced fatigue and improved performance under stress, but the systematic reviews consistently flag high risk of bias and small samples. Mechanistically it has monoamine effects, which is the basis for caution with stimulants and antidepressants.
 
 Sources:
-- Rhodiola rosea for physical and mental fatigue — systematic review: https://pubmed.ncbi.nlm.nih.gov/22228617/
+- Rhodiola rosea for physical and mental fatigue — systematic review (2012): https://pubmed.ncbi.nlm.nih.gov/22643043/
 
 ## Glucosamine
 
@@ -1465,7 +1847,7 @@ Effects do not generalise across strains: Lactobacillus rhamnosus GG and Sacchar
 
 Sources:
 - NCCIH — Probiotics: What You Need To Know: https://www.nccih.nih.gov/health/probiotics
-- Cochrane — Probiotics for antibiotic-associated diarrhoea: https://pubmed.ncbi.nlm.nih.gov/23235595/
+- Cochrane — probiotics for antibiotic-associated diarrhoea in children (2019): https://pubmed.ncbi.nlm.nih.gov/31039287/
 
 ## Psyllium Husk
 
@@ -1482,7 +1864,8 @@ Verdict: Genuinely effective and cheap. The one thing to know is that it is a bu
 Psyllium increases stool water content and reliably improves both constipation and, somewhat paradoxically, diarrhoea. It lowers LDL cholesterol by around 7% at 10 g daily by binding bile acids. That same binding capacity reduces absorption of medications taken at the same time.
 
 Sources:
-- Psyllium for constipation and cholesterol — review: https://pubmed.ncbi.nlm.nih.gov/30078355/
+- Psyllium and LDL cholesterol — meta-analysis (2018): https://pubmed.ncbi.nlm.nih.gov/30239559/
+- Fibre supplements for chronic constipation — meta-analysis (2022): https://pubmed.ncbi.nlm.nih.gov/35816465/
 
 ## CoQ10
 
@@ -1516,7 +1899,7 @@ Verdict: Unambiguously effective intravenously for paracetamol overdose. Oral su
 NAC replenishes glutathione, which is why it works as an overdose antidote. Oral trials in psychiatry — trichotillomania, OCD, substance use — show scattered positive results at 1,200–2,400 mg with inconsistent replication. It potentiates nitroglycerin-induced hypotension and headache.
 
 Sources:
-- N-acetylcysteine in psychiatry — systematic review: https://pubmed.ncbi.nlm.nih.gov/23887223/
+- N-acetylcysteine in psychiatry and neurology — systematic review (2015): https://pubmed.ncbi.nlm.nih.gov/25957927/
 
 ## Alpha-Lipoic Acid
 
@@ -1533,7 +1916,7 @@ Verdict: The neuropathy data is the strongest thing about it. If you take diabet
 The SYDNEY and ALADIN trials showed symptomatic improvement in diabetic peripheral neuropathy at 600 mg, mostly intravenously, with weaker oral data. It improves insulin sensitivity, which is a benefit and an interaction at once. Rare reports of insulin autoimmune syndrome exist.
 
 Sources:
-- SYDNEY 2 trial — oral alpha-lipoic acid in diabetic neuropathy: https://pubmed.ncbi.nlm.nih.gov/16704741/
+- SYDNEY 2 trial — oral alpha-lipoic acid in diabetic neuropathy (2006): https://pubmed.ncbi.nlm.nih.gov/17065669/
 
 ## Biotin
 
@@ -1619,10 +2002,11 @@ One of the better-evidenced supplements for depression, and one of the riskiest 
 
 Verdict: Genuinely active — which is the problem. It raises serotonin, so combining it with an antidepressant risks serotonin syndrome, and it can trigger mania in people with bipolar disorder. Not a casual purchase.
 
-Meta-analyses find SAMe superior to placebo for major depression and roughly comparable to tricyclic antidepressants, which is a stronger result than almost any other supplement in psychiatry. The caveats are substantial: trials are mostly short, many used injections rather than tablets, oral SAMe is unstable and poorly absorbed, and it is expensive. It has precipitated mania in people with undiagnosed bipolar disorder.
+A 2024 meta-analysis found SAMe better than placebo for depression and not clearly different from antidepressants, but adding it to an antidepressant gave no clear benefit. A 2016 Cochrane review rated the evidence as low quality and would not draw a firm conclusion. The caveats are substantial: trials are mostly short, many used injections rather than tablets, oral SAMe is unstable and poorly absorbed, and it is expensive. It has precipitated mania in people with undiagnosed bipolar disorder.
 
 Sources:
-- SAMe for depression — systematic review and meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27113121/
+- SAMe for depression — meta-analysis (2024): https://pubmed.ncbi.nlm.nih.gov/38423354/
+- Cochrane — SAMe for depression in adults (2016): https://pubmed.ncbi.nlm.nih.gov/27727432/
 - NCCIH — SAMe: https://www.nccih.nih.gov/health/sam-e
 
 ## Kava
@@ -1658,8 +2042,8 @@ Verdict: The fat-loss effect is trivial — a few extra calories a day. The live
 Meta-analyses of green tea catechins for weight loss find reductions on the order of a kilogram over twelve weeks, which is close to noise. Meanwhile green tea extract is one of the most common botanical causes of drug-induced liver injury in Western case series, and the EFSA's 2018 opinion identified 800 mg/day of EGCG as the threshold of concern. Brewed tea has not shown the same signal — the dose and the matrix both differ.
 
 Sources:
-- EFSA scientific opinion on green tea catechins: https://pubmed.ncbi.nlm.nih.gov/30374196/
-- Cochrane — Green tea for weight loss: https://pubmed.ncbi.nlm.nih.gov/23235645/
+- EFSA scientific opinion on green tea catechins (2018): https://pubmed.ncbi.nlm.nih.gov/32625874/
+- Cochrane — green tea for weight loss (2012): https://pubmed.ncbi.nlm.nih.gov/23235664/
 
 ## Black Cohosh
 
@@ -1676,7 +2060,7 @@ Verdict: Trials disagree, and the better-designed ones are less positive. Regula
 The Cochrane review found insufficient evidence for menopausal symptoms, with substantial heterogeneity between trials. Case reports of hepatitis and liver failure led the EMA to require a warning, and Australia and the UK followed. Causation is contested — some cases involved misidentified species — but the regulatory consensus has been to warn rather than wait.
 
 Sources:
-- Cochrane — Black cohosh for menopausal symptoms: https://pubmed.ncbi.nlm.nih.gov/22895968/
+- Cochrane — black cohosh for menopausal symptoms (2012): https://pubmed.ncbi.nlm.nih.gov/22972105/
 - NCCIH — Black Cohosh: https://www.nccih.nih.gov/health/blackcohosh
 
 ## Garcinia Cambogia
@@ -1695,7 +2079,7 @@ Heymsfield's 1998 JAMA trial randomised 135 people and found garcinia produced n
 
 Sources:
 - Garcinia cambogia for weight loss — randomised trial (JAMA 1998): https://pubmed.ncbi.nlm.nih.gov/9820262/
-- Hepatotoxicity associated with garcinia cambogia: https://pubmed.ncbi.nlm.nih.gov/28899970/
+- Garcinia cambogia liver injury — US DILIN cases (2022): https://pubmed.ncbi.nlm.nih.gov/34400337/
 
 ## DHEA
 
@@ -1713,7 +2097,7 @@ DHEA replacement helps in adrenal insufficiency, where there is a genuine defici
 
 Sources:
 - NCCIH — DHEA: https://www.nccih.nih.gov/health/dhea
-- DHEA in elderly women and men — randomised trial (NEJM 2006): https://pubmed.ncbi.nlm.nih.gov/17062768/
+- DHEA in elderly women and men — randomised trial (NEJM 2006): https://pubmed.ncbi.nlm.nih.gov/17050889/
 
 ## Bacopa Monnieri
 
@@ -1764,7 +2148,7 @@ Verdict: The lifespan story came from yeast, worms and flies, and did not surviv
 Resveratrol activates sirtuins in model organisms and extends lifespan in some of them. Human trials of metabolic and cardiovascular endpoints have been small and largely null, and a prospective cohort found no association between resveratrol intake and mortality. Oral bioavailability is under 1% because it is conjugated almost immediately. The sirtuin-ageing field was also damaged by the retraction of multiple papers from Dipak Das in 2012.
 
 Sources:
-- Resveratrol levels and all-cause mortality in older adults (JAMA Intern Med 2014): https://pubmed.ncbi.nlm.nih.gov/24819398/
+- Resveratrol levels and mortality in older adults (JAMA Intern Med 2014): https://pubmed.ncbi.nlm.nih.gov/24819981/
 
 ## Quercetin
 
@@ -1832,8 +2216,8 @@ Verdict: The fat-burning logic is a mechanism, not a result. Trials show little.
 Meta-analyses of carnitine for weight loss find around a kilogram of difference, concentrated in lower-quality studies. There is better evidence in specific clinical contexts — haemodialysis, diagnosed carnitine deficiency, some cardiac settings. The TMAO pathway is a genuine open question: carnitine from red meat and supplements is converted by gut microbiota into a compound linked to atherosclerosis in observational work.
 
 Sources:
-- Intestinal microbiota metabolism of L-carnitine and atherosclerosis (Nat Med 2013): https://pubmed.ncbi.nlm.nih.gov/23435695/
-- L-carnitine and weight loss — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/26813529/
+- L-carnitine, gut bacteria, and atherosclerosis (Nat Med 2013): https://pubmed.ncbi.nlm.nih.gov/23563705/
+- Carnitine and weight loss — meta-analysis (2016): https://pubmed.ncbi.nlm.nih.gov/27335245/
 
 ## Casein Protein
 
@@ -1877,15 +2261,16 @@ Also sold as: —
 Evidence: weak
 Usual dose: 35–200 mcg
 
-Marketed for blood sugar and cravings; trials keep coming back empty.
+Marketed for blood sugar and cravings; the trials conflict and the benefit is unproven.
 
-Verdict: Deficiency is essentially unheard of on a normal diet, and supplementation has not reliably improved glucose control or body weight in people who are not deficient. Harmless, pointless.
+Verdict: Deficiency is essentially unheard of on a normal diet, and supplementation has not reliably improved glucose control or body weight. Some diabetes trials look positive, but they disagree too much to justify buying it.
 
-Cochrane found no reliable evidence that chromium improves glycaemic control in type 2 diabetes. Weight loss meta-analyses show differences under a kilogram, within the range explained by publication bias. The picolinate form has drawn some theoretical DNA-damage concerns in vitro, which have not been borne out clinically.
+A 2020 meta-analysis of 28 trials found lower HbA1c and fasting glucose in people with type 2 diabetes who took chromium, but the results differed so widely between trials that the average is hard to trust. For weight, a 2013 Cochrane review found a difference of about 1 kg from low-quality evidence and could not reach a firm conclusion. The picolinate form has drawn some theoretical DNA-damage concerns in vitro, which have not been borne out clinically.
 
 Sources:
 - NIH Office of Dietary Supplements — Chromium: https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/
-- Chromium for type 2 diabetes — Cochrane review: https://pubmed.ncbi.nlm.nih.gov/23979591/
+- Chromium and blood sugar in type 2 diabetes — meta-analysis (2020): https://pubmed.ncbi.nlm.nih.gov/32730903/
+- Cochrane — chromium picolinate for overweight or obesity (2013): https://pubmed.ncbi.nlm.nih.gov/24293292/
 
 ## Chondroitin
 
@@ -2072,7 +2457,7 @@ Verdict: Real evidence here, and it is recommended in IBS guidelines. The coatin
 Meta-analyses of randomised trials show enteric-coated peppermint oil significantly improves global IBS symptoms and abdominal pain versus placebo, with a number-needed-to-treat around three to four. It relaxes intestinal smooth muscle via calcium channel blockade. Heartburn is the main side effect and is largely a coating problem.
 
 Sources:
-- Peppermint oil for irritable bowel syndrome — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/30654409/
+- Peppermint oil for irritable bowel syndrome — meta-analysis (2019): https://pubmed.ncbi.nlm.nih.gov/30654773/
 
 ## Prebiotics
 
@@ -2193,7 +2578,7 @@ Verdict: Reasonable evidence for preserving muscle during bed rest, illness and 
 HMB is a leucine metabolite that appears to reduce muscle protein breakdown. Meta-analyses show benefit in untrained and older populations and in catabolic states, with trivial effects in resistance-trained people. Some of the most striking trained-athlete results came from a single research group and have not replicated.
 
 Sources:
-- HMB supplementation and resistance training — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/22830805/
+- HMB with resistance training — meta-analysis (2009): https://pubmed.ncbi.nlm.nih.gov/19387395/
 
 ## L-Glutamine
 
@@ -2210,7 +2595,7 @@ Verdict: Glutamine matters clinically in burns, trauma and short bowel syndrome.
 Glutamine is conditionally essential — the body makes plenty unless severely stressed. Trials in athletes have found no effect on strength, body composition or infection rates. The gut-healing claims rest largely on clinical populations with damaged intestines, not on healthy people.
 
 Sources:
-- Glutamine supplementation in exercise and sport: https://pubmed.ncbi.nlm.nih.gov/18059593/
+- Glutamine in athletes — meta-analysis (2019): https://pubmed.ncbi.nlm.nih.gov/29784526/
 
 ## L-Arginine
 
@@ -2227,7 +2612,7 @@ Verdict: Most oral arginine is destroyed by the liver before it reaches circulat
 Arginine undergoes extensive first-pass metabolism by intestinal and hepatic arginase, so large oral doses raise plasma arginine inefficiently and cause GI upset. It modestly lowers blood pressure in some trials. A post-infarction trial was stopped early after more deaths in the arginine arm.
 
 Sources:
-- L-arginine therapy in acute myocardial infarction (VINTAGE MI): https://pubmed.ncbi.nlm.nih.gov/16403929/
+- L-arginine after heart attack — VINTAGE MI (JAMA 2006): https://pubmed.ncbi.nlm.nih.gov/16391217/
 
 ## Phosphatidylserine
 
@@ -2244,7 +2629,7 @@ Verdict: The cognitive benefit was found with bovine cortex-derived PS, withdraw
 Trials in the 1990s found memory improvement in older adults with bovine-derived phosphatidylserine. Soy-derived PS, which replaced it, has produced weaker and less consistent results. The FDA permits only a qualified health claim, explicitly noting the evidence is limited and inconclusive.
 
 Sources:
-- Soy-derived phosphatidylserine and memory — review: https://pubmed.ncbi.nlm.nih.gov/20523044/
+- Soy-derived phosphatidylserine and memory — randomised trial (2001): https://pubmed.ncbi.nlm.nih.gov/11842880/
 
 ## Spirulina
 
@@ -2261,7 +2646,7 @@ Verdict: A decent protein and micronutrient source with small blood pressure and
 Meta-analyses show modest reductions in LDL and blood pressure. Spirulina itself does not produce microcystins, but the cyanobacteria that grow alongside it in uncontrolled ponds do, and contaminated product has been found repeatedly in market surveys. It also contains phenylalanine, which matters in phenylketonuria.
 
 Sources:
-- Spirulina and lipid profile — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27651255/
+- Spirulina and blood lipids — meta-analysis (2016): https://pubmed.ncbi.nlm.nih.gov/26433766/
 
 ## Chlorella
 
@@ -2278,7 +2663,7 @@ Verdict: Reasonable nutrition, no demonstrated detoxification. The heavy metal b
 Small trials report modest lipid and blood pressure effects. The chelation claims are extrapolated from rodent studies of cadmium and methylmercury. Market surveys have found heavy metal content varying widely between products, and the iodine content can be high enough to matter in thyroid disease.
 
 Sources:
-- Chlorella supplementation and cardiovascular risk factors: https://pubmed.ncbi.nlm.nih.gov/24965675/
+- Chlorella and cardiovascular risk factors — meta-analysis (2018): https://pubmed.ncbi.nlm.nih.gov/29037431/
 
 ## Matcha
 
@@ -2295,7 +2680,7 @@ Verdict: As a drink it is pleasant and fine. Because you consume the whole leaf,
 Matcha delivers the entire leaf rather than an infusion, so catechin and caffeine content per serving is substantially higher than steeped green tea. The l-theanine content gives it a smoother profile than coffee. Health claims largely borrow from the green tea literature.
 
 Sources:
-- Matcha green tea — composition and effects review: https://pubmed.ncbi.nlm.nih.gov/32340392/
+- Matcha composition and health effects — review (2020): https://pubmed.ncbi.nlm.nih.gov/33375458/
 
 ## Echinacea
 
@@ -2346,7 +2731,7 @@ Verdict: Wild Cordyceps sinensis is one of the most expensive biological substan
 Small trials report modest improvements in VO2 max and time to exhaustion, mostly in older or untrained participants, with several null results in trained athletes. Labelling rarely distinguishes fruiting body from mycelium-on-grain, and the latter is substantially starch.
 
 Sources:
-- Cordyceps and exercise performance — systematic review: https://pubmed.ncbi.nlm.nih.gov/27408987/
+- Cordyceps militaris mushroom blend and exercise — small trial (2017): https://pubmed.ncbi.nlm.nih.gov/27408987/
 
 ## Chaga Mushroom
 
@@ -2363,7 +2748,8 @@ Verdict: There is a published case of irreversible kidney failure from chaga, an
 Chaga is among the richest known dietary sources of oxalate. A Japanese case report documented a woman who developed end-stage oxalate nephropathy after months of chaga powder; further cases have followed. Benefit claims rest on antioxidant assays and cell culture work with no clinical trials behind them.
 
 Sources:
-- Oxalate nephropathy caused by Chaga mushroom powder: https://pubmed.ncbi.nlm.nih.gov/25002220/
+- Chaga mushroom-induced oxalate nephropathy — case report (2014): https://pubmed.ncbi.nlm.nih.gov/23149251/
+- Kidney failure after long-term chaga use — case report (2020): https://pubmed.ncbi.nlm.nih.gov/32419395/
 
 ## Maca Root
 
@@ -2394,10 +2780,10 @@ Contains a weak PDE5 inhibitor, which is also what makes it risky with heart med
 
 Verdict: Icariin acts on the same enzyme as sildenafil, far more weakly. That is enough mechanism to matter with nitrates and blood pressure drugs, and not enough evidence to justify taking it. Human trials are essentially absent.
 
-Icariin inhibits phosphodiesterase type 5 in vitro at roughly a thousandth the potency of sildenafil. There are no adequate human efficacy trials. Adulteration of 'natural' erectile dysfunction products with undeclared sildenafil analogues is common enough that the FDA maintains a running list of them.
+Icariin inhibits phosphodiesterase type 5 in vitro at roughly one eightieth of the potency of sildenafil. There are no adequate human efficacy trials. Adulteration of 'natural' erectile dysfunction products with undeclared sildenafil analogues is common enough that the FDA maintains a running list of them.
 
 Sources:
-- Icariin as a PDE5 inhibitor — in vitro characterisation: https://pubmed.ncbi.nlm.nih.gov/18551025/
+- Icariin and PDE5 — laboratory study (2008): https://pubmed.ncbi.nlm.nih.gov/18778098/
 
 ## Holy Basil
 
@@ -2431,7 +2817,7 @@ Verdict: Reasonable evidence for modest glucose reduction. Three things to know:
 Meta-analyses find reductions in fasting glucose and HbA1c, probably through soluble fibre slowing carbohydrate absorption. The testosterone claims rest on a few small industry-funded trials. Fenugreek contains coumarin-like compounds and has been associated with raised bleeding risk, and it is in the same family as peanuts and chickpeas, so cross-reactivity occurs.
 
 Sources:
-- Fenugreek and glycaemic control — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/26502953/
+- Fenugreek and blood sugar — meta-analysis (2014): https://pubmed.ncbi.nlm.nih.gov/24438170/
 
 ## Artichoke Extract
 
@@ -2448,7 +2834,7 @@ Verdict: One of the quieter entries on this list with a real signal. Meta-analys
 Pooled trials show total cholesterol reductions of roughly 15–20 mg/dL, smaller than any statin but consistent in direction. Separate trials support symptom relief in functional dyspepsia. Because cynarin is choleretic, it is contraindicated in bile duct obstruction.
 
 Sources:
-- Artichoke leaf extract and cholesterol — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/29350470/
+- Artichoke extract and cholesterol — meta-analysis (2018): https://pubmed.ncbi.nlm.nih.gov/28609140/
 
 ## Grape Seed Extract
 
@@ -2465,7 +2851,7 @@ Verdict: Meta-analyses find systolic reductions of a few mmHg. Everything else �
 Pooled randomised trials show reductions of around 6 mmHg systolic, concentrated in younger participants and those with metabolic syndrome. Effects on lipids and inflammatory markers are inconsistent. Proanthocyanidins inhibit platelet aggregation in vitro.
 
 Sources:
-- Grape seed extract and blood pressure — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/21427277/
+- Grape seed extract and blood pressure — meta-analysis (2016): https://pubmed.ncbi.nlm.nih.gov/27537554/
 
 ## Hyaluronic Acid (oral)
 
@@ -2482,7 +2868,7 @@ Verdict: Injected hyaluronic acid clearly does things. Swallowed, it is broken d
 Oral HA is depolymerised by the microbiome and absorbed as smaller fragments, some of which do reach the skin in animal tracing studies. Human trials report improvements in skin hydration and wrinkle depth over 8–12 weeks, with small samples and industry funding the norm. Knee osteoarthritis results are weaker than for injection.
 
 Sources:
-- Oral hyaluronan and skin hydration — randomised trial: https://pubmed.ncbi.nlm.nih.gov/28761304/
+- Oral hyaluronan and skin — 12-week randomised trial (2021): https://pubmed.ncbi.nlm.nih.gov/34203487/
 
 ## Bone Broth Protein
 
