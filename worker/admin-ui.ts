@@ -1,3 +1,11 @@
+import type {
+  AdminTab,
+  DashboardData,
+  NamedCount,
+  TrafficFilter,
+  VisitRow,
+} from "./admin-data.ts";
+
 const PRIVATE_HEADERS = {
   "Cache-Control": "no-store",
   "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet",
@@ -7,7 +15,7 @@ const PRIVATE_HEADERS = {
 };
 
 const PAGE_CSP =
-  "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; form-action 'self'; base-uri 'none'; frame-ancestors 'none'";
+  "default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; form-action 'self'; base-uri 'none'; frame-ancestors 'none'";
 
 function htmlResponse(body: string, status = 200, extra?: HeadersInit): Response {
   const headers = new Headers({
@@ -44,69 +52,476 @@ export function redirectResponse(location: string, extra?: HeadersInit): Respons
   return new Response(null, { status: 303, headers });
 }
 
+const ADMIN_TABS: Record<AdminTab, string> = {
+  overview: "Overview",
+  visitors: "Visitors",
+  sources: "Sources",
+  quality: "Traffic quality",
+  clicks: "Link clicks",
+};
+
+const TRAFFIC_LABELS: Record<TrafficFilter, string> = {
+  filtered: "Primary traffic",
+  all: "All recorded traffic",
+};
+
+const CLASS_LABELS: Record<string, string> = {
+  human: "Human",
+  unknown: "Unclassified",
+  suspected_bot: "Suspected bot",
+  confirmed_bot: "Confirmed bot",
+  internal_test: "Internal",
+};
+
 const SHARED_CSS = `
   :root {
+    color-scheme: light;
     --paper: #f3efe6;
     --surface: #faf7f1;
     --ink: #1a1814;
-    --ink-2: #3e3932;
-    --ink-3: #5c564c;
-    --rule: #d3c9b8;
-    --accent: #174433;
-    --accent-2: #226048;
+    --muted: #5c564c;
+    --green: #174433;
+    --soft: #e4efe8;
+    --line: #d3c9b8;
     --gold: #c4a15a;
-    --on-accent: #f4f0e6;
-    --warn: #7a4b0c;
-    --warn-bg: #f8efd8;
+    --signal: #8a3c32;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0;
     background: var(--paper);
     color: var(--ink);
-    font: 16px/1.5 "Source Sans 3", "Segoe UI", sans-serif;
+    font: 15px/1.55 "Source Sans 3", "Segoe UI", sans-serif;
   }
-  a { color: var(--accent); }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 20px 64px; }
-  header.top {
-    background: #1a1814;
-    color: var(--on-accent);
-    border-bottom: 3px solid var(--gold);
+  a { color: var(--green); text-underline-offset: .18em; }
+  :focus-visible { outline: 3px solid #174433; outline-offset: 3px; }
+  .shell { max-width: 1100px; padding-inline: clamp(16px, 4vw, 40px); margin-inline: auto; }
+  .masthead { border-bottom: 3px solid var(--gold); background: #1a1814; color: #f4f0e6; }
+  .masthead .shell { padding-block: 17px 12px; }
+  .brand { text-decoration: none; color: #f4f0e6; font: 500 1.35rem/1.2 Georgia, "Times New Roman", serif; }
+  .tabs { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 22px; margin-top: 14px; }
+  .tab-group { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
+  .tab-group > span {
+    color: #d9d0c2; font: 600 11px/1 system-ui; letter-spacing: .09em; text-transform: uppercase;
+    padding-right: 4px; border-right: 1px solid #5c564c; margin-right: 2px; align-self: stretch;
+    display: flex; align-items: center;
   }
-  header.top .wrap { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding-top: 18px; padding-bottom: 18px; }
-  header.top h1 { margin: 0; font: 500 1.6rem/1.2 Georgia, "Times New Roman", serif; }
-  header.top p { margin: 4px 0 0; color: #d9d0c2; font-size: 0.95rem; }
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: 16px;
-    padding: 18px 18px 16px;
+  .tabs a { padding: 7px 10px; border-radius: 4px; color: #d9d0c2; text-decoration: none; font-weight: 600; }
+  .tabs a:hover, .tabs a[aria-current] { color: #f4f0e6; background: #2a261f; }
+  .tabs a[aria-current] { box-shadow: inset 0 -2px var(--gold); }
+  main.shell { padding-block: clamp(25px, 5vw, 50px) 60px; }
+  h1, h2 { color: var(--ink); font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+  h1 { font-size: clamp(37px, 6vw, 54px); letter-spacing: -.035em; line-height: 1.1; margin: 0 0 22px; }
+  h2 { font-size: clamp(24px, 3vw, 30px); letter-spacing: -.02em; line-height: 1.2; margin: 0; }
+  h3 { margin: 17px 0 9px; font-size: 1rem; }
+  p { margin: 8px 0 14px; color: var(--muted); }
+  main > section, main > .panel { margin-top: 24px; }
+  .report-controls, .section-head, .action-panel { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+  .report-controls { padding: 14px 0; border-block: 1px solid var(--line); margin-bottom: 24px; }
+  .period { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: min(220px, 100%); }
+  .period strong { font-size: 15px; color: var(--ink); }
+  .period span { color: var(--muted); font-size: 13px; }
+  .pills { display: inline-flex; gap: 3px; align-items: center; max-width: 100%; padding: 3px; background: #e9e3d4; border: 1px solid var(--line); border-radius: 6px; }
+  .pills a { color: var(--muted); padding: 5px 9px; border-radius: 4px; text-decoration: none; font-size: 13px; font-weight: 650; white-space: nowrap; }
+  .pills a:hover, .pills a[aria-current] { background: var(--surface); color: var(--green); }
+  .pills a[aria-current] { box-shadow: 0 0 0 1px var(--line); }
+  .filters[open] { flex: 1 0 100%; }
+  .filters summary { display: list-item; width: max-content; }
+  summary { cursor: pointer; color: var(--green); font-weight: 650; }
+  .filters form, .signout { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-top: 12px; }
+  label { display: grid; gap: 4px; color: var(--muted); font-size: 13px; }
+  input, select, button { font: inherit; }
+  input, select { min-height: 38px; max-width: 100%; color: var(--ink); background: var(--surface); border: 1px solid var(--line); padding: 6px 9px; border-radius: 4px; }
+  button { min-height: 38px; color: #f4f0e6; background: var(--green); border: 1px solid var(--green); border-radius: 4px; padding: 6px 12px; cursor: pointer; font-weight: 650; }
+  button.secondary { background: transparent; color: #f4f0e6; border-color: #d9d0c2; }
+  .metrics { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin: 0; }
+  .tile { background: var(--surface); border: 1px solid var(--line); border-radius: 7px; padding: clamp(13px, 3vw, 21px); }
+  .tile dt { color: var(--muted); font-weight: 650; line-height: 1.35; }
+  .tile dd { color: var(--green); margin: 6px 0 0; font: 400 clamp(34px, 6vw, 54px)/1.08 Georgia, serif; font-variant-numeric: lining-nums tabular-nums; }
+  .course-totals { display: flex; flex-wrap: wrap; column-gap: 27px; row-gap: 8px; margin-top: 20px; color: var(--muted); }
+  .course-totals div { display: flex; align-items: baseline; gap: 8px; }
+  .course-totals dd { margin: 0; color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .panel { border: 1px solid var(--line); background: var(--surface); border-radius: 6px; padding: 13px 15px; }
+  .table { max-width: 100%; overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 5px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th { color: var(--green); background: var(--soft); font-size: 13px; }
+  tbody tr:last-child td { border-bottom: 0; }
+  .empty { padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 5px; }
+  .trend { display: flex; align-items: flex-end; gap: 4px; margin-top: 14px; padding: 12px 14px 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 5px; overflow-x: auto; }
+  .trend-day { flex: 1 1 0; min-width: 14px; max-width: 54px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .trend-stack { width: 100%; height: 96px; display: flex; align-items: flex-end; border-bottom: 1px solid var(--ink); }
+  .trend-visits { width: 100%; min-height: 2px; background: #d9c48a; display: flex; align-items: flex-end; }
+  .trend-board { width: 100%; background: var(--green); }
+  .trend-day em { font: 500 11px/1.2 system-ui; color: var(--muted); font-style: normal; white-space: nowrap; min-height: 13px; }
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 16px; font-size: 13px; margin-top: 10px; }
+  .swatch { display: inline-block; width: 11px; height: 11px; border: 1px solid var(--line); vertical-align: -1px; }
+  .swatch-visits { background: #d9c48a; }
+  .swatch-board { background: var(--green); }
+  .legend-peak { color: var(--muted); margin-left: auto; }
+  .sessions { margin-top: 14px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); overflow: hidden; }
+  .session + .session { border-top: 1px solid var(--line); }
+  .session > summary { display: grid; grid-template-columns: 13px 114px minmax(110px, 170px) minmax(140px, 1fr) minmax(165px, auto); align-items: baseline; gap: 4px 14px; padding: 11px 14px; color: var(--ink); font-weight: 400; cursor: pointer; list-style: none; }
+  .session > summary::-webkit-details-marker { display: none; }
+  .session > summary::before { content: '\\25B8'; color: var(--muted); font-size: 14px; line-height: 1.25; }
+  .session[open] > summary::before { content: '\\25BE'; color: var(--green); }
+  .session > summary:hover, .session[open] > summary { background: var(--soft); }
+  .s-when { font-variant-numeric: tabular-nums; font-weight: 650; }
+  .s-origin { color: var(--green); font-weight: 650; overflow-wrap: anywhere; }
+  .s-path { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 5px; }
+  .s-path i { color: var(--muted); font-style: normal; }
+  .s-meta { color: var(--muted); font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
+  code { font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; background: #e9e3d4; border: 1px solid var(--line); border-radius: 3px; padding: 1px 4px; overflow-wrap: anywhere; }
+  .session-detail { padding: 4px 14px 16px; }
+  .session-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 9px 20px; margin: 13px 0 4px; }
+  .session-facts dt { color: var(--muted); font-size: 12px; font-weight: 650; letter-spacing: .04em; text-transform: uppercase; }
+  .session-facts dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+  .timeline { list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .timeline li { display: grid; grid-template-columns: 110px 84px minmax(150px, 1fr) minmax(90px, auto); align-items: baseline; gap: 3px 14px; padding: 8px 0 8px 11px; border-bottom: 1px solid var(--line); border-left: 3px solid #d9ded2; }
+  .at-time { font-variant-numeric: tabular-nums; font-weight: 650; font-size: 13px; }
+  .at-offset { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 13px; white-space: nowrap; }
+  .masthead-row { display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+  .error { background: #f8efd8; color: #7a4b0c; padding: 10px 12px; border-radius: 10px; }
+  .login { max-width: 420px; margin: 12vh auto; padding: 0 20px; }
+  .login h1 { font-size: 2rem; }
+  .login form { display: grid; gap: 12px; margin-top: 20px; }
+  @media (max-width: 860px) {
+    .session > summary { grid-template-columns: 13px 1fr; }
+    .s-meta, .s-path, .s-origin { text-align: left; grid-column: 2 / -1; }
+    .timeline li { grid-template-columns: 102px 70px 1fr; }
+    .timeline code { grid-column: 1 / -1; }
   }
-  .muted { color: var(--ink-3); }
-  button, .btn {
-    appearance: none;
-    border: 0;
-    border-radius: 999px;
-    background: var(--accent);
-    color: var(--on-accent);
-    padding: 10px 16px;
-    font: inherit;
-    cursor: pointer;
-  }
-  button.secondary, .btn.secondary {
-    background: transparent;
-    color: var(--on-accent);
-    border: 1px solid #d9d0c2;
-  }
-  input[type="password"] {
-    width: 100%;
-    padding: 12px 14px;
-    border: 1px solid var(--rule);
-    border-radius: 10px;
-    font: inherit;
-    background: white;
+  @media (max-width: 660px) {
+    .metrics { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
   }
 `;
+
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function fmt(value: number): string {
+  return new Intl.NumberFormat("en-US").format(value || 0);
+}
+
+function durationLabel(seconds: number | null): string {
+  if (seconds == null) return "—";
+  if (seconds < 60) return `${seconds}s`;
+  const minutes = Math.floor(seconds / 60);
+  return minutes < 60
+    ? `${minutes}m ${seconds % 60}s`
+    : `${Math.floor(minutes / 60)}h ${minutes % 60}m`;
+}
+
+function whenLabel(value: string): string {
+  const iso = value.includes("T") ? value : `${value.replace(" ", "T")}Z`;
+  const date = new Date(iso.endsWith("Z") ? iso : `${iso}Z`);
+  if (!Number.isFinite(date.getTime())) return "—";
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Los_Angeles",
+    month: "short",
+    day: "numeric",
+    hour: "numeric",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: true,
+    timeZoneName: "short",
+  }).format(date);
+}
+
+function timeLabel(value: string): string {
+  const iso = value.includes("T") ? value : `${value.replace(" ", "T")}Z`;
+  const date = new Date(iso.endsWith("Z") ? iso : `${iso}Z`);
+  if (!Number.isFinite(date.getTime())) return "—";
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Los_Angeles",
+    hour: "numeric",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: true,
+    timeZoneName: "short",
+  }).format(date);
+}
+
+function prettyDay(day: string): string {
+  return new Date(`${day}T12:00:00Z`).toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+function adminLink(
+  data: Pick<DashboardData, "tab" | "range" | "traffic" | "startDay" | "endDay">,
+  changes: Partial<Pick<DashboardData, "tab" | "range" | "traffic" | "startDay" | "endDay">> = {},
+): string {
+  const view = { ...data, ...changes };
+  const query = new URLSearchParams();
+  if (view.tab !== "overview") query.set("tab", view.tab);
+  if (view.range !== "7d") query.set("range", view.range);
+  if (view.traffic !== "filtered") query.set("traffic", view.traffic);
+  const encoded = query.toString();
+  return encoded ? `/admin?${encoded}` : "/admin";
+}
+
+function table(columns: string[], rows: string[][], label: string): string {
+  if (!rows.length) return `<p class="empty">No records for this view.</p>`;
+  return `<div class="table" role="region" tabindex="0" aria-label="${escapeHtml(label)}"><table>
+    <thead><tr>${columns.map((heading) => `<th scope="col">${escapeHtml(heading)}</th>`).join("")}</tr></thead>
+    <tbody>${rows
+      .map((row) => `<tr>${row.map((cell) => `<td>${cell}</td>`).join("")}</tr>`)
+      .join("")}</tbody>
+  </table></div>`;
+}
+
+function namedTable(rows: NamedCount[], label: string): string {
+  return table(
+    ["Name", "Count"],
+    rows.map((row) => [escapeHtml(row.name), fmt(row.count)]),
+    label,
+  );
+}
+
+function filters(data: DashboardData): string {
+  const presets: Array<[DashboardData["range"], string]> = [
+    ["today", "Today"],
+    ["7d", "7 days"],
+    ["30d", "30 days"],
+    ["all", "All time"],
+  ];
+  const presetLinks = presets
+    .map(
+      ([range, label]) =>
+        `<a href="${escapeHtml(adminLink(data, { range, startDay: "", endDay: "" }))}"${
+          data.range === range ? ' aria-current="true"' : ""
+        }>${label}</a>`,
+    )
+    .join("");
+  const trafficOptions = (Object.entries(TRAFFIC_LABELS) as Array<[TrafficFilter, string]>)
+    .map(
+      ([value, label]) =>
+        `<option value="${value}"${value === data.traffic ? " selected" : ""}>${escapeHtml(label)}</option>`,
+    )
+    .join("");
+  return `<div class="report-controls">
+    <div class="period"><strong>${escapeHtml(prettyDay(data.startDay))} – ${escapeHtml(prettyDay(data.endDay))}</strong>
+      <span>Pacific Time · ${escapeHtml(TRAFFIC_LABELS[data.traffic])}</span></div>
+    <nav class="pills" aria-label="Date presets">${presetLinks}</nav>
+    <details class="filters">
+      <summary>Filters</summary>
+      <form method="get" action="/admin">
+        ${data.tab !== "overview" ? `<input type="hidden" name="tab" value="${escapeHtml(data.tab)}">` : ""}
+        <label>From <input type="date" name="from" value="${escapeHtml(data.startDay)}"></label>
+        <label>Through <input type="date" name="to" value="${escapeHtml(data.endDay)}"></label>
+        <label>Traffic <select name="traffic">${trafficOptions}</select></label>
+        <button type="submit">Apply filters</button>
+      </form>
+    </details>
+  </div>`;
+}
+
+function overview(data: DashboardData): string {
+  const peak = Math.max(1, ...data.series.map((point) => point.pageViews));
+  const every = data.series.length > 14 ? Math.ceil(data.series.length / 6) : 1;
+  const trend = data.series.length
+    ? `<section><h2>By day</h2><p>Page views per day, with the share that came from identified browsers.</p>
+      <div class="trend" role="img" aria-label="${escapeHtml(
+        data.series
+          .map((point) => `${prettyDay(point.day)}: ${point.pageViews} page views, ${point.visitors} visitors`)
+          .join(". "),
+      )}">${data.series
+        .map((point, index) => {
+          const visitorShare = point.pageViews
+            ? Math.min(100, (100 * point.visitors) / point.pageViews)
+            : 0;
+          return `<div class="trend-day"><div class="trend-stack"><span class="trend-visits" style="height:${(
+            (100 * point.pageViews) /
+            peak
+          ).toFixed(1)}%"><span class="trend-board" style="height:${visitorShare.toFixed(
+            1,
+          )}%"></span></span></div><em>${
+            index % every === 0 || index === data.series.length - 1
+              ? escapeHtml(prettyDay(point.day))
+              : ""
+          }</em></div>`;
+        })
+        .join("")}</div>
+      <p class="legend"><span class="swatch swatch-visits"></span> Page views
+        <span class="swatch swatch-board"></span> Identified visitors
+        <span class="legend-peak">Tallest column: ${fmt(peak)} page view${peak === 1 ? "" : "s"}</span></p></section>`
+    : "";
+
+  return `<section>
+      <h2>What happened</h2>
+      <p>These totals follow the period and traffic filter above. Visitor identity uses the private browser ID stored with each page hit.</p>
+      <dl class="metrics">
+        <div class="tile"><dt>Page views</dt><dd>${fmt(data.totals.pageViews)}</dd></div>
+        <div class="tile"><dt>Visits</dt><dd>${fmt(data.totals.visits)}</dd></div>
+        <div class="tile"><dt>Visitors</dt><dd>${fmt(data.totals.visitors)}</dd></div>
+        <div class="tile"><dt>Link clicks</dt><dd>${fmt(data.totals.clicks)}</dd></div>
+      </dl>
+    </section>
+    ${trend}
+    <section>
+      <h2>Most viewed pages</h2>
+      ${namedTable(data.pages, "Most viewed pages")}
+    </section>
+    <section>
+      <h2>Where visits came from</h2>
+      ${namedTable(data.referrers, "Where visits came from")}
+    </section>
+    <section>
+      <h2>Recent visits</h2>
+      <p>Open <a href="${escapeHtml(adminLink(data, { tab: "visitors" }))}">Visitors</a> for the page-by-page path, time on each page, bot status, and source.</p>
+      ${visitList(data.visits.slice(0, 8), data)}
+    </section>`;
+}
+
+function visitList(visits: VisitRow[], data: DashboardData): string {
+  if (!visits.length) {
+    return `<p class="empty">No visits recorded for this period and traffic filter. Widen the period, or switch the traffic filter to All recorded traffic.</p>`;
+  }
+  return `<div class="sessions">${visits.map((visit) => sessionBlock(visit)).join("")}</div>`;
+}
+
+function sessionBlock(visit: VisitRow): string {
+  const path = visit.path
+    .map((page) => `<code>${escapeHtml(page)}</code>`)
+    .join('<i aria-hidden="true">→</i>');
+  const detail = `<ol class="timeline">${visit.pages
+    .map((page) => {
+      return `<li><span class="at-time">${escapeHtml(timeLabel(page.at))}</span>
+        <span class="at-offset">${escapeHtml(durationLabel(page.durationSeconds))}</span>
+        <span class="at-what">${
+          page.durationSeconds == null
+            ? "Viewed the page"
+            : `Viewed the page · ${escapeHtml(durationLabel(page.durationSeconds))} on this page`
+        }</span>
+        <code>${escapeHtml(page.path)}</code></li>`;
+    })
+    .join("")}</ol>`;
+  const place = [visit.city, visit.country].filter(Boolean).join(", ") || "—";
+  return `<details class="session"><summary>
+      <span class="s-when">${escapeHtml(whenLabel(visit.enteredAt))}</span>
+      <span class="s-origin">${escapeHtml(visit.source)}</span>
+      <span class="s-path">${path}</span>
+      <span class="s-meta">${fmt(visit.views)} view${visit.views === 1 ? "" : "s"}
+        · ${escapeHtml(durationLabel(visit.durationSeconds))}
+        · ${escapeHtml(CLASS_LABELS[visit.trafficClass] || visit.trafficClass)}
+        ${visit.visitNumber > 1 ? ` · visit ${visit.visitNumber}` : ""}
+      </span></summary>
+    <div class="session-detail"><dl class="session-facts">${[
+      ["Visitor", visit.visitorId || "No browser ID"],
+      ["Browser tag", `${visit.visitorTag}${visit.visitNumber > 1 ? ` · visit ${visit.visitNumber}` : ""}`],
+      ["Landed on", visit.entryPage],
+      ["Came from", visit.source],
+      ["Referrer", visit.referrer || "none sent (direct, or stripped)"],
+      ["Bot status", `${CLASS_LABELS[visit.trafficClass] || visit.trafficClass}${visit.isBot ? " · bot" : " · not a bot"}${visit.botName ? ` · ${visit.botName}` : ""}`],
+      ["Classification reason", visit.trafficReason ? visit.trafficReason.replace(/_/g, " ") : "—"],
+      ["Place", place],
+      ["User agent", visit.userAgent || "—"],
+      ["Time on visit", durationLabel(visit.durationSeconds)],
+    ]
+      .map(
+        ([label, value]) =>
+          `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`,
+      )
+      .join("")}</dl>${detail}</div></details>`;
+}
+
+function visitors(data: DashboardData): string {
+  const returning = data.visits.filter((visit) => visit.visitNumber > 1).length;
+  return `<section><h2>Visits</h2>
+    <p>One row per visit, newest first, for the period and traffic filter above. Open a row for who the visitor is, whether the visit is a bot, where they came from, and how long they stayed on each page. A visit is a browser, not a person.</p>
+    <dl class="course-totals">
+      <div><dt>Visits listed</dt><dd>${fmt(data.visits.length)}${data.visits.length >= 120 ? " <small>(newest 120)</small>" : ""}</dd></div>
+      <div><dt>Repeat visits</dt><dd>${fmt(returning)}</dd></div>
+      <div><dt>Page views with a browser ID</dt><dd>${fmt(data.totals.identifiedVisits)}</dd></div>
+    </dl>
+    ${visitList(data.visits, data)}
+  </section>`;
+}
+
+function sources(data: DashboardData): string {
+  return `<section>
+    <h2>Sources and campaigns</h2>
+    <p>Where visits came from in this period. Direct or missing referrers are listed as no referring site.</p>
+    ${table(
+      ["Source", "Visitors", "Visits", "Page views"],
+      data.sources.map((row) => [
+        escapeHtml(row.source),
+        fmt(row.visitors),
+        fmt(row.visits),
+        fmt(row.pageViews),
+      ]),
+      "Sources",
+    )}
+  </section>
+  <section>
+    <h2>Visits from AI tools</h2>
+    ${namedTable(data.aiReferrals, "AI referrals")}
+  </section>`;
+}
+
+function quality(data: DashboardData): string {
+  return `<section>
+    <h2>Included and excluded traffic</h2>
+    <p>Primary traffic keeps visits classified as people. All recorded traffic also shows bots, unidentified visits, and internal tests. Existing visit rows are never deleted.</p>
+    ${table(
+      ["Classification", "Visits", "Page views", "This view"],
+      data.quality.map((row) => [
+        escapeHtml(row.label),
+        fmt(row.visits),
+        fmt(row.pageViews),
+        escapeHtml(row.status),
+      ]),
+      "Traffic classifications",
+    )}
+  </section>
+  <section>
+    <h2>People and bots</h2>
+    ${table(
+      ["Audience", "Page views"],
+      [
+        ["People", fmt(data.audience.people)],
+        ["Bots", fmt(data.audience.bots)],
+        ["Unidentified or internal", fmt(data.audience.other)],
+      ],
+      "People and bots",
+    )}
+  </section>
+  <details class="panel"><summary>Bots by type</summary>${namedTable(data.botFamilies, "Bots by type")}</details>
+  <details class="panel"><summary>Bots by name</summary>${namedTable(data.botNames, "Bots by name")}</details>`;
+}
+
+function clicks(data: DashboardData): string {
+  return `<section>
+    <h2>Link clicks</h2>
+    <p>One row per page, destination, and click kind.</p>
+    ${table(
+      ["Page", "Went to", "Kind", "Clicks"],
+      data.clicks.rows.map((row) => [
+        escapeHtml(row.path),
+        escapeHtml(row.label ? `${row.label} · ${row.target}` : row.target),
+        escapeHtml(row.kind),
+        fmt(row.count),
+      ]),
+      "Link clicks",
+    )}
+  </section>
+  <section>
+    <h2>Kinds of clicks</h2>
+    ${namedTable(data.clicks.byKind, "Kinds of clicks")}
+  </section>
+  <section>
+    <h2>Where the clicks went</h2>
+    ${namedTable(data.clicks.destinations, "Click destinations")}
+  </section>`;
+}
 
 export function loginPage(options: {
   error?: string;
@@ -122,309 +537,71 @@ export function loginPage(options: {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
   <title>Supplipedia dashboard</title>
-  <style>
-    ${SHARED_CSS}
-    main { max-width: 420px; margin: 12vh auto; padding: 0 20px; }
-    h1 { font: 500 2rem/1.2 Georgia, serif; margin: 0 0 8px; }
-    form { display: grid; gap: 12px; margin-top: 20px; }
-    .error { background: var(--warn-bg); color: var(--warn); padding: 10px 12px; border-radius: 10px; }
-  </style>
+  <style>${SHARED_CSS}</style>
 </head>
 <body>
-  <main class="card">
-    <h1>Supplipedia dashboard</h1>
-    <p class="muted">Private traffic summary for the site owner.</p>
-    ${message ? `<p class="error">${escapeHtml(message)}</p>` : ""}
-    ${
-      options.configured
-        ? `<form method="post" action="/admin/login">
-      <label>Password
-        <input type="password" name="password" autocomplete="current-password" required>
-      </label>
-      <button type="submit">Open dashboard</button>
-    </form>`
-        : ""
-    }
+  <main class="login">
+    <div class="panel">
+      <h1>Supplipedia dashboard</h1>
+      <p>Private traffic report for the site owner.</p>
+      ${message ? `<p class="error">${escapeHtml(message)}</p>` : ""}
+      ${
+        options.configured
+          ? `<form method="post" action="/admin/login">
+        <label>Password
+          <input type="password" name="password" autocomplete="current-password" required>
+        </label>
+        <button type="submit">Open dashboard</button>
+      </form>`
+          : ""
+      }
+    </div>
   </main>
 </body>
 </html>`;
   return htmlResponse(body, options.configured ? 200 : 503);
 }
 
-export function dashboardPage(): Response {
+export function dashboardPage(data: DashboardData): Response {
+  const title = ADMIN_TABS[data.tab];
+  const nav = `<div class="tab-group"><span>Audience</span>${(
+    Object.entries(ADMIN_TABS) as Array<[AdminTab, string]>
+  )
+    .map(
+      ([tab, label]) =>
+        `<a href="${escapeHtml(adminLink(data, { tab }))}"${
+          data.tab === tab ? ' aria-current="page"' : ""
+        }>${escapeHtml(label)}</a>`,
+    )
+    .join("")}</div>`;
+  const content =
+    data.tab === "visitors"
+      ? visitors(data)
+      : data.tab === "sources"
+        ? sources(data)
+        : data.tab === "quality"
+          ? quality(data)
+          : data.tab === "clicks"
+            ? clicks(data)
+            : overview(data);
   const body = `<!doctype html>
-<html lang="en">
-<head>
+<html lang="en"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-  <title>Supplipedia dashboard</title>
-  <style>
-    ${SHARED_CSS}
-    .toolbar { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; margin: 20px 0; }
-    .ranges { display: flex; flex-wrap: wrap; gap: 8px; }
-    .ranges button { background: var(--surface); color: var(--ink); border: 1px solid var(--rule); }
-    .ranges button.active { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
-    .toggle {
-      display: flex; align-items: center; gap: 10px;
-      background: #e4efe8; border: 2px solid var(--accent); border-radius: 14px;
-      padding: 10px 14px; font-weight: 600;
-    }
-    .toggle input { width: 20px; height: 20px; accent-color: var(--accent); }
-    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    .stat .label { color: var(--ink-3); font-size: 0.95rem; }
-    .stat .value { font: 500 2.4rem/1.1 Georgia, serif; margin-top: 6px; }
-    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
-    h2 { font: 500 1.25rem/1.2 Georgia, serif; margin: 0 0 12px; }
-    table { width: 100%; border-collapse: collapse; }
-    th, td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); vertical-align: top; word-break: break-word; }
-    td.num, th.num { text-align: right; padding-right: 0; }
-    .bars { display: grid; gap: 8px; }
-    .bar-row { display: grid; grid-template-columns: minmax(0, 140px) 1fr 48px; gap: 8px; align-items: center; }
-    .bar-row > div:first-child { overflow-wrap: anywhere; }
-    .track { background: #e9e3d4; border-radius: 999px; height: 10px; overflow: hidden; }
-    .fill { background: var(--accent-2); height: 100%; }
-    .chart { width: 100%; height: 240px; }
-    .note { margin-top: 8px; font-size: 0.92rem; }
-    .empty { color: var(--ink-3); }
-    @media (max-width: 800px) {
-      .stats, .grid { grid-template-columns: 1fr; }
-      .bar-row { grid-template-columns: 1fr; }
-      header.top .wrap { flex-direction: column; align-items: flex-start; }
-      table, thead, tbody, th, td, tr { display: block; width: 100%; }
-      thead { display: none; }
-      tr { padding: 10px 0; border-bottom: 1px solid var(--rule); }
-      td { border: 0; padding: 2px 0; }
-      td.num { text-align: left; font-weight: 600; }
-    }
-  </style>
+  <title>${escapeHtml(title)} | Supplipedia</title>
+  <style>${SHARED_CSS}</style>
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <div>
-        <h1>Supplipedia dashboard</h1>
-        <p>Times are Pacific Time. This page is private.</p>
-      </div>
-      <form method="post" action="/admin/logout">
-        <button class="secondary" type="submit">Sign out</button>
-      </form>
-    </div>
-  </header>
-  <div class="wrap">
-    <div class="toolbar">
-      <div class="ranges" id="ranges">
-        <button type="button" data-range="today">Today</button>
-        <button type="button" data-range="7d" class="active">Last 7 days</button>
-        <button type="button" data-range="30d">Last 30 days</button>
-        <button type="button" data-range="all">All time</button>
-      </div>
-      <label class="toggle">
-        <input type="checkbox" id="humansOnly" checked>
-        Show people only
-      </label>
-    </div>
-    <p class="muted" id="status">Loading the latest numbers…</p>
-    <div class="stats">
-      <div class="card stat"><div class="label">Page views</div><div class="value" id="pageViews">—</div></div>
-      <div class="card stat"><div class="label">Visitors</div><div class="value" id="visitors">—</div></div>
-      <div class="card stat"><div class="label">Link clicks</div><div class="value" id="clicks">—</div></div>
-    </div>
-    <p class="muted note" id="visitorNote"></p>
-    <div class="card" style="margin-top:12px">
-      <h2>Traffic over time</h2>
-      <svg class="chart" id="chart" viewBox="0 0 800 240" role="img" aria-label="Traffic over time"></svg>
-    </div>
-    <div class="grid">
-      <div class="card">
-        <h2>People and bots</h2>
-        <p class="muted note">This split always includes bots and unidentified visits, even when the totals above show people only.</p>
-        <div class="bars" id="audience"></div>
-      </div>
-      <div class="card">
-        <h2>Bots by type</h2>
-        <div class="bars" id="botFamilies"></div>
-      </div>
-      <div class="card">
-        <h2>Bots by name</h2>
-        <div class="bars" id="botNames"></div>
-      </div>
-      <div class="card">
-        <h2>Most viewed pages</h2>
-        <div class="bars" id="pages"></div>
-      </div>
-      <div class="card">
-        <h2>Where visits came from</h2>
-        <div class="bars" id="referrers"></div>
-      </div>
-      <div class="card">
-        <h2>Visits from AI tools</h2>
-        <div class="bars" id="aiReferrals"></div>
-      </div>
-    </div>
-    <div class="card" style="margin-top:12px">
-      <h2>Link clicks</h2>
-      <div class="grid" style="margin-top:0">
-        <div>
-          <h2>Kinds of clicks</h2>
-          <div class="bars" id="clickKinds"></div>
-        </div>
-        <div>
-          <h2>Where the clicks went</h2>
-          <div class="bars" id="clickDestinations"></div>
-        </div>
-      </div>
-      <h2 style="margin-top:18px">Clicks by page</h2>
-      <div id="clickTable"></div>
-    </div>
+<header class="masthead"><div class="shell">
+  <div class="masthead-row">
+    <a class="brand" href="${escapeHtml(adminLink(data, { tab: "overview" }))}">Supplipedia</a>
+    <form method="post" action="/admin/logout"><button class="secondary" type="submit">Sign out</button></form>
   </div>
-  <script>
-    const state = { range: "7d", humansOnly: true };
-    const ranges = document.getElementById("ranges");
-    const humansOnly = document.getElementById("humansOnly");
-    const status = document.getElementById("status");
-
-    function fmt(n) { return new Intl.NumberFormat("en-US").format(n || 0); }
-
-    function bars(el, rows) {
-      if (!rows || !rows.length || rows.every(r => !r.count)) {
-        el.innerHTML = '<p class="empty">Nothing to show for this period.</p>';
-        return;
-      }
-      const max = Math.max(...rows.map(r => r.count), 1);
-      el.innerHTML = rows.map(r =>
-        '<div class="bar-row"><div>' + escapeHtml(r.name) + '</div><div class="track"><div class="fill" style="width:' +
-        Math.max(4, Math.round((r.count / max) * 100)) + '%"></div></div><div>' + fmt(r.count) + '</div></div>'
-      ).join("");
-    }
-
-    function escapeHtml(value) {
-      return String(value).replace(/[&<>"']/g, ch => ({
-        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-      }[ch]));
-    }
-
-    function prettyDay(day) {
-      const date = new Date(day + "T12:00:00Z");
-      return date.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
-    }
-
-    function drawChart(series) {
-      const svg = document.getElementById("chart");
-      const w = 800, h = 240, padX = 28, padTop = 36, padBottom = 36;
-      if (!series.length) {
-        svg.innerHTML = "";
-        return;
-      }
-      const max = Math.max(...series.map(p => Math.max(p.pageViews, p.visitors)), 1);
-      const slot = (w - padX * 2) / series.length;
-      const barW = Math.max(4, Math.min(18, slot * 0.32));
-      const y = v => padTop + (1 - v / max) * (h - padTop - padBottom);
-      const bars = series.map((p, i) => {
-        const cx = padX + slot * i + slot / 2;
-        const viewsH = Math.max(0, h - padBottom - y(p.pageViews));
-        const visitorsH = Math.max(0, h - padBottom - y(p.visitors));
-        const showLabel = series.length <= 10 || i % Math.ceil(series.length / 8) === 0 || i === series.length - 1;
-        return '<rect x="' + (cx - barW - 1) + '" y="' + y(p.pageViews) + '" width="' + barW + '" height="' + viewsH + '" fill="#174433"></rect>' +
-          '<rect x="' + (cx + 1) + '" y="' + y(p.visitors) + '" width="' + barW + '" height="' + visitorsH + '" fill="#c4a15a"></rect>' +
-          (showLabel ? '<text x="' + cx + '" y="' + (h - 10) + '" text-anchor="middle" font-size="13" fill="#5c564c">' + prettyDay(p.day) + "</text>" : "");
-      }).join("");
-      svg.innerHTML =
-        bars +
-        '<rect x="28" y="12" width="12" height="12" fill="#174433"></rect>' +
-        '<text x="46" y="23" font-size="14" fill="#174433">Page views</text>' +
-        '<rect x="140" y="12" width="12" height="12" fill="#c4a15a"></rect>' +
-        '<text x="158" y="23" font-size="14" fill="#8a6a2f">Visitors</text>';
-    }
-
-    function clickTable(rows) {
-      const el = document.getElementById("clickTable");
-      if (!rows.length) {
-        el.innerHTML = '<p class="empty">No link clicks in this period.</p>';
-        return;
-      }
-      const mobile = window.innerWidth <= 800;
-      el.innerHTML = '<table><thead><tr><th>Page</th><th>Went to</th><th>Kind</th><th class="num">Clicks</th></tr></thead><tbody>' +
-        rows.map(r => {
-          const dest = r.label ? r.label + " · " + r.target : r.target;
-          const countLabel = fmt(r.count) + (r.count === 1 ? " click" : " clicks");
-          if (mobile) {
-            return '<tr><td><strong>Page:</strong> ' + escapeHtml(r.path) + '</td><td><strong>Went to:</strong> ' +
-              escapeHtml(dest) + '</td><td><strong>Kind:</strong> ' + escapeHtml(r.kind) +
-              '</td><td class="num">' + countLabel + '</td></tr>';
-          }
-          return '<tr><td>' + escapeHtml(r.path) + '</td><td>' + escapeHtml(dest) +
-            '</td><td>' + escapeHtml(r.kind) + '</td><td class="num">' + fmt(r.count) + '</td></tr>';
-        }).join("") +
-        "</tbody></table>";
-    }
-
-    async function load() {
-      status.textContent = "Loading the latest numbers…";
-      const params = new URLSearchParams({
-        range: state.range,
-        humans: state.humansOnly ? "1" : "0",
-      });
-      const response = await fetch("/admin/api/summary?" + params.toString(), { credentials: "same-origin" });
-      if (response.status === 401) {
-        location.href = "/admin";
-        return;
-      }
-      if (!response.ok) {
-        status.textContent = "The numbers could not be loaded. Try again in a moment.";
-        return;
-      }
-      const data = await response.json();
-      document.getElementById("pageViews").textContent = fmt(data.totals.pageViews);
-      document.getElementById("visitors").textContent = fmt(data.totals.visitors);
-      document.getElementById("clicks").textContent = fmt(data.totals.clicks);
-      const note = document.getElementById("visitorNote");
-      if (data.totals.pageViews > 0 && data.totals.identifiedVisits < data.totals.pageViews) {
-        note.textContent = "Visitor counts use a private browser ID. Older visits without that ID still count as page views.";
-      } else {
-        note.textContent = data.humansOnly
-          ? "These totals count visits that came from another site, or that continued onto other pages. Isolated single-page visits with no referring site, internal tests, and bots are left out."
-          : "These totals include people, unidentified visits, internal tests, and bots.";
-      }
-      status.textContent = "Updated " + data.generatedAt + (data.humansOnly ? " · showing people only" : " · showing everyone");
-      drawChart(data.series);
-      bars(document.getElementById("audience"), [
-        { name: "People", count: data.audience.people },
-        { name: "Bots", count: data.audience.bots },
-        { name: "Unidentified or internal", count: data.audience.other },
-      ]);
-      bars(document.getElementById("botFamilies"), data.botFamilies);
-      bars(document.getElementById("botNames"), data.botNames);
-      bars(document.getElementById("pages"), data.pages);
-      bars(document.getElementById("referrers"), data.referrers);
-      bars(document.getElementById("aiReferrals"), data.aiReferrals);
-      bars(document.getElementById("clickKinds"), data.clicks.byKind);
-      bars(document.getElementById("clickDestinations"), data.clicks.destinations);
-      clickTable(data.clicks.rows);
-    }
-
-    ranges.addEventListener("click", event => {
-      const button = event.target.closest("button");
-      if (!button) return;
-      state.range = button.dataset.range;
-      for (const item of ranges.querySelectorAll("button")) item.classList.toggle("active", item === button);
-      load();
-    });
-    humansOnly.addEventListener("change", () => {
-      state.humansOnly = humansOnly.checked;
-      load();
-    });
-    load();
-  </script>
-</body>
-</html>`;
+  <nav class="tabs" aria-label="Dashboard">${nav}</nav>
+</div></header>
+<main class="shell"><h1>${escapeHtml(title)}</h1>${filters(data)}${content}
+<p>Updated ${escapeHtml(data.generatedAt)}. Times are Pacific Time. This page is private.</p>
+</main></body></html>`;
   return htmlResponse(body);
-}
-
-function escapeHtml(value: string): string {
-  return value
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
 }

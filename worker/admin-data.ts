@@ -7,9 +7,16 @@ import { isInternalCheckHit } from "./internal-checks.ts";
 
 export type DateRange = "today" | "7d" | "30d" | "all";
 
+export type AdminTab = "overview" | "visitors" | "sources" | "quality" | "clicks";
+export type TrafficFilter = "filtered" | "all";
+
 export interface DashboardQuery {
   range: DateRange;
   humansOnly: boolean;
+  tab?: AdminTab;
+  traffic?: TrafficFilter;
+  startDay?: string;
+  endDay?: string;
 }
 
 export interface NamedCount {
@@ -31,14 +38,67 @@ export interface ClickRow {
   count: number;
 }
 
+export interface VisitPage {
+  at: string;
+  path: string;
+  durationSeconds: number | null;
+  referrer: string | null;
+  referrerSource: string | null;
+  referrerHost: string;
+}
+
+export interface VisitRow {
+  id: string;
+  visitorId: string | null;
+  visitorTag: string;
+  enteredAt: string;
+  lastAt: string;
+  durationSeconds: number;
+  entryPage: string;
+  pages: VisitPage[];
+  path: string[];
+  views: number;
+  source: string;
+  referrer: string | null;
+  trafficClass: string;
+  trafficReason: string | null;
+  botName: string | null;
+  isBot: boolean;
+  country: string | null;
+  city: string | null;
+  userAgent: string | null;
+  visitNumber: number;
+  clicks: number;
+  includesHuman: boolean;
+}
+
+export interface SourceRow {
+  source: string;
+  visitors: number;
+  visits: number;
+  pageViews: number;
+}
+
+export interface QualityRow {
+  label: string;
+  visits: number;
+  pageViews: number;
+  status: string;
+}
+
 export interface DashboardData {
   range: DateRange;
   humansOnly: boolean;
+  tab: AdminTab;
+  traffic: TrafficFilter;
+  startDay: string;
+  endDay: string;
   timezone: "America/Los_Angeles";
   generatedAt: string;
   totals: {
     pageViews: number;
     visitors: number;
+    visits: number;
     clicks: number;
     identifiedVisits: number;
   };
@@ -60,6 +120,9 @@ export interface DashboardData {
     destinations: NamedCount[];
     rows: ClickRow[];
   };
+  visits: VisitRow[];
+  sources: SourceRow[];
+  quality: QualityRow[];
 }
 
 const PACIFIC = "America/Los_Angeles";
@@ -101,9 +164,11 @@ const CLICK_LABELS: Record<string, string> = {
 };
 
 interface HitRow {
+  id?: number;
   created_at: string;
   path: string;
   visitor_id: string | null;
+  referrer?: string | null;
   referrer_source: string | null;
   referrer_host: string;
   is_ai_referral: number;
@@ -128,7 +193,18 @@ interface ClickEventRow {
   label: string | null;
   traffic_class: string;
   is_bot: number;
+  visitor_id?: string | null;
 }
+
+const VISIT_GAP_MS = 30 * 60 * 1000;
+const VISIT_LIST_LIMIT = 120;
+const CLASS_LABELS: Record<string, string> = {
+  human: "Human",
+  unknown: "Unclassified",
+  suspected_bot: "Suspected bot",
+  confirmed_bot: "Confirmed bot",
+  internal_test: "Internal",
+};
 
 export function parseRange(value: string | null): DateRange {
   if (value === "today" || value === "7d" || value === "30d" || value === "all") {
@@ -140,6 +216,31 @@ export function parseRange(value: string | null): DateRange {
 export function parseHumansOnly(value: string | null): boolean {
   if (value === "0" || value === "false" || value === "all") return false;
   return true;
+}
+
+export function parseTab(value: string | null): AdminTab {
+  if (
+    value === "overview" ||
+    value === "visitors" ||
+    value === "sources" ||
+    value === "quality" ||
+    value === "clicks"
+  ) {
+    return value;
+  }
+  return "overview";
+}
+
+export function parseTraffic(value: string | null, humans: string | null): TrafficFilter {
+  if (value === "all" || humans === "0" || humans === "false" || humans === "all") {
+    return "all";
+  }
+  return "filtered";
+}
+
+export function parseDay(value: string | null): string | undefined {
+  if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return undefined;
+  return value;
 }
 
 function pacificParts(date: Date): {
@@ -436,7 +537,7 @@ async function loadHits(
   endUtc: string,
 ): Promise<HitRow[]> {
   const sql = startUtc
-    ? `SELECT created_at, path, visitor_id, referrer_source, referrer_host,
+    ? `SELECT id, created_at, path, visitor_id, referrer, referrer_source, referrer_host,
               is_ai_referral, traffic_class, is_bot, bot_family, bot_name,
               user_agent, asn, as_organization, country, city, traffic_reason
        FROM page_hits
@@ -444,8 +545,9 @@ async function loadHits(
          AND path NOT LIKE '/admin%'
          AND path NOT LIKE '/stack-checker%'
          AND status_code = 200
-         AND content_type LIKE '%text/html%'`
-    : `SELECT created_at, path, visitor_id, referrer_source, referrer_host,
+         AND content_type LIKE '%text/html%'
+       ORDER BY created_at, id`
+    : `SELECT id, created_at, path, visitor_id, referrer, referrer_source, referrer_host,
               is_ai_referral, traffic_class, is_bot, bot_family, bot_name,
               user_agent, asn, as_organization, country, city, traffic_reason
        FROM page_hits
@@ -453,7 +555,8 @@ async function loadHits(
          AND path NOT LIKE '/admin%'
          AND path NOT LIKE '/stack-checker%'
          AND status_code = 200
-         AND content_type LIKE '%text/html%'`;
+         AND content_type LIKE '%text/html%'
+       ORDER BY created_at, id`;
   const statement = startUtc
     ? db.prepare(sql).bind(startUtc, endUtc)
     : db.prepare(sql).bind(endUtc);
@@ -468,13 +571,13 @@ async function loadClicks(
 ): Promise<ClickEventRow[]> {
   const sql = startUtc
     ? `SELECT created_at, event_type, path, target_url, target_host, label,
-              traffic_class, is_bot
+              traffic_class, is_bot, visitor_id
        FROM click_events
        WHERE created_at >= ? AND created_at < ?
          AND path NOT LIKE '/admin%'
          AND path NOT LIKE '/stack-checker%'`
     : `SELECT created_at, event_type, path, target_url, target_host, label,
-              traffic_class, is_bot
+              traffic_class, is_bot, visitor_id
        FROM click_events
        WHERE created_at < ?
          AND path NOT LIKE '/admin%'
@@ -499,12 +602,215 @@ function fillSeries(
   }));
 }
 
+function hitTimeMs(value: string): number {
+  return parseUtc(value).getTime();
+}
+
+function visitorKey(hit: HitRow): string {
+  if (hit.visitor_id) return `id:${hit.visitor_id}`;
+  return [
+    "anon",
+    hit.user_agent || "",
+    hit.asn ?? "",
+    hit.country || "",
+    hit.city || "",
+  ].join("|");
+}
+
+function visitorTag(visitorId: string | null, fallback: string): string {
+  if (visitorId) return visitorId.slice(0, 8);
+  return fallback.slice(0, 8) || "unknown";
+}
+
+const CLASS_RANK: Record<string, number> = {
+  unknown: 0,
+  human: 1,
+  suspected_bot: 2,
+  confirmed_bot: 3,
+  internal_test: 4,
+};
+
+function strongestHit(group: HitRow[]): HitRow {
+  return group.reduce((best, row) =>
+    (CLASS_RANK[row.traffic_class] || 0) > (CLASS_RANK[best.traffic_class] || 0)
+      ? row
+      : best,
+  );
+}
+
+function classLabel(trafficClass: string): string {
+  return CLASS_LABELS[trafficClass] || trafficClass;
+}
+
+function buildVisits(hits: HitRow[], clicks: ClickEventRow[]): VisitRow[] {
+  const ordered = [...hits].sort(
+    (a, b) => hitTimeMs(a.created_at) - hitTimeMs(b.created_at) || (a.id || 0) - (b.id || 0),
+  );
+  const open = new Map<string, HitRow[]>();
+  const finished: HitRow[][] = [];
+
+  for (const hit of ordered) {
+    const key = visitorKey(hit);
+    const current = open.get(key);
+    if (
+      current &&
+      hitTimeMs(hit.created_at) - hitTimeMs(current[current.length - 1].created_at) <=
+        VISIT_GAP_MS
+    ) {
+      current.push(hit);
+      continue;
+    }
+    if (current) finished.push(current);
+    open.set(key, [hit]);
+  }
+  for (const group of open.values()) finished.push(group);
+
+  const visitCounts = new Map<string, number>();
+  const visits = finished
+    .sort((a, b) => hitTimeMs(a[0].created_at) - hitTimeMs(b[0].created_at))
+    .map((group, index) => {
+      const first = group[0];
+      const last = group[group.length - 1];
+      const classified = strongestHit(group);
+      const key = visitorKey(first);
+      const visitNumber = (visitCounts.get(key) || 0) + 1;
+      visitCounts.set(key, visitNumber);
+      const pages: VisitPage[] = group.map((hit, pageIndex) => {
+        const next = group[pageIndex + 1];
+        const durationSeconds = next
+          ? Math.max(0, Math.round((hitTimeMs(next.created_at) - hitTimeMs(hit.created_at)) / 1000))
+          : null;
+        return {
+          at: hit.created_at,
+          path: hit.path || "/",
+          durationSeconds,
+          referrer: hit.referrer ?? null,
+          referrerSource: hit.referrer_source,
+          referrerHost: hit.referrer_host,
+        };
+      });
+      const walked: string[] = [];
+      for (const page of pages) {
+        if (walked.at(-1) !== page.path) walked.push(page.path);
+      }
+      const start = hitTimeMs(first.created_at);
+      const end = hitTimeMs(last.created_at);
+      const clickCount = clicks.filter((click) => {
+        const at = hitTimeMs(click.created_at);
+        if (at < start || at > end + VISIT_GAP_MS) return false;
+        if (first.visitor_id && click.visitor_id) {
+          return click.visitor_id === first.visitor_id;
+        }
+        return click.path === first.path || group.some((hit) => hit.path === click.path);
+      }).length;
+      return {
+        id: `${key}:${first.created_at}:${index}`,
+        visitorId: first.visitor_id,
+        visitorTag: visitorTag(first.visitor_id, key),
+        enteredAt: first.created_at,
+        lastAt: last.created_at,
+        durationSeconds: Math.max(0, Math.round((end - start) / 1000)),
+        entryPage: first.path || "/",
+        pages,
+        path: walked,
+        views: group.length,
+        source: sourceLabel(first.referrer_source, first.referrer_host),
+        referrer: first.referrer ?? (first.referrer_host || null),
+        trafficClass: classified.traffic_class,
+        trafficReason: classified.traffic_reason,
+        botName: classified.bot_name,
+        isBot: isBotTraffic(classified),
+        country: first.country,
+        city: first.city,
+        userAgent: first.user_agent,
+        visitNumber,
+        clicks: clickCount,
+        includesHuman: group.some((hit) => hit.traffic_class === "human"),
+      } satisfies VisitRow;
+    });
+
+  return visits.sort((a, b) => hitTimeMs(b.enteredAt) - hitTimeMs(a.enteredAt));
+}
+
+function sourceRows(visits: VisitRow[]): SourceRow[] {
+  const map = new Map<string, { visitors: Set<string>; visits: number; pageViews: number }>();
+  for (const visit of visits) {
+    const current = map.get(visit.source) ?? {
+      visitors: new Set<string>(),
+      visits: 0,
+      pageViews: 0,
+    };
+    current.visits += 1;
+    current.pageViews += visit.views;
+    current.visitors.add(visit.visitorId || visit.id);
+    map.set(visit.source, current);
+  }
+  return [...map.entries()]
+    .sort((a, b) => b[1].visits - a[1].visits || a[0].localeCompare(b[0]))
+    .map(([source, row]) => ({
+      source,
+      visitors: row.visitors.size,
+      visits: row.visits,
+      pageViews: row.pageViews,
+    }));
+}
+
+function qualityRows(
+  visits: VisitRow[],
+  hits: HitRow[],
+  humansOnly: boolean,
+): QualityRow[] {
+  const order = ["human", "unknown", "suspected_bot", "confirmed_bot", "internal_test"];
+  const counts = new Map<string, { visits: number; pageViews: number }>();
+  for (const visit of visits) {
+    const current = counts.get(visit.trafficClass) ?? { visits: 0, pageViews: 0 };
+    current.visits += 1;
+    counts.set(visit.trafficClass, current);
+  }
+  for (const hit of hits) {
+    const current = counts.get(hit.traffic_class) ?? { visits: 0, pageViews: 0 };
+    current.pageViews += 1;
+    counts.set(hit.traffic_class, current);
+  }
+  return order
+    .filter((key) => counts.has(key) || key === "human" || key === "suspected_bot")
+    .map((key) => {
+      const row = counts.get(key) ?? { visits: 0, pageViews: 0 };
+      const included = humansOnly ? key === "human" : true;
+      return {
+        label: classLabel(key),
+        visits: row.visits,
+        pageViews: row.pageViews,
+        status: included ? "Included" : "Excluded",
+      };
+    });
+}
+
+export function customRangeBounds(
+  startDay: string,
+  endDay: string,
+): { startUtc: string; endUtc: string; days: string[] } {
+  const start = startDay <= endDay ? startDay : endDay;
+  const end = startDay <= endDay ? endDay : startDay;
+  const days: string[] = [];
+  for (let day = start; day <= end; day = addDays(day, 1)) days.push(day);
+  return {
+    startUtc: sqliteUtc(zonedMidnightUtc(start)),
+    endUtc: sqliteUtc(zonedMidnightUtc(addDays(end, 1))),
+    days,
+  };
+}
+
 export async function loadDashboard(
   db: D1Database,
   query: DashboardQuery,
   now = new Date(),
 ): Promise<DashboardData> {
-  const bounds = rangeBounds(query.range, now);
+  const custom =
+    query.startDay && query.endDay
+      ? customRangeBounds(query.startDay, query.endDay)
+      : null;
+  const bounds = custom ?? rangeBounds(query.range, now);
   const [storedHits, clickRows] = await Promise.all([
     loadHits(db, bounds.startUtc, bounds.endUtc),
     loadClicks(db, bounds.startUtc, bounds.endUtc),
@@ -606,14 +912,28 @@ export async function loadDashboard(
     }
   }
 
+  const allVisits = buildVisits(pageHits, clickRows);
+  const visibleVisits = allVisits.filter((visit) =>
+    query.humansOnly ? visit.trafficClass === "human" : true,
+  );
+  const today = pacificDay(now.toISOString());
+  const hitDays = pageHits.map((hit) => pacificDay(hit.created_at)).sort();
+  const startDay = bounds.days[0] || hitDays[0] || today;
+  const endDay = bounds.days.at(-1) || hitDays.at(-1) || today;
+
   return {
     range: query.range,
     humansOnly: query.humansOnly,
+    tab: query.tab ?? "overview",
+    traffic: query.traffic ?? (query.humansOnly ? "filtered" : "all"),
+    startDay: query.startDay || startDay,
+    endDay: query.endDay || endDay,
     timezone: PACIFIC,
     generatedAt: formatPacific(now),
     totals: {
       pageViews,
       visitors: allVisitors.size,
+      visits: visibleVisits.length,
       clicks: filteredClicks.length,
       identifiedVisits,
     },
@@ -636,5 +956,8 @@ export async function loadDashboard(
         .sort((a, b) => b.count - a.count || a.path.localeCompare(b.path))
         .slice(0, 25),
     },
+    visits: visibleVisits.slice(0, VISIT_LIST_LIMIT),
+    sources: sourceRows(visibleVisits),
+    quality: qualityRows(allVisits, pageHits, query.humansOnly),
   };
 }
