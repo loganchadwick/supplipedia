@@ -1,11 +1,13 @@
 import { GUIDES } from "@/data/guides";
 import { SUPPLEMENTS, BY_SLUG } from "@/data/supplements";
 import {
-  INTERACTION_RULES,
   MEDICATION_RULES,
   MEDICATIONS,
 } from "@/data/interactions";
+import { ruleCovers } from "@/lib/check-pairs";
+import { SLUG_RULES } from "@/lib/checker";
 import type { Severity, Supplement } from "@/lib/types";
+
 
 function matches(sup: Supplement, token: string): boolean {
   if (token.startsWith("flag:")) return (sup.flags ?? []).includes(token.slice(5));
@@ -45,17 +47,9 @@ export function interactionsFor(slug: string): RelatedInteraction[] {
   if (!sup) return [];
   const out: RelatedInteraction[] = [];
 
-  for (const rule of INTERACTION_RULES) {
-    const onA = rule.a.some((t) => matches(sup, t));
-    const onB = rule.b.some((t) => matches(sup, t));
-    if (!onA && !onB) continue;
-
-    // Partners are the members of the opposite side (or, for a self-matching
-    // rule, every other supplement carrying the same flag).
-    const otherTokens = onA ? rule.b : rule.a;
-    const partners = SUPPLEMENTS.filter(
-      (other) =>
-        other.slug !== slug && otherTokens.some((t) => matches(other, t))
+  for (const rule of SLUG_RULES) {
+    const partners = SUPPLEMENTS.filter((other) =>
+      ruleCovers(rule, slug, other.slug),
     ).map((p) => ({ slug: p.slug, name: p.name }));
 
     if (!partners.length) continue;

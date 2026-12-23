@@ -75,48 +75,48 @@ npx wrangler secret put ADMIN_PASSWORD
 ```
 app/
   page.tsx                    homepage — hero, embedded checker, featured entries
-  stack-checker/page.tsx      the tool, with its methodology written out
+  supplement-interaction-checker/page.tsx  public checker, supplements only
   supplements/page.tsx        A–Z index grouped by category
   supplements/[slug]/page.tsx entry pages, statically generated per supplement
   how-we-rate/page.tsx        evidence grading, editorial rules
   disclosure/page.tsx         FTC affiliate disclosure
   sitemap.ts, robots.ts
 components/
-  StackChecker.tsx            the whole tool — client component
+  InteractionChecker.tsx      the checker's picker and results — client component
   Severity.tsx                severity badges, evidence meter
 data/
   supplements.ts              47 entries: dose, timing, forms, flags, citations
   nutrients.ts                upper intake limits (NIH Food and Nutrition Board)
   interactions.ts             55 rules + 23 medication classes
 lib/
-  engine.ts                   the analysis: limits, interactions, doses, schedule
+  check-pairs.ts              checker logic: which rules cover which pairs
+  checker.ts                  checker names, options, and rules from the catalog
+  engine.ts                   older dose, medication, and schedule analysis (no page uses it now)
   affiliates.ts               every outbound commercial link is built here
   related.ts                  reverse lookups for entry pages
   types.ts
 ```
 
-## How the engine works
+## How the checker works
 
-`analyseStack(items, medications)` runs four passes:
+`checkPairs(rules, slugs)` in `lib/check-pairs.ts` looks at every pair in the
+visitor's list. It covers supplements only, with no medications and no doses.
 
-1. **Dose summation.** Each supplement declares what it contributes to a
-   canonical nutrient key. Multivitamins declare a whole profile. Totals are
-   compared against Tolerable Upper Intake Levels. This catches the duplication
-   that nobody notices.
-2. **Interaction matching.** Rules match on slugs *or* on flags
-   (`antiplatelet`, `serotonergic`, `hepatotoxic-risk`, …), so a rule written
-   once covers every supplement carrying that property. A pair rule requires
-   two distinct products.
-3. **Medication rules.** Same matcher, keyed to 23 drug classes.
-4. **Schedule building.** Assigns each item to a slot, separating things that
-   block each other — iron fasted, calcium at dinner, fat-soluble grouped into
-   one fatty meal.
+1. A pair can be marked avoid, caution, take separately, not settled, or fine.
+2. A pair with no rule is shown as "not in our list", which is not the same as
+   safe. Keep it that way.
+3. Every rule in the checker needs a source, and `npm test` fails without one.
+   It also fails if a pair is called fine by one rule and flagged by another.
+4. Rules marked `entryOnly` appear on supplement entries but not in the checker.
+
+`lib/engine.ts` holds the older dose, medication, and schedule analysis. No page
+uses it now.
 
 ### Adding a supplement
 
 Append to `data/supplements.ts`. The index page, entry page, sitemap, search
-and checker all pick it up with no further changes. Give it the right `flags`
-and it inherits every relevant interaction rule automatically.
+and checker all pick it up with no further changes. To give it
+interactions, add its slug to the matching rules in `data/interactions.ts`.
 
 ## Before going live
 

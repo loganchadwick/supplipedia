@@ -813,6 +813,8 @@ Verdict: If you take one multivitamin and nothing else, you do not need a schedu
 
 Taking a pair marked “separate” together will not usually hurt you. You will just absorb less of one of them. No study has set an exact gap in hours for these pairs, so different meals is a practical rule.
 
+To check your own list, use the supplement interaction checker.
+
 | Combination | What to do | Why |
 | --- | --- | --- |
 | Calcium + iron | Separate | Calcium taken with food reduces iron absorption |
@@ -821,7 +823,7 @@ Taking a pair marked “separate” together will not usually hurt you. You will
 | Zinc (50 mg or more a day) for weeks | Avoid without medical advice | Can cause copper deficiency |
 | St John’s wort + 5-HTP | Avoid | Both act on serotonin |
 | Ashwagandha + kava | Avoid | Both have been linked to liver injury |
-| Several sleep aids at once | Avoid | Drowsiness adds up |
+| Several sleep aids at once | Use one, not several | Drowsiness adds up |
 | Vitamin D + magnesium | Fine together | No absorption conflict listed by the NIH |
 | Vitamin D + calcium | Fine together | Vitamin D helps you absorb calcium |
 | Vitamin C + iron | Fine together | Vitamin C helps absorption of iron from plants and supplements |
@@ -1767,6 +1769,175 @@ Sources:
 - Creatine and resistance training in perimenopause (2026): https://pubmed.ncbi.nlm.nih.gov/43174889/
 - Magnesium for insomnia in older adults — meta-analysis (2021): https://pubmed.ncbi.nlm.nih.gov/33865376/
 - USPSTF — vitamin D and calcium for fractures (2018): https://pubmed.ncbi.nlm.nih.gov/29677309/
+
+## Supplement interaction checker
+
+URL: https://www.supplipedia.com/supplement-interaction-checker
+Supplements only. Pairs not listed here have not been checked and should not be read as safe. Not reviewed by a clinician.
+
+### Two supplements that raise serotonin
+
+5-HTP, St. John's wort, and SAMe all act on serotonin. Too much serotonin activity can cause serotonin syndrome, with agitation, tremor, a fast heartbeat, and fever. Severe cases can be fatal. MedlinePlus lists St. John's wort and SAMe as supplements that could cause serious side effects with 5-HTP. What to do: Take one, not two. Taking them at different times of day does not solve this.
+
+### Yohimbine with caffeine
+
+Yohimbine has been linked to a fast heartbeat, high blood pressure, irregular heart rhythm, and heart attacks on its own. Caffeine also raises heart rate and blood pressure, and the NIH warns that combining caffeine with other stimulants can make those effects stronger. Matcha and many green tea extracts contain caffeine too. What to do: Do not take them together. Check fat burners and pre-workouts, because some contain both.
+
+### Kava with another supplement linked to liver injury
+
+Kava has been linked to rare cases of liver injury, and some were fatal. In one review, taking it alongside other supplements or drugs was a risk factor in most of the 14 cases studied. The other supplements in this group have also been linked to liver problems on their own. What to do: Do not combine them. Stop and see a doctor quickly if you notice yellow skin or eyes, dark urine, or unusual tiredness with nausea.
+
+### Kava with another supplement that can make you sleepy
+
+NCCIH says kava should not be used together with other substances that have sedative effects. MedlinePlus warns that combining kava with other sleepy supplements could cause too much sleepiness or slowed breathing. What to do: Take one, not both, and do not add alcohol.
+
+### Two supplements linked to liver problems
+
+Each of these has been linked to liver injury or raised liver enzymes in published reports. It is uncommon with any one of them, and for niacin it is a problem of high doses. Most of these pairs have never been studied together, so nobody can say how much the risk adds up. What to do: Choose one, especially if you drink regularly or have had liver problems. Stop and see a doctor quickly if you notice yellow skin or eyes, dark urine, or unusual tiredness with nausea.
+
+### Two supplements that can make you sleepy
+
+Each of these can cause sleepiness, and the effect can add up. The most likely problem is feeling groggy the next morning, when you need to drive. What to do: Use one, not several. If you do combine them, do not drive until you know how it affects you, and do not add alcohol.
+
+### Caffeine from two products
+
+Matcha and many green tea extracts contain caffeine, so taking either with a caffeine product means a bigger total dose. The FDA cites 400 mg a day as an amount that is not generally linked to negative effects in most adults. Coffee, tea, and energy drinks count toward it. What to do: Add up the caffeine on every label and what you drink. Stay under 400 mg a day, or lower if caffeine makes you jittery or keeps you awake.
+
+### Garcinia with a supplement that raises serotonin
+
+Garcinia may act on serotonin. A 2014 case report described serotonin toxicity in someone taking it, and the NIH describes three cases of mania possibly caused by this effect. Nobody has studied these pairs directly. What to do: Skip the garcinia. The weight loss evidence for it is weak anyway.
+
+### Two supplements that may affect bleeding
+
+Garlic, ginkgo, and vitamin E have each been linked to bleeding in some reports or trials. The evidence for the others is weaker, and large trials of fish oil at normal doses found no extra bleeding. There are too few studies of combinations to know whether the effect adds up. What to do: This matters most before surgery or dental work. Tell your surgeon about all of them, and ask when to stop. Avoid the combination if you have a bleeding disorder.
+
+### High-dose zinc blocks copper
+
+Zinc at 50 mg or more a day for weeks can block copper absorption, and a lack of copper can cause anemia. At lower zinc doses, taking both is not a known problem. What to do: Keep zinc at or below 40 mg a day in total. Taking them at different times is not a proven fix for a high zinc dose.
+
+### The same nutrient from two bottles
+
+Your multivitamin probably already contains this. The NIH notes that people who take single vitamins and minerals on top of a multivitamin are more likely to go over the safe limit. What to do: Add up both labels. Daily adult upper limits: zinc 40 mg, iron 45 mg, preformed vitamin A 3,000 mcg, vitamin D 4,000 IU, selenium 400 mcg, iodine 1,100 mcg, copper 10 mg, niacin 35 mg, vitamin B6 100 mg, folic acid 1,000 mcg.
+
+### The same B vitamins from two bottles
+
+A B-complex already contains these, often in large amounts. Too much B6 over time can damage nerves, and high-dose niacin can cause flushing and liver damage. What to do: Add up both labels. The adult upper limits are 100 mg a day for B6, 35 mg for niacin, and 1,000 mcg for folic acid.
+
+### Vitamin A with cod liver oil
+
+Cod liver oil contains preformed vitamin A. Regular fish oil usually does not. Preformed vitamin A builds up in the liver, and too much can damage it. High intakes in pregnancy can cause birth defects. What to do: If your fish oil is cod liver oil, add up the vitamin A and stay under 3,000 mcg a day in total. If it is regular fish oil with no vitamin A on the label, this does not apply.
+
+### High-dose vitamin E may work against vitamin K
+
+In two 12-week trials, 1,000 IU of vitamin E a day worsened one blood marker of vitamin K status. Other markers did not change, and nobody knows whether it affects health. What to do: Avoid high-dose vitamin E if you take K2 for a reason. The small amount in a multivitamin was not what was tested.
+
+### Two supplements that may lower blood sugar
+
+Each of these has lowered some measure of blood sugar in pooled trials, mostly in people with type 2 diabetes. Combinations have barely been studied. What to do: If you have diabetes or get low blood sugar, do not combine them without medical advice. If you do not, start one at a time and watch for shakiness or dizziness.
+
+### Two supplements that affect the thyroid
+
+Ashwagandha raised thyroid hormone levels in a small trial, and a few cases of an overactive thyroid have been reported. Your thyroid uses iodine to make its hormones, and too much can cause thyroid problems. The pair has not been studied together. What to do: Avoid the combination if you have any thyroid condition. Otherwise, do not take iodine on top of ashwagandha unless you know you are low in it.
+
+### Two supplements that lower blood pressure
+
+In pooled trials, each of these lowered systolic pressure by about 4 to 5 points on average. Nobody has shown how much they lower it together. What to do: This is unlikely to matter if your blood pressure is normal or high. If yours runs low, or you feel dizzy when you stand up, take one at most.
+
+### Calcium reduces iron absorption
+
+In a study of 61 people, every calcium supplement tested reduced iron absorption when the two were taken with food. The NIH describes the long-term effect as unsettled. Many multivitamins contain iron too, and the same applies to them. What to do: Take them at different meals. No study has set an exact number of hours.
+
+### Calcium reduces zinc absorption
+
+In a 1997 study, a 600 mg calcium supplement cut the zinc absorbed from a meal by half. What to do: Take them at different meals.
+
+### Iron can reduce zinc absorption
+
+The NIH says 25 mg or more of iron taken at the same time as zinc can reduce how much zinc you absorb. In one study the effect appeared on an empty stomach and disappeared when the same doses were taken with a meal. What to do: Take them at different meals if your iron dose is 25 mg or more.
+
+### Tea and coffee block iron
+
+Plant compounds called polyphenols in tea and coffee cut iron absorption from a meal by more than half in one study. Green tea extract and matcha contain them too. Caffeine is not the cause, so a plain caffeine tablet is not a known problem. What to do: Take iron at a different time from tea, coffee, matcha, or green tea extract.
+
+### High-dose turmeric may block iron
+
+Curcumin binds iron in the gut. A 2019 case report described a man who became iron deficient while taking six turmeric extract capsules a day, and who recovered after he stopped. That is one person, so the size of the risk is unknown. What to do: Take them at different times. If you take iron because you are deficient, consider stopping the turmeric until your levels recover.
+
+### High-dose magnesium may block iron
+
+In lab studies, magnesium laxatives such as magnesium oxide interfere with iron. A 2019 case report described a woman whose iron tablets did not work while she was overusing magnesium laxatives. Normal supplement doses have not been shown to cause this. What to do: Take them at different meals, especially if your magnesium is oxide or a laxative.
+
+### Psyllium can hold on to minerals
+
+MedlinePlus says psyllium can reduce iron absorption. For calcium, magnesium, and zinc, the effect has been shown in rats, so it is less certain in people. What to do: Take minerals one hour before psyllium or four hours after it.
+
+### Vitamin C helps you absorb iron
+
+Vitamin C increases absorption of the type of iron found in plants and most supplements. What to do: You can take them at the same time.
+
+### Vitamin C does not block B12
+
+In a 1982 study, 1 g of vitamin C did not reduce B12 absorption. What to do: You can take them at the same time.
+
+### Vitamin C and zinc have been tested together
+
+A 2021 trial gave adults with COVID-19 both for 10 days. The combination did not shorten the illness, and the trial was not designed to test whether they affect each other's absorption. What to do: You can take them at the same time. Keep zinc at or below 40 mg a day.
+
+### Vitamin D and magnesium work together
+
+Your body uses magnesium to process vitamin D. In a 12-week trial, people taking both had a bigger rise in vitamin D levels than people taking vitamin D alone. What to do: You can take them at the same time, with a meal.
+
+### Vitamin D helps you absorb calcium
+
+This is why the two are often sold in one tablet. What to do: You can take them at the same time. Take no more than 500 mg of calcium at once, because you absorb smaller doses better.
+
+### Vitamin D and K2 are often paired
+
+A small 2020 trial gave people with type 2 diabetes both together. The popular claim that you need K2 whenever you take vitamin D has not been proven. What to do: You can take them at the same time, with a meal that contains fat.
+
+### Vitamin D and fish oil were tested together for years
+
+The VITAL trial followed almost 26,000 adults for about five years, and a quarter of them were assigned to both. It reported no excess bleeding or other serious side effects from fish oil. What to do: You can take them at the same time, with a meal.
+
+### Magnesium and zinc are fine at normal doses
+
+Zinc reduced magnesium absorption in a study that used 142 mg of zinc a day, which is more than three times the adult upper limit. What to do: You can take them at the same time. Keep zinc at or below 40 mg a day.
+
+### Melatonin and magnesium have been tested together
+
+A trial of 43 older adults with insomnia gave half of them 5 mg of melatonin with 225 mg of magnesium and some zinc each night. They slept better than the placebo group. What to do: You can take them at the same time, before bed.
+
+### Magnesium and B6 have been tested together
+
+An eight-week trial gave stressed adults 300 mg of magnesium with 30 mg of B6. Side effects were no more common than with magnesium alone. What to do: You can take them at the same time. Keep B6 well under 100 mg a day.
+
+### Caffeine and L-theanine work well together
+
+In a trial of 27 people, 50 mg of caffeine with 100 mg of L-theanine improved speed and accuracy on an attention task. What to do: You can take them at the same time.
+
+### Caffeine might reduce the benefit of creatine
+
+A 1996 study of nine men found that caffeine cancelled the strength benefit of creatine, even though creatine still built up in the muscle. It was very small and tested large daily doses, so it does not settle the question. What to do: You can take both. If you want to be careful, take your creatine at a different time from a large dose of caffeine.
+
+### Creatine and beta-alanine can be combined
+
+A 2025 review of seven trials found that the pair helped with short, intense exercise more than either one alone. It did not add to maximum strength. What to do: You can take them at the same time.
+
+### Creatine and whey can be combined
+
+An 11-week training study gave both to one group of lifters, who gained strength and muscle size compared with a group that took only carbohydrate. What to do: You can mix them in the same shake.
+
+### CoQ10 with red yeast rice
+
+Red yeast rice contains the same compound as the drug lovastatin. A 2018 analysis of 12 trials found that CoQ10 eased muscle symptoms in people taking statins. It has not been tested the same way with red yeast rice. What to do: You can take both. CoQ10 does not make red yeast rice safe, so stop and see a doctor if you have muscle pain or weakness.
+
+### Selenium and CoQ10 have been tested together
+
+A five-year Swedish trial gave 443 adults aged 70 to 88 both or a placebo. Fewer people in the combined group died of heart disease. What to do: You can take both. Keep selenium under 400 mcg a day in total.
+
+### Glucosamine and chondroitin are fine together
+
+A 24-week trial gave the pair to one group of people with knee arthritis. Side effects were mild and similar across the groups. Overall, the pair did not reduce pain better than placebo. What to do: You can take them at the same time, though they may not help.
 
 ## Vitamin D3
 

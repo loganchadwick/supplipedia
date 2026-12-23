@@ -5,6 +5,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { ClickTracker } from "@/components/ClickTracker";
 import { Sprig } from "@/components/CategoryMark";
 import { JsonLd } from "@/components/JsonLd";
+import { CHECKER_PATH } from "@/lib/checker";
 import { organizationGraph, SHARE_IMAGES } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
@@ -47,15 +48,13 @@ export const metadata: Metadata = {
       "An independent supplement reference. A straight verdict on each one, the dose that was actually studied, which form to buy, and what it interacts with.",
     images: SHARE_IMAGES,
   },
-  // Public reference pages are indexable. The stack checker sets its own
-  // noindex in app/stack-checker/page.tsx, and app/robots.ts disallows that
-  // path for every user-agent group. Do not link it from this layout.
   robots: { index: true, follow: true },
 };
 
 const NAV = [
   { href: "/supplements", label: "A–Z" },
   { href: "/guides", label: "Guides" },
+  { href: CHECKER_PATH, label: "Checker" },
   { href: "/how-we-rate", label: "How we rate" },
   { href: "/disclosure", label: "Disclosure" },
 ];
@@ -84,7 +83,7 @@ function Header() {
               key={item.href}
               href={item.href}
               data-track-click={`nav:${item.label}`}
-              className="inline-flex h-11 flex-1 items-center justify-center px-1 text-[0.8rem] font-medium text-on-forest-muted transition-colors hover:text-on-forest sm:h-16 sm:flex-none sm:px-2.5 sm:text-sm"
+              className="inline-flex h-11 flex-auto items-center justify-center whitespace-nowrap px-1 text-[0.8rem] font-medium text-on-forest-muted transition-colors hover:text-on-forest sm:h-16 sm:flex-none sm:px-2.5 sm:text-sm"
             >
               {item.label}
             </Link>
@@ -130,6 +129,15 @@ function Footer() {
                   className="hover:text-on-forest"
                 >
                   Guides and comparisons
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={CHECKER_PATH}
+                  data-track-click="footer:checker"
+                  className="hover:text-on-forest"
+                >
+                  Supplement interaction checker
                 </Link>
               </li>
               <li>

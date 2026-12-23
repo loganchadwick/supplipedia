@@ -2,7 +2,12 @@ import { handleAdmin, isAdminPath } from "./admin.ts";
 import { classifyTraffic } from "./classify.ts";
 import { handleEvent } from "./event.ts";
 import { logPageHit, safeLog, type AnalyticsEnv } from "./log.ts";
-import { isApiEventPath, shouldLogPageHit } from "./paths.ts";
+import {
+  CHECKER_PATH,
+  isApiEventPath,
+  isOldCheckerPath,
+  shouldLogPageHit,
+} from "./paths.ts";
 import {
   assignVisitorId,
   shouldAssignVisitor,
@@ -23,6 +28,14 @@ export default {
 
     if (isAdminPath(url.pathname)) {
       return handleAdmin(request, env);
+    }
+
+    if (isOldCheckerPath(url.pathname)) {
+      const target = new URL(CHECKER_PATH, url);
+      // Old links listed supplements in `s` and medications in `m`.
+      const stack = url.searchParams.get("s");
+      if (stack) target.searchParams.set("s", stack);
+      return Response.redirect(target.toString(), 301);
     }
 
     const response = await env.ASSETS.fetch(request);

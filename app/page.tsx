@@ -7,6 +7,7 @@ import { EvidenceSpectrum } from "@/components/EvidenceSpectrum";
 import { HeroArt } from "@/components/HeroArt";
 import { EvidenceMeter } from "@/components/Severity";
 import type { Category, Evidence } from "@/lib/types";
+import { CHECKER_PATH } from "@/lib/checker";
 import { SHARE_IMAGES } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -131,10 +132,11 @@ export default function Home() {
                   Browse all {SUPPLEMENTS.length} entries
                 </Link>
                 <Link
-                  href="/how-we-rate"
+                  href={CHECKER_PATH}
+                  data-track-click="home:checker"
                   className="inline-flex h-12 items-center justify-center border border-on-forest/40 px-5 text-sm font-semibold text-on-forest transition-colors hover:border-on-forest"
                 >
-                  How we rate evidence
+                  Check what you take together
                 </Link>
               </div>
             </div>

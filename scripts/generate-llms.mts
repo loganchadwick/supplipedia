@@ -1,11 +1,11 @@
 /**
  * Writes public/llms.txt and public/llms-full.txt from the catalog.
- * The stack checker is private and must not appear in either file.
  */
 import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { GUIDES } from "../data/guides.ts";
+import { INTERACTION_RULES } from "../data/interactions.ts";
 import { SUPPLEMENTS, CATEGORY_LABELS } from "../data/supplements.ts";
 import { SITE_URL } from "../lib/site.ts";
 
@@ -33,6 +33,7 @@ const lines: string[] = [
   `- [Home](${SITE_URL}/): What the reference is, and where to start.`,
   `- [All supplements](${SITE_URL}/supplements): A–Z index grouped by category.`,
   `- [Guides and comparisons](${SITE_URL}/guides): Which form, whether a claim holds up, and what is worth taking for a goal.`,
+  `- [Supplement interaction checker](${SITE_URL}/supplement-interaction-checker): Pick supplements and see which pairs to avoid, separate, or take together. No medications. A pair that is not listed has not been checked and should not be read as safe.`,
   `- [How we rate evidence](${SITE_URL}/how-we-rate): Strong, moderate, limited, and weak — and why negative verdicts stay up.`,
   `- [Affiliate disclosure](${SITE_URL}/disclosure): The site currently earns nothing from purchases.`,
   "",
@@ -106,6 +107,19 @@ for (const g of GUIDES) {
   for (const c of g.citations) {
     full.push(`- ${c.label}: ${c.url}`);
   }
+  full.push("");
+}
+
+full.push("## Supplement interaction checker");
+full.push("");
+full.push(`URL: ${SITE_URL}/supplement-interaction-checker`);
+full.push("Supplements only. Pairs not listed here have not been checked and should not be read as safe. Not reviewed by a clinician.");
+full.push("");
+for (const r of INTERACTION_RULES) {
+  if (r.entryOnly) continue;
+  full.push(`### ${r.title}`);
+  full.push("");
+  full.push(`${r.detail} What to do: ${r.action}`);
   full.push("");
 }
 

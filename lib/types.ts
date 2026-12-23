@@ -137,6 +137,8 @@ export interface InteractionRule {
   detail: string;
   action: string;
   citations?: Citation[];
+  /** Shown on supplement entries, but not used by the interaction checker. */
+  entryOnly?: boolean;
 }
 
 export interface MedicationRule {

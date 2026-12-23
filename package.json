@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "eslint",
     "preview": "npx serve out",
-    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --test worker/*.test.ts",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --test worker/*.test.ts lib/*.test.ts",
     "typecheck": "tsc --noEmit && tsc --noEmit -p worker/tsconfig.json",
     "deploy:cf": "npm run build && npx wrangler deploy"
   },

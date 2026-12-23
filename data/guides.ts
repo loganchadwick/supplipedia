@@ -1136,6 +1136,7 @@ export const GUIDES: Guide[] = [
         heading: "Chart: which supplements to separate",
         paragraphs: [
           "Taking a pair marked “separate” together will not usually hurt you. You will just absorb less of one of them. No study has set an exact gap in hours for these pairs, so different meals is a practical rule.",
+          "To check your own list, use the [supplement interaction checker](/supplement-interaction-checker).",
         ],
         table: {
           headers: ["Combination", "What to do", "Why"],
@@ -1146,7 +1147,7 @@ export const GUIDES: Guide[] = [
             ["Zinc (50 mg or more a day) for weeks", "Avoid without medical advice", "Can cause copper deficiency"],
             ["St John’s wort + 5-HTP", "Avoid", "Both act on serotonin"],
             ["Ashwagandha + kava", "Avoid", "Both have been linked to liver injury"],
-            ["Several sleep aids at once", "Avoid", "Drowsiness adds up"],
+            ["Several sleep aids at once", "Use one, not several", "Drowsiness adds up"],
             ["Vitamin D + magnesium", "Fine together", "No absorption conflict listed by the NIH"],
             ["Vitamin D + calcium", "Fine together", "Vitamin D helps you absorb calcium"],
             ["Vitamin C + iron", "Fine together", "Vitamin C helps absorption of iron from plants and supplements"],
