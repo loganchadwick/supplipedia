@@ -220,6 +220,8 @@ export interface GuideSection {
   heading: string;
   /** Paragraphs may contain internal links as [label](/path). */
   paragraphs: string[];
+  /** Optional chart, shown after the paragraphs. Cells are plain text. */
+  table?: { headers: string[]; rows: string[][] };
 }
 
 /** Comparison, goal, and question pages. Not supplements, and not in the checker. */

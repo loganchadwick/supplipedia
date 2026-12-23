@@ -1030,6 +1030,568 @@ export const GUIDES: Guide[] = [
     relatedSupplements: ["tongkat-ali", "ashwagandha", "maca", "fenugreek"],
     relatedGuides: ["ashwagandha-vs-rhodiola"],
   },
+  {
+    slug: "supplements-on-glp-1",
+    title: "What supplements should you take on Zepbound, Wegovy, or another GLP-1?",
+    metaTitle: "Supplements to take on Zepbound, Wegovy, or Ozempic",
+    description:
+      "Protein comes first, then fibre for constipation. A multivitamin and vitamin D are reasonable if you eat much less. Nothing is required for everyone.",
+    summary:
+      "Nobody has shown that everyone on tirzepatide (Zepbound, Mounjaro) or semaglutide (Wegovy, Ozempic) needs a supplement. The real problem is that you are eating much less. Start with protein, using a powder only if food does not get you there. Add psyllium if you are constipated. A standard multivitamin and vitamin D are sensible if your meals have become very small. Take iron or B12 when a blood test or your history points to it.",
+    verdict:
+      "Spend money on protein first and fibre second. A plain once-daily multivitamin is a reasonable backup when you are eating little. Skip anything sold as a “GLP-1 support” blend unless its label beats a multivitamin and a tub of protein on dose and price. If you cannot keep food or fluids down, call your prescriber. That is a medication problem, and a supplement will not fix it.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "What people on these drugs run short of",
+        paragraphs: [
+          "A 2025 study collected three-day food records from adults taking a GLP-1 drug. On average they fell short on fibre, calcium, iron, magnesium, potassium, choline, and vitamins A, C, D, and E. Their protein was also too low for their body weight. They got enough B vitamins, zinc, selenium, and copper from food. The study had no comparison group, and plenty of adults who take no medication miss the same targets.",
+          "A separate review of medical records found a nutritional deficiency diagnosed in 12.7 percent of patients within six months of starting a GLP-1 drug and in 22.4 percent within a year. Vitamin D was the most common. Most of those patients had type 2 diabetes, and people who are tested more often are diagnosed more often, so this does not prove that the drug caused the deficiency.",
+        ],
+      },
+      {
+        heading: "Protein, and why lifting matters as much",
+        paragraphs: [
+          "In the body-scan part of the SURMOUNT-1 trial, people on tirzepatide lost about 21 percent of their body weight over 72 weeks. Roughly three quarters of that was fat and one quarter was lean mass. The split was the same in the placebo group, so this is what weight loss does in general. A 2026 meta-analysis found that the smallest share of lean mass was lost when people combined lifestyle changes with resistance training.",
+          "A 2025 joint advisory from four US medical and nutrition societies suggests 1.2 to 1.6 g of protein per kilogram a day during active weight loss, or more simply 80 to 120 g a day. It warns that using your actual weight can overstate the target if you have obesity. [Whey](/supplements/whey-protein) or another powder is a convenient way to close a gap. It has no special effect beyond the protein in it. People with kidney disease should agree a target with their clinician first.",
+        ],
+      },
+      {
+        heading: "Constipation: fibre first, then magnesium",
+        paragraphs: [
+          "Constipation affected 11 to 17 percent of people on Zepbound in its trials, compared with 5 percent on placebo. For chronic constipation in general, a meta-analysis of 16 trials found that fibre supplements helped, that [psyllium](/supplements/psyllium) was one of the types that worked, and that it took more than 10 g a day for at least four weeks. Those trials were not done in people on GLP-1 drugs. Start with a small dose, increase it slowly, and take it with a full glass of water.",
+          "The joint advisory also lists daily magnesium for constipation. Citrate loosens stools more than glycinate does, as explained in [which magnesium to take](/guides/which-magnesium). Do not add magnesium without asking if you have kidney disease. Severe stomach pain, or constipation with vomiting, needs medical attention.",
+        ],
+      },
+      {
+        heading: "Multivitamin, vitamin D, B12, and iron",
+        paragraphs: [
+          "The joint advisory says supplements can be considered for nutrients at risk, naming vitamin D, calcium, B12, or a [multivitamin](/supplements/multivitamin) with minerals. That is expert advice about filling gaps. We did not find a trial showing that a multivitamin improves health or weight loss in people on these drugs.",
+          "[Vitamin B12](/supplements/vitamin-b12) deserves a blood test if you also take metformin, which is known to lower it, or if you eat no animal foods. Take [iron](/supplements/iron) only when a test shows you need it. It can worsen both nausea and constipation, which you may already have.",
+        ],
+      },
+      {
+        heading: "What to skip or check first",
+        paragraphs: [
+          "Hair loss was reported by about 5 percent of people on Zepbound and 1 percent on placebo, and the label links it to losing weight. [Biotin](/supplements/biotin) has not been shown to prevent it, and high doses can distort some blood tests, including thyroid and heart tests.",
+          "Be careful with supplements that lower blood sugar, such as [berberine](/guides/berberine-for-blood-sugar), if you also take insulin or a sulfonylurea. The combination of those medicines with tirzepatide already raises the risk of low blood sugar. The Zepbound label also says that the drug slows stomach emptying, which can change how oral medicines are absorbed. It specifically warns that birth control pills may work less well for four weeks after starting and after each dose increase.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I need a multivitamin on Zepbound or Wegovy?",
+        answer:
+          "It is reasonable if you are eating much less than usual, but it is not required for everyone. Expert groups suggest considering one. We did not find a trial showing better outcomes from taking one with a GLP-1 drug.",
+      },
+      {
+        question: "How much protein should I eat on a GLP-1?",
+        answer:
+          "A 2025 joint advisory suggests 80 to 120 g a day for most adults who are actively losing weight, or 1.2 to 1.6 g per kilogram. Ask your clinician for a personal target if you have kidney disease.",
+      },
+      {
+        question: "Can I take creatine on a GLP-1?",
+        answer:
+          "There is no known interaction, and creatine helps strength when you lift. We did not find a trial showing that it protects muscle in people on these drugs. Drink enough, and tell your clinician before a kidney test, because creatine raises creatinine.",
+      },
+      {
+        question: "What helps constipation on Zepbound?",
+        answer:
+          "Fluids, fibre from food, and psyllium increased slowly are a sensible start. Magnesium citrate is another option if your kidneys are healthy. Get medical help for severe pain or vomiting.",
+      },
+    ],
+    citations: [
+      pubmed("40450457", "Joint advisory — nutritional priorities to support GLP-1 therapy for obesity (2025)", "Protein targets, constipation advice, and nutrients to consider supplementing"),
+      pubmed("40352260", "Nutrient intake during GLP-1 receptor agonist use (2025)", "Average intakes compared with recommended intakes"),
+      pubmed("40584822", "Nutritional deficiencies in adults using GLP-1 receptor agonists (2025)", "12.7% diagnosed by 6 months and 22.4% by 12 months"),
+      pubmed("39996356", "SURMOUNT-1 body composition substudy (2025)", "About 75% of weight lost was fat and 25% lean mass, in both groups"),
+      pubmed("41877354", "Lean mass changes with incretin therapy versus lifestyle — meta-analysis (2026)", "Smallest lean-mass share when lifestyle included resistance training"),
+      pubmed("35816465", "Fibre supplements for chronic constipation — meta-analysis (2022)", "Psyllium, more than 10 g a day, at least 4 weeks"),
+      {
+        label: "Zepbound (tirzepatide) prescribing information",
+        url: "https://pi.lilly.com/us/zepbound-uspi.pdf",
+        supports: "Constipation and hair-loss rates, oral contraceptive warning, low blood sugar with insulin or sulfonylureas",
+      },
+      ods("VitaminB12", "Vitamin B12", "Metformin and low B12"),
+      ods("Biotin", "Biotin", "Interference with laboratory tests"),
+    ],
+    relatedSupplements: ["whey-protein", "psyllium", "multivitamin", "vitamin-d3", "vitamin-b12"],
+    relatedGuides: ["which-magnesium", "creatine-and-kidney-tests", "supplements-not-to-take-together"],
+  },
+  {
+    slug: "supplements-not-to-take-together",
+    title: "What vitamins and supplements should not be taken together?",
+    metaTitle: "Vitamins that should not be taken together (chart)",
+    description:
+      "Take calcium apart from iron and zinc, and iron apart from zinc. Most other common pairs, including vitamin D and magnesium, are fine. See the full chart.",
+    summary:
+      "The main pairs to separate are calcium with iron, calcium with zinc, and higher-dose iron with zinc, because they compete for absorption. Taking them at different meals solves that. High-dose zinc for weeks is a bigger problem, because it can cause a copper deficiency. A few pairs should not be combined at all, such as St John’s wort with 5-HTP. Vitamin D with magnesium, vitamin C with iron, and vitamin C with B12 are all fine together.",
+    verdict:
+      "If you take one multivitamin and nothing else, you do not need a schedule. If you take separate iron, calcium, or zinc, put them at different meals. Check your labels for the same nutrient appearing in two products, because that is an easy mistake to miss. If you take a prescription, check the medicine before you worry about the vitamins.",
+    evidence: "moderate",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: which supplements to separate",
+        paragraphs: [
+          "Taking a pair marked “separate” together will not usually hurt you. You will just absorb less of one of them. No study has set an exact gap in hours for these pairs, so different meals is a practical rule.",
+        ],
+        table: {
+          headers: ["Combination", "What to do", "Why"],
+          rows: [
+            ["Calcium + iron", "Separate", "Calcium taken with food reduces iron absorption"],
+            ["Calcium + zinc", "Separate", "600 mg of calcium halved zinc absorption from a test meal"],
+            ["Iron (25 mg or more) + zinc", "Separate", "Iron at this dose can reduce zinc absorption"],
+            ["Zinc (50 mg or more a day) for weeks", "Avoid without medical advice", "Can cause copper deficiency"],
+            ["St John’s wort + 5-HTP", "Avoid", "Both act on serotonin"],
+            ["Ashwagandha + kava", "Avoid", "Both have been linked to liver injury"],
+            ["Several sleep aids at once", "Avoid", "Drowsiness adds up"],
+            ["Vitamin D + magnesium", "Fine together", "No absorption conflict listed by the NIH"],
+            ["Vitamin D + calcium", "Fine together", "Vitamin D helps you absorb calcium"],
+            ["Vitamin C + iron", "Fine together", "Vitamin C helps absorption of iron from plants and supplements"],
+            ["Vitamin C + B12", "Fine together", "1 g of vitamin C did not reduce B12 absorption"],
+            ["Magnesium + zinc", "Fine at normal doses", "Interference was seen at 142 mg of zinc a day"],
+          ],
+        },
+      },
+      {
+        heading: "Calcium, iron, and zinc",
+        paragraphs: [
+          "In a 1991 study of 61 volunteers, every [calcium](/supplements/calcium) supplement tested reduced absorption of an [iron](/supplements/iron) supplement when the two were taken with food. On an empty stomach, calcium carbonate did not. The NIH describes the long-term effect as unsettled, but separating them costs you nothing. If you take iron because you are deficient, give it its own time of day.",
+          "In a 1997 study, a 600 mg calcium supplement cut [zinc](/supplements/zinc) absorption from a meal by half. The NIH says that 25 mg or more of elemental iron taken at the same time as zinc can also reduce zinc absorption. A multivitamin contains all three by design. You absorb a bit less of each, and for most people that does not matter.",
+        ],
+      },
+      {
+        heading: "When the problem is dose",
+        paragraphs: [
+          "Zinc at 50 mg or more a day for weeks can block [copper](/supplements/copper) absorption, and taking the two at different times is not a proven fix. The adult upper limit for zinc is 40 mg a day from food and supplements combined. Count the zinc in your multivitamin, your cold lozenges, and any “immune” product together.",
+          "The same check applies to vitamin A, vitamin D, vitamin B6, and iron, which often appear in more than one bottle. Calcium is also absorbed best at 500 mg or less at a time, so split a larger dose.",
+        ],
+      },
+      {
+        heading: "If you take medication",
+        paragraphs: [
+          "These gaps matter more than any vitamin pair. Take levothyroxine at least four hours apart from calcium carbonate and iron. Take tetracycline and quinolone antibiotics at least two hours before, or four to six hours after, magnesium or zinc. Take magnesium at least two hours apart from bone drugs such as alendronate.",
+          "[St John’s wort](/supplements/st-johns-wort) weakens many medicines, including birth control pills, warfarin, and some HIV and cancer drugs, and it can cause serious serotonin-related effects with antidepressants. Spacing the doses does not solve that. Show your pharmacist the full list of what you take.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I take vitamin D and magnesium together?",
+        answer:
+          "Yes. The NIH lists no absorption conflict between them. Take them with a meal, which helps vitamin D absorption and is gentler on the stomach.",
+      },
+      {
+        question: "Can I take zinc and magnesium together?",
+        answer:
+          "Yes, at normal doses. Zinc reduced magnesium absorption in a study that used 142 mg of zinc a day, which is more than three times the adult upper limit of 40 mg.",
+      },
+      {
+        question: "Can I take iron and vitamin C together?",
+        answer:
+          "Yes. Vitamin C helps your body absorb the type of iron found in plants and most supplements. Keep calcium and coffee or tea away from the same dose.",
+      },
+      {
+        question: "Can I take all my vitamins at once?",
+        answer:
+          "Usually, if they do not include separate iron, calcium, or high-dose zinc. A single multivitamin is fine. If you take those minerals on their own, put them at different meals.",
+      },
+    ],
+    citations: [
+      pubmed("1984334", "Calcium supplementation — effect on iron absorption (1991)", "All calcium supplements reduced absorption of supplemental iron taken with food"),
+      pubmed("9174476", "High calcium intakes and zinc absorption (1997)", "600 mg calcium reduced zinc absorption from a meal by 50%"),
+      pubmed("7836627", "Zinc and magnesium balance (1994)", "142 mg a day of zinc reduced magnesium absorption"),
+      pubmed("7112085", "Megadose vitamin C and B12 absorption (1982)", "1 g of vitamin C did not reduce B12 absorption"),
+      pubmed("19859815", "St John’s wort drug interactions — review (2009)", "Serotonin syndrome with SSRIs; reduced levels of several medicines"),
+      ods("Iron", "Iron", "Calcium, zinc, and levothyroxine interactions; vitamin C and absorption"),
+      ods("Zinc", "Zinc", "Iron at 25 mg or more, copper, antibiotics, 40 mg upper limit"),
+      ods("Calcium", "Calcium", "500 mg per dose; levothyroxine interaction; vitamin D and absorption"),
+      ods("Magnesium", "Magnesium", "High-dose zinc, antibiotics, and bisphosphonates"),
+      {
+        label: "NCCIH — St. John’s Wort",
+        url: "https://www.nccih.nih.gov/health/st-johns-wort",
+        supports: "Weakens many medicines; serotonin-related effects",
+      },
+      {
+        label: "LiverTox — Ashwagandha",
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
+        supports: "Likely cause of clinically apparent liver injury",
+      },
+    ],
+    relatedSupplements: ["iron", "calcium", "zinc", "magnesium-glycinate", "copper"],
+    relatedGuides: ["vitamin-d-and-k2", "iron-forms-compared", "supplements-with-adderall-or-vyvanse"],
+  },
+  {
+    slug: "creatine-gummies-vs-powder",
+    title: "Creatine gummies vs powder: do gummies work?",
+    metaTitle: "Creatine gummies vs powder: do gummies work?",
+    description:
+      "Gummies work if they contain the creatine on the label. In lab tests, about half of brands did not. Powder is safer. Here is how to check a gummy.",
+    summary:
+      "Creatine works the same way in a gummy as in a powder, provided the gummy actually contains it. That is the problem. In three separate rounds of testing between 2024 and 2025, roughly half or more of the gummy brands fell short of their labels, and several had almost no creatine at all. All five powders in one of those tests passed. Buy plain monohydrate powder unless a gummy brand publishes a recent test for the batch you are buying.",
+    verdict:
+      "Buy the powder. It is the form used in almost all of the research, and it is much harder to get wrong. Choose gummies only if you know you will not take powder, and only from a brand that shows an independent test of the finished gummy. Then count how many gummies make up 3 to 5 g, because it is often a handful.",
+    evidence: "moderate",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "What the lab tests found",
+        paragraphs: [
+          "None of these tests was a peer-reviewed study, and each covered only a few brands. They still point the same way.",
+        ],
+        table: {
+          headers: ["Test", "Gummies tested", "Result"],
+          rows: [
+            ["NOW, 2024", "12 brands", "Five or six failed, depending on the report"],
+            ["SuppCo, 2025", "6 brands", "Four failed; two had no detectable creatine"],
+            ["Eurofins lab tests reported by NutraIngredients, 2025", "9 brands", "Five had less than 2 percent of the claimed creatine"],
+          ],
+        },
+      },
+      {
+        heading: "How far to trust those tests",
+        paragraphs: [
+          "NOW makes supplements, including creatine powder, so it has a reason to prefer that gummies look bad. One company that failed its test, Con-Cret, disputed the result and pointed to its own accredited lab. Gummies are also harder to test than powder, because the gel can interfere with the measurement.",
+          "Brands change, too. Create failed in NOW’s 2024 test and passed in SuppCo’s 2025 test, with 4.59 g measured against a 4.5 g claim. A pass or a fail applies to the batch that was tested, so look for a recent result.",
+        ],
+      },
+      {
+        heading: "Why gummies lose creatine",
+        paragraphs: [
+          "Making a gummy involves water, heat, and usually acid. Creatine that dissolves in water gradually turns into creatinine, a waste product that does nothing for your muscles. Several of the failed gummies contained creatinine, which suggests that some of the creatine broke down. Products with no detectable creatine and no explanation are a different problem.",
+          "One industry formulator says a perfectly clear gummy can be a warning sign, because intact creatine leaves a slightly gritty, chalky texture. That is a useful hint, and it is not a test.",
+        ],
+      },
+      {
+        heading: "When a gummy has the full dose",
+        paragraphs: [
+          "A 10-week trial published in 2026 gave 17 female beach volleyball players 5 g a day of creatine in gummies and compared them with 15 players in a control group. Jump height and change-of-direction speed improved in the creatine group. Muscle mass did not differ. It is one small trial, but it supports the obvious point that creatine in a gummy still works when it is really there.",
+          "The daily target is the same in any form: 3 to 5 g of [creatine monohydrate](/supplements/creatine), every day, at whatever time suits you. You do not need a loading phase. If grittiness is what puts you off powder, stir it into a warm drink and finish it straight away.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Are creatine gummies as good as powder?",
+        answer:
+          "Only if they contain the full dose. Independent tests found that about half or more of the brands checked did not. Powder has been far more reliable.",
+      },
+      {
+        question: "How many creatine gummies should I take a day?",
+        answer:
+          "Enough to reach 3 to 5 g of creatine. Read the amount per gummy, not only per serving. Brands in one test ranged from 250 to 1,700 mg per gummy, so 5 g could mean anywhere from 3 to 20 gummies.",
+      },
+      {
+        question: "How can I tell if creatine gummies are real?",
+        answer:
+          "Ask for a certificate of analysis for your batch from an independent lab, showing creatine and creatinine in the finished gummy. A certificate for the raw powder that went into it does not answer the question.",
+      },
+      {
+        question: "Do creatine gummies cause bloating?",
+        answer:
+          "Creatine can add some water weight in any form, mostly with large loading doses. Gummies may also contain sugar or sugar alcohols, and sugar alcohols upset some stomachs.",
+      },
+    ],
+    citations: [
+      {
+        label: "SuppCo — creatine testing results (June 2025)",
+        url: "https://supp.co/articles/suppco-tested-creatine-testing-results-gummies-failed-lab-analysis.md",
+        supports: "Four of six gummies failed; five of five powders passed",
+      },
+      {
+        label: "Nutraceuticals World — NOW creatine gummy tests (February 2024)",
+        url: "https://www.nutraceuticalsworld.com/breaking-news/now-reports-widespread-failings-in-creatine-gummy-tests/",
+        supports: "Twelve brands tested, creatinine findings, Con-Cret’s dispute, creatine per gummy",
+      },
+      {
+        label: "SupplySide Supplement Journal — NOW creatine gummy tests",
+        url: "https://supplysidesj.com/supplement-regulations/now-tests-creatine-gummies-finding-almost-half-to-be-severely-understrength-",
+        supports: "Reports five of twelve brands failing",
+      },
+      {
+        label: "NutraIngredients — are creatine gummies a viable format? (July 2025)",
+        url: "https://www.nutraingredients.com/Article/2025/07/08/are-creatine-gummies-a-viable-delivery-format/",
+        supports: "Nine brands tested at Eurofins; heat, acid, and water in manufacturing",
+      },
+      pubmed("41900512", "Creatine gummies in female beach volleyball athletes (2026)", "10-week trial; jump height and change-of-direction speed improved"),
+      pubmed("28615996", "ISSN position stand — creatine (2017)", "Monohydrate efficacy and dosing"),
+      pubmed("8828669", "Muscle creatine loading in men (1996)", "3 g a day fills muscle stores within about 28 days"),
+    ],
+    relatedSupplements: ["creatine"],
+    relatedGuides: ["creatine-for-women", "creatine-and-kidney-tests", "does-creatine-cause-hair-loss"],
+  },
+  {
+    slug: "creatine-and-kidney-tests",
+    title: "Does creatine raise creatinine on a kidney blood test?",
+    metaTitle: "Creatine, high creatinine, and kidney blood tests",
+    description:
+      "Yes, slightly. That can make healthy kidneys look worse on an eGFR. Tell your doctor you take creatine, and ask whether a cystatin C test would help.",
+    summary:
+      "Yes. Your body turns creatine into creatinine, so supplements raise the number that labs use to estimate kidney function. The average rise in trials is about 0.13 mg/dL. That can make your eGFR look lower even when your kidneys are filtering normally. Tell whoever ordered the test that you take creatine, and ask whether a cystatin C test would help. Muscle creatine takes about 30 days to return to normal after you stop.",
+    verdict:
+      "If you are healthy and your creatinine came back slightly high while you were taking creatine, the supplement is a likely reason, but do not assume it. Tell your clinician and get it checked properly. If you have kidney disease, or a condition or medicine that affects your kidneys, ask before you take creatine at all.",
+    evidence: "moderate",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Why the number goes up",
+        paragraphs: [
+          "Creatine and creatinine are different things with confusingly similar names. [Creatine](/supplements/creatine) is stored in muscle and used for energy. Creatinine is the waste left when creatine breaks down, and your kidneys clear it. Labs measure creatinine because it builds up when kidneys fail. Taking more creatine gives you more creatinine to clear, even when nothing is wrong.",
+          "A 2026 meta-analysis of 20 randomised trials found that creatine raised creatinine by an average of 0.13 mg/dL. Urea did not change, and neither did estimated kidney function to a statistically reliable degree. The eGFR result was imprecise, and the authors asked for trials longer than a year.",
+        ],
+      },
+      {
+        heading: "What it can do to your eGFR",
+        paragraphs: [
+          "The eGFR on your report is usually calculated from creatinine, your age, and your sex. Here is an example using the standard 2021 equation. A 40-year-old man with a creatinine of 1.0 mg/dL has an eGFR of about 98. Add 0.13 and it reads about 84. His kidneys have not changed.",
+          "Large muscles, a recent hard workout, and a big serving of cooked meat can push creatinine up as well. The National Kidney Foundation lists all of these, along with creatine supplements.",
+        ],
+      },
+      {
+        heading: "What to ask for",
+        paragraphs: [
+          "Cystatin C is another blood marker of kidney function, and it does not come from creatine. The National Kidney Foundation says an eGFR that uses both creatinine and cystatin C is more accurate than one based on either alone. Untreated thyroid disease and steroid medicines can throw off cystatin C, so mention those too.",
+          "In a small placebo-controlled trial, 18 men took either about 10 g of creatine a day or a placebo for three months while doing aerobic training. Cystatin C did not get worse in the creatine group. A urine albumin test is also useful, because it looks for kidney damage directly.",
+        ],
+      },
+      {
+        heading: "Should you stop creatine before a blood test?",
+        paragraphs: [
+          "Ask the person who ordered it. There is no official waiting period. In a 1996 study, muscle creatine was back to its starting level 30 days after people stopped, and they passed extra creatinine in their urine during that time. Stopping the day before is therefore unlikely to give you a clean result.",
+          "If you do pause, about a month is a sensible length based on that study. If a repeat test is still high after that, creatine is a poor explanation and the result needs a proper look. Do not delay an urgent test to clear creatine from your system.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is creatine bad for your kidneys?",
+        answer:
+          "Trials in healthy people have not shown harm at normal doses. Evidence in people who already have kidney disease is limited, so they should ask a clinician before using it.",
+      },
+      {
+        question: "How long does creatine affect creatinine levels?",
+        answer:
+          "Expect up to about a month after you stop. In one study, muscle creatine took 30 days to return to its starting level, and extra creatinine was passed in urine during that period.",
+      },
+      {
+        question: "Should I tell my doctor I take creatine?",
+        answer:
+          "Yes, before any kidney blood test. It can prevent a false alarm, and it lets them order a cystatin C test if the result looks odd.",
+      },
+      {
+        question: "Can creatine hide a real kidney problem?",
+        answer:
+          "It can confuse the picture if a high result is blamed on the supplement without checking. That is why a cystatin C or urine albumin test is worth asking for.",
+      },
+    ],
+    citations: [
+      pubmed("42035842", "Creatine and kidney function — meta-analysis of randomised trials (2026)", "Creatinine up 0.13 mg/dL; no significant change in urea or eGFR"),
+      pubmed("41199218", "Creatine and kidney function — systematic review (2025)", "Small rise in creatinine; no significant change in filtration rate"),
+      pubmed("18188581", "Creatine and renal function — placebo-controlled trial (2008)", "About 10 g a day for 3 months; cystatin C did not worsen"),
+      pubmed("8828669", "Muscle creatine loading in men (1996)", "Muscle creatine back to baseline 30 days after stopping"),
+      pubmed("34554658", "New creatinine- and cystatin C-based equations to estimate GFR (2021)", "The 2021 eGFR equation used in the example"),
+      {
+        label: "National Kidney Foundation — Creatinine",
+        url: "https://www.kidney.org/kidney-topics/creatinine",
+        supports: "Creatine supplements, muscle, exercise, and cooked meat affect creatinine",
+      },
+      {
+        label: "National Kidney Foundation — Cystatin C",
+        url: "https://www.kidney.org/kidney-topics/cystatin-c",
+        supports: "When cystatin C is useful and what can affect it",
+      },
+    ],
+    relatedSupplements: ["creatine"],
+    relatedGuides: ["creatine-gummies-vs-powder", "creatine-for-women", "does-creatine-cause-hair-loss"],
+  },
+  {
+    slug: "supplements-with-adderall-or-vyvanse",
+    title: "Supplements with Adderall or Vyvanse: what helps and what to avoid",
+    metaTitle: "Supplements to take or avoid with Adderall or Vyvanse",
+    description:
+      "Avoid St John’s wort, tryptophan, and baking soda with Adderall or Vyvanse. Vitamin C can weaken a dose. No supplement is proven to boost them.",
+    summary:
+      "No supplement has been proven to make Adderall or Vyvanse work better or to prevent a crash. A few can cause trouble. The labels warn against St John’s wort and tryptophan because of serotonin syndrome, and against alkalinizing products such as sodium bicarbonate because they raise amphetamine levels. Vitamin C works the other way and can lower them. Magnesium and omega-3 are popular, but the evidence that they treat ADHD is weak.",
+    verdict:
+      "Do not take St John’s wort, 5-HTP, tryptophan, or sodium bicarbonate with these medicines unless your prescriber agrees. Keep large vitamin C doses away from your medication. Go easy on caffeine and skip yohimbine. If appetite loss means you are missing meals, fix the meals first. If the medicine wears off badly, talk to your prescriber about the dose or timing.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Quick chart",
+        paragraphs: [
+          "This covers amphetamine medicines: Adderall, Vyvanse, and their generics. Ritalin and Concerta contain methylphenidate, which is a different drug with a different label.",
+        ],
+        table: {
+          headers: ["Supplement", "With Adderall or Vyvanse", "Why"],
+          rows: [
+            ["St John’s wort", "Avoid", "Named on the labels for serotonin syndrome"],
+            ["Tryptophan, 5-HTP", "Avoid", "Tryptophan is named on the labels; 5-HTP also raises serotonin"],
+            ["Sodium bicarbonate", "Avoid", "Raises amphetamine levels"],
+            ["Yohimbine", "Avoid", "Another stimulant that can raise blood pressure and anxiety"],
+            ["Antacids, including magnesium or calcium types", "Ask a pharmacist", "The labels warn about alkalinizing products"],
+            ["Vitamin C, large doses", "Keep apart", "Can lower amphetamine levels"],
+            ["Caffeine", "Limit", "Adds to a faster heart rate and poor sleep"],
+            ["Omega-3", "No known conflict", "Little or no effect on ADHD symptoms"],
+            ["Melatonin", "Ask first for children", "Helps some children with ADHD fall asleep sooner"],
+          ],
+        },
+      },
+      {
+        heading: "Vitamin C and antacids change the dose you get",
+        paragraphs: [
+          "Amphetamine leaves the body faster when urine is acidic and slower when it is alkaline. The Vyvanse label uses [vitamin C](/supplements/vitamin-c) as its example of a product that lowers blood levels, and sodium bicarbonate as its example of one that raises them. The Adderall label says to avoid taking it with alkalinizing agents that act in the gut.",
+          "We did not find a trial that measured what an ordinary vitamin C tablet or a glass of orange juice does to these medicines in people with ADHD. The effect may be small. Taking vitamin C in the evening is an easy way to avoid the question. Do not use either product to stretch or shorten a dose.",
+        ],
+      },
+      {
+        heading: "Serotonin: the combination to take seriously",
+        paragraphs: [
+          "Both labels list serotonin syndrome as a risk when amphetamines are combined with other drugs that raise serotonin, and both name St John’s wort and tryptophan. [5-HTP](/supplements/5-htp) is the next step after tryptophan in the body’s own serotonin production, so treat it the same way. The risk matters more if you also take an antidepressant.",
+          "Agitation, sweating, a racing heart, fever, twitching, or stiff muscles after adding one of these is an emergency. Get medical help straight away.",
+        ],
+      },
+      {
+        heading: "Magnesium, omega-3, zinc, and iron",
+        paragraphs: [
+          "Omega-3 has been studied the most. A 2023 Cochrane review found high-certainty evidence that it did not improve children’s total ADHD symptoms as rated by parents. [Fish oil](/supplements/fish-oil) is not known to interfere with these medicines, but it is not a treatment for ADHD.",
+          "For [magnesium](/guides/which-magnesium), zinc, and iron, a 2015 review of 11 trials in children found no convincing evidence of benefit. Correcting a real deficiency is different, and iron should follow a blood test. The popular claim that magnesium prevents tolerance to Adderall has not been tested in a proper human trial that we could find. If you take magnesium for sleep, glycinate in the evening is a sensible choice, because magnesium oxide is also an antacid.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I take magnesium with Adderall?",
+        answer:
+          "Many people do, but ask your pharmacist about the form and timing. Magnesium oxide and hydroxide are antacids, and the Adderall label warns against alkalinizing products. There is no good evidence that magnesium prevents tolerance.",
+      },
+      {
+        question: "How long should I wait between vitamin C and Adderall?",
+        answer:
+          "The current labels do not give a number of hours. Taking vitamin C in the evening, well away from a morning dose, is a cautious approach. Your pharmacist can advise on your specific product.",
+      },
+      {
+        question: "Can I take L-theanine with Adderall or Vyvanse?",
+        answer:
+          "No known serious interaction is listed on the labels, but we did not find a trial of the combination. It is not proven to smooth out side effects. Tell your prescriber if side effects are bad enough that you are looking for a fix.",
+      },
+      {
+        question: "What supplements help with the Adderall crash?",
+        answer:
+          "None has been shown to work. Eating regularly, drinking enough, and sleeping matter more. A bad crash is worth raising with your prescriber, because the dose or the formulation can be changed.",
+      },
+    ],
+    citations: [
+      {
+        label: "FDA — Adderall prescribing information",
+        url: "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/011522s045lbl.pdf",
+        supports: "Acidifying and alkalinizing agents; St John’s wort and tryptophan",
+      },
+      {
+        label: "FDA — Vyvanse prescribing information (2026)",
+        url: "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/021977s052lbl.pdf",
+        supports: "Ascorbic acid lowers and sodium bicarbonate raises amphetamine levels; serotonin syndrome",
+      },
+      pubmed("28910145", "Clinical pharmacokinetics of amphetamines used for ADHD (2017)", "Urinary pH is the main documented influence on amphetamine levels"),
+      pubmed("37058600", "Cochrane — polyunsaturated fatty acids for ADHD (2023)", "No effect on parent-rated total symptoms, high certainty"),
+      pubmed("26445630", "Magnesium, iron, and zinc for ADHD — systematic review (2015)", "No convincing evidence across 11 trials in children"),
+      {
+        label: "NCCIH — ADHD and complementary health approaches",
+        url: "https://www.nccih.nih.gov/health/providers/digest/adhd-science",
+        supports: "Omega-3, melatonin, St John’s wort, and zinc",
+      },
+    ],
+    relatedSupplements: ["vitamin-c", "magnesium-glycinate", "fish-oil", "l-theanine", "caffeine"],
+    relatedGuides: ["which-magnesium", "ashwagandha-with-antidepressants", "supplements-not-to-take-together"],
+  },
+  {
+    slug: "ashwagandha-with-antidepressants",
+    title: "Can you take ashwagandha with Lexapro or Zoloft?",
+    metaTitle: "Can you take ashwagandha with Lexapro or Zoloft?",
+    description:
+      "One small six-week trial added ashwagandha to SSRIs without reported side effects. That is too little to call it safe. Ask your prescriber first.",
+    summary:
+      "Possibly, but only with your prescriber’s agreement. One small trial gave ashwagandha to people already taking an SSRI for anxiety. Their symptoms improved more than with placebo, and no side effects were reported in six weeks. With only 40 people, it could not detect uncommon problems. Doctors have separately reported side effects in patients who took ashwagandha with escitalopram (Lexapro), sertraline (Zoloft), or paroxetine. Never replace an antidepressant with ashwagandha or stop one suddenly.",
+    verdict:
+      "Do not add it on your own. If your medicine is not controlling your anxiety, the better conversation is about the dose or the drug, because those options are far better studied. If your prescriber agrees to a trial of ashwagandha, change nothing else at the same time, and stop it if you notice itching, dark urine, yellow skin, or a new racing heart.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "The one trial that tested the combination",
+        paragraphs: [
+          "Researchers in Iran studied 40 people with generalized anxiety disorder who were all taking an SSRI. For six weeks, 22 of them added 1 g a day of ashwagandha root extract and 18 added a placebo. Anxiety scores fell by 14 points with ashwagandha and 8 points with placebo. The authors reported no adverse effects.",
+          "That is encouraging and thin. A side effect that hits one person in 50 would easily be missed in a group of 22. Six weeks is also short, given that liver injury from [ashwagandha](/supplements/ashwagandha) has appeared up to 12 weeks after starting.",
+        ],
+      },
+      {
+        heading: "Side effects reported by doctors",
+        paragraphs: [
+          "A 2023 review of patient charts looked for problems in people who took herbal “adaptogens” with antidepressants. For ashwagandha, it described severe diarrhoea with sertraline, and nausea, vomiting, muscle pain, and restless legs with escitalopram. It also described muscle and eye pain with paroxetine.",
+          "Chart reviews cannot prove what caused a symptom, and they cannot tell you how often it happens. Several of these are also known side effects of the antidepressants on their own. They are a reason to pay attention, and they do not show that the combination is always harmful.",
+        ],
+      },
+      {
+        heading: "Is serotonin syndrome a risk?",
+        paragraphs: [
+          "Some health sites warn about it because ashwagandha may affect serotonin. We did not find a confirmed case caused by ashwagandha with an SSRI. The evidence is much stronger for [St John’s wort](/supplements/st-johns-wort), which should not be combined with these medicines.",
+          "Whether ashwagandha changes antidepressant levels is unsettled. One 2025 laboratory study found that extracts did not block the main drug-processing enzymes in the liver. Another found that an alcohol-based root extract changed the activity of one of them, CYP3A4. Neither was done in people.",
+        ],
+      },
+      {
+        heading: "Who should not combine them",
+        paragraphs: [
+          "Avoid ashwagandha if you are pregnant or breastfeeding, or if you have a thyroid disorder, an autoimmune condition, or liver disease. It may raise thyroid hormones, and too much thyroid hormone can feel a lot like anxiety. It can also cause drowsiness, which matters if you take a sleep medicine, a benzodiazepine, or a sedating antidepressant such as trazodone or mirtazapine.",
+          "LiverTox, the NIH’s database on liver injury, rates ashwagandha a likely cause of liver injury. It is rare and usually clears after stopping, but severe cases have occurred, mostly in people who already had liver disease.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I take ashwagandha with Lexapro?",
+        answer:
+          "Only if your prescriber agrees. One small trial combined ashwagandha with SSRIs, the group that includes Lexapro, without reported side effects. A chart review described nausea, vomiting, and restless legs with the pair.",
+      },
+      {
+        question: "Can I take ashwagandha with Zoloft?",
+        answer:
+          "Ask first. Zoloft (sertraline) is an SSRI, and the evidence for the combination is one six-week trial of 40 people taking SSRIs. A case of severe diarrhoea has been reported with sertraline and ashwagandha.",
+      },
+      {
+        question: "Can I take ashwagandha with Wellbutrin?",
+        answer:
+          "We did not find a trial of that combination. Wellbutrin (bupropion) is not an SSRI, so the SSRI trial does not apply to it. Ask your prescriber.",
+      },
+      {
+        question: "Can ashwagandha replace my antidepressant?",
+        answer:
+          "No. It has not been shown to work as well as one, and stopping an SSRI suddenly can cause withdrawal symptoms and a relapse. Any change should be planned with your prescriber.",
+      },
+    ],
+    citations: [
+      pubmed("32282308", "Fuladi — ashwagandha added to SSRIs for generalized anxiety disorder (2021)", "40 people, 6 weeks; larger fall in anxiety scores than placebo"),
+      pubmed("37829299", "Adaptogens with antidepressants — chart review of adverse events (2023)", "Reports with sertraline, escitalopram, and paroxetine"),
+      pubmed("40023576", "Ashwagandha and cytochrome P450 inhibition (2025)", "No reversible inhibition in a laboratory test"),
+      pubmed("40551718", "Ashwagandha extracts in human liver cells (2025)", "An ethanol root extract modulated CYP3A4"),
+      pubmed("31991029", "Ashwagandha-induced liver injury — case series (2020)", "Five cases; jaundice 2 to 12 weeks after starting"),
+      pubmed("19859815", "St John’s wort drug interactions — review (2009)", "Serotonin syndrome with SSRIs"),
+      {
+        label: "LiverTox — Ashwagandha",
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK548536/",
+        supports: "Likelihood score B; timing, pattern, and outcomes",
+      },
+      {
+        label: "NCCIH — Ashwagandha",
+        url: "https://www.nccih.nih.gov/health/ashwagandha",
+        supports: "Who should avoid it; sedative and thyroid interactions",
+      },
+      ods("Ashwagandha", "Ashwagandha", "Thyroid effects, drowsiness, and medication cautions"),
+    ],
+    relatedSupplements: ["ashwagandha", "st-johns-wort", "l-theanine"],
+    relatedGuides: ["ashwagandha-vs-rhodiola", "supplements-with-adderall-or-vyvanse"],
+  },
 ];
 
 export const BY_GUIDE: Record<string, Guide> = Object.fromEntries(
