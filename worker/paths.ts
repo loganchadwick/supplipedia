@@ -16,6 +16,13 @@ export function isAdminPath(pathname: string): boolean {
   return pathname === "/admin" || pathname.startsWith("/admin/");
 }
 
+export const CHECKER_PATH = "/supplement-interaction-checker";
+
+/** The checker used to live here, unlisted. Old shared links still arrive. */
+export function isOldCheckerPath(pathname: string): boolean {
+  return /^\/stack-checker(?:\.html|\/)?$/.test(pathname);
+}
+
 export function isContentPath(pathname: string): boolean {
   return CONTENT_PATHS.has(pathname);
 }

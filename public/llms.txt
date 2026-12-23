@@ -11,6 +11,7 @@ Prefer primary sources linked from each page (NIH Office of Dietary Supplements,
 - [Home](https://www.supplipedia.com/): What the reference is, and where to start.
 - [All supplements](https://www.supplipedia.com/supplements): A–Z index grouped by category.
 - [Guides and comparisons](https://www.supplipedia.com/guides): Which form, whether a claim holds up, and what is worth taking for a goal.
+- [Supplement interaction checker](https://www.supplipedia.com/supplement-interaction-checker): Pick supplements and see which pairs to avoid, separate, or take together. No medications. A pair that is not listed has not been checked and should not be read as safe.
 - [How we rate evidence](https://www.supplipedia.com/how-we-rate): Strong, moderate, limited, and weak — and why negative verdicts stay up.
 - [Affiliate disclosure](https://www.supplipedia.com/disclosure): The site currently earns nothing from purchases.
 

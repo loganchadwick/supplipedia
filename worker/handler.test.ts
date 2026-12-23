@@ -491,3 +491,19 @@ describe("POST /api/event", () => {
     assert.equal(huge.status, 413);
   });
 });
+
+describe("old checker address", () => {
+  it("redirects to the new page, keeps supplements, and drops medications", async () => {
+    const { env, waits } = mockEnv();
+    const response = await worker.fetch(
+      new Request("https://supplipedia.com/stack-checker?s=iron:18,zinc:15&m=statin"),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(response.status, 301);
+    assert.equal(
+      response.headers.get("location"),
+      "https://supplipedia.com/supplement-interaction-checker?s=iron%3A18%2Czinc%3A15",
+    );
+  });
+});

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { GUIDES } from "@/data/guides";
 import { SUPPLEMENTS } from "@/data/supplements";
+import { CHECKER_PATH, CHECKER_REVIEWED } from "@/lib/checker";
 import { EDITORIAL_DATE } from "@/lib/seo";
 import { SITE_URL as SITE } from "@/lib/site";
 
@@ -14,7 +15,6 @@ function reviewedOn(iso: string): Date {
 export default function sitemap(): MetadataRoute.Sitemap {
   const edited = reviewedOn(EDITORIAL_DATE);
 
-  // The stack checker is intentionally absent. Do not add it.
   const staticPages = [
     { url: SITE, priority: 1, changeFrequency: "weekly" as const },
     { url: `${SITE}/supplements`, priority: 0.8, changeFrequency: "weekly" as const },
@@ -23,8 +23,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/disclosure`, priority: 0.3, changeFrequency: "yearly" as const },
   ].map((p) => ({ ...p, lastModified: edited }));
 
+  const checker = {
+    url: `${SITE}${CHECKER_PATH}`,
+    lastModified: reviewedOn(CHECKER_REVIEWED),
+    changeFrequency: "monthly" as const,
+    priority: 0.9,
+  };
+
   return [
     ...staticPages,
+    checker,
     ...GUIDES.map((g) => ({
       url: `${SITE}/guides/${g.slug}`,
       lastModified: reviewedOn(g.reviewed),

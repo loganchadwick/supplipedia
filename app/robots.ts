@@ -9,15 +9,14 @@ export const dynamic = "force-static";
  * answer-engine crawlers. Private paths are not.
  *
  * A named user-agent group does not inherit the `*` group, so every group
- * below repeats the private-path disallows. Those groups must stay in
- * agreement with the noindex on app/stack-checker/page.tsx.
+ * below repeats the private-path disallows.
  *
  * Do not add a nav link, sitemap URL, or llms.txt line for a private path.
  * GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot,
  * Claude-User and Google-Extended are allowed on the public pages on
  * purpose: classic search is not the only way this reference gets cited.
  */
-const PRIVATE_PATHS = ["/stack-checker", "/admin"];
+const PRIVATE_PATHS = ["/admin"];
 
 const AI_CRAWLERS = [
   "GPTBot",

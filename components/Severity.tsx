@@ -22,14 +22,14 @@ export const SEV_STYLE: Record<
     bg: "bg-sev-timing-bg",
     fg: "text-sev-timing",
     border: "border-sev-timing/30",
-    label: "Timing",
+    label: "Take separately",
     dot: "bg-sev-timing",
   },
   synergy: {
     bg: "bg-sev-synergy-bg",
     fg: "text-sev-synergy",
     border: "border-sev-synergy/30",
-    label: "Works together",
+    label: "Fine together",
     dot: "bg-sev-synergy",
   },
   info: {
