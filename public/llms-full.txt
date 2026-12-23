@@ -1118,6 +1118,658 @@ Sources:
 - NCCIH — Ashwagandha: https://www.nccih.nih.gov/health/ashwagandha
 - NIH Office of Dietary Supplements — Ashwagandha: https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional/
 
+## Why do vitamins make you nauseous?
+
+URL: https://www.supplipedia.com/guides/why-vitamins-make-you-nauseous
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: moderate
+
+Vitamins usually make you nauseous because of iron, zinc, or a large dose of vitamin C, and an empty stomach makes it worse. Iron has the clearest evidence: ferrous sulfate more than doubled the odds of stomach side effects compared with placebo. Take the pill with a full meal first. If you still feel sick, switch to a multivitamin without iron, unless a blood test showed that you need iron.
+
+Verdict: Take it with your largest meal for a week. If that does not work, check the label for iron and zinc, and change the product instead of forcing it down. A multivitamin is optional for most healthy adults, so you do not have to put up with feeling sick.
+
+### Which ingredients cause it
+
+Look at the label for these three first.
+
+| Ingredient | What the evidence shows | What to try |
+| --- | --- | --- |
+| Iron | Ferrous sulfate raised the odds of stomach side effects about 2.3 times over placebo | Take it with food, or use an iron-free multivitamin if you do not need iron |
+| Zinc | Nausea, cramps, and vomiting were common in a trial of 150 mg a day | Take it with a meal and stay under 40 mg a day in total |
+| Vitamin C | High doses can cause nausea, cramps, and diarrhoea | Take a smaller dose. The adult upper limit is 2,000 mg a day |
+
+### Why it can happen even with food
+
+A slice of toast may not be enough. Try a proper meal, and try dinner if mornings are the problem. Cleveland Clinic also suggests splitting the dose, avoiding vitamins right before exercise, and trying a chewable, powder, or gummy.
+
+The dose can also be the problem. A review of 43 trials found that iron in the form of ferrous sulfate caused more stomach trouble than placebo, and it did not find that a lower dose clearly helped. A different form may be easier. Our guide to iron forms compares them.
+
+Zinc often appears in a multivitamin, an immune product, and cold lozenges at the same time. Add them together before you blame the multivitamin.
+
+### How to find the cause
+
+Stop the optional supplements for a few days and see if the nausea goes away. Then add them back one at a time, a few days apart, always with a meal. If one product brings the nausea back, you have your answer.
+
+Do not stop iron, folic acid, or anything else that a doctor told you to take. Call and ask for a different form or schedule instead.
+
+### If you are pregnant
+
+Iron in a prenatal vitamin can make morning sickness worse. In a study of 97 women with severe nausea, about two thirds felt better after they stopped their iron-containing prenatal and switched to folic acid or a different multivitamin. There was no comparison group, and nausea often eases by itself, so treat that as a clue. Ask your doctor or midwife before you switch, because you still need folic acid.
+
+### When to call someone
+
+Call a doctor if you keep vomiting, have severe stomach pain, or still feel sick after you stop the supplement. If a child swallows iron tablets or a multivitamin with iron, call poison control straight away, even if the child seems fine. In the US the number is 1-800-222-1222.
+
+### Frequently asked questions
+
+Q: Why does my multivitamin make me nauseous on an empty stomach?
+A: Iron, zinc, and vitamin C can irritate an empty stomach. Take the multivitamin with a full meal, such as dinner. If that does not help, try a product without iron.
+
+Q: Are gummy vitamins easier on the stomach?
+A: They can be. Many gummies leave out iron, which is a common cause of nausea. Check the label, because that also means a gummy will not treat low iron.
+
+Q: Will my body get used to it?
+A: Nobody can promise that. Give the full-meal approach about a week. If you still feel sick, change the product or the form.
+
+Sources:
+- Ferrous sulfate and stomach side effects — meta-analysis (2015): https://pubmed.ncbi.nlm.nih.gov/25700159/
+- Zinc supplements and reported symptoms — crossover trial (1987): https://pubmed.ncbi.nlm.nih.gov/3547053/
+- Stopping iron-containing prenatal vitamins and nausea (2009): https://pubmed.ncbi.nlm.nih.gov/19280488/
+- NIH Office of Dietary Supplements — Iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/
+- NIH Office of Dietary Supplements — Zinc: https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/
+- NIH Office of Dietary Supplements — Vitamin C: https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/
+- Cleveland Clinic — Nausea after taking vitamins: https://health.clevelandclinic.org/get-nauseous-after-taking-vitamins-6-tips-to-make-them-easier-to-stomach
+
+## Why do vitamins turn your pee bright yellow?
+
+URL: https://www.supplipedia.com/guides/why-vitamins-turn-pee-yellow
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: strong
+
+Riboflavin, also called vitamin B2, turns your urine bright or neon yellow. It is a yellow compound, your body stores very little of it, and what you absorb but do not use leaves in your urine. This is harmless. It does not mean you are dehydrated, and it does not prove that the vitamin is working. Brown, red, or cola-coloured urine is different and needs a doctor.
+
+Verdict: You can ignore it. If the colour bothers you, choose a multivitamin with a normal amount of riboflavin, about 1.3 mg, instead of a high-dose B-complex.
+
+### Where the colour comes from
+
+Adults need only about 1.1 to 1.3 mg of riboflavin a day. A standard multivitamin contains about that much, and a high-dose B-complex can contain many times more. In a study of healthy adults, the most the body could absorb from a single dose was about 27 mg. Anything above that mostly passes through.
+
+The effect is reliable enough that surgeons have used it. In a trial of 66 women having gynaecological surgery, 400 mg of riboflavin the night before made urine visibly yellower, which helped surgeons see that urine was flowing normally.
+
+### Are you wasting your money?
+
+Partly, if you take a high-dose product. Bright urine tells you that you took in more riboflavin than you needed at that moment. It tells you nothing about the other vitamins in the pill. Fat-soluble vitamins such as vitamin D are stored in the body and do not colour your urine this way.
+
+There is one common reason to take a large dose on purpose. Riboflavin at 400 mg a day is used to prevent migraines, and US neurology groups have rated it probably effective. Expect very yellow urine at that dose.
+
+### Does it hide dehydration?
+
+Usually not. In a study of 30 well-hydrated people, a very large dose of B2, B12, or both did not shift their urine colour enough to make them look dehydrated on a standard chart. If your urine is bright yellow but you are drinking normally and going as often as usual, the vitamin is the likely reason. Dark amber urine in small amounts suggests that you need more fluid.
+
+### Colours that are not from vitamins
+
+See a doctor soon for red, pink, brown, or cola-coloured urine, unless you have just eaten something like beetroot. Get help quickly if dark urine comes with yellow skin or eyes, because that can be a sign of liver trouble. Some supplements, including ashwagandha and green tea extract, have been linked to liver injury.
+
+### Frequently asked questions
+
+Q: Which vitamin makes your pee neon yellow?
+A: Riboflavin, which is vitamin B2. It is in most multivitamins and every B-complex. Vitamin D, vitamin C, and B12 are not the usual cause.
+
+Q: How long does the yellow colour last?
+A: Usually less than a day after a dose. It will come back each time you take the vitamin, and that is fine.
+
+Q: Is too much riboflavin dangerous?
+A: No harm has been reported at 400 mg a day for at least three months, and no upper limit has been set. A high-dose B-complex can also contain vitamin B6, which can cause nerve damage at high doses, so check that number.
+
+Sources:
+- Pharmacokinetics of riboflavin in healthy humans (1996): https://pubmed.ncbi.nlm.nih.gov/8604671/
+- Oral riboflavin during cystoscopy — randomised trial (2019): https://pubmed.ncbi.nlm.nih.gov/30633139/
+- Vitamin B supplements, urine colour, and hydration (2015): https://pubmed.ncbi.nlm.nih.gov/25977447/
+- NIH Office of Dietary Supplements — Riboflavin: https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/
+- NIH Office of Dietary Supplements — Vitamin B6: https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/
+
+## Which supplements should you stop before a blood test?
+
+URL: https://www.supplipedia.com/guides/supplements-before-a-blood-test
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: moderate
+
+Biotin and iron are the two supplements most likely to change a blood test. The American Thyroid Association says to stop biotin at least two days before thyroid tests. Mayo Clinic Laboratories says to stop iron 24 hours before a serum iron test. Creatine can raise creatinine a little without harming your kidneys. For a fasting test, have only plain water until the blood is drawn, and take your vitamins afterwards.
+
+Verdict: Look for biotin on every label, especially hair, skin, and nail products. Tell the person ordering the test what you take and when you last took it. Do not stop a prescription medicine unless your doctor tells you to.
+
+### Chart: what to stop and when
+
+Your own lab’s instructions come first if they are different from this chart.
+
+| Supplement | Test it can affect | What to do |
+| --- | --- | --- |
+| Biotin | Thyroid, some hormones, troponin, PSA, ferritin, vitamin D | Stop at least 2 days before. Ask about a longer gap if you take a prescribed high dose |
+| Iron, or a multivitamin with iron | Serum iron | Stop 24 hours before |
+| Creatine | Creatinine and estimated kidney function | Tell your doctor that you take it. Ask if you should pause it |
+| Gummies, powders, and protein | Fasting glucose and cholesterol | Do not take them during the fast |
+| Vitamin D and B12 | Their own blood levels | Usually keep taking them, and say that you do. The result will include the supplement |
+
+### Why biotin is the big one
+
+Many lab tests use biotin as part of the chemistry. Extra biotin in your blood can push a result falsely high or falsely low, depending on the test. In a small study, six healthy adults took 10 mg a day for a week, and 9 of 23 biotin-based tests gave a distorted result. Other test designs were not affected.
+
+The amounts are easy to miss. You need about 30 micrograms a day, and hair and nail products often contain 5,000 to 10,000 micrograms. In one published case, a man taking 10,000 micrograms a day was treated for an overactive thyroid that he did not have. His results returned to normal five days after he stopped the biotin.
+
+Biotin can also make a troponin test falsely low, and troponin is used to diagnose a heart attack. If you are ever in an emergency room with chest pain, tell them that you take biotin. Never delay going because you took it.
+
+### Iron and creatine
+
+Mayo Clinic Laboratories says that serum iron can rise three to five times above its true level about three hours after an oral dose of iron. That could hide a deficiency.
+
+Creatine breaks down into creatinine, which is the marker used to estimate kidney function. A slightly high result can come from the supplement. Our guide to creatine and kidney tests explains what to ask for.
+
+### Can you take vitamins during a fasting blood test?
+
+Wait until after the blood is drawn. MedlinePlus says that fasting means nothing but plain water, usually for 8 to 12 hours, and that you should ask about any medicines and supplements you take. Gummies contain sugar, and coffee and flavoured water do not count as water. Book a morning appointment and bring your vitamins with a snack for afterwards.
+
+### Frequently asked questions
+
+Q: How long before a blood test should I stop biotin?
+A: At least two days, according to the American Thyroid Association’s advice for thyroid tests. If a doctor prescribed a very high dose, ask the doctor or the lab for a longer gap.
+
+Q: I took a multivitamin before my blood test. Is it ruined?
+A: Probably not. Most multivitamins contain a small amount of biotin. The main concern is a serum iron test if the multivitamin contains iron. Tell your doctor what you took and when.
+
+Q: Does biotin affect thyroid levels or only the test?
+A: Only the test. It can make the numbers look like an overactive thyroid when your thyroid is fine.
+
+Q: Should I stop vitamin D before a vitamin D test?
+A: Usually not. Your doctor normally wants to know your level with the supplement you take. Ask if you are not sure, and check that the product does not also contain biotin.
+
+Sources:
+- Biotin and hormone and nonhormone tests in healthy adults (JAMA 2017): https://pubmed.ncbi.nlm.nih.gov/28973622/
+- Biotin and a false overactive thyroid result — case report (2023): https://pubmed.ncbi.nlm.nih.gov/37370185/
+- Creatine and kidney function — meta-analysis of randomised trials (2026): https://pubmed.ncbi.nlm.nih.gov/42035842/
+- American Thyroid Association — Biotin and thyroid testing: https://www.thyroid.org/patient-thyroid-information/ct-for-patients/december-2018/vol-11-issue-12-p-3-4/
+- FDA — Biotin interference with troponin tests: https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference
+- Mayo Clinic Laboratories — Serum iron test: https://www.mayocliniclabs.com/test-catalog/overview/2502
+- MedlinePlus — Fasting for a blood test: https://medlineplus.gov/lab-tests/fasting-for-a-blood-test
+
+## Which supplements should you stop before surgery?
+
+URL: https://www.supplipedia.com/guides/supplements-to-stop-before-surgery
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: moderate
+
+Stop most herbal supplements two weeks before surgery, unless your surgical team tells you something different. Garlic, ginkgo, ginseng, ginger, saw palmetto, kava, and St John’s wort are on the usual list, because they may affect bleeding, anaesthesia, or other medicines. Fish oil is a surprise: trials have not found more bleeding, and an expert group says to continue it. Your surgeon’s instructions come first.
+
+Verdict: Write down everything you take, including doses, and show it to your surgeon and anaesthetist as soon as surgery is booked. If you have no instructions yet, two weeks is the standard gap for herbal products. Never stop a prescription, especially a blood thinner, without being told to.
+
+### Chart: stop or continue
+
+Timing here comes from the Society for Perioperative Assessment and Quality Improvement, as summarised by OpenAnesthesia, except for vitamin E. The two-week gap is cautious expert advice. Few studies have measured the exact time needed.
+
+| Supplement | Usual advice | Reason |
+| --- | --- | --- |
+| Garlic supplements | Stop 2 weeks before | Affects platelets; linked to surgical bleeding |
+| Ginkgo | Stop 2 weeks before | Possible bleeding |
+| Ginseng | Stop 2 weeks before | Possible bleeding; can lower blood sugar |
+| Ginger supplements | Stop 2 weeks before | Possible bleeding |
+| Saw palmetto | Stop 2 weeks before | Possible bleeding |
+| St John’s wort | Stop 2 weeks before | Changes how the body handles many medicines |
+| Kava | Stop 2 weeks before | Can deepen sedation; liver injury |
+| Echinacea | Stop 1 to 2 weeks before | Allergic reactions; can work against immune-suppressing drugs |
+| Vitamin E | Ask, and expect to stop | Anaesthetists list it as a bleeding and blood pressure risk |
+| Fish oil | Often continued | Trials found no extra bleeding |
+| Valerian | Ask. Do not stop suddenly after long use | Adds to sedation, but stopping suddenly can cause withdrawal |
+
+### Why fish oil is different
+
+Many hospital leaflets still tell you to stop fish oil. In the lab it makes platelets less sticky. In real operations that has not turned into more bleeding. A review of 52 publications found no increase in bleeding or transfusions, and a large heart surgery trial that gave patients fish oil just before the operation found the same.
+
+If your leaflet says to stop it, stop it. A short break will not hurt you, and this is not worth an argument on the day.
+
+### Which risks are best supported
+
+The evidence is uneven. A 2022 review found that garlic supplements had a strong link to surgical bleeding. It found conflicting evidence for ginger and St John’s wort, and no link for ginseng or saw palmetto. The same authors still advised stopping nonessential supplements two weeks before, because there is little to lose.
+
+St John’s wort is a clear problem for a different reason. It speeds up the breakdown of many drugs used around surgery. If you take it for depression, speak to your doctor before you stop.
+
+### Vitamins, minerals, and protein
+
+Your team may want you to keep some of these. Iron is sometimes prescribed before surgery to treat anaemia, so do not drop it on your own. Ask about a multivitamin, vitamin D, and magnesium. On the day itself, follow the fasting instructions exactly, and do not swallow gummies, powders, or oils in the fasting window.
+
+### If your surgery is sooner than two weeks
+
+Stop the herbal products now and call the surgical team today. Tell them what you took and the date of your last dose. They can decide if it matters for your operation. Hiding it is the riskier choice.
+
+### Frequently asked questions
+
+Q: Do I need to stop vitamins before dental surgery?
+A: Ask your dentist or oral surgeon. The same products matter, especially garlic, ginkgo, vitamin E, and anything combined with a blood thinner. An ordinary multivitamin is less of a concern.
+
+Q: Can I take magnesium before surgery?
+A: Ask your anaesthetist. Magnesium can add to the effect of some medicines used during anaesthesia, so they need to know the dose, even if they tell you to continue.
+
+Q: When can I start my supplements again?
+A: Ask at discharge. It depends on your bleeding risk, any new blood thinner or pain medicine, and whether you are eating normally.
+
+Sources:
+- SPAQI consensus — dietary supplements before surgery (2021): https://pubmed.ncbi.nlm.nih.gov/33741131/
+- Herbal medicines and perioperative care (JAMA 2001): https://pubmed.ncbi.nlm.nih.gov/11448284/
+- Fish oil and bleeding risk — systematic review (2017): https://pubmed.ncbi.nlm.nih.gov/28552094/
+- OPERA trial — fish oil around heart surgery (JAMA 2012): https://pubmed.ncbi.nlm.nih.gov/23128104/
+- Dietary supplements and bleeding — review (2022): https://pubmed.ncbi.nlm.nih.gov/36304597/
+- OpenAnesthesia — Herbal supplements and anesthesia: https://www.openanesthesia.org/keywords/herbal-supplements-and-anesthesia/
+- American Society of Anesthesiologists — Supplements and anesthesia: https://madeforthismoment.asahq.org/wp-content/uploads/2020/10/ASA_Supplements-Anesthesia_Updated-1.pdf
+
+## How long do supplements take to work?
+
+URL: https://www.supplipedia.com/guides/how-long-supplements-take-to-work
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: moderate
+
+Most supplements that work take between one week and three months. Creatine fills your muscles in about a week with a loading dose, or about four weeks at 3 g a day. Vitamin D blood levels settle after about six to eight weeks. Ashwagandha trials usually measured results at eight weeks. Magnesium for migraine took nine to twelve weeks. If you have seen nothing by the time the trials ended, stop taking it.
+
+Verdict: Write down the date you start, what you want to change, and the date you will judge it. Change one thing at a time. If the date passes and you cannot tell, save your money.
+
+### Chart: how long each one takes
+
+These times come from trials. They show when a change was measured, which may be later than when it started.
+
+| Supplement and goal | When to expect it | When to judge it |
+| --- | --- | --- |
+| Psyllium for constipation | 12 to 72 hours | 4 weeks |
+| Creatine with loading (20 g a day) | About 6 days to fill muscles | 8 weeks of training |
+| Creatine at 3 g a day | About 4 weeks to fill muscles | 8 to 12 weeks of training |
+| Iron for anaemia | Haemoglobin began to rise by about 10 days | Repeat blood test, on your doctor’s schedule |
+| Iron for fatigue with low ferritin | Tested at 12 weeks | 12 weeks |
+| Vitamin D blood level | 6 to 8 weeks to settle | Retest after about 3 months |
+| Ashwagandha for stress or sleep | Tested at about 8 weeks | 8 weeks |
+| Magnesium for migraine | Weeks 9 to 12 | 12 weeks |
+
+### Magnesium
+
+It depends on the reason. Citrate and oxide can loosen your bowels the same day. For migraine, a trial of 600 mg a day found fewer attacks in weeks 9 to 12, and that dose is above the usual limit of 350 mg from supplements, so it needs a doctor’s advice. For sleep, the evidence is weak. A review of three small trials in older adults found that people fell asleep about 17 minutes faster, and it rated the evidence as low or very low quality.
+
+If magnesium has not helped your sleep after a month, it probably will not. No good trial shows an effect on the first night.
+
+### Vitamin D
+
+In a 16-week trial, blood levels rose and then levelled off at about six weeks, at every dose from 400 to 2,000 IU a day. A higher-dose trial saw the same thing at about eight weeks. Testing sooner than that can make you think the dose is too low. A higher blood level is not the same as feeling better, and most people who were not deficient will not notice anything.
+
+### Creatine and ashwagandha
+
+A loading dose of creatine only makes it faster. After a month, 3 g a day raised muscle creatine by the same 20 percent. You still have to train for it to help.
+
+Some people say that ashwagandha works on the first day. Trials did not test that. Most measured stress after 60 days, and sleep results were better in trials that ran for eight weeks or more. It has also been linked to liver injury, usually within 2 to 12 weeks of starting, so stop and see a doctor if you notice yellow skin, dark urine, or strong itching.
+
+### When it works on day one
+
+Be suspicious. Caffeine works within an hour, and melatonin works the same night. A “natural” sexual, weight loss, or mood product that hits immediately may contain a hidden drug. The FDA regularly finds them.
+
+### Frequently asked questions
+
+Q: How long does magnesium glycinate take to work for sleep?
+A: Nobody has shown a reliable timeline. Give it two to four weeks at up to 350 mg of magnesium a day. If your sleep is the same, stop.
+
+Q: How long does vitamin D take to work?
+A: Blood levels settle after about six to eight weeks of daily use. Whether you feel different depends on whether you were deficient in the first place.
+
+Q: How long does creatine take to work without loading?
+A: About four weeks at 3 g a day to fill your muscles. Strength changes come from the training you do after that.
+
+Q: How long does ashwagandha take to work for anxiety?
+A: Most trials measured results at about eight weeks. If you have no benefit by then, there is no good reason to continue.
+
+Sources:
+- Muscle creatine loading in men (1996): https://pubmed.ncbi.nlm.nih.gov/8828669/
+- Vitamin D3 dose-response trial (2016): https://pubmed.ncbi.nlm.nih.gov/25694350/
+- Three vitamin D schedules in deficiency (2015): https://pubmed.ncbi.nlm.nih.gov/26151178/
+- Early response to oral iron in anaemia (2025): https://pubmed.ncbi.nlm.nih.gov/41277915/
+- Iron for fatigue in women with low ferritin (CMAJ 2012): https://pubmed.ncbi.nlm.nih.gov/22777991/
+- Magnesium for migraine prevention (1996): https://pubmed.ncbi.nlm.nih.gov/8792038/
+- Magnesium for insomnia in older adults — meta-analysis (2021): https://pubmed.ncbi.nlm.nih.gov/33865376/
+- Ashwagandha and sleep — meta-analysis (2021): https://pubmed.ncbi.nlm.nih.gov/34559859/
+- Ashwagandha for stress — 60-day trial (2012): https://pubmed.ncbi.nlm.nih.gov/23439798/
+- Ashwagandha-induced liver injury — case series (2020): https://pubmed.ncbi.nlm.nih.gov/31991029/
+- Drugs.com — Metamucil and MiraLAX compared: https://drugs.com/medical-answers/metamucil-miralax-compare-3562488
+
+## NMN vs NAD vs NR: which is better?
+
+URL: https://www.supplipedia.com/guides/nmn-vs-nad-vs-nr
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: limited
+
+NMN and NR are about equal, and NAD itself has the least evidence. NMN and NR are forms of vitamin B3 that your body turns into NAD. In a 2026 trial of 65 healthy adults, both raised blood NAD by a similar amount after 14 days. Raising NAD has not reliably made people healthier, stronger, or younger. If you still want to try one, buy whichever costs less and has independent testing.
+
+Verdict: Save your money for now. The blood number goes up, and the benefits you are paying for have not shown up reliably in people. Exercise, sleep, and blood pressure control have much better evidence for healthy ageing.
+
+### What is the difference?
+
+NAD is a molecule that every cell uses to turn food into energy. Supplement companies sell the finished molecule and two of the ingredients your body can make it from.
+
+|  | NMN | NR | NAD |
+| --- | --- | --- | --- |
+| What it is | Building block for NAD | Building block for NAD | The finished molecule |
+| Raises blood NAD? | Yes, in several trials | Yes, in several trials | Little good evidence for pills |
+| Proven to slow ageing? | No | No | No |
+| Usual form | Capsule or powder | Capsule | Capsule, injection, or drip |
+| Safety data | Up to 24 weeks in trials | Weeks to months in trials | Very little for any form |
+
+### The head-to-head trial
+
+Until recently nobody had compared them directly in people. The 2026 study gave 65 healthy adults NR, NMN, plain nicotinamide, or placebo for 14 days. NR and NMN raised NAD in the blood to a similar level, and nicotinamide did not. The researchers think gut bacteria convert both into nicotinic acid first. That is ordinary niacin, a cheap vitamin.
+
+Do not switch to high-dose niacin because of that. It causes flushing, and large doses can harm the liver and raise blood sugar.
+
+### Does a higher NAD level do anything?
+
+A 2026 meta-analysis of 15 NMN trials found no significant effect on body weight, fasting glucose, HbA1c, cholesterol, or systolic blood pressure. A 2025 analysis of older adults found no benefit from NMN for muscle mass, grip strength, or walking speed.
+
+There are some positive results. In one 60-day trial, people on NMN walked further in six minutes than those on placebo. Single results like that are why researchers want larger trials. They are not enough to justify a monthly subscription.
+
+### What about NAD drips and injections?
+
+A 2026 systematic review looked for trials that tested NAD injections or drips for ageing or wellness and measured real outcomes. It found none. These are also the most expensive option, and any injection carries a risk of infection. Skip them.
+
+### Is NMN legal in the US?
+
+Yes. The FDA said in 2022 that NMN could not be sold as a supplement, and it reversed that position in September 2025. That is a legal decision about how NMN can be sold. The FDA did not say that it works. If you have cancer or a history of it, ask your oncologist first, because cancer cells use NAD too and nobody has long-term safety data.
+
+### Frequently asked questions
+
+Q: Is NMN better than NAD?
+A: NMN has more evidence, because trials show that swallowing it raises NAD in the blood. There is little good evidence for NAD pills. Neither has been shown to slow ageing.
+
+Q: Can you take NMN and NR together?
+A: There is no good reason to. They do the same job, and no trial shows that combining them adds a benefit.
+
+Q: How much NMN did the trials use?
+A: Between 250 and 2,000 mg a day, for up to 24 weeks. In one trial blood NAD was highest at 600 and 900 mg. That is the study range and not a recommendation.
+
+Sources:
+- NR, NMN, and nicotinamide compared in humans (Nature Metabolism 2026): https://pubmed.ncbi.nlm.nih.gov/41540253/
+- NMN safety and metabolism — meta-analysis (2026): https://pubmed.ncbi.nlm.nih.gov/42514320/
+- NMN, NR, and muscle in older adults — meta-analysis (2025): https://pubmed.ncbi.nlm.nih.gov/40275690/
+- NMN dose trial in middle-aged adults (2023): https://pubmed.ncbi.nlm.nih.gov/36482258/
+- NR in middle-aged and older adults (2018): https://pubmed.ncbi.nlm.nih.gov/29599478/
+- NAD supplements for ageing and wellness — systematic review (2026): https://pubmed.ncbi.nlm.nih.gov/41655607/
+- NIH Office of Dietary Supplements — Niacin: https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/
+- National Law Review — FDA on NMN (2025): https://natlawreview.com/article/fda-determines-nmn-lawful-dietary-supplements
+
+## Metamucil vs Benefiber vs MiraLAX: which should you take?
+
+URL: https://www.supplipedia.com/guides/metamucil-vs-benefiber-vs-miralax
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: moderate
+
+For constipation, MiraLAX has the strongest evidence and Metamucil comes next. For daily fibre or cholesterol, choose Metamucil, which is psyllium. Benefiber is wheat dextrin. It dissolves well and is easy to drink, but it does not form a gel, and reviews have not found that it relieves constipation or lowers cholesterol the way psyllium does. MiraLAX is a laxative and contains no fibre.
+
+Verdict: Start with psyllium if you want one product for regularity and cholesterol. Use MiraLAX for a short spell of constipation. Pick Benefiber only if you want a little extra fibre and cannot stand the texture of psyllium. Store brands with the same active ingredient are fine.
+
+### Side by side
+
+The three products sit next to each other in the shop, but they are three different things.
+
+|  | Metamucil | Benefiber | MiraLAX |
+| --- | --- | --- | --- |
+| Active ingredient | Psyllium husk | Wheat dextrin | Polyethylene glycol 3350 |
+| Type | Gel-forming fibre | Dissolving fibre, no gel | Osmotic laxative, no fibre |
+| Constipation | Helps | Little evidence | Best evidence |
+| Lowers LDL cholesterol | Yes | Not shown | No |
+| Time to work | 12 to 72 hours | Not a reliable laxative | 1 to 3 days |
+| Daily long-term use | Yes | Yes | Label says 7 days, then ask a doctor |
+| Main complaints | Gas, bloating, thick texture | Gas, bloating | Loose stools, bloating |
+
+### For constipation
+
+The 2023 guideline from two US gastroenterology groups strongly recommends polyethylene glycol, the ingredient in MiraLAX, for chronic constipation. It gives fibre a weaker recommendation. A meta-analysis of fibre trials found that psyllium helped, and that more than 10 g a day for at least four weeks worked best.
+
+Food works too. In a small trial of 79 people, two green kiwifruit a day, prunes, and psyllium gave similar results, and kiwifruit had the fewest side effects.
+
+### For cholesterol and blood sugar
+
+Psyllium turns into a thick gel, and that gel is what lowers cholesterol. Across 28 trials, about 10 g a day lowered LDL cholesterol by 0.33 mmol/L, which is about 13 mg/dL. Wheat dextrin does not form a gel and has not shown that effect.
+
+One warning about that comparison. Two of the reviews that rank psyllium above wheat dextrin were written with staff from Procter & Gamble, which makes Metamucil. The guideline and the cholesterol analysis above are separate evidence, but the case against Benefiber is less independent than it looks.
+
+### How to take them safely
+
+Mix psyllium with a full glass of water and drink it straight away. It can swell and cause choking if you take it with too little water, so avoid it if you have trouble swallowing. Start with one small dose a day and increase over a week or two. It can also trap other medicines, so keep it about two hours apart from them, and ask your pharmacist about yours.
+
+Do not use MiraLAX if you have kidney disease, unless a doctor tells you to. If you are on Zepbound or Wegovy, read our GLP-1 guide as well, because constipation is common on those medicines.
+
+### When to see a doctor
+
+Go promptly if you have blood in your stool, unexplained weight loss, severe pain, vomiting, or a lasting change in your bowel habits. Do not treat those with a powder.
+
+### Frequently asked questions
+
+Q: Can you take Metamucil and MiraLAX together?
+A: Often yes, because they work in different ways, but ask a pharmacist first if you take other medicines. Drink plenty of water, and try one at a time so that you know which one helps.
+
+Q: Is psyllium husk the same as Metamucil?
+A: Psyllium husk is the active ingredient. Plain psyllium husk works the same way and usually costs less. Some Metamucil products add sugar or sweetener and flavour.
+
+Q: Is Benefiber gluten free?
+A: Wheat dextrin comes from wheat, so check the package for a gluten-free statement. If you have coeliac disease, psyllium labelled gluten free is a simpler choice.
+
+Q: Can I take fibre every day?
+A: Yes. Psyllium is suitable for daily use if you drink enough water. MiraLAX is different, and its label says to ask a doctor after seven days.
+
+Sources:
+- AGA and ACG guideline — chronic constipation (2023): https://pubmed.ncbi.nlm.nih.gov/37211380/
+- Over-the-counter constipation treatments — systematic review (2021): https://pubmed.ncbi.nlm.nih.gov/33767108/
+- Fibre supplements for chronic constipation — meta-analysis (2022): https://pubmed.ncbi.nlm.nih.gov/35816465/
+- Psyllium and LDL cholesterol — meta-analysis (2018): https://pubmed.ncbi.nlm.nih.gov/30239559/
+- Fermented fibre supplements and constipation — review (2016): https://pubmed.ncbi.nlm.nih.gov/27680987/
+- Physics of functional fibres — review (2017): https://pubmed.ncbi.nlm.nih.gov/27863994/
+- Kiwifruit, psyllium, or prunes for constipation — trial (2021): https://pubmed.ncbi.nlm.nih.gov/34074830/
+- DailyMed — MiraLAX label: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1771d3bf-954d-49ea-b260-3d356e5dcfa5
+- Drugs.com — Metamucil and MiraLAX compared: https://drugs.com/medical-answers/metamucil-miralax-compare-3562488
+
+## Can you take magnesium with gabapentin, Eliquis, or blood pressure medicine?
+
+URL: https://www.supplipedia.com/guides/magnesium-with-medications
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: moderate
+
+Magnesium can lower the amount of gabapentin you absorb, so take gabapentin at least two hours after magnesium. Eliquis (apixaban) has no known direct interaction with magnesium. Most blood pressure medicines are fine with a normal dose, because magnesium lowers blood pressure by only about 2 mmHg on average. The biggest risks are kidney disease and taking magnesium at the same time as certain antibiotics, bone drugs, or HIV medicines.
+
+Verdict: Stay at or below 350 mg a day from supplements, take it at a different time from the medicines in the chart, and show your pharmacist your list. If you have kidney disease, do not take magnesium unless your doctor agrees.
+
+### Chart: magnesium and common medicines
+
+This covers the common ones. If your medicine is not here, that does not mean it is safe. Ask your pharmacist.
+
+| Medicine | Problem | What to do |
+| --- | --- | --- |
+| Gabapentin | Less gabapentin absorbed | Take gabapentin at least 2 hours after magnesium |
+| Eliquis (apixaban) | No known direct interaction | Usually fine. Tell your prescriber |
+| Amlodipine, lisinopril, losartan | Small extra drop in blood pressure | Usually fine. Watch for dizziness |
+| Spironolactone, amiloride | You keep more magnesium | Ask first |
+| Furosemide, hydrochlorothiazide | You lose more magnesium | Ask about a blood test |
+| Doxycycline, ciprofloxacin, levofloxacin | Antibiotic is not absorbed properly | Take the antibiotic 2 hours before, or 4 to 6 hours after |
+| Alendronate and similar bone drugs | Bone drug is not absorbed properly | Keep at least 2 hours apart |
+| Dolutegravir, bictegravir, and similar HIV drugs | HIV drug may not work | Do not combine without your pharmacist’s timing |
+| Omeprazole and similar, for over a year | Can cause low magnesium | Ask about a blood test |
+
+### Gabapentin
+
+In a study of 13 healthy adults, 1 g of magnesium oxide taken with gabapentin cut the total amount of gabapentin in the blood by 43 percent. The gabapentin label also says to wait at least two hours after an antacid that contains magnesium. The same gap is sensible for any magnesium supplement, including glycinate, although the glycinate form has not been tested.
+
+This matters most if you take gabapentin for seizures. If your nerve pain or seizures get worse after you start magnesium, call your prescriber. Do not change your gabapentin dose yourself.
+
+### Eliquis and other blood thinners
+
+The Eliquis label does not list magnesium as an interaction. It does say to avoid St John’s wort, which can lower the drug level and raise your risk of a clot. Turmeric, ginkgo, high-dose fish oil, and vitamin E may add to bleeding risk, so check a “magnesium complex” or sleep blend for extra ingredients.
+
+People with poor kidney function are often on a blood thinner and are also the people who should be most careful with magnesium. Ask before you start if that describes you.
+
+### Blood pressure medicine
+
+Across trials in adults, magnesium lowered blood pressure by about 2 mmHg. That is small, and it does not replace your medicine. If you already have low readings or feel dizzy when you stand up, tell your doctor before you add it.
+
+Water pills need more care, because some make you lose magnesium and others make you keep it. Check which type you take.
+
+### Signs of too much magnesium
+
+Diarrhoea, nausea, and cramps are the usual early signs. Very high levels can cause low blood pressure, muscle weakness, trouble breathing, and an irregular heartbeat. This is rare with healthy kidneys. Get emergency help if you have those serious symptoms.
+
+### Frequently asked questions
+
+Q: Can I take magnesium glycinate with gabapentin at night?
+A: You can take both in the evening if you separate them. Take the magnesium first, for example with dinner, and take gabapentin at least two hours later. Gabapentin can make you drowsy on its own.
+
+Q: Does magnesium thin your blood?
+A: It is not used as a blood thinner, and the Eliquis label does not warn about it. Still tell your prescriber, and report any unusual bruising or bleeding.
+
+Q: Which magnesium is best with blood pressure medicine?
+A: The form does not change the interaction much. Glycinate and citrate are both reasonable. Glycinate is less likely to cause diarrhoea.
+
+Sources:
+- Magnesium oxide and gabapentin absorption (2012): https://pubmed.ncbi.nlm.nih.gov/22240839/
+- Magnesium and blood pressure — meta-analysis (Hypertension 2016): https://pubmed.ncbi.nlm.nih.gov/27402922/
+- NIH Office of Dietary Supplements — Magnesium: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
+- GoodRx — Magnesium and gabapentin: https://www.goodrx.com/gabapentin/magnesium-and-gabapentin
+- GoodRx — Magnesium interactions: https://www.goodrx.com/well-being/supplements-herbs/magnesium-interactions
+- FDA — Eliquis prescribing information (2025): https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/202155Orig1s039%2Cs040lbl.pdf
+- Patient.info — Apixaban and magnesium: https://patient.info/medication-interactions/apixaban-and-magnesium-interaction
+
+## Do vitamins and supplements break a fast?
+
+URL: https://www.supplipedia.com/guides/do-supplements-break-a-fast
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: limited
+
+It depends on why you are fasting. For weight loss, plain vitamin tablets, capsules, electrolytes without sugar, and creatine powder have almost no calories and will not matter. Gummies, protein powder, collagen, BCAAs, and MCT oil contain energy, so they do count. For a fasting blood test, have only plain water and take your supplements afterwards. For a religious fast, swallowing any pill may count, so ask your own religious authority.
+
+Verdict: Take most supplements with your first meal. You will absorb vitamin D better, you are less likely to feel sick, and you will not have to think about it. Keep prescription medicines on schedule unless your doctor changes them.
+
+### Chart: what breaks a fast
+
+The middle column is about fasting for weight or health. The last column is about a lab test, where the rule is stricter.
+
+| Supplement | Weight-loss fast | Fasting blood test |
+| --- | --- | --- |
+| Multivitamin tablet or capsule | Fine, but may upset your stomach | Wait until after |
+| Gummy vitamins | Breaks it (sugar) | Wait until after |
+| Magnesium, zinc, or iron pill | Fine, but may upset your stomach | Wait until after |
+| Plain creatine powder | Fine | Wait until after |
+| Electrolytes without sugar | Fine | Wait until after |
+| Fish oil or vitamin D softgel | A few calories. Better with food | Wait until after |
+| MCT oil | Breaks it (about 100 calories a spoon) | Wait until after |
+| Protein or collagen powder | Breaks it (protein) | Wait until after |
+| BCAAs or EAAs | Breaks it (amino acids) | Wait until after |
+
+### Fasting for weight loss
+
+What matters here is how much you eat overall. A capsule with a trace of filler will not change that. A scoop of collagen or a spoon of MCT oil is food, even when the label says it is “fasting friendly”.
+
+Sweeteners seem to matter less than people think. In a small study of eight women, water sweetened with sucralose gave the same insulin and glucose response as plain water. A four-week trial of several sweeteners also found no change in blood sugar or insulin.
+
+### Fasting for autophagy
+
+Nobody can give you an exact rule. Autophagy is the way cells recycle their parts. In a study that took muscle samples from people, signs of it dropped soon after a mixed meal. No one has tested whether a vitamin capsule does the same. Protein and amino acids are the ones to avoid if this is your goal, because they signal your body to build. Leucine, one of the BCAAs, raised insulin a little even without sugar.
+
+### Fasting for a blood test or surgery
+
+MedlinePlus says to have only plain water, usually for 8 to 12 hours. Coffee, gum, and flavoured water are out. Biotin and iron can change some results even if you are not fasting, so read our guide to supplements before a blood test. Before surgery, follow the hospital’s instructions exactly.
+
+### Which supplements need food
+
+Vitamin D absorption was 32 percent higher when people took it with a meal containing fat than with a fat-free meal. Vitamins A, E, and K are also fat-soluble. Iron, zinc, and multivitamins are more likely to make you feel sick on an empty stomach. If you take medicine for diabetes, talk to your doctor before you fast at all, because your blood sugar can drop too low.
+
+### Frequently asked questions
+
+Q: Does creatine break a fast?
+A: Plain creatine powder has almost no usable calories, so it does not matter for weight loss. Flavoured creatine and gummies can contain sugar.
+
+Q: Does collagen break a fast?
+A: Yes. Collagen is protein. A typical 10 g scoop has about 40 calories.
+
+Q: Do electrolytes break a fast?
+A: Not if they have no sugar. Many popular packets contain 10 g or more of sugar, so read the label.
+
+Q: Can I take vitamins before fasting blood work?
+A: Wait until after the blood is drawn, unless your doctor says otherwise. Keep taking prescribed medicines as instructed.
+
+Sources:
+- Dietary fat and vitamin D3 absorption — trial (2015): https://pubmed.ncbi.nlm.nih.gov/25441954/
+- Sucralose compared with water in women (2011): https://pubmed.ncbi.nlm.nih.gov/22153513/
+- Four sweeteners and blood sugar — randomised trial (2023): https://pubmed.ncbi.nlm.nih.gov/36470113/
+- Leucine, insulin, and glucose (2008): https://pubmed.ncbi.nlm.nih.gov/19013300/
+- Autophagy markers in human muscle after a meal (2022): https://pubmed.ncbi.nlm.nih.gov/35793481/
+- MedlinePlus — Fasting for a blood test: https://medlineplus.gov/lab-tests/fasting-for-a-blood-test
+
+## Which supplements help with perimenopause?
+
+URL: https://www.supplipedia.com/guides/supplements-for-perimenopause
+Last reviewed: 2026-12-23 (editorial, not clinical)
+Evidence: limited
+
+No supplement treats perimenopause well, and The Menopause Society does not recommend any for hot flashes. Magnesium and omega-3 did no better than placebo for hot flashes. Soy and black cohosh have mixed results. Two supplements can be useful for specific reasons: iron, if heavy periods have lowered your ferritin, and creatine, if you lift weights. If symptoms are affecting your life, hormone therapy is the most effective treatment for hot flashes, so ask about it.
+
+Verdict: Ask for a ferritin test if you have heavy periods or feel exhausted. Consider creatine if you strength train. Skip the expensive “menopause blend”, and spend the effort on a proper conversation with a doctor about treatments that work.
+
+### Chart: the evidence by symptom
+
+Few trials study perimenopause on its own. Many of these results come from women who had already reached menopause.
+
+| Symptom | Supplement | What trials found |
+| --- | --- | --- |
+| Hot flashes | Magnesium | No better than placebo (289 women) |
+| Hot flashes | Omega-3 | No better than placebo (355 women) |
+| Hot flashes | Soy isoflavones | Mixed. At best, less than one fewer a day |
+| Hot flashes | Black cohosh | Mixed. Rare liver injury reports |
+| Fatigue with low ferritin | Iron | Less fatigue than placebo after 12 weeks |
+| Muscle and strength | Creatine with lifting | Larger muscles than no training, in a small trial |
+| Sleep | Magnesium | Weak evidence, from older adults |
+| Bone loss | Low-dose vitamin D and calcium | Did not prevent fractures after menopause |
+
+### Hot flashes and night sweats
+
+The Menopause Society reviewed the evidence in 2023 and did not recommend supplements, herbal remedies, or soy for hot flashes. It recommends hormone therapy as the most effective treatment, and it lists several prescription options without hormones, along with cognitive behavioural therapy.
+
+Black cohosh is the most argued about. A 2012 Cochrane review found too little evidence. A 2023 analysis of 22 papers found a small benefit for hot flashes. If you try it, stop if you notice dark urine, yellow skin, or unusual tiredness. For soy, a large 2016 analysis found about 0.8 fewer hot flashes a day, and a 2025 analysis of perimenopausal women found no significant effect.
+
+### Fatigue and brain fog
+
+Periods often become heavier in perimenopause, and that can drain your iron. In a trial of 198 women who were tired and had ferritin below 50 but were not anaemic, iron reduced fatigue more than placebo over 12 weeks. Test first, because extra iron can harm you if you do not need it. Very heavy bleeding, bleeding between periods, or bleeding after sex needs a doctor.
+
+Thyroid problems, low B12, and poor sleep can also feel like perimenopause. Those are worth checking before you buy anything. If you take a hair and nail supplement, stop it at least two days before thyroid tests, because biotin can distort them.
+
+### Muscle, bone, and weight
+
+In a six-week trial of 51 perimenopausal women, those who lifted weights twice a week and took creatine had larger muscles than a group that did not train. Lifting improved strength with or without creatine. The training matters more than the powder. Our guide to creatine for women covers dose and side effects.
+
+Do not count on calcium and vitamin D pills to protect your bones. The US Preventive Services Task Force recommends against low daily doses for preventing fractures in healthy women after menopause, and says the evidence for higher doses is unclear. This does not apply if you have osteoporosis or a deficiency. No supplement has good evidence for perimenopause weight gain.
+
+### Be careful with these
+
+St John’s wort can make birth control pills fail and is risky with antidepressants. You can still become pregnant in perimenopause. Avoid DHEA and “natural” hormone creams without a doctor, because they are hormones. If you have had breast cancer, ask your oncologist before you take soy extract, black cohosh, or any hormone-like product.
+
+### Frequently asked questions
+
+Q: Does magnesium help with perimenopause?
+A: It did not reduce hot flashes in a trial of 289 women. It may help a little with sleep, but that evidence is weak and comes from older adults. It is low risk at up to 350 mg a day if your kidneys are healthy.
+
+Q: What is the best supplement for perimenopause weight gain?
+A: None has good evidence. Strength training and enough protein do more. Be careful with weight loss blends, which can contain stimulants or ingredients linked to liver injury.
+
+Q: Is ashwagandha good for perimenopause?
+A: It has modest evidence for stress and sleep in general adults. It has been linked to liver injury and can affect thyroid hormones, so avoid it if you have liver or thyroid disease.
+
+Sources:
+- The Menopause Society — nonhormone therapy statement (2023): https://pubmed.ncbi.nlm.nih.gov/37252752/
+- Magnesium for hot flashes — randomised trial (2015): https://pubmed.ncbi.nlm.nih.gov/25423327/
+- Omega-3 for hot flashes — randomised trial (2014): https://pubmed.ncbi.nlm.nih.gov/23982113/
+- Plant-based therapies and menopause — meta-analysis (JAMA 2016): https://pubmed.ncbi.nlm.nih.gov/27327802/
+- Soy isoflavones in perimenopause — meta-analysis (2025): https://pubmed.ncbi.nlm.nih.gov/40718787/
+- Cochrane — black cohosh for menopausal symptoms (2012): https://pubmed.ncbi.nlm.nih.gov/22972105/
+- Black cohosh extracts — meta-analysis (2023): https://pubmed.ncbi.nlm.nih.gov/37192826/
+- Iron for fatigue in women with low ferritin (CMAJ 2012): https://pubmed.ncbi.nlm.nih.gov/22777991/
+- Creatine and resistance training in perimenopause (2026): https://pubmed.ncbi.nlm.nih.gov/43174889/
+- Magnesium for insomnia in older adults — meta-analysis (2021): https://pubmed.ncbi.nlm.nih.gov/33865376/
+- USPSTF — vitamin D and calcium for fractures (2018): https://pubmed.ncbi.nlm.nih.gov/29677309/
+
 ## Supplement interaction checker
 
 URL: https://www.supplipedia.com/supplement-interaction-checker
