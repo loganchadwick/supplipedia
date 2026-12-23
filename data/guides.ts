@@ -2537,6 +2537,1274 @@ export const GUIDES: Guide[] = [
     relatedSupplements: ["iron", "creatine", "black-cohosh", "magnesium-glycinate", "vitamin-d3"],
     relatedGuides: ["creatine-for-women", "best-supplements-for-sleep", "supplements-before-a-blood-test"],
   },
+  {
+    slug: "shilajit-benefits-and-safety",
+    title: "What does shilajit do, and is it safe?",
+    metaTitle: "What does shilajit do? Benefits, side effects, safety",
+    description:
+      "Shilajit has a few small trials on testosterone, muscle, and bone. The bigger question is purity, because some raw samples contain lead, arsenic, and mercury.",
+    summary:
+      "Shilajit is a sticky mineral substance that seeps from mountain rocks. Small trials suggest that a purified extract may raise testosterone slightly in middle-aged people, help tired muscles keep their strength, and slow bone loss after menopause. None of those results is well proven. Raw or untested shilajit can contain lead, arsenic, and mercury, so a published heavy metal test matters more than the brand or the form.",
+    verdict:
+      "You do not need shilajit, and we would not take it for energy or general health. If you still want to try it, buy a purified product with a heavy metal test for that exact batch, and use the 250 to 500 mg a day that the trials used.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "What the human trials found",
+        paragraphs: [
+          "Most of these trials had fewer than 100 people, and several used one branded extract. That makes them interesting, but not strong.",
+        ],
+        table: {
+          headers: ["Claim", "What was tested", "Result"],
+          rows: [
+            ["Raises testosterone", "250 mg twice a day for 90 days, ages 45 to 55", "Higher than placebo in one trial"],
+            ["Helps strength", "250 or 500 mg a day for 8 weeks", "Less strength lost after hard exercise, only in the stronger half of the 500 mg group"],
+            ["Protects bone", "250 or 500 mg a day for 48 weeks, 60 women after menopause", "Less bone loss than placebo"],
+            ["Builds collagen", "500 or 1,000 mg a day for 8 weeks, 35 young men", "A blood marker rose. Skin and joints were not tested"],
+          ],
+        },
+      },
+      {
+        heading: "Does shilajit raise testosterone?",
+        paragraphs: [
+          "One placebo-controlled trial found higher total and free testosterone after 90 days. The volunteers were 45 to 55 years old and healthy. Nobody has shown that the rise leads to more muscle, more energy, or better sex. If you have symptoms of low testosterone, a blood test will tell you more than a jar of resin. Our guide to [tongkat ali](/guides/tongkat-ali) covers another supplement sold for the same reason.",
+        ],
+      },
+      {
+        heading: "The heavy metal problem",
+        paragraphs: [
+          "Shilajit comes out of rock, so it can carry metals with it. A laboratory study of samples from India and Pakistan found lead, arsenic, and other metals above permitted limits. Shilajit is also sold as an Ayurvedic remedy, and lead turned up in 65 percent of 252 Ayurvedic samples collected during a lead poisoning investigation.",
+          "Purified products can be much cleaner. ConsumerLab tested shilajit supplements in 2024 and said that heavy metals were below its level of concern in all of them at one serving a day. The amount of fulvic acid, which sellers advertise most, ranged from 6.9 mg to 2,206 mg a serving.",
+        ],
+      },
+      {
+        heading: "Who should not take it",
+        paragraphs: [
+          "Avoid it if you are pregnant or breastfeeding, because lead can harm a baby and nobody has tested shilajit in pregnancy. Do not give it to children. Shilajit also contains iron, so avoid it if you have haemochromatosis or high iron. Ask your doctor first if you have a hormone-sensitive cancer or take medicine for blood pressure or diabetes, because there is very little research on those combinations.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What does shilajit do for women?",
+        answer:
+          "The best study in women lasted 48 weeks and found less bone loss after menopause than with placebo. It included only 60 women. There is no good evidence that it helps with energy, periods, or fertility.",
+      },
+      {
+        question: "Is resin better than gummies or capsules?",
+        answer:
+          "No trial has compared them. The main studies used a purified extract in measured doses. Gummies often contain sugar and may not list the amount of extract clearly.",
+      },
+      {
+        question: "How long does shilajit take to work?",
+        answer:
+          "The trials lasted 8 to 48 weeks. The testosterone study measured its result after 90 days.",
+      },
+    ],
+    citations: [
+      pubmed("26395129", "Purified shilajit and testosterone — trial (2016)", "Higher total and free testosterone after 90 days"),
+      pubmed("30728074", "Shilajit, muscle fatigue, and strength — trial (2019)", "Less strength loss at 500 mg in the stronger half of the group"),
+      pubmed("35933897", "Shilajit and bone density after menopause — trial (2022)", "Less bone loss over 48 weeks in 60 women"),
+      pubmed("36546868", "Shilajit and a collagen marker — trial (2024)", "Blood marker of collagen production rose over 8 weeks"),
+      pubmed("34800280", "Metals in shilajit from India and Pakistan (2022)", "Lead, arsenic, and other metals above permitted limits"),
+      pubmed("29528276", "Toxic metals in Ayurvedic preparations (2017)", "Lead in 65% of 252 samples"),
+      { label: "ConsumerLab — tests of shilajit supplements (2024)", url: "https://www.consumerlab.com/news/shilajit-supplements-found-to-contain-high-amounts-of-fulvic-acid/09-26-2024/", supports: "Heavy metals below its level of concern, and wide variation in fulvic acid" },
+    ],
+    relatedSupplements: ["tongkat-ali", "ashwagandha", "iron", "collagen-peptides"],
+    relatedGuides: ["tongkat-ali", "how-long-supplements-take-to-work"],
+  },
+  {
+    slug: "black-seed-oil-benefits-and-side-effects",
+    title: "Black seed oil: what it helps, and side effects",
+    metaTitle: "Black seed oil: benefits, side effects, interactions",
+    description:
+      "Black seed oil lowers blood pressure by about 3 points in trials and may help weight a little. See the side effects, kidney question, and interactions.",
+    summary:
+      "Black seed oil comes from Nigella sativa, a cooking spice. In trials it lowered the top blood pressure number by about 3 points, and it helped a little with blood sugar, cholesterol, and weight. Those are small effects. Most people tolerate it well, but it may add to blood thinners, blood pressure medicine, and diabetes medicine. Amounts larger than you would eat in food are likely unsafe in pregnancy.",
+    verdict:
+      "It is a reasonable extra if you want a small nudge in blood pressure and your doctor knows about it. It does not replace medicine. Skip it if you are pregnant, take a blood thinner, or have surgery in the next two weeks.",
+    evidence: "moderate",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: what people take it for",
+        paragraphs: [
+          "Black seed has more human trials than most trendy oils. Many are small, and their results vary a lot.",
+        ],
+        table: {
+          headers: ["Reason", "What the research shows"],
+          rows: [
+            ["Blood pressure", "About 3 points lower on both numbers"],
+            ["Weight", "About 2 kg (4.6 lb) more loss than placebo on average"],
+            ["Blood sugar and cholesterol", "Small improvements across many trials"],
+            ["Inflammation", "Lower blood markers in some trials. Not proof that you will feel better"],
+            ["Hair growth", "Not enough good human research"],
+            ["Parasites or viruses", "Not proven in people. See a doctor for a test"],
+          ],
+        },
+      },
+      {
+        heading: "Does it lower blood pressure?",
+        paragraphs: [
+          "Yes, slightly. A 2023 review found an average drop of 3.1 points in the top number and 2.7 in the bottom one. An earlier review of 11 trials found almost the same thing, and powder worked better than oil in it. If your blood pressure is 150 over 95, this will not bring it to normal.",
+        ],
+      },
+      {
+        heading: "Does it help you lose weight?",
+        paragraphs: [
+          "A little, when people also ate less. In an 8-week trial, women on a low-calorie diet lost 6 percent of their weight with 3 g of black seed oil a day, and 3.6 percent with placebo. A review of 111 trials of different supplements rated the average effect of black seed as small, at about 2 kg.",
+        ],
+      },
+      {
+        heading: "Side effects, kidneys, and liver",
+        paragraphs: [
+          "The usual complaints are stomach upset, constipation, vomiting, and an allergic rash. The NIH’s LiverTox database says black seed is an unlikely cause of liver injury.",
+          "There is one published report of a person who had muscle breakdown, sudden kidney injury, and liver damage after taking black seed oil. One case cannot prove the cause. If you have kidney disease, ask your kidney team before you take it. Dark urine or severe muscle pain needs medical care the same day.",
+        ],
+      },
+      {
+        heading: "Medicines to check first",
+        paragraphs: [
+          "MedlinePlus lists blood thinners such as warfarin and clopidogrel, blood pressure medicines, diabetes medicines, drugs that calm the immune system, sedatives, and phenytoin. It also says to stop black seed at least two weeks before surgery. Our [surgery guide](/guides/supplements-to-stop-before-surgery) lists other supplements to stop.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I take black seed oil and oregano oil together?",
+        answer:
+          "Nobody has studied the pair properly. Both may slow blood clotting and affect blood sugar, so avoid the combination if you take medicine for either one.",
+      },
+      {
+        question: "How much black seed oil do people take?",
+        answer:
+          "Trials used about 200 to 4,600 mg a day. The weight loss trial used 3 g of oil a day, split across three meals.",
+      },
+      {
+        question: "Is black seed oil safe in pregnancy?",
+        answer:
+          "Food amounts are considered fine. MedlinePlus says larger amounts are likely unsafe because black seed may slow or stop contractions of the womb.",
+      },
+    ],
+    citations: [
+      pubmed("37341696", "Black seed and blood pressure — review (2023)", "Average drop of 3.06 systolic and 2.69 diastolic"),
+      pubmed("27512971", "Black seed and blood pressure — review of 11 trials (2016)", "Similar drop, with powder ahead of oil"),
+      pubmed("40714301", "Black seed and heart risk factors — review of 82 trials (2025)", "Small improvements in glucose, lipids, and other markers"),
+      pubmed("26029855", "Black seed oil with a low-calorie diet — trial (2015)", "6.0% weight loss compared with 3.6% on placebo"),
+      pubmed("37778464", "Supplements for weight loss — review of 111 trials (2023)", "About 2 kg average effect for black seed"),
+      pubmed("38844000", "Kidney injury after black seed oil — case report (2024)", "One case of muscle breakdown, kidney injury, and liver damage"),
+      { label: "MedlinePlus — Black seed", url: "https://medlineplus.gov/druginfo/natural/901.html", supports: "Side effects, pregnancy, surgery, and medicine interactions" },
+      { label: "NIH LiverTox — Black cumin", url: "https://www.ncbi.nlm.nih.gov/books/NBK591552/", supports: "Unlikely cause of liver injury" },
+    ],
+    relatedSupplements: ["garlic-extract", "berberine", "fish-oil", "curcumin"],
+    relatedGuides: ["oregano-oil-benefits-and-risks", "supplements-to-stop-before-surgery", "berberine-for-blood-sugar"],
+  },
+  {
+    slug: "oregano-oil-benefits-and-risks",
+    title: "Does oregano oil kill parasites, bacteria, or viruses?",
+    metaTitle: "Oregano oil: what it does and the side effects",
+    description:
+      "Oregano oil kills germs in a laboratory dish. Human proof is almost missing. The parasite claim comes from one study of 14 people with no comparison group.",
+    summary:
+      "Oregano oil kills many bacteria and fungi in a laboratory. That does not mean it treats an infection in your body, and there are almost no good human trials. The popular parasite claim rests on one study of 14 adults with no placebo group. Food amounts of oregano are fine. Concentrated oil can irritate your skin and stomach, and it may slow blood clotting.",
+    verdict:
+      "Do not use oregano oil in place of a test or an antibiotic. If you think you have a parasite, a stool test will tell you which one, and prescription medicine treats most of them quickly. Never swallow undiluted essential oil.",
+    evidence: "weak",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: claim and evidence",
+        paragraphs: ["Almost every impressive result for oregano oil comes from a laboratory dish or a farm animal."],
+        table: {
+          headers: ["Claim", "Best human evidence"],
+          rows: [
+            ["Kills parasites", "One study of 14 people with no placebo group"],
+            ["Treats bacterial overgrowth (SIBO)", "One comparison of herbal mixtures. Patients were not assigned at random"],
+            ["Fights colds and flu", "No good trials of swallowed oregano oil"],
+            ["Clears yeast or Candida", "Laboratory studies only"],
+            ["Helps you lose weight", "No good trials"],
+          ],
+        },
+      },
+      {
+        heading: "The parasite study everyone repeats",
+        paragraphs: [
+          "In 2000, researchers gave 600 mg of emulsified oregano oil a day to 14 adults who had parasites in their stool. After six weeks, Blastocystis was gone in eight people. That sounds good, but nobody got a placebo, so we cannot tell how many would have cleared without it. The three organisms in the study are often harmless too. It tells you nothing about worms or Giardia.",
+        ],
+      },
+      {
+        heading: "Does it work for SIBO?",
+        paragraphs: [
+          "One clinic compared herbal therapy with the antibiotic rifaximin. The breath test was clear afterwards in 46 percent of the herbal group and 34 percent of the rifaximin group, a difference that could be chance. The products were mixtures of several herbs, so the study does not show what oregano oil does by itself.",
+        ],
+      },
+      {
+        heading: "Side effects and interactions",
+        paragraphs: [
+          "Large amounts can upset your stomach, and undiluted oil can burn your skin and mouth. People who react to thyme, basil, mint, or sage can react to oregano as well. One published patient had three serious allergic reactions to oregano and thyme.",
+          "Oregano may slow blood clotting and affect blood sugar. Avoid high doses with blood thinners, diabetes medicine, lithium, or diuretics, and stop two weeks before surgery. Avoid concentrated oil in pregnancy.",
+        ],
+      },
+      {
+        heading: "Essential oil and capsules are not the same",
+        paragraphs: [
+          "A bottle of essential oil is very concentrated and is meant for scent. Supplement drops and capsules are diluted in another oil, but the strength varies between brands. Look for the amount of carvacrol, the main active compound. There is no proven dose for any illness.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long can you take oregano oil?",
+        answer:
+          "Nobody has tested long-term use well. The parasite study lasted six weeks. If you still have symptoms after a few days, see a doctor and do not keep taking more.",
+      },
+      {
+        question: "Is oregano oil a natural antibiotic?",
+        answer:
+          "It kills bacteria in a dish, but it has not been shown to cure bacterial infections in people. A 2018 review of its main compound said human trials were still lacking.",
+      },
+      {
+        question: "Can I give oregano oil to my child?",
+        answer: "No. There is no tested dose for children, and concentrated oil can irritate the mouth and throat.",
+      },
+    ],
+    citations: [
+      pubmed("10815019", "Oregano oil and intestinal parasites — study (2000)", "14 adults, 600 mg a day for 6 weeks, no placebo group"),
+      pubmed("24891990", "Herbal therapy and rifaximin for SIBO (2014)", "46% and 34% cleared the breath test, no significant difference"),
+      pubmed("29744941", "Carvacrol and human health — review (2018)", "Laboratory effects, with human trials still lacking"),
+      pubmed("8630713", "Allergic reactions to oregano and thyme — case report (1996)", "Three systemic reactions in one patient"),
+      { label: "WebMD — Oregano", url: "https://webmd.com/vitamins/ai/ingredientmono-644/oregano", supports: "Side effects, pregnancy, surgery, and medicine interactions" },
+    ],
+    relatedSupplements: ["garlic-extract", "probiotics", "peppermint-oil", "berberine"],
+    relatedGuides: ["black-seed-oil-benefits-and-side-effects", "zinc-for-colds", "supplements-to-stop-before-surgery"],
+  },
+  {
+    slug: "moringa-benefits-and-side-effects",
+    title: "What does moringa do? Benefits and side effects",
+    metaTitle: "Moringa: benefits, side effects, and what is proven",
+    description:
+      "Moringa is a nutritious leaf, but a 2025 review of nine trials found no reliable effect on weight, blood sugar, or cholesterol. See who should avoid it.",
+    summary:
+      "Moringa is a nutritious green leaf, sold as powder, tea, and capsules. A 2025 review of nine trials found no reliable effect on weight, cholesterol, or blood sugar. The bottom blood pressure number fell slightly, but that result did not hold up when the researchers tested it. Leaf powder in food amounts seems safe for most adults. Pregnant and breastfeeding women are advised to avoid it.",
+    verdict:
+      "Use moringa as a food if you like the taste. Do not buy it to lose weight or to treat diabetes or high blood pressure. A spoonful of powder is too small to replace vegetables.",
+    evidence: "weak",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: popular claims",
+        paragraphs: ["Many moringa articles quote animal studies as if they were human ones. This chart uses human research only."],
+        table: {
+          headers: ["Question", "Answer"],
+          rows: [
+            ["Does it help you lose weight?", "Not reliably"],
+            ["Does it lower blood sugar?", "Not reliably. Studies are small and mixed"],
+            ["Does it lower blood pressure?", "Possibly a little. Too early to say"],
+            ["Does it lower cholesterol?", "Not reliably"],
+            ["Does it have caffeine?", "Not naturally. Check the label of tea blends"],
+          ],
+        },
+      },
+      {
+        heading: "What nine trials found",
+        paragraphs: [
+          "The 2025 review combined nine randomised trials with 649 people. Moringa made no significant difference to most of the results. The researchers rated the certainty of all the evidence as very low, because the studies were small and very different from each other.",
+          "In one two-week trial, 40 people with type 2 diabetes ate up to 60 g of moringa leaves a day. Fasting blood sugar did not differ between the groups.",
+        ],
+      },
+      {
+        heading: "Is it really a superfood?",
+        paragraphs: [
+          "The leaves do contain protein, iron, calcium, and vitamin A compounds. The famous comparisons, such as “more iron than spinach”, usually put dried moringa next to fresh vegetables. Drying removes the water, so any dried leaf looks impressive by weight. A teaspoon of powder weighs only about 2 to 3 g.",
+          "If a blood test shows that you are low in iron, moringa will not fix it quickly. Read our guide on [how to raise ferritin](/guides/how-to-raise-ferritin).",
+        ],
+      },
+      {
+        heading: "Side effects and who should avoid it",
+        paragraphs: [
+          "A 2015 safety review found no harmful effects reported in the human studies of leaf powder. Memorial Sloan Kettering has since listed three case reports: one severe allergic reaction and two serious skin reactions. It advises pregnant and breastfeeding women to avoid moringa.",
+          "Eat the leaf and not the root or bark, which contain different compounds. If you take medicine for diabetes or blood pressure, ask your pharmacist first, because human interaction studies are missing.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does moringa make you poop?",
+        answer:
+          "It can loosen your stool, mainly because the powder contains fibre and you may be taking a lot at once. Start with a small amount.",
+      },
+      {
+        question: "Is moringa better than matcha?",
+        answer:
+          "They are different. Matcha is tea and contains caffeine and L-theanine. Moringa has neither in a meaningful amount. Neither one has been shown to cause real weight loss by itself.",
+      },
+      {
+        question: "How much moringa should I take a day?",
+        answer:
+          "There is no proven dose. The 2025 review saw hints of benefit below 10 g a day and in studies of at least 12 weeks, but the evidence was very uncertain.",
+      },
+    ],
+    citations: [
+      pubmed("41305552", "Moringa and heart and metabolic health — review of 9 trials (2025)", "No consistent benefit, with very low certainty"),
+      pubmed("37229639", "Moringa leaves in type 2 diabetes — trial (2025)", "No difference in fasting glucose between groups"),
+      pubmed("40219017", "Moringa and blood pressure — review (2025)", "Too few trials to draw a firm conclusion"),
+      pubmed("25808883", "Safety and efficacy of moringa — review (2015)", "No adverse effects reported in the human studies at that time"),
+      { label: "Memorial Sloan Kettering — Moringa oleifera", url: "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/moringa-oleifera", supports: "Case reports, and advice to avoid it in pregnancy and breastfeeding" },
+    ],
+    relatedSupplements: ["matcha", "spirulina", "chlorella", "iron"],
+    relatedGuides: ["how-to-raise-ferritin", "berberine-for-blood-sugar"],
+  },
+  {
+    slug: "does-glutathione-work",
+    title: "Do glutathione supplements work?",
+    metaTitle: "Do glutathione supplements work? Skin, liver, dose",
+    description:
+      "Swallowed glutathione can raise your blood level. The effects on skin colour, liver, and energy are much less certain, and the FDA has not approved injections.",
+    summary:
+      "Glutathione is an antioxidant that your body makes. Capsules can raise the amount in your blood: 1,000 mg a day raised levels by about 30 to 35 percent in a six-month trial. A higher level is not the same as better health. Small studies suggest a slight skin-lightening effect and lower liver enzymes, but neither is proven. The FDA has not approved any injection for lightening skin.",
+    verdict:
+      "Most healthy people do not need it. If you want to try it, take capsules and not injections, and give it one to three months. See a doctor about a liver problem before you buy anything.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Does your body absorb it?",
+        paragraphs: [
+          "People used to say that glutathione was destroyed in the stomach. A trial of 54 adults showed that levels did rise with 250 mg or 1,000 mg a day. They went back to normal within a month of stopping.",
+          "Liposomal glutathione costs more. A small study of 12 people found that levels rose within two weeks, but it had no comparison with ordinary capsules. We cannot say it is worth the extra money.",
+        ],
+      },
+      {
+        heading: "Chart: what people take it for",
+        paragraphs: ["Here is how the main claims compare."],
+        table: {
+          headers: ["Reason", "What we know"],
+          rows: [
+            ["Lighter skin", "Slight effect on sun-exposed skin at 500 mg a day. Evidence is inconclusive"],
+            ["Fatty liver", "One liver enzyme fell in a study of 34 people with no placebo group"],
+            ["Energy", "No good trials"],
+            ["Weight loss", "No good trials"],
+            ["Hangovers", "Not proven"],
+            ["Immune system", "Some blood markers improved. Nobody has shown fewer infections"],
+          ],
+        },
+      },
+      {
+        heading: "Does glutathione lighten skin?",
+        paragraphs: [
+          "A review found four small studies. Skin that gets sun became slightly lighter with 500 mg a day by mouth. Skin that is usually covered did not change. The reviewers called the evidence inconclusive.",
+          "Injections and drips are a different matter. The FDA says it has not approved any injectable product for lightening skin. It warns that these products may contain harmful ingredients, and that unsafe injections can spread disease and cause serious infections.",
+        ],
+      },
+      {
+        heading: "Is NAC a better choice?",
+        paragraphs: [
+          "Your body uses [NAC](/supplements/nac) to make glutathione, and it is usually cheaper. It does not always work in healthy people, though. In a trial of 114 older adults, NAC with [glycine](/supplements/glycine) did not raise glutathione overall. It seemed to help only those who started with low levels and high oxidative stress.",
+        ],
+      },
+      {
+        heading: "Safety",
+        paragraphs: [
+          "The six-month trial used up to 1,000 mg a day. Safety beyond that is not well studied. If you are having chemotherapy, ask your cancer team first, because antioxidants may affect some treatments. There is not enough research in pregnancy to call it safe.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does glutathione take to work?",
+        answer:
+          "Blood levels rose within one month in the capsule trial. No one has shown how long it takes for a person to feel or see a difference.",
+      },
+      {
+        question: "Does glutathione help the liver?",
+        answer:
+          "It might. In a study of people with fatty liver disease, one liver enzyme fell after four months of 300 mg a day. There was no placebo group, so losing weight and drinking less alcohol are still better choices.",
+      },
+      {
+        question: "Does glutathione need to be refrigerated?",
+        answer: "Capsules usually do not. Some liquid liposomal products do after opening. Follow the label.",
+      },
+    ],
+    citations: [
+      pubmed("24791752", "Oral glutathione and body stores — trial (2015)", "Levels up 30 to 35% at 1,000 mg a day after 6 months"),
+      pubmed("28853742", "Liposomal glutathione — pilot study (2018)", "Levels rose within 2 weeks in 12 people"),
+      pubmed("30895708", "Glutathione and skin colour — review (2019)", "Four studies, inconclusive"),
+      pubmed("28789631", "Glutathione in fatty liver disease — pilot study (2017)", "ALT fell in a study with no placebo group"),
+      pubmed("35821844", "Glycine and NAC in older adults — trial (2022)", "No overall rise in glutathione"),
+      { label: "FDA — Injectable skin lightening products", url: "https://www.fda.gov/consumers/consumer-updates/injectable-skin-lightening-and-skin-bleaching-products-may-be-unsafe", supports: "No injectable product is approved for skin lightening" },
+    ],
+    relatedSupplements: ["nac", "glycine", "vitamin-c", "alpha-lipoic-acid", "milk-thistle"],
+    relatedGuides: ["does-collagen-work", "how-long-supplements-take-to-work"],
+  },
+  {
+    slug: "is-colostrum-worth-it",
+    title: "Is colostrum good for adults?",
+    metaTitle: "Is colostrum good for adults? What trials show",
+    description:
+      "Colostrum may mean fewer cold symptoms for people who train hard. The trials used 10 to 60 g a day, which is far more than most capsules contain.",
+    summary:
+      "Bovine colostrum is the first milk a cow makes after giving birth. In people who train hard, it cut days with cold symptoms by about 44 percent across five small trials. It may also make the gut less leaky. There is no good evidence that it helps healthy adults with skin, hair, or weight. Many trials used 10 to 60 g a day, and capsules often contain 1 to 3 g.",
+    verdict:
+      "It is worth considering if you train hard and often catch colds in winter. For most people it is an expensive milk protein. Do not take it if you are allergic to cow’s milk.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: claims about colostrum",
+        paragraphs: ["The strongest results come from athletes and not from the general public."],
+        table: {
+          headers: ["Claim", "Evidence in adults"],
+          rows: [
+            ["Fewer colds", "Helpful in people who exercise hard. Trials were small and most had a risk of bias"],
+            ["“Leaky gut”", "Gut tests improved slightly. Whether people felt better is unclear"],
+            ["Stronger immune system", "Little or no change in antibodies and white blood cells"],
+            ["Fat loss", "Very small changes in a few studies"],
+            ["Hair and skin", "No good trials"],
+          ],
+        },
+      },
+      {
+        heading: "Will it stop you catching colds?",
+        paragraphs: [
+          "A review of five trials followed people who exercised regularly for 8 to 12 weeks. Those taking colostrum had 44 percent fewer days with cold symptoms and 38 percent fewer episodes. Four of the five trials had a moderate or high risk of bias. Nobody has shown the same benefit in people who do not train.",
+        ],
+      },
+      {
+        heading: "Check the dose before you buy",
+        paragraphs: [
+          "This is where most products fall short. Studies have used 10 g, 20 g, 30 g, and even 60 g a day. If a serving is 1 g, you would need at least ten servings to match the lowest of those. Work out the price per 10 g before you compare brands.",
+        ],
+      },
+      {
+        heading: "Safety and sport rules",
+        paragraphs: [
+          "Colostrum is a milk product. Avoid it if you have a milk allergy. If you are lactose intolerant, start small or avoid it, because the amount of lactose varies.",
+          "The World Anti-Doping Agency has advised athletes not to take it, because it contains a growth factor called IGF-1. In trials, 20 g a day for up to 12 weeks did not raise IGF-1 in the blood. If you are tested for your sport, ask your anti-doping body first.",
+          "There is not enough research to recommend it in pregnancy.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is colostrum better than whey protein?",
+        answer:
+          "Not for building muscle. Whey is cheaper and has far more research behind it. Colostrum has antibodies and growth factors, but it is not clear that they help most adults.",
+      },
+      {
+        question: "Does colostrum help with weight loss?",
+        answer:
+          "Not in a way you would notice. A 2026 review found one study with a 0.4 percent drop in body fat, and it used 60 g a day.",
+      },
+      {
+        question: "Is taking colostrum bad for calves?",
+        answer:
+          "Calves need colostrum in their first day. Many companies say that they collect only what is left over. Ask the brand how it checks this if it matters to you.",
+      },
+    ],
+    citations: [
+      pubmed("27462401", "Colostrum and cold symptoms during training — review (2016)", "44% fewer symptom days and 38% fewer episodes"),
+      pubmed("32276466", "Colostrum and immune markers in active people — review (2020)", "Little or no change in antibodies and white cells"),
+      pubmed("38361147", "Colostrum and gut permeability — review (2024)", "Small improvement in gut tests"),
+      pubmed("42197039", "Colostrum, body fat, and blood lipids — review (2026)", "Small and inconsistent changes"),
+      pubmed("31123862", "Colostrum and IGF-1 in healthy adults (2020)", "No rise in IGF-1, and the WADA advice"),
+    ],
+    relatedSupplements: ["whey-protein", "probiotics", "vitamin-d3", "zinc"],
+    relatedGuides: ["zinc-for-colds", "does-collagen-work"],
+  },
+  {
+    slug: "does-d-mannose-work-for-utis",
+    title: "Does D-mannose work for UTIs?",
+    metaTitle: "Does D-mannose work for UTIs? What the trial found",
+    description:
+      "The largest trial gave 598 women D-mannose or placebo for six months. It did not prevent UTIs. See what has better evidence and when to call a doctor.",
+    summary:
+      "Probably not. In the largest trial, 598 women with repeat UTIs took 2 g of D-mannose or a placebo every day for six months. A suspected UTI came back in 51 percent of the D-mannose group and 56 percent of the placebo group, a difference that could be chance. D-mannose has not been shown to cure a UTI that has already started. Cranberry products have better evidence for prevention.",
+    verdict:
+      "Do not rely on D-mannose to treat a UTI, because an untreated infection can reach your kidneys. If you keep getting UTIs, ask your doctor about proven prevention, and consider cranberry if you do not take warfarin.",
+    evidence: "moderate",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "What the big trial found",
+        paragraphs: [
+          "D-mannose is a sugar. In a laboratory it sticks to E. coli bacteria, so the idea is that it carries them out before they attach to your bladder. The idea makes sense, but the trial did not support it.",
+          "The study was published in JAMA Internal Medicine in 2024. Women who took D-mannose did not have fewer UTIs, shorter symptoms, or fewer antibiotics. The authors said it should not be recommended for prevention in this group.",
+        ],
+      },
+      {
+        heading: "Why other pages say it works",
+        paragraphs: [
+          "Earlier trials were small and many had no placebo. A 2020 review looked positive, but a 2022 Cochrane review said there was little to no evidence for or against it. A 2025 review of four trials with 890 women found no significant difference.",
+          "The NHS still says there is some evidence that daily D-mannose may help women who are not pregnant. We give more weight to the 2024 trial because it was the largest and had a placebo.",
+        ],
+      },
+      {
+        heading: "Chart: options for preventing UTIs",
+        paragraphs: ["Talk to your doctor if you have had two UTIs in six months or three in a year."],
+        table: {
+          headers: ["Option", "Evidence", "Know this first"],
+          rows: [
+            ["Cranberry juice or tablets", "Lowers the risk in women with repeat UTIs and in children", "Avoid with warfarin. Juice can be high in sugar"],
+            ["D-mannose", "No clear benefit in the largest trial", "It is a sugar. Can cause diarrhoea"],
+            ["Vaginal oestrogen after menopause", "Commonly prescribed", "Needs a prescription"],
+            ["Preventive antibiotics", "Commonly prescribed", "Side effects and resistance"],
+          ],
+        },
+      },
+      {
+        heading: "When to call a doctor",
+        paragraphs: [
+          "Call today if you have a fever, shivering, pain in your back or side, blood in your urine, or symptoms that are not better after 48 hours. Do the same if you are pregnant, are a man, have diabetes or a weak immune system, or are over 65. Go to an emergency department if someone with UTI symptoms becomes confused or very drowsy.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does D-mannose raise blood sugar?",
+        answer:
+          "It is a type of sugar, and some products contain other sugars too. It has not been studied well in people with diabetes, so ask your doctor before you use it every day.",
+      },
+      {
+        question: "Does D-mannose make you urinate more?",
+        answer:
+          "It is not a diuretic. You may go more often because you take the powder in a large glass of water, or because of the UTI itself.",
+      },
+      {
+        question: "Can I take D-mannose with antibiotics?",
+        answer:
+          "There is no well-known harmful interaction. It should never replace the antibiotic, and you should take the antibiotic exactly as prescribed.",
+      },
+    ],
+    citations: [
+      pubmed("38587819", "D-mannose for repeat UTIs — trial of 598 women (2024)", "51.0% and 55.7% had another suspected UTI, no significant difference"),
+      pubmed("36041061", "D-mannose for UTIs — Cochrane review (2022)", "Little to no evidence for or against"),
+      pubmed("41195062", "D-mannose for repeat UTIs — review of 4 trials (2025)", "No significant difference in 890 women"),
+      pubmed("32497610", "D-mannose and other options — review (2020)", "Earlier positive review"),
+      pubmed("37947276", "Cranberries for preventing UTIs — Cochrane review (2023)", "Lower risk in women with repeat UTIs and in children"),
+      { label: "NHS — Urinary tract infections", url: "https://www.nhs.uk/conditions/urinary-tract-infections-utis/", supports: "Warning signs, and cautions for cranberry and D-mannose" },
+    ],
+    relatedSupplements: ["probiotics", "vitamin-c"],
+    relatedGuides: ["supplements-for-perimenopause", "supplements-not-to-take-together"],
+  },
+  {
+    slug: "supplements-to-lower-cortisol",
+    title: "Which supplements lower cortisol?",
+    metaTitle: "Supplements to lower cortisol: what works",
+    description:
+      "Ashwagandha has the most evidence for lowering cortisol. But a lower number does not always mean less stress. See a chart of eight options and the risks.",
+    summary:
+      "Ashwagandha has the most evidence. Reviews of trials found that it lowers morning cortisol by about 1 to 2.6 µg/dL. Magnesium, probiotics, and phosphatidylserine have smaller or weaker studies behind them. A lower number does not always mean that you will feel calmer: one review found that ashwagandha lowered cortisol but did not clearly reduce stress scores. Most people with a stressful life do not have a cortisol disorder.",
+    verdict:
+      "Work on sleep and caffeine before you buy anything. If you still want a supplement, try ashwagandha for up to three months, unless you have a thyroid or liver problem, are pregnant, or take one of the medicines below.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: cortisol supplements compared",
+        paragraphs: ["We sorted these by how much human evidence there is for cortisol itself."],
+        table: {
+          headers: ["Supplement", "Effect on cortisol", "Main caution"],
+          rows: [
+            ["Ashwagandha", "Lower in several reviews", "Thyroid, liver, pregnancy"],
+            ["Probiotics", "Slightly lower across 41 trials, but very low certainty", "Weak immune system"],
+            ["Magnesium", "Lower in urine in one 24-week trial of 49 people", "Kidney disease"],
+            ["Phosphatidylserine", "Lower after exercise in 10 men", "Very small study"],
+            ["Rhodiola", "Changed the morning response in one trial of 60 people", "Bipolar disorder, antidepressants"],
+            ["L-theanine", "No difference from placebo in a 28-day trial", "Few"],
+          ],
+        },
+      },
+      {
+        heading: "Ashwagandha: the number and the feeling",
+        paragraphs: [
+          "A 2024 review of nine trials found lower cortisol and lower stress scores. A 2025 review also found lower cortisol, but the change in stress scores was not significant. That is an important gap, because most people want to feel better and not just see a different lab result.",
+          "Rare liver injuries have been reported with [ashwagandha](/supplements/ashwagandha). Avoid it in pregnancy, while breastfeeding, and with thyroid disease. It can interact with medicines for diabetes, blood pressure, seizures, and sleep. If you take an antidepressant, read [this guide](/guides/ashwagandha-with-antidepressants) first.",
+        ],
+      },
+      {
+        heading: "Do you actually have high cortisol?",
+        paragraphs: [
+          "Cortisol naturally rises in the morning and falls at night, so one random test tells you very little. A “cortisol face” video cannot diagnose you either.",
+          "Truly high cortisol is called Cushing’s syndrome, and it is uncommon. The usual cause is long-term steroid medicine. Signs include easy bruising, wide purple stretch marks, weak muscles, a rounder face, and weight gain with thin arms and legs. See a doctor if this sounds like you. Do not stop a steroid medicine suddenly.",
+        ],
+      },
+      {
+        heading: "What to try before a pill",
+        paragraphs: [
+          "Sleep, regular exercise, and less [caffeine](/supplements/caffeine) are free and safe for most people. Caffeine can raise cortisol for a few hours, especially if you do not drink it often. If you feel anxious most days for more than two weeks, talk to a doctor or therapist and do not rely on a supplement.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What lowers cortisol at night?",
+        answer:
+          "Cortisol should already be low at night. If you cannot sleep, treat the sleep problem directly. A dark room, a regular bedtime, and no caffeine after lunch are good places to start.",
+      },
+      {
+        question: "Will lowering cortisol help me lose belly fat?",
+        answer:
+          "There is no good evidence that these supplements remove belly fat in people with normal cortisol.",
+      },
+      {
+        question: "Can ashwagandha lower cortisol too much?",
+        answer:
+          "That appears to be rare, but stop it and see a doctor if you feel faint, very weak, or sick for no clear reason. Tell your doctor that you take it before any cortisol test, because it can change the result.",
+      },
+    ],
+    citations: [
+      pubmed("39348746", "Ashwagandha, stress, and anxiety — review of 9 trials (2024)", "Lower stress scores, and cortisol 2.58 lower"),
+      pubmed("40746175", "Ashwagandha, cortisol, and perceived stress — review (2025)", "Cortisol 1.16 µg/dL lower, no significant change in stress scores"),
+      pubmed("42032711", "Probiotics and cortisol — review of 41 trials (2026)", "0.35 µg/dL lower, very low certainty"),
+      pubmed("33030273", "Magnesium and cortisol in urine — trial analysis (2021)", "Lower urinary cortisol after 24 weeks in 49 adults"),
+      pubmed("18662395", "Phosphatidylserine and exercise — trial (2008)", "Lower cortisol after exercise in 10 men"),
+      pubmed("19016404", "Rhodiola for stress-related fatigue — trial (2009)", "Changed the morning cortisol response"),
+      pubmed("38758503", "L-theanine for moderate stress — trial (2024)", "No difference from placebo in saliva cortisol"),
+      { label: "NCCIH — Ashwagandha", url: "https://www.nccih.nih.gov/health/ashwagandha", supports: "Liver, thyroid, pregnancy, and interaction cautions" },
+      { label: "NIDDK — Cushing’s syndrome", url: "https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome", supports: "Signs, causes, and testing for high cortisol" },
+    ],
+    relatedSupplements: ["ashwagandha", "phosphatidylserine", "rhodiola", "magnesium-glycinate", "l-theanine"],
+    relatedGuides: ["ashwagandha-vs-rhodiola", "ashwagandha-with-antidepressants", "best-supplements-for-sleep"],
+  },
+  {
+    slug: "supplements-for-hair-growth",
+    title: "Which supplements help hair growth?",
+    metaTitle: "Supplements for hair growth: what actually works",
+    description:
+      "Biotin did no better than placebo in the best trial. Iron helps if you are low. See a chart of hair supplements, and two that can make hair loss worse.",
+    summary:
+      "Supplements help most when hair loss comes from a shortage, and low iron is the first one to check. Biotin is the most popular choice, but in the best trial it worked no better than placebo. Some branded mixtures, such as Nutrafol and Viviscal, have small positive trials. Too much selenium can cause hair loss. Pattern hair loss usually needs a treatment such as minoxidil.",
+    verdict:
+      "Ask for a blood test for ferritin and thyroid before you spend money. If you are low in iron, fix that first. If nothing is low, minoxidil has much better evidence than any vitamin.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: hair supplements compared",
+        paragraphs: ["Hair grows slowly, so any fair test takes at least three to six months."],
+        table: {
+          headers: ["Supplement", "Evidence", "Who it may help"],
+          rows: [
+            ["Iron", "Women with hair loss had lower ferritin on average", "People with a low ferritin test"],
+            ["Biotin", "No better than placebo in the best trial", "People with a rare true deficiency"],
+            ["Vitamin D", "Low-quality evidence", "People with a low vitamin D test"],
+            ["Zinc", "Some positive trials", "People who are low in zinc"],
+            ["Saw palmetto", "Small trials, often in mixtures", "Pattern hair loss, modest effect"],
+            ["Nutrafol, Viviscal", "Small positive trials", "Women with thinning hair and the budget"],
+            ["Collagen", "Not enough good trials", "Nobody clearly"],
+          ],
+        },
+      },
+      {
+        heading: "Does biotin work?",
+        paragraphs: [
+          "Probably not, unless you are short of it, and that is rare. A 2024 review found only three studies good enough to include. The strongest one found no difference between [biotin](/supplements/biotin) and placebo.",
+          "Biotin can also cause false lab results. The FDA has described a death after a heart attack test came back falsely low in someone taking a high dose. Tell your doctor that you take it before any blood test.",
+        ],
+      },
+      {
+        heading: "Start with iron",
+        paragraphs: [
+          "A review of 36 studies found that women with hair loss had lower ferritin than women without it. That does not prove that iron will bring hair back, but a low level is worth correcting anyway. Do not take [iron](/supplements/iron) without a test, because too much can harm you. Our guide explains [how to raise ferritin](/guides/how-to-raise-ferritin).",
+        ],
+      },
+      {
+        heading: "Do branded hair vitamins work?",
+        paragraphs: [
+          "They might. In a six-month trial, women who took Nutrafol grew more hairs in a test area than women on placebo. Only 40 women took part. A review of 30 studies in JAMA Dermatology listed Nutrafol, Viviscal, and several others as possibly helpful, and called for larger trials. These mixtures contain many ingredients, so nobody knows which one matters.",
+        ],
+      },
+      {
+        heading: "Supplements that can make it worse",
+        paragraphs: [
+          "Hair loss is one of the most common signs of too much [selenium](/supplements/selenium). In 2008, a supplement with 200 times the labelled amount made 201 people ill. If you take a hair vitamin, a multivitamin, and Brazil nuts, add up the total. The adult limit is 400 mcg a day.",
+          "See a doctor soon if your hair falls out in patches, your scalp is painful or scarred, or the loss started suddenly.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do prenatal vitamins make your hair grow?",
+        answer:
+          "Not by themselves. Hair often looks thicker in pregnancy because of hormones, not the vitamins. Prenatals contain a lot of iron, so do not take one just for hair.",
+      },
+      {
+        question: "Does creatine cause hair loss?",
+        answer: "The evidence does not show that it does. We cover the study behind the claim in our creatine and hair loss guide.",
+      },
+      {
+        question: "How long do hair supplements take to work?",
+        answer: "Give it at least three months. The Nutrafol trial measured hair at three and six months.",
+      },
+    ],
+    citations: [
+      pubmed("39148962", "Biotin for hair loss — review (2024)", "Best trial found no difference from placebo"),
+      pubmed("36449274", "Supplements for hair loss — review of 30 studies (2023)", "Several products possibly helpful, larger trials needed"),
+      pubmed("29742189", "Nutrafol in women with thinning hair — trial (2018)", "More hairs than placebo in 40 women"),
+      pubmed("35415182", "Iron deficiency and hair loss in women — review (2022)", "Lower ferritin in women with hair loss"),
+      pubmed("33313047", "Saw palmetto for hair loss — review (2020)", "Small positive studies, high-quality data lacking"),
+      ods("Biotin", "Biotin", "False lab results and the FDA warning"),
+      ods("Selenium", "Selenium", "Hair loss from excess, the 400 mcg limit, and the 2008 incident"),
+    ],
+    relatedSupplements: ["biotin", "iron", "saw-palmetto", "zinc", "selenium", "collagen-peptides"],
+    relatedGuides: ["how-to-raise-ferritin", "does-creatine-cause-hair-loss", "does-collagen-work"],
+  },
+  {
+    slug: "magnesium-for-kids",
+    title: "Is magnesium safe for kids? Doses by age",
+    metaTitle: "Magnesium for kids: safe doses by age and what it helps",
+    description:
+      "The supplement limit is 65 mg a day at ages 1 to 3 and 110 mg at ages 4 to 8. See what magnesium helps, what it does not, and signs of too much.",
+    summary:
+      "Magnesium from food is safe for healthy children. From supplements, the upper limit is 65 mg a day at ages 1 to 3, 110 mg at ages 4 to 8, and 350 mg from age 9. It works as a laxative, which is why doctors use it for constipation. There is little good evidence that it helps children sleep. Large doses can be dangerous, so ask your child’s doctor first.",
+    verdict:
+      "Do not start a nightly magnesium gummy for sleep without asking your paediatrician. If you do use one, count the elemental magnesium against the limit for your child’s age, and keep the bottle locked away.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: magnesium by age",
+        paragraphs: [
+          "The first number is what a child needs in total, mostly from food. The second is the most that should come from supplements and medicines unless a doctor says otherwise. These are NIH figures. There is no safe supplement amount set for babies under 1.",
+        ],
+        table: {
+          headers: ["Age", "Total needed a day", "Most from supplements"],
+          rows: [
+            ["1 to 3", "80 mg", "65 mg"],
+            ["4 to 8", "130 mg", "110 mg"],
+            ["9 to 13", "240 mg", "350 mg"],
+            ["14 to 18, girls", "360 mg", "350 mg"],
+            ["14 to 18, boys", "410 mg", "350 mg"],
+          ],
+        },
+      },
+      {
+        heading: "Does it help children sleep?",
+        paragraphs: [
+          "We did not find a good trial of magnesium by itself for sleep in healthy children. The sleep trials are mostly in adults, and even those are small. A regular bedtime and no screens in the last hour are better first steps. If your child snores, gasps, or is very tired in the day, ask for a check-up.",
+        ],
+      },
+      {
+        heading: "What about ADHD, constipation, and headaches?",
+        paragraphs: [
+          "ADHD: One trial gave 66 children vitamin D and magnesium together, or placebo, for eight weeks. Behaviour scores improved with the supplements. We cannot tell which one helped, and it does not replace treatment.",
+          "Constipation: Doctors do use magnesium as a laxative. In a study of 120 children who took it daily, blood levels rose slightly and none had symptoms of too much. The doses were set by a doctor.",
+          "Migraine: A 16-week trial in children aged 3 to 17 did not clearly show that magnesium was better than placebo.",
+        ],
+      },
+      {
+        heading: "Signs of too much",
+        paragraphs: [
+          "Diarrhoea and stomach cramps come first. Vomiting, floppy muscles, unusual sleepiness, slow breathing, or confusion are an emergency.",
+          "This is rare, but it does happen. A healthy 20-month-old girl became seriously ill after four days of a magnesium laxative, and she recovered. Another child died after unsupervised high doses. If your child swallows a lot, call Poison Control at 1-800-222-1222 in the US, or your local emergency number.",
+        ],
+      },
+      {
+        heading: "Who should not take it",
+        paragraphs: [
+          "Children with kidney disease should not take magnesium unless their specialist says so. It can also block some antibiotics. Our guide to [magnesium with medications](/guides/magnesium-with-medications) shows how far apart to keep them.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can my child take magnesium glycinate?",
+        answer:
+          "It is a gentler form for the stomach, but the same limits apply. Read the label for elemental magnesium. No trial shows that it is the best form for children.",
+      },
+      {
+        question: "Which foods give kids magnesium?",
+        answer:
+          "Pumpkin seeds, nut butter, beans, spinach, yoghurt, milk, bananas, and whole grains. Whole nuts and seeds are a choking risk for children under five.",
+      },
+      {
+        question: "Is magnesium safer than melatonin for kids?",
+        answer:
+          "They have different risks, and neither should be a nightly habit without a doctor’s advice. Magnesium can cause diarrhoea and is dangerous in large doses. Melatonin is a hormone.",
+      },
+    ],
+    citations: [
+      ods("Magnesium", "Magnesium", "Needs and supplement limits by age, and signs of toxicity"),
+      pubmed("33865361", "Vitamin D and magnesium in children with ADHD — trial (2021)", "Better behaviour scores in 66 children over 8 weeks"),
+      pubmed("21390149", "Daily magnesium oxide in children with constipation (2011)", "Slightly higher blood levels and no toxicity in 120 children"),
+      pubmed("12786918", "Magnesium for migraine in children — trial (2003)", "Not clearly better than placebo"),
+      pubmed("33750439", "Severe magnesium excess in a 20-month-old — case report (2021)", "Serious illness after 4 days of a magnesium laxative"),
+      pubmed("10654978", "Fatal magnesium excess in a child — case report (2000)", "Death after unsupervised high doses"),
+    ],
+    relatedSupplements: ["magnesium-glycinate", "melatonin", "multivitamin"],
+    relatedGuides: ["which-magnesium", "magnesium-with-medications", "how-much-melatonin"],
+  },
+  {
+    slug: "do-fiber-gummies-work",
+    title: "Do fiber gummies work?",
+    metaTitle: "Do fiber gummies work? For constipation and more",
+    description:
+      "Most fiber gummies use inulin or a similar fibre. It feeds gut bacteria, but psyllium has better evidence for constipation and cholesterol.",
+    summary:
+      "They add some fibre, but they are not the best tool for constipation. Most gummies use inulin, chicory root, or polydextrose, because these fibres do not form a gel. A review of over-the-counter treatments found moderate evidence for psyllium and not enough for inulin or polydextrose. Gummies also give you only a few grams a serving, and inulin can cause gas.",
+    verdict:
+      "Choose psyllium powder or capsules if you want help with constipation or cholesterol. Buy gummies only if you will not take anything else, and treat them as a small extra on top of beans, fruit, and whole grains.",
+    evidence: "moderate",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: the fibre on the label",
+        paragraphs: ["Turn the bottle around and find the type of fibre. It matters more than the brand."],
+        table: {
+          headers: ["Fibre", "Usually found in", "Constipation", "Cholesterol"],
+          rows: [
+            ["Inulin or chicory root", "Gummies, bars", "Mixed evidence", "No clear benefit"],
+            ["Polydextrose", "Gummies", "Not enough evidence", "No clear benefit"],
+            ["Wheat dextrin", "Clear powders", "May not help", "No clear benefit"],
+            ["Psyllium", "Powder, capsules", "Moderate evidence", "Lowers it"],
+            ["PEG 3350 (a laxative, not fibre)", "Powder", "Good evidence", "No effect"],
+          ],
+        },
+      },
+      {
+        heading: "Will gummies help you go?",
+        paragraphs: [
+          "They might help a little. A review of five trials with 252 people found that inulin made people go slightly more often and made stools softer. It did not help pain or bloating. A larger 2021 review of over-the-counter products still rated the evidence for inulin and polydextrose as insufficient.",
+          "[Psyllium](/supplements/psyllium) holds water and stays mostly whole, so it makes stools soft and bulky. Some widely quoted papers on this were written by a scientist who worked for the company that makes Metamucil, but the 2021 review also ranked psyllium higher.",
+        ],
+      },
+      {
+        heading: "How much fibre is in a gummy?",
+        paragraphs: [
+          "Many brands give about 3 to 5 g in a serving of two or three gummies. Adults need roughly 25 to 38 g a day, and most Americans eat about 15 g. A cup of cooked lentils has about 15 g by itself. Check for added sugar or sugar alcohols too, because sugar alcohols can cause diarrhoea.",
+        ],
+      },
+      {
+        heading: "Gas, bloating, and medicine",
+        paragraphs: [
+          "Your gut bacteria ferment inulin quickly, and that makes gas. In one trial, healthy adults handled up to 10 g of ordinary inulin or 5 g of the shorter type fairly well. If you have IBS, you may react to less. Start with half a serving and drink plenty of water.",
+          "Take medicines at a different time from thick fibres such as psyllium. See a doctor if constipation is new, lasts more than three weeks, or comes with blood, weight loss, or severe pain.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can you eat fiber gummies every day?",
+        answer: "Yes, most adults can. Stay within the serving size, because extra gummies mean more gas and more sugar.",
+      },
+      {
+        question: "Do fiber gummies help you lose weight?",
+        answer:
+          "There is no good evidence that gummies do. Psyllium taken before meals has been linked to modest weight loss in trials of people with overweight.",
+      },
+      {
+        question: "Are fiber gummies OK for kids?",
+        answer:
+          "Ask a paediatrician first. Fruit, beans, and water usually work better, and children can mistake gummies for sweets.",
+      },
+    ],
+    citations: [
+      pubmed("33767108", "Over-the-counter constipation treatments — review (2021)", "Moderate evidence for psyllium, insufficient for inulin and polydextrose"),
+      pubmed("25208775", "Inulin for constipation — review of 5 trials (2014)", "Small rise in frequency and softer stools"),
+      pubmed("27863994", "How soluble and insoluble fibres work — review (2017)", "Gel-forming fibres lower cholesterol, others do not"),
+      pubmed("20497775", "Stomach tolerance of inulin — trial (2010)", "Up to 10 g of native inulin was well tolerated"),
+      pubmed("25972619", "Choosing a fibre supplement — review (2015)", "Average US intake of 15 g a day"),
+      pubmed("37163454", "Psyllium and weight loss — review (2023)", "Modest weight loss in people with overweight"),
+    ],
+    relatedSupplements: ["psyllium", "prebiotics", "probiotics"],
+    relatedGuides: ["metamucil-vs-benefiber-vs-miralax", "supplements-on-glp-1"],
+  },
+  {
+    slug: "aged-garlic-extract-benefits",
+    title: "Does aged garlic extract lower blood pressure?",
+    metaTitle: "Aged garlic extract: blood pressure, dose, safety",
+    description:
+      "Aged garlic lowered the top blood pressure number by about 4 points in people with high blood pressure. See the dose, how it compares, and blood thinner advice.",
+    summary:
+      "Yes, modestly. A 2024 review of nine trials found that aged garlic extract lowered the top blood pressure number by about 4 points and the bottom number by about 1.4 in people with high blood pressure. Garlic also lowers cholesterol slightly. That is less than most medicines do, and garlic has not been shown to prevent heart attacks. Ask your doctor first if you take a blood thinner.",
+    verdict:
+      "It is one of the better-studied herbal options for mildly high blood pressure. Use it alongside treatment and not in place of it. Check your blood pressure at home for three months to see if it does anything for you.",
+    evidence: "moderate",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: what garlic does",
+        paragraphs: ["These are average changes compared with placebo or a control group."],
+        table: {
+          headers: ["Measure", "Average change", "Source"],
+          rows: [
+            ["Top blood pressure number", "About 4 points lower", "Aged garlic, 9 trials, high blood pressure"],
+            ["Bottom blood pressure number", "About 1.4 points lower", "Aged garlic, 9 trials, high blood pressure"],
+            ["LDL cholesterol", "About 6 mg/dL lower", "All types of garlic"],
+            ["Fasting blood sugar", "About 3 mg/dL lower", "All types of garlic"],
+            ["Heart attacks and strokes", "Not known", "No large trials"],
+          ],
+        },
+      },
+      {
+        heading: "How much should you take?",
+        paragraphs: [
+          "The studies do not agree. The 2024 review found a clear effect only above 1,200 mg of extract a day. In a 12-week trial of 79 people, though, 480 mg a day lowered the top number by about 12 points, and 960 mg did not do better. That trial was small, so do not expect 12 points.",
+          "Follow the product’s dose and look for the amount of S-allylcysteine, the compound that aged garlic is measured by.",
+        ],
+      },
+      {
+        heading: "Aged, fresh, or ordinary garlic pills?",
+        paragraphs: [
+          "Aged extract is soaked for many months. This removes most of the strong smell and the harsh compound called allicin. It causes less stomach burning and less garlic breath. Reviews that mix all types of [garlic](/supplements/garlic-extract) find a similar drop of about 4 points. No large trial has shown that one type is best.",
+        ],
+      },
+      {
+        heading: "Can it clear plaque from arteries?",
+        paragraphs: [
+          "That claim goes too far. In a one-year trial of 55 people with metabolic syndrome, one soft type of plaque shrank slightly with 2,400 mg a day. Total plaque did not change significantly. The study did not test whether people had fewer heart attacks.",
+        ],
+      },
+      {
+        heading: "Side effects and blood thinners",
+        paragraphs: [
+          "Garlic can cause gas, nausea, and body odour. It may also increase bleeding. A trial of aged garlic in people on warfarin found no extra bleeding over 12 weeks, but it had only 48 people and they were watched closely. Do not start it with a blood thinner or daily aspirin until you have asked your doctor, and tell your surgeon that you take it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does aged garlic take to work?",
+        answer: "Most blood pressure trials lasted about 12 weeks. If your home readings have not changed by then, stop.",
+      },
+      {
+        question: "Can I take it with blood pressure medicine?",
+        answer:
+          "Many people in the trials did. Tell your doctor, check your readings, and watch for dizziness when you stand up.",
+      },
+      {
+        question: "What is aged garlic good for in men?",
+        answer: "The same things as in women. There is no good evidence that it raises testosterone or improves erections.",
+      },
+    ],
+    citations: [
+      pubmed("39437887", "Aged garlic extract and blood pressure — review of 9 trials (2024)", "4.03 systolic and 1.44 diastolic lower"),
+      pubmed("23169470", "Aged garlic extract at three doses — trial (2013)", "11.8 points lower with two capsules, 480 mg"),
+      pubmed("40580481", "Garlic and heart risk factors — review (2026)", "Small drops in LDL, blood sugar, and blood pressure"),
+      pubmed("26764322", "Aged garlic and coronary plaque — trial (2016)", "One type of plaque shrank, total plaque did not change significantly"),
+      pubmed("16484565", "Aged garlic with warfarin — trial (2006)", "No extra bleeding in 48 closely monitored patients"),
+      { label: "NCCIH — Garlic", url: "https://www.nccih.nih.gov/health/garlic", supports: "Side effects and bleeding risk" },
+    ],
+    relatedSupplements: ["garlic-extract", "beetroot-nitrate", "coq10", "potassium"],
+    relatedGuides: ["supplements-to-stop-before-surgery", "black-seed-oil-benefits-and-side-effects"],
+  },
+  {
+    slug: "ceylon-cinnamon-vs-cassia",
+    title: "Ceylon vs. cassia cinnamon: which is better to take?",
+    metaTitle: "Ceylon vs cassia cinnamon: safety and blood sugar",
+    description:
+      "Ceylon cinnamon has only traces of coumarin, which can harm the liver in high doses. Cassia has more research for blood sugar. See the chart and lead warning.",
+    summary:
+      "Ceylon is the safer choice if you take cinnamon every day, because it has only traces of coumarin, a compound that can harm the liver. Cassia, the ordinary supermarket kind, can contain a lot. Cinnamon may lower fasting blood sugar in type 2 diabetes, but the trials are very mixed. The FDA has also found lead in some ground cinnamon brands, so check its list.",
+    verdict:
+      "Use either kind in cooking. For a daily capsule, choose Ceylon (Cinnamomum verum or zeylanicum) from a brand that tests for lead. Keep taking your diabetes medicine, and tell your doctor, because your blood sugar could drop.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: the two kinds",
+        paragraphs: ["If the label says only “cinnamon”, assume it is cassia."],
+        table: {
+          headers: ["", "Ceylon", "Cassia"],
+          rows: [
+            ["Other names", "True cinnamon, C. verum, C. zeylanicum", "Chinese, Saigon, or Indonesian cinnamon"],
+            ["Coumarin", "Trace", "Can be high"],
+            ["Daily capsule", "Better choice", "Avoid large doses for long"],
+            ["Blood sugar research", "A few trials, some recent and positive", "More trials, mixed results"],
+            ["Price", "Higher", "Lower"],
+          ],
+        },
+      },
+      {
+        heading: "Does cinnamon lower blood sugar?",
+        paragraphs: [
+          "Perhaps. A review of 24 trials in people with type 2 diabetes found lower fasting blood sugar and lower A1C. An older review of 10 trials found lower fasting sugar but no significant change in A1C. The trials differ so much that nobody can promise you a number. NCCIH says research does not clearly support cinnamon for any health condition.",
+          "Ceylon has fewer trials. A 2025 trial of 210 people with type 2 diabetes reported better fasting sugar and A1C after four months of extract. An earlier test of a single 6 g dose found no effect.",
+        ],
+      },
+      {
+        heading: "How much coumarin is too much?",
+        paragraphs: [
+          "European safety experts set a daily limit of 0.1 mg of coumarin for each kilogram you weigh. That is about 7 mg for a 70 kg (154 lb) adult. Cassia varies a lot, so a teaspoon or a few capsules a day can reach the limit. Some people are more sensitive than others.",
+          "In one report, a 73-year-old woman developed hepatitis about a week after she added cinnamon capsules to her statin. Avoid cassia supplements if you have liver disease or take medicine that can affect your liver.",
+        ],
+      },
+      {
+        heading: "The lead warning",
+        paragraphs: [
+          "The FDA has been warning about lead in ground cinnamon since 2024. Its list had 23 entries when it was updated on 14 December 2026, and the FDA says to throw those products away. The list covers spice jars and not capsules, but capsules are made from the same bark. Being Ceylon or organic does not make cinnamon lead-free. This matters most for young children and in pregnancy.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I take cinnamon with berberine?",
+        answer:
+          "Many products combine them. Both may lower blood sugar, so be careful if you also take diabetes medicine. No good trial shows that the pair works better than berberine alone.",
+      },
+      {
+        question: "Does cinnamon help you lose weight?",
+        answer: "Not in any reliable way. NCCIH says the evidence for weight loss is unclear.",
+      },
+      {
+        question: "Is Ceylon cinnamon safe in pregnancy?",
+        answer: "Food amounts appear to be safe. NCCIH says larger amounts of Ceylon cinnamon are considered unsafe in pregnancy.",
+      },
+    ],
+    citations: [
+      pubmed("37818728", "Cinnamon in type 2 diabetes — review of 24 trials (2024)", "Lower fasting sugar and A1C"),
+      pubmed("24019277", "Cinnamon in type 2 diabetes — review of 10 trials (2013)", "Lower fasting sugar, no significant change in A1C"),
+      pubmed("41412108", "Ceylon cinnamon extract in type 2 diabetes — trial (2025)", "Better fasting sugar and A1C over 4 months"),
+      pubmed("21929834", "One dose of Ceylon cinnamon — trial (2012)", "No effect on sugar after a glucose drink"),
+      pubmed("20024932", "Coumarin risk assessment (2010)", "Daily limit of 0.1 mg per kg of body weight"),
+      pubmed("25923145", "Hepatitis with cinnamon and a statin — case report (2015)", "One case in a 73-year-old woman"),
+      { label: "NCCIH — Cinnamon", url: "https://www.nccih.nih.gov/health/cinnamon", supports: "Effectiveness, coumarin, and pregnancy" },
+      { label: "FDA — Ground cinnamon and lead alert", url: "https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead", supports: "List of products with elevated lead, updated 14 December 2026" },
+    ],
+    relatedSupplements: ["berberine", "chromium", "alpha-lipoic-acid", "apple-cider-vinegar"],
+    relatedGuides: ["berberine-for-blood-sugar", "supplements-not-to-take-together"],
+  },
+  {
+    slug: "creatine-for-brain-health",
+    title: "Does creatine help your brain?",
+    metaTitle: "Creatine for brain health: dose and evidence",
+    description:
+      "Creatine may help memory a little, mostly in older adults and after a bad night’s sleep. See the doses used in trials and what the largest study found.",
+    summary:
+      "It might help a little. A review of trials found better memory in healthy adults, mainly in people aged 66 to 76. The largest single trial gave 123 adults 5 g a day for six weeks and found a small effect at best. One large dose helped people think faster during a night without sleep. Creatine has not been shown to prevent or treat dementia.",
+    verdict:
+      "If you already take 3 to 5 g a day for your muscles, a small brain benefit may come with it. We would not take 20 g a day for thinking until larger trials are done.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: doses tested for the brain",
+        paragraphs: ["Your brain takes up creatine more slowly than muscle does, so some researchers think that it needs more. That is not settled."],
+        table: {
+          headers: ["Who", "Dose", "Result"],
+          rows: [
+            ["123 healthy adults", "5 g a day for 6 weeks", "Small effect at best"],
+            ["Older adults, 66 to 76", "Various doses in several trials", "Better memory scores"],
+            ["Adults kept awake for 21 hours", "One dose of 0.35 g per kg (about 25 g at 70 kg)", "Faster thinking for several hours"],
+            ["20 people with Alzheimer’s disease", "20 g a day for 8 weeks", "Brain creatine up 11%. No placebo group"],
+          ],
+        },
+      },
+      {
+        heading: "Does it improve memory?",
+        paragraphs: [
+          "A 2023 review combined eight trials and found a small improvement in memory. Older adults improved the most. People aged 11 to 31 did not improve. A 2024 review also found a benefit for memory, but not for overall thinking. That second review has since had a correction and a critical commentary, so do not rely on it alone.",
+        ],
+      },
+      {
+        heading: "Creatine after a bad night",
+        paragraphs: [
+          "This is the most interesting result. Researchers kept people awake and gave them one large dose or a placebo. The creatine group did better on thinking tests and processed information faster. A single dose that size can upset your stomach. It also does not make it safe to drive when you are exhausted.",
+        ],
+      },
+      {
+        heading: "What about dementia and depression?",
+        paragraphs: [
+          "The Alzheimer’s study was designed to see whether people could manage the dose. Test scores rose, but there was no comparison group, and people often do better when they repeat a test. A 2026 review said the findings in depression, brain injury, and Alzheimer’s disease are early and inconsistent. Do not stop any treatment for creatine.",
+        ],
+      },
+      {
+        heading: "Safety",
+        paragraphs: [
+          "Creatine monohydrate is one of the best-studied supplements for healthy adults at 3 to 5 g a day. In the 123-person trial, people reported side effects more often with creatine than with placebo. If you have kidney disease, ask your doctor. It can also raise a blood test called creatinine without harming your kidneys, and [this guide](/guides/creatine-and-kidney-tests) explains why.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How much creatine should I take for my brain?",
+        answer:
+          "There is no proven dose. Most people should stay at 3 to 5 g a day, which has the best safety record.",
+      },
+      {
+        question: "Do vegetarians benefit more?",
+        answer:
+          "It seems logical, because creatine comes from meat and fish. But the largest trial included vegetarians and meat eaters, and vegetarians did not benefit more.",
+      },
+      {
+        question: "Does creatine help with brain fog?",
+        answer:
+          "Nobody has shown that it does. Brain fog can come from poor sleep, low iron, thyroid problems, medicines, or menopause, so look for the cause first.",
+      },
+    ],
+    citations: [
+      pubmed("37968687", "Creatine and thinking — trial of 123 adults (2023)", "Small effect at best, more side effects than placebo"),
+      pubmed("35984306", "Creatine and memory — review (2023)", "Better memory, mainly at ages 66 to 76"),
+      pubmed("39070254", "Creatine and thinking in adults — review (2024)", "Memory improved, overall thinking did not"),
+      pubmed("38418482", "One dose of creatine during sleep loss — trial (2024)", "Better performance and processing speed"),
+      pubmed("40395689", "Creatine in Alzheimer’s disease — pilot study (2025)", "Brain creatine up 11%, no placebo group"),
+      pubmed("41556609", "Creatine and the brain — review (2026)", "Clinical findings are preliminary and inconsistent"),
+    ],
+    relatedSupplements: ["creatine", "lions-mane", "caffeine", "bacopa"],
+    relatedGuides: ["creatine-and-kidney-tests", "creatine-for-women", "creatine-gummies-vs-powder"],
+  },
+  {
+    slug: "how-to-raise-ferritin",
+    title: "How to raise ferritin, and how long it takes",
+    metaTitle: "How to raise ferritin and how long it takes",
+    description:
+      "In one trial, women with low ferritin went from 30 or less to about 44 in 90 days on 100 mg of iron. Every-other-day doses caused fewer side effects.",
+    summary:
+      "Ferritin shows how much iron your body has stored. Iron pills raise it over months, not days. In a trial of 150 young women who started at 30 µg/L or lower, 100 mg of iron a day brought the middle value to about 44 in 90 days. Taking the same pills every other day took twice as long, reached the same level, and caused fewer stomach problems.",
+    verdict:
+      "Ask your doctor what caused the low result, then ask whether one iron dose every other morning would suit you. Test again after about three months. Do not take iron without a blood test.",
+    evidence: "moderate",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: how long each step takes",
+        paragraphs: ["These times come from studies of iron pills. Heavy periods or poor absorption will slow you down."],
+        table: {
+          headers: ["What changes", "When"],
+          rows: [
+            ["Haemoglobin starts to rise, if you are anaemic", "About 10 days"],
+            ["Tiredness, if ferritin was 50 or lower", "About 4 weeks in one trial"],
+            ["Ferritin from 30 or less to about 44", "About 90 days of daily iron"],
+            ["Hair shedding", "Several months, if iron was the cause"],
+          ],
+        },
+      },
+      {
+        heading: "Every day or every other day?",
+        paragraphs: [
+          "One iron pill raises a hormone called hepcidin for about a day, and hepcidin blocks the next dose. In a study of women with low iron, they absorbed 22 percent of each dose on alternate days and 16 percent on consecutive days.",
+          "The 150-woman trial then tested what that means in real life. Both groups took the same total amount. Ferritin ended up the same, but stomach side effects were more common with daily pills. If you are anaemic, pregnant, or need a fast result, your doctor may still want you to take it daily.",
+        ],
+      },
+      {
+        heading: "How to absorb more",
+        paragraphs: [
+          "Take [iron](/supplements/iron) in the morning, in one dose, with water or something that contains vitamin C. Keep it away from coffee, tea, and calcium. If it makes you feel sick, a little food is better than giving up. Our guide to [iron forms](/guides/iron-forms-compared) covers gentler types such as bisglycinate.",
+          "Take levothyroxine at least 4 hours apart from iron. Iron can also reduce levodopa, and acid-reducing medicines can reduce iron.",
+        ],
+      },
+      {
+        heading: "What ferritin level is low?",
+        paragraphs: [
+          "Labs disagree. Many print a lower limit of 10 to 15 µg/L, while many researchers use 30. In a trial of tired women who were not anaemic, iron helped only those with ferritin of 50 or lower. Infection and inflammation can push ferritin up, so a normal result does not always rule out low iron.",
+        ],
+      },
+      {
+        heading: "Find the reason",
+        paragraphs: [
+          "Heavy periods, pregnancy, blood donation, and a diet low in iron are common causes. Coeliac disease and slow bleeding in the gut are others. Men and women past menopause with low ferritin should always see a doctor, because it can be the first sign of bleeding.",
+          "Keep iron locked away. Iron overdose is a leading cause of fatal poisoning in children under six. Do not take iron if you have haemochromatosis.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I raise ferritin with food alone?",
+        answer:
+          "Sometimes, if it is only slightly low. Meat, fish, lentils, and fortified cereal help, but pills are much faster when your level is clearly low.",
+      },
+      {
+        question: "Why is my ferritin not going up?",
+        answer:
+          "Common reasons are heavy periods, missed doses, coffee or calcium with the pill, acid-reducing medicine, and coeliac disease. Tell your doctor if it has not moved after three months.",
+      },
+      {
+        question: "What is a ferritin supplement?",
+        answer:
+          "Usually it is iron with another name on the front. Some products contain ferritin from plants. Check the label for the amount of elemental iron.",
+      },
+    ],
+    citations: [
+      pubmed("38021373", "Daily and alternate-day iron — trial of 150 women (2023)", "Same ferritin at equal total doses, fewer side effects on alternate days"),
+      pubmed("29032957", "Iron absorption on alternate days — trials (2017)", "21.8% absorbed compared with 16.3%"),
+      pubmed("31413088", "Alternate-day iron in women with anaemia (2020)", "Hepcidin rises for about 24 hours after a dose"),
+      pubmed("12763985", "Iron for tired women without anaemia — trial (2003)", "Benefit only with ferritin of 50 or lower"),
+      pubmed("41277915", "Early response to oral iron in anaemia (2025)", "Haemoglobin up 0.5 g/dL by about day 10"),
+      ods("Iron", "Iron", "Medicine interactions, absorption, and the child poisoning warning"),
+    ],
+    relatedSupplements: ["iron", "vitamin-c", "vitamin-b12", "folate"],
+    relatedGuides: ["iron-forms-compared", "supplements-for-hair-growth", "how-long-supplements-take-to-work"],
+  },
+  {
+    slug: "is-magnesium-l-threonate-worth-it",
+    title: "Is magnesium L-threonate worth it?",
+    metaTitle: "Is magnesium L-threonate worth it? Sleep and memory",
+    description:
+      "Magnesium L-threonate has a few small trials for sleep and memory. None compared it with cheaper magnesium. See what they found and who might try it.",
+    summary:
+      "For most people, no. Magnesium L-threonate, often sold as Magtein, has a few small trials that suggest a benefit for thinking, and mixed results for sleep. None of them compared it with a cheaper form such as glycinate, so nobody knows if the extra cost buys you anything. It also contains little magnesium for its size, so it is a poor choice if you are simply low in magnesium.",
+    verdict:
+      "Start with glycinate for sleep or a low intake. Try L-threonate only if memory is your main goal, the price does not bother you, and you will stop after two or three months if you notice nothing.",
+    evidence: "limited",
+    reviewed: "2026-12-23",
+    sections: [
+      {
+        heading: "Chart: what the trials found",
+        paragraphs: ["All of these used a placebo, and all tested the branded ingredient or a formula made with it."],
+        table: {
+          headers: ["Trial", "Sleep", "Thinking"],
+          rows: [
+            ["80 adults with poor sleep, 1 g a day, 3 weeks (2024)", "Better deep and REM scores on a ring", "Better self-rated alertness"],
+            ["Adults unhappy with their sleep, 6 weeks (2025)", "No difference on the ring. One of several questionnaires improved", "Better overall score"],
+            ["109 adults, mixed formula, 30 days (2022)", "Not reported", "Better memory scores"],
+            ["44 adults aged 50 to 70 with weaker thinking, 12 weeks (2016)", "Could not tell. Placebo helped too much", "Better overall score"],
+          ],
+        },
+      },
+      {
+        heading: "Does it help you sleep?",
+        paragraphs: [
+          "The two newest trials disagree. Both used the same sleep-tracking ring. The 2024 trial found better deep and REM sleep scores. The 2025 trial found no difference in sleep on the ring, although resting heart rate fell slightly. The 2024 paper has also had a published correction.",
+          "If sleep is your goal, compare the options in our [sleep supplement guide](/guides/best-supplements-for-sleep) first.",
+        ],
+      },
+      {
+        heading: "Does it help memory?",
+        paragraphs: [
+          "The thinking results are more consistent, but the studies are short and small. The 2022 trial used a formula that also contained [phosphatidylserine](/supplements/phosphatidylserine) and vitamins C and D, so the magnesium may not deserve the credit. Nobody has shown that it prevents dementia.",
+          "The claim that it is the only form to reach the brain comes mainly from animal research.",
+        ],
+      },
+      {
+        heading: "Check the elemental magnesium",
+        paragraphs: [
+          "A 2,000 mg serving of L-threonate usually contains only about 144 mg of actual magnesium. The rest is threonate. Glycinate gives you more magnesium for less money. The adult limit from supplements is 350 mg a day, so count both if you take two forms.",
+        ],
+      },
+      {
+        heading: "Side effects",
+        paragraphs: [
+          "People tolerated it well in the trials. Avoid it if you have kidney disease unless your doctor agrees. It can block some antibiotics, thyroid medicine, and bone medicine, just like other forms. See [magnesium with medications](/guides/magnesium-with-medications) for the timing.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is L-threonate better than glycinate?",
+        answer:
+          "No trial has compared them for sleep or memory. Glycinate is cheaper and gives you more elemental magnesium.",
+      },
+      {
+        question: "Can I take L-threonate and glycinate together?",
+        answer:
+          "You can, if the elemental magnesium from both stays at 350 mg a day or less. More than that can cause diarrhoea.",
+      },
+      {
+        question: "How long does it take to work?",
+        answer: "The trials lasted three to twelve weeks. If nothing has changed after that, it is not worth the money.",
+      },
+    ],
+    citations: [
+      pubmed("39252819", "Magnesium L-threonate and sleep — trial (2024)", "Better ring scores in 80 adults over 21 days"),
+      pubmed("41601871", "Magnesium L-threonate, thinking, and sleep — trial (2025)", "Better thinking score, no difference in sleep on the ring"),
+      pubmed("36558392", "Magnesium L-threonate formula and memory — trial (2022)", "Better memory scores with a mixed formula in 109 adults"),
+      pubmed("26519439", "MMFS-01 in older adults — trial (2016)", "Better thinking score, sleep effect unclear"),
+      ods("Magnesium", "Magnesium", "350 mg supplement limit and medicine interactions"),
+    ],
+    relatedSupplements: ["magnesium-glycinate", "l-theanine", "phosphatidylserine", "melatonin"],
+    relatedGuides: ["which-magnesium", "best-supplements-for-sleep", "magnesium-with-medications"],
+  },
 ];
 
 export const BY_GUIDE: Record<string, Guide> = Object.fromEntries(
