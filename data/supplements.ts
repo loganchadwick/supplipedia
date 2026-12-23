@@ -52,7 +52,7 @@ export const SUPPLEMENTS: Supplement[] = [
     citations: [
       ods("VitaminD", "Vitamin D", "Upper limit, deficiency thresholds, forms"),
       pubmed("30415629", "VITAL trial (NEJM 2019) — Vitamin D and Omega-3", "No reduction in cancer or CVD in replete adults"),
-      pubmed("23320612", "Effect of a meal on vitamin D absorption", "Absorption increases with fat-containing meal"),
+      pubmed("25441954", "Dietary fat and vitamin D3 absorption — trial (2015)", "Absorption was higher with a fat-containing meal"),
     ],
     buyKeys: ["iherb", "brand-direct"],
     longform: [
@@ -119,7 +119,7 @@ export const SUPPLEMENTS: Supplement[] = [
     flags: ["b-vitamin"],
     citations: [
       ods("VitaminB12", "Vitamin B12", "Absorption, deficiency groups, oral dosing"),
-      pubmed("20236541", "Metformin and vitamin B12 deficiency", "Long-term metformin lowers B12"),
+      pubmed("20488910", "de Jager — metformin and vitamin B12, randomised trial (BMJ 2010)", "Long-term metformin raised the risk of B12 deficiency"),
     ],
     buyKeys: ["iherb", "brand-direct"],
   },
@@ -196,7 +196,7 @@ export const SUPPLEMENTS: Supplement[] = [
     flags: ["fat-soluble", "antiplatelet"],
     citations: [
       ods("VitaminE", "Vitamin E", "UL, bleeding risk"),
-      pubmed("22048730", "SELECT trial (JAMA 2011)", "17% increase in prostate cancer at 400 IU/day"),
+      pubmed("21990298", "SELECT trial (JAMA 2011)", "17% increase in prostate cancer at 400 IU/day"),
       pubmed("15537682", "Meta-analysis: high-dosage vitamin E and all-cause mortality", "Increased mortality above 400 IU/day"),
     ],
     buyKeys: [],
@@ -317,7 +317,7 @@ export const SUPPLEMENTS: Supplement[] = [
       "A sound default. Most people eat below the RDA, the deficiency is real if unglamorous, and glycinate is absorbed well without the laxative effect. Modest but genuine effects on sleep quality and muscle cramps.",
     evidence: "moderate",
     evidenceNote:
-      "Roughly half of US adults consume less magnesium than the estimated requirement. Supplementation lowers blood pressure by a few mmHg in hypertensive people, modestly improves sleep latency in older adults, and helps nocturnal cramps in some. The glycinate form matters mainly for tolerability — organic salts are better absorbed than oxide.",
+      "Roughly half of US adults consume less magnesium than the estimated requirement. Supplementation lowers blood pressure by about 2 mmHg on average, modestly improves sleep latency in older adults, and helps nocturnal cramps in some. The glycinate form matters mainly for tolerability — organic salts are better absorbed than oxide.",
     dose: { low: 100, high: 400, unit: "mg", typical: 200, note: "Elemental magnesium, not the weight of the compound" },
     timing: "evening",
     timingNote:
@@ -337,7 +337,7 @@ export const SUPPLEMENTS: Supplement[] = [
     related: ["vitamin-d3", "vitamin-k2", "calcium"],
     citations: [
       ods("Magnesium", "Magnesium", "Intake gap, UL of 350 mg from supplements, absorption by form"),
-      pubmed("27401335", "Magnesium supplementation and blood pressure meta-analysis", "Small reduction in hypertensive adults"),
+      pubmed("27402922", "Magnesium and blood pressure — meta-analysis (Hypertension 2016)", "About 2 mmHg lower systolic and diastolic pressure"),
       pubmed("11794633", "Firoz and Graber — bioavailability of US magnesium preparations", "Oxide about 4% fractional absorption; glycinate was not tested"),
       pubmed("2407766", "Lindberg — magnesium citrate versus oxide", "Citrate more bioavailable than oxide"),
     ],
@@ -405,7 +405,7 @@ export const SUPPLEMENTS: Supplement[] = [
     flags: ["mineral", "contains-iron", "needs-testing"],
     citations: [
       ods("Iron", "Iron", "UL, absorption inhibitors, deficiency"),
-      pubmed("28642207", "Hepcidin and alternate-day iron dosing (Blood 2015 / Lancet Haematol 2017)", "Alternate-day dosing improves fractional absorption"),
+      pubmed("29032957", "Stoffel — consecutive versus alternate-day iron (Lancet Haematology 2017)", "Alternate-day dosing improves fractional absorption"),
     ],
     buyKeys: ["iherb"],
   },
@@ -555,7 +555,7 @@ export const SUPPLEMENTS: Supplement[] = [
     citations: [
       ods("Omega3FattyAcids", "Omega-3 Fatty Acids", "Dosing, safety, EPA/DHA content"),
       pubmed("30415628", "REDUCE-IT (NEJM 2019)", "25% relative risk reduction with 4 g icosapent ethyl"),
-      pubmed("34505892", "Omega-3 and atrial fibrillation — meta-analysis", "Dose-dependent increase in AF risk"),
+      pubmed("34612056", "Omega-3 and atrial fibrillation — meta-analysis (Circulation 2021)", "Risk rose with dose"),
     ],
     buyKeys: ["iherb", "brand-direct", "amazon"],
     longform: [
@@ -594,7 +594,7 @@ export const SUPPLEMENTS: Supplement[] = [
       "Large loading doses upset some stomachs; 5 g a day does not need a loading week. Creatine raises serum creatinine, a blood marker, without the kidney-function trials showing harm in healthy people. A 2009 study reported a higher DHT level and did not measure hair; a 2025 trial that measured hair found no difference from placebo.",
     citations: [
       pubmed("28615996", "ISSN position stand: creatine supplementation", "Efficacy, dosing, safety review"),
-      pubmed("31093808", "Creatine and kidney function in healthy adults", "No adverse renal effects in healthy individuals"),
+      pubmed("42035842", "Creatine and kidney function — meta-analysis of randomised trials (2026)", "Creatinine rises slightly; no significant change in eGFR or urea"),
       pubmed("19741313", "van der Merwe — creatine and DHT in rugby players", "Small study; DHT rose, hair was not measured"),
       pubmed("40265319", "12-week trial of creatine and hair follicle measures", "No difference versus placebo in DHT or hair measures"),
     ],
@@ -774,8 +774,8 @@ export const SUPPLEMENTS: Supplement[] = [
     related: ["rhodiola", "l-theanine"],
     citations: [
       nccih("ashwagandha", "Ashwagandha", "Evidence summary and liver safety warning"),
-      pubmed("31517876", "Liver injury associated with ashwagandha — case series", "Documented hepatotoxicity"),
-      pubmed("31728244", "Ashwagandha for stress and anxiety — systematic review", "Reduction in stress scales"),
+      pubmed("31991029", "Ashwagandha-induced liver injury — case series (2020)", "Five cases with jaundice, 2 to 12 weeks after starting"),
+      pubmed("36017529", "Ashwagandha for anxiety and stress — meta-analysis (2022)", "Lower anxiety and stress scores; low certainty"),
     ],
     buyKeys: ["brand-direct", "iherb"],
   },
@@ -909,7 +909,7 @@ export const SUPPLEMENTS: Supplement[] = [
     summary:
       "Contains lovastatin. It is a statin sold as a supplement, with none of the dose control.",
     verdict:
-      "Do not take it alongside a prescription statin — that is double-dosing. Monacolin K content varies by up to a hundredfold between products, so you cannot know your dose.",
+      "Do not take it alongside a prescription statin — that is double-dosing. Monacolin K content varied more than sixtyfold across 28 US brands in one study, so you cannot know your dose.",
     evidence: "moderate",
     evidenceNote:
       "Monacolin K is chemically identical to lovastatin, and red yeast rice lowers LDL by 15–25% as you would expect. The difficulty is manufacturing: analyses of commercial products have found monacolin content varying from undetectable to prescription-strength, plus occasional citrinin contamination, a nephrotoxic mycotoxin. The EU has capped monacolin K at 3 mg per serving for this reason.",
@@ -920,7 +920,7 @@ export const SUPPLEMENTS: Supplement[] = [
     flags: ["statin-like", "hepatotoxic-risk", "coq10-depleting"],
     citations: [
       nccih("red-yeast-rice", "Red Yeast Rice", "Monacolin variability, citrinin, statin equivalence"),
-      pubmed("28616384", "Monacolin K content variability in commercial products", "Up to 100-fold variation between products"),
+      pubmed("28641460", "Red yeast rice strength — 28 US brands tested (2017)", "Monacolin K varied more than 60-fold between products"),
     ],
     buyKeys: [],
   },
@@ -953,17 +953,17 @@ export const SUPPLEMENTS: Supplement[] = [
     category: "herb",
     summary: "A small blood pressure effect and a real antiplatelet effect.",
     verdict:
-      "Lowers systolic pressure by a few mmHg in hypertensive people. Worth knowing it affects platelets if you are already on fish oil or aspirin.",
+      "Lowers systolic pressure by several mmHg in people with hypertension. Worth knowing it affects platelets if you are already on fish oil or aspirin.",
     evidence: "limited",
     evidenceNote:
-      "Meta-analyses show systolic reductions of roughly 5–8 mmHg in hypertensive subjects, less in normotensive ones. Garlic inhibits platelet aggregation, and notably induces the metabolism of saquinavir, substantially reducing its levels.",
+      "Meta-analyses show systolic reductions of roughly 5 mmHg across all trials and 8 to 9 mmHg in people with hypertension. Garlic inhibits platelet aggregation, and notably induces the metabolism of saquinavir, substantially reducing its levels.",
     dose: { low: 600, high: 1200, unit: "mg", typical: 600 },
     timing: "with-meal",
     timingNote: "With food.",
     food: "better",
     flags: ["antiplatelet", "blood-pressure-lowering"],
     citations: [
-      pubmed("27155281", "Garlic and blood pressure — meta-analysis", "5–8 mmHg systolic reduction in hypertensives"),
+      pubmed("26764326", "Ried — garlic, blood pressure, and cholesterol meta-analysis (2016)", "Lower blood pressure in people with hypertension"),
     ],
     buyKeys: ["iherb"],
   },
@@ -977,7 +977,7 @@ export const SUPPLEMENTS: Supplement[] = [
       "Early positive trials did not survive better methodology. CAMUS, with 369 men and escalating doses, found nothing. Skip it.",
     evidence: "weak",
     evidenceNote:
-      "The CAMUS trial escalated to three times the standard dose and found no improvement over placebo in lower urinary tract symptoms. The Cochrane review of 32 trials reached the same conclusion. Earlier positive results came largely from smaller, lower-quality studies.",
+      "The CAMUS trial escalated to three times the standard dose and found no improvement over placebo in lower urinary tract symptoms. A 2023 Cochrane review reached the same conclusion. Earlier positive results came largely from smaller, lower-quality studies.",
     dose: { low: 160, high: 320, unit: "mg", typical: 320 },
     timing: "with-meal",
     timingNote: "With food.",
@@ -985,7 +985,7 @@ export const SUPPLEMENTS: Supplement[] = [
     flags: ["antiplatelet-mild", "hormonal"],
     citations: [
       pubmed("21954478", "CAMUS trial (JAMA 2011)", "No benefit over placebo at escalating doses"),
-      pubmed("23076925", "Cochrane — Serenoa repens for BPH", "No improvement in urinary symptoms"),
+      pubmed("37345871", "Cochrane — Serenoa repens for enlarged prostate (2023)", "Little to no benefit for urinary symptoms"),
     ],
     buyKeys: [],
   },
@@ -1006,7 +1006,7 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "better",
     flags: ["cyp-inhibitor-mild"],
     citations: [
-      pubmed("17943856", "Cochrane — Milk thistle for liver diseases", "No significant effect on mortality or histology"),
+      pubmed("17943794", "Cochrane — milk thistle for liver diseases (2007)", "No significant effect on mortality or histology"),
     ],
     buyKeys: [],
   },
@@ -1026,7 +1026,7 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "either",
     flags: ["stimulant-mild", "monoamine-active"],
     citations: [
-      pubmed("22228617", "Rhodiola rosea for physical and mental fatigue — systematic review", "Promising but high risk of bias"),
+      pubmed("22643043", "Rhodiola rosea for physical and mental fatigue — systematic review (2012)", "Contradictory results; high or unclear risk of bias"),
     ],
     buyKeys: ["iherb"],
   },
@@ -1099,7 +1099,7 @@ export const SUPPLEMENTS: Supplement[] = [
     flags: ["live-organism"],
     citations: [
       nccih("probiotics", "Probiotics: What You Need To Know", "Strain specificity and safety"),
-      pubmed("23235595", "Cochrane — Probiotics for antibiotic-associated diarrhoea", "Benefit for specific strains"),
+      pubmed("31039287", "Cochrane — probiotics for antibiotic-associated diarrhoea in children (2019)", "Moderate benefit for prevention, strongest for specific strains"),
     ],
     buyKeys: ["iherb", "brand-direct"],
   },
@@ -1121,7 +1121,8 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "either",
     flags: ["fibre", "absorption-blocker"],
     citations: [
-      pubmed("30078355", "Psyllium for constipation and cholesterol — review", "Effective for constipation; ~7% LDL reduction"),
+      pubmed("30239559", "Psyllium and LDL cholesterol — meta-analysis (2018)", "Lower LDL cholesterol in randomised trials"),
+      pubmed("35816465", "Fibre supplements for chronic constipation — meta-analysis (2022)", "Psyllium improved constipation; more than 10 g a day worked best"),
     ],
     buyKeys: ["amazon", "iherb"],
   },
@@ -1170,7 +1171,7 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "either",
     flags: ["antiplatelet-mild"],
     citations: [
-      pubmed("23887223", "N-acetylcysteine in psychiatry — systematic review", "Mixed results across indications"),
+      pubmed("25957927", "N-acetylcysteine in psychiatry and neurology — systematic review (2015)", "Mixed results across conditions"),
     ],
     buyKeys: ["iherb"],
   },
@@ -1192,7 +1193,7 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "empty",
     flags: ["glucose-lowering"],
     citations: [
-      pubmed("16704741", "SYDNEY 2 trial — oral alpha-lipoic acid in diabetic neuropathy", "Symptom improvement at 600 mg"),
+      pubmed("17065669", "SYDNEY 2 trial — oral alpha-lipoic acid in diabetic neuropathy (2006)", "Symptom improvement at 600 mg over 5 weeks"),
     ],
     buyKeys: ["iherb"],
   },
@@ -1312,7 +1313,7 @@ export const SUPPLEMENTS: Supplement[] = [
       "Genuinely active — which is the problem. It raises serotonin, so combining it with an antidepressant risks serotonin syndrome, and it can trigger mania in people with bipolar disorder. Not a casual purchase.",
     evidence: "moderate",
     evidenceNote:
-      "Meta-analyses find SAMe superior to placebo for major depression and roughly comparable to tricyclic antidepressants, which is a stronger result than almost any other supplement in psychiatry. The caveats are substantial: trials are mostly short, many used injections rather than tablets, oral SAMe is unstable and poorly absorbed, and it is expensive. It has precipitated mania in people with undiagnosed bipolar disorder.",
+      "A 2024 meta-analysis found SAMe better than placebo for depression and not clearly different from antidepressants, but adding it to an antidepressant gave no clear benefit. A 2016 Cochrane review rated the evidence as low quality and would not draw a firm conclusion. The caveats are substantial: trials are mostly short, many used injections rather than tablets, oral SAMe is unstable and poorly absorbed, and it is expensive. It has precipitated mania in people with undiagnosed bipolar disorder.",
     dose: { low: 400, high: 1600, unit: "mg", typical: 800, note: "Enteric-coated only; plain SAMe degrades" },
     timing: "empty-stomach",
     timingNote:
@@ -1320,7 +1321,8 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "empty",
     flags: ["serotonergic", "monoamine-active"],
     citations: [
-      pubmed("27113121", "SAMe for depression — systematic review and meta-analysis", "Superior to placebo; comparable to tricyclics"),
+      pubmed("38423354", "SAMe for depression — meta-analysis (2024)", "Better than placebo alone; no clear gain when added to antidepressants"),
+      pubmed("27727432", "Cochrane — SAMe for depression in adults (2016)", "Low-quality evidence; no firm conclusion"),
       nccih("sam-e", "SAMe", "Safety, interactions, mania risk"),
     ],
     buyKeys: [],
@@ -1368,8 +1370,8 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "required",
     flags: ["hepatotoxic-risk", "stimulant-mild", "iron-inhibitor"],
     citations: [
-      pubmed("30374196", "EFSA scientific opinion on green tea catechins", "Liver injury signal at ≥800 mg EGCG/day from supplements"),
-      pubmed("23235645", "Cochrane — Green tea for weight loss", "Small, not clinically meaningful"),
+      pubmed("32625874", "EFSA scientific opinion on green tea catechins (2018)", "Liver signal at 800 mg or more of EGCG a day from supplements"),
+      pubmed("23235664", "Cochrane — green tea for weight loss (2012)", "Small, not clinically important"),
     ],
     buyKeys: [],
   },
@@ -1390,7 +1392,7 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "better",
     flags: ["hepatotoxic-risk", "hormonal"],
     citations: [
-      pubmed("22895968", "Cochrane — Black cohosh for menopausal symptoms", "Insufficient evidence of benefit"),
+      pubmed("22972105", "Cochrane — black cohosh for menopausal symptoms (2012)", "Insufficient evidence of benefit"),
       nccih("blackcohosh", "Black Cohosh", "Liver safety warnings"),
     ],
     buyKeys: [],
@@ -1413,7 +1415,7 @@ export const SUPPLEMENTS: Supplement[] = [
     flags: ["hepatotoxic-risk", "serotonergic"],
     citations: [
       pubmed("9820262", "Garcinia cambogia for weight loss — randomised trial (JAMA 1998)", "No difference from placebo"),
-      pubmed("28899970", "Hepatotoxicity associated with garcinia cambogia", "Liver injury case reports"),
+      pubmed("34400337", "Garcinia cambogia liver injury — US DILIN cases (2022)", "Moderate to severe liver injury, including one death"),
     ],
     buyKeys: [],
   },
@@ -1435,7 +1437,7 @@ export const SUPPLEMENTS: Supplement[] = [
     flags: ["hormonal", "hepatotoxic-risk"],
     citations: [
       nccih("dhea", "DHEA", "Evidence and safety"),
-      pubmed("17062768", "DHEA in elderly women and men — randomised trial (NEJM 2006)", "No benefit on body composition or quality of life"),
+      pubmed("17050889", "DHEA in elderly women and men — randomised trial (NEJM 2006)", "No benefit on body composition or quality of life"),
     ],
     buyKeys: [],
   },
@@ -1498,7 +1500,7 @@ export const SUPPLEMENTS: Supplement[] = [
     fatSoluble: true,
     flags: ["fat-soluble", "antiplatelet-mild", "cyp-inhibitor-mild"],
     citations: [
-      pubmed("24819398", "Resveratrol levels and all-cause mortality in older adults (JAMA Intern Med 2014)", "No association with mortality, cancer or cardiovascular disease"),
+      pubmed("24819981", "Resveratrol levels and mortality in older adults (JAMA Intern Med 2014)", "No association with mortality, cancer or cardiovascular disease"),
     ],
     buyKeys: [],
   },
@@ -1580,8 +1582,8 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "better",
     flags: [],
     citations: [
-      pubmed("23435695", "Intestinal microbiota metabolism of L-carnitine and atherosclerosis (Nat Med 2013)", "TMAO pathway"),
-      pubmed("26813529", "L-carnitine and weight loss — meta-analysis", "Small effect, low-quality studies"),
+      pubmed("23563705", "L-carnitine, gut bacteria, and atherosclerosis (Nat Med 2013)", "TMAO pathway"),
+      pubmed("27335245", "Carnitine and weight loss — meta-analysis (2016)", "About 1.3 kg lost versus control, shrinking over time"),
     ],
     buyKeys: [],
   },
@@ -1630,12 +1632,12 @@ export const SUPPLEMENTS: Supplement[] = [
     slug: "chromium",
     name: "Chromium Picolinate",
     category: "mineral",
-    summary: "Marketed for blood sugar and cravings; trials keep coming back empty.",
+    summary: "Marketed for blood sugar and cravings; the trials conflict and the benefit is unproven.",
     verdict:
-      "Deficiency is essentially unheard of on a normal diet, and supplementation has not reliably improved glucose control or body weight in people who are not deficient. Harmless, pointless.",
+      "Deficiency is essentially unheard of on a normal diet, and supplementation has not reliably improved glucose control or body weight. Some diabetes trials look positive, but they disagree too much to justify buying it.",
     evidence: "weak",
     evidenceNote:
-      "Cochrane found no reliable evidence that chromium improves glycaemic control in type 2 diabetes. Weight loss meta-analyses show differences under a kilogram, within the range explained by publication bias. The picolinate form has drawn some theoretical DNA-damage concerns in vitro, which have not been borne out clinically.",
+      "A 2020 meta-analysis of 28 trials found lower HbA1c and fasting glucose in people with type 2 diabetes who took chromium, but the results differed so widely between trials that the average is hard to trust. For weight, a 2013 Cochrane review found a difference of about 1 kg from low-quality evidence and could not reach a firm conclusion. The picolinate form has drawn some theoretical DNA-damage concerns in vitro, which have not been borne out clinically.",
     dose: { low: 35, high: 200, unit: "mcg", typical: 200 },
     timing: "with-meal",
     timingNote: "With food.",
@@ -1644,7 +1646,8 @@ export const SUPPLEMENTS: Supplement[] = [
     flags: ["mineral", "glucose-lowering"],
     citations: [
       ods("Chromium", "Chromium", "Requirement, deficiency rarity"),
-      pubmed("23979591", "Chromium for type 2 diabetes — Cochrane review", "No reliable glycaemic benefit"),
+      pubmed("32730903", "Chromium and blood sugar in type 2 diabetes — meta-analysis (2020)", "Lower HbA1c on average, with extreme differences between trials"),
+      pubmed("24293292", "Cochrane — chromium picolinate for overweight or obesity (2013)", "About 1 kg difference; low-quality evidence"),
     ],
     buyKeys: [],
   },
@@ -1859,7 +1862,7 @@ export const SUPPLEMENTS: Supplement[] = [
       "30–60 minutes before meals, and never with an antacid or PPI in the same hour — raising stomach pH can dissolve the enteric coating early.",
     food: "empty",
     flags: [],
-    citations: [pubmed("30654409", "Peppermint oil for irritable bowel syndrome — meta-analysis", "Improved global symptoms and abdominal pain")],
+    citations: [pubmed("30654773", "Peppermint oil for irritable bowel syndrome — meta-analysis (2019)", "Improved global symptoms and abdominal pain")],
     buyKeys: [],
   },
   {
@@ -2000,7 +2003,7 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "Split across the day, with food.",
     food: "better",
     flags: ["performance"],
-    citations: [pubmed("22830805", "HMB supplementation and resistance training — meta-analysis", "Benefit concentrated in untrained populations")],
+    citations: [pubmed("19387395", "HMB with resistance training — meta-analysis (2009)", "Small strength gains in untrained men; trivial in trained lifters")],
     buyKeys: [],
   },
   {
@@ -2018,7 +2021,7 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "No constraint.",
     food: "either",
     flags: [],
-    citations: [pubmed("18059593", "Glutamine supplementation in exercise and sport", "No consistent benefit in healthy athletes")],
+    citations: [pubmed("29784526", "Glutamine in athletes — meta-analysis (2019)", "No effect on performance, body composition, or immune function")],
     buyKeys: [],
   },
   {
@@ -2036,7 +2039,7 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "Fasted. GI upset is common at higher doses.",
     food: "empty",
     flags: ["vasodilator", "blood-pressure-lowering"],
-    citations: [pubmed("16403929", "L-arginine therapy in acute myocardial infarction (VINTAGE MI)", "Trial halted; higher mortality in treatment arm")],
+    citations: [pubmed("16391217", "L-arginine after heart attack — VINTAGE MI (JAMA 2006)", "Enrolment stopped; six deaths with arginine, none with placebo")],
     buyKeys: [],
   },
   {
@@ -2055,7 +2058,7 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "better",
     fatSoluble: true,
     flags: ["fat-soluble"],
-    citations: [pubmed("20523044", "Soy-derived phosphatidylserine and memory — review", "Weaker evidence than bovine-derived preparations")],
+    citations: [pubmed("11842880", "Soy-derived phosphatidylserine and memory — randomised trial (2001)", "No cognitive benefit in older adults with memory complaints")],
     buyKeys: [],
   },
   {
@@ -2073,7 +2076,7 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "No constraint.",
     food: "either",
     flags: ["immunomodulator"],
-    citations: [pubmed("27651255", "Spirulina and lipid profile — meta-analysis", "Modest LDL and triglyceride reduction")],
+    citations: [pubmed("26433766", "Spirulina and blood lipids — meta-analysis (2016)", "Lower LDL cholesterol and triglycerides")],
     buyKeys: [],
   },
   {
@@ -2091,7 +2094,7 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "No constraint. Take vitamin K content into account if you are on warfarin.",
     food: "either",
     flags: ["vitamin-k", "thyroid-active"],
-    citations: [pubmed("24965675", "Chlorella supplementation and cardiovascular risk factors", "Modest effects; quality variability")],
+    citations: [pubmed("29037431", "Chlorella and cardiovascular risk factors — meta-analysis (2018)", "Lower LDL and blood pressure; no change in triglycerides")],
     buyKeys: [],
   },
   {
@@ -2110,7 +2113,7 @@ export const SUPPLEMENTS: Supplement[] = [
     food: "either",
     contributes: { caffeine: 35 },
     flags: ["stimulant", "iron-inhibitor", "calming"],
-    citations: [pubmed("32340392", "Matcha green tea — composition and effects review", "Catechin and caffeine content versus brewed tea")],
+    citations: [pubmed("33375458", "Matcha composition and health effects — review (2020)", "Matcha as a concentrated source of catechins")],
     buyKeys: [],
   },
   {
@@ -2165,7 +2168,7 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "Morning or pre-exercise.",
     food: "either",
     flags: ["immunomodulator"],
-    citations: [pubmed("27408987", "Cordyceps and exercise performance — systematic review", "Small, inconsistent effects")],
+    citations: [pubmed("27408987", "Cordyceps militaris mushroom blend and exercise — small trial (2017)", "No gain after 1 week; some improvement after 3 weeks")],
     buyKeys: [],
   },
   {
@@ -2184,7 +2187,10 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "Not recommended, particularly with any degree of kidney impairment or a history of kidney stones.",
     food: "either",
     flags: ["kidney-risk"],
-    citations: [pubmed("25002220", "Oxalate nephropathy caused by Chaga mushroom powder", "End-stage renal failure following chronic use")],
+    citations: [
+      pubmed("23149251", "Chaga mushroom-induced oxalate nephropathy — case report (2014)", "Kidney failure in a Japanese patient after months of chaga powder"),
+      pubmed("32419395", "Kidney failure after long-term chaga use — case report (2020)", "End-stage kidney disease with oxalate crystals"),
+    ],
     buyKeys: [],
   },
   {
@@ -2216,13 +2222,13 @@ export const SUPPLEMENTS: Supplement[] = [
       "Icariin acts on the same enzyme as sildenafil, far more weakly. That is enough mechanism to matter with nitrates and blood pressure drugs, and not enough evidence to justify taking it. Human trials are essentially absent.",
     evidence: "weak",
     evidenceNote:
-      "Icariin inhibits phosphodiesterase type 5 in vitro at roughly a thousandth the potency of sildenafil. There are no adequate human efficacy trials. Adulteration of 'natural' erectile dysfunction products with undeclared sildenafil analogues is common enough that the FDA maintains a running list of them.",
+      "Icariin inhibits phosphodiesterase type 5 in vitro at roughly one eightieth of the potency of sildenafil. There are no adequate human efficacy trials. Adulteration of 'natural' erectile dysfunction products with undeclared sildenafil analogues is common enough that the FDA maintains a running list of them.",
     dose: { low: 250, high: 1000, unit: "mg", typical: 500 },
     timing: "anytime",
     timingNote: "Not recommended with nitrates or blood pressure medication.",
     food: "either",
     flags: ["vasodilator", "blood-pressure-lowering", "hormonal"],
-    citations: [pubmed("18551025", "Icariin as a PDE5 inhibitor — in vitro characterisation", "Weak PDE5 inhibition relative to sildenafil")],
+    citations: [pubmed("18778098", "Icariin and PDE5 — laboratory study (2008)", "Icariin was about 80 times weaker than sildenafil")],
     buyKeys: [],
   },
   {
@@ -2259,7 +2265,7 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "With meals. Stop two weeks before surgery.",
     food: "required",
     flags: ["glucose-lowering", "antiplatelet-mild"],
-    citations: [pubmed("26502953", "Fenugreek and glycaemic control — meta-analysis", "Reduced fasting glucose and HbA1c")],
+    citations: [pubmed("24438170", "Fenugreek and blood sugar — meta-analysis (2014)", "Lower fasting glucose and HbA1c; mostly low-quality trials")],
     buyKeys: [],
   },
   {
@@ -2278,7 +2284,7 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "With meals.",
     food: "required",
     flags: [],
-    citations: [pubmed("29350470", "Artichoke leaf extract and cholesterol — meta-analysis", "Reduction in total and LDL cholesterol")],
+    citations: [pubmed("28609140", "Artichoke extract and cholesterol — meta-analysis (2018)", "Total cholesterol down about 18 mg/dL, LDL about 15 mg/dL")],
     buyKeys: [],
   },
   {
@@ -2297,7 +2303,7 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "With food.",
     food: "better",
     flags: ["antiplatelet-mild", "blood-pressure-lowering"],
-    citations: [pubmed("21427277", "Grape seed extract and blood pressure — meta-analysis", "Systolic reduction in pooled trials")],
+    citations: [pubmed("27537554", "Grape seed extract and blood pressure — meta-analysis (2016)", "Larger reductions in younger people and metabolic syndrome")],
     buyKeys: [],
   },
   {
@@ -2315,7 +2321,7 @@ export const SUPPLEMENTS: Supplement[] = [
     timingNote: "No constraint.",
     food: "either",
     flags: [],
-    citations: [pubmed("28761304", "Oral hyaluronan and skin hydration — randomised trial", "Improved hydration over 12 weeks")],
+    citations: [pubmed("34203487", "Oral hyaluronan and skin — 12-week randomised trial (2021)", "Improved hydration and wrinkles in 40 adults")],
     buyKeys: [],
   },
   {

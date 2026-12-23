@@ -64,7 +64,7 @@ Prefer primary sources linked from each page (NIH Office of Dietary Supplements,
 - [Chaga Mushroom](https://www.supplipedia.com/supplements/chaga): Extremely high in oxalate, and it has put people on dialysis. Evidence: weak.
 - [Chlorella](https://www.supplipedia.com/supplements/chlorella): Green algae sold on a detox story that has no clinical support. Evidence: weak.
 - [Chondroitin](https://www.supplipedia.com/supplements/chondroitin): The other half of the glucosamine tablet, with the same disappointing trial. Evidence: weak.
-- [Chromium Picolinate](https://www.supplipedia.com/supplements/chromium): Marketed for blood sugar and cravings; trials keep coming back empty. Evidence: weak.
+- [Chromium Picolinate](https://www.supplipedia.com/supplements/chromium): Marketed for blood sugar and cravings; the trials conflict and the benefit is unproven. Evidence: weak.
 - [CLA](https://www.supplipedia.com/supplements/cla): Works in mice. In humans it shifts body composition slightly and worsens insulin sensitivity. Evidence: weak.
 - [Collagen Peptides](https://www.supplipedia.com/supplements/collagen-peptides): Digested like other protein. The skin results depend on who paid for the trial. Evidence: limited.
 - [Copper](https://www.supplipedia.com/supplements/copper): Mostly relevant as the thing chronic zinc supplementation depletes. Evidence: limited.

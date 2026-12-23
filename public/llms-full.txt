@@ -30,7 +30,7 @@ L-threonate is sold for the brain at a much higher price. It is not on the ODS l
 
 The adult tolerable upper intake level for magnesium from supplements and medicines is 350 mg a day. It was set because of diarrhoea, not because 351 mg is toxic. Food magnesium does not count toward that ceiling, which is why the recommended intake from all sources can sit above the supplemental limit. The range discussed on the glycinate entry is 100–400 mg of elemental magnesium.
 
-A large share of adults eat less magnesium than the estimated requirement, and supplementation lowers blood pressure by a few mmHg in people with hypertension. That is a modest effect, not a reason for everyone to take a pill. People with kidney disease should not add magnesium without a clinician. Separate it from thyroid medication and from tetracycline or quinolone antibiotics.
+A large share of adults eat less magnesium than the estimated requirement, and supplementation lowers blood pressure by about 2 mmHg on average. That is a modest effect, not a reason for everyone to take a pill. People with kidney disease should not add magnesium without a clinician. Separate it from thyroid medication and from tetracycline or quinolone antibiotics.
 
 ### Frequently asked questions
 
@@ -51,7 +51,7 @@ Sources:
 - Firoz and Graber — bioavailability of US magnesium preparations: https://pubmed.ncbi.nlm.nih.gov/11794633/
 - Lindberg — magnesium citrate versus oxide: https://pubmed.ncbi.nlm.nih.gov/2407766/
 - Walker — citrate and amino-acid chelate versus oxide: https://pubmed.ncbi.nlm.nih.gov/14596323/
-- Magnesium supplementation and blood pressure: https://pubmed.ncbi.nlm.nih.gov/27401335/
+- Magnesium and blood pressure — meta-analysis (Hypertension 2016): https://pubmed.ncbi.nlm.nih.gov/27402922/
 
 ## Fish oil vs krill oil vs algae oil
 
@@ -99,7 +99,7 @@ Sources:
 - NIH Office of Dietary Supplements — Omega-3 Fatty Acids: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
 - VITAL trial — vitamin D and omega-3: https://pubmed.ncbi.nlm.nih.gov/30415629/
 - REDUCE-IT: https://pubmed.ncbi.nlm.nih.gov/30415628/
-- Omega-3 and atrial fibrillation — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/34505892/
+- Omega-3 and atrial fibrillation — meta-analysis (Circulation 2021): https://pubmed.ncbi.nlm.nih.gov/34612056/
 - Conversion of ALA to EPA and DHA: https://pubmed.ncbi.nlm.nih.gov/16828546/
 
 ## Best supplements for sleep
@@ -248,7 +248,7 @@ Sources:
 - van der Merwe — creatine and DHT in rugby players: https://pubmed.ncbi.nlm.nih.gov/19741313/
 - 12-week randomised trial of creatine and hair: https://pubmed.ncbi.nlm.nih.gov/40265319/
 - ISSN position stand on creatine: https://pubmed.ncbi.nlm.nih.gov/28615996/
-- Creatine and kidney function in healthy adults: https://pubmed.ncbi.nlm.nih.gov/31093808/
+- Creatine and kidney function — meta-analysis of randomised trials (2026): https://pubmed.ncbi.nlm.nih.gov/42035842/
 
 ## Vitamin D and K2: should you take both?
 
@@ -316,7 +316,7 @@ The safety file is not soft. Case series have documented liver injury. NCCIH and
 
 ### Rhodiola
 
-Rhodiola is sold for fatigue and stress. A systematic review called the physical and mental fatigue results promising and flagged high risk of bias and small samples. That is the whole story: plausible, not established.
+Rhodiola is sold for fatigue and stress. A systematic review called the physical and mental fatigue results contradictory and found bias or reporting problems in every trial. That is the whole story: plausible, not established.
 
 It is mildly stimulating. Take it in the morning, not at night. It has monoamine effects, so the caution is with stimulants and with MAOI antidepressants. The usual extract is standardised to about 3 percent rosavins and 1 percent salidroside, around 200–600 mg a day.
 
@@ -342,9 +342,9 @@ A: There is no good reason to. You would be combining a sedating, thyroid-active
 
 Sources:
 - NCCIH — Ashwagandha: https://www.nccih.nih.gov/health/ashwagandha
-- Ashwagandha for stress and anxiety — systematic review: https://pubmed.ncbi.nlm.nih.gov/31728244/
-- Liver injury associated with ashwagandha: https://pubmed.ncbi.nlm.nih.gov/31517876/
-- Rhodiola for physical and mental fatigue — systematic review: https://pubmed.ncbi.nlm.nih.gov/22228617/
+- Ashwagandha for anxiety and stress — meta-analysis (2022): https://pubmed.ncbi.nlm.nih.gov/36017529/
+- Ashwagandha-induced liver injury — case series (2020): https://pubmed.ncbi.nlm.nih.gov/31991029/
+- Rhodiola rosea for physical and mental fatigue — systematic review (2012): https://pubmed.ncbi.nlm.nih.gov/22643043/
 
 ## Does berberine lower blood sugar?
 
@@ -529,7 +529,7 @@ Sources:
 - Powers — creatine, body water, and fluid distribution: https://pubmed.ncbi.nlm.nih.gov/12937471/
 - Chilibeck — creatine and resistance training in older adults: https://pubmed.ncbi.nlm.nih.gov/29138605/
 - Avgerinos — creatine and cognition in healthy people: https://pubmed.ncbi.nlm.nih.gov/29704637/
-- Creatine and kidney function in healthy adults: https://pubmed.ncbi.nlm.nih.gov/31093808/
+- Creatine and kidney function — meta-analysis of randomised trials (2026): https://pubmed.ncbi.nlm.nih.gov/42035842/
 
 ## Iron forms compared
 
@@ -1135,7 +1135,7 @@ Side effects: Too much vitamin D raises blood calcium. 4,000 IU a day is the upp
 Sources:
 - NIH Office of Dietary Supplements — Vitamin D: https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/
 - VITAL trial (NEJM 2019) — Vitamin D and Omega-3: https://pubmed.ncbi.nlm.nih.gov/30415629/
-- Effect of a meal on vitamin D absorption: https://pubmed.ncbi.nlm.nih.gov/23320612/
+- Dietary fat and vitamin D3 absorption — trial (2015): https://pubmed.ncbi.nlm.nih.gov/25441954/
 
 ## Vitamin K2 (MK-7)
 
@@ -1173,7 +1173,7 @@ Deficiency causes macrocytic anaemia and, more seriously, irreversible nerve dam
 
 Sources:
 - NIH Office of Dietary Supplements — Vitamin B12: https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/
-- Metformin and vitamin B12 deficiency: https://pubmed.ncbi.nlm.nih.gov/20236541/
+- de Jager — metformin and vitamin B12, randomised trial (BMJ 2010): https://pubmed.ncbi.nlm.nih.gov/20488910/
 
 ## Folate
 
@@ -1227,7 +1227,7 @@ The SELECT trial randomised 35,000 men to 400 IU daily and found a 17% increase 
 
 Sources:
 - NIH Office of Dietary Supplements — Vitamin E: https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/
-- SELECT trial (JAMA 2011): https://pubmed.ncbi.nlm.nih.gov/22048730/
+- SELECT trial (JAMA 2011): https://pubmed.ncbi.nlm.nih.gov/21990298/
 - Meta-analysis: high-dosage vitamin E and all-cause mortality: https://pubmed.ncbi.nlm.nih.gov/15537682/
 
 ## Vitamin A (retinol)
@@ -1295,13 +1295,13 @@ The form to pick if you want magnesium without spending the evening in the bathr
 
 Verdict: A sound default. Most people eat below the RDA, the deficiency is real if unglamorous, and glycinate is absorbed well without the laxative effect. Modest but genuine effects on sleep quality and muscle cramps.
 
-Roughly half of US adults consume less magnesium than the estimated requirement. Supplementation lowers blood pressure by a few mmHg in hypertensive people, modestly improves sleep latency in older adults, and helps nocturnal cramps in some. The glycinate form matters mainly for tolerability — organic salts are better absorbed than oxide.
+Roughly half of US adults consume less magnesium than the estimated requirement. Supplementation lowers blood pressure by about 2 mmHg on average, modestly improves sleep latency in older adults, and helps nocturnal cramps in some. The glycinate form matters mainly for tolerability — organic salts are better absorbed than oxide.
 
 Side effects: The usual problem is diarrhoea, which is why the adult upper limit for magnesium from supplements is 350 mg a day. Oxide is the worst offender; citrate can loosen stools too. Separate supplemental magnesium from thyroid medication and from tetracycline or quinolone antibiotics.
 
 Sources:
 - NIH Office of Dietary Supplements — Magnesium: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
-- Magnesium supplementation and blood pressure meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27401335/
+- Magnesium and blood pressure — meta-analysis (Hypertension 2016): https://pubmed.ncbi.nlm.nih.gov/27402922/
 - Firoz and Graber — bioavailability of US magnesium preparations: https://pubmed.ncbi.nlm.nih.gov/11794633/
 - Lindberg — magnesium citrate versus oxide: https://pubmed.ncbi.nlm.nih.gov/2407766/
 
@@ -1339,7 +1339,7 @@ For diagnosed deficiency, oral iron works and the evidence is unambiguous. The i
 
 Sources:
 - NIH Office of Dietary Supplements — Iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/
-- Hepcidin and alternate-day iron dosing (Blood 2015 / Lancet Haematol 2017): https://pubmed.ncbi.nlm.nih.gov/28642207/
+- Stoffel — consecutive versus alternate-day iron (Lancet Haematology 2017): https://pubmed.ncbi.nlm.nih.gov/29032957/
 
 ## Calcium
 
@@ -1446,7 +1446,7 @@ Side effects: High doses raise the risk of atrial fibrillation. High-dose omega-
 Sources:
 - NIH Office of Dietary Supplements — Omega-3 Fatty Acids: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
 - REDUCE-IT (NEJM 2019): https://pubmed.ncbi.nlm.nih.gov/30415628/
-- Omega-3 and atrial fibrillation — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/34505892/
+- Omega-3 and atrial fibrillation — meta-analysis (Circulation 2021): https://pubmed.ncbi.nlm.nih.gov/34612056/
 
 ## Creatine Monohydrate
 
@@ -1466,7 +1466,7 @@ Side effects: Large loading doses upset some stomachs; 5 g a day does not need a
 
 Sources:
 - ISSN position stand: creatine supplementation: https://pubmed.ncbi.nlm.nih.gov/28615996/
-- Creatine and kidney function in healthy adults: https://pubmed.ncbi.nlm.nih.gov/31093808/
+- Creatine and kidney function — meta-analysis of randomised trials (2026): https://pubmed.ncbi.nlm.nih.gov/42035842/
 - van der Merwe — creatine and DHT in rugby players: https://pubmed.ncbi.nlm.nih.gov/19741313/
 - 12-week trial of creatine and hair follicle measures: https://pubmed.ncbi.nlm.nih.gov/40265319/
 
@@ -1595,8 +1595,8 @@ Side effects: Liver injury has been reported often enough that regulators have w
 
 Sources:
 - NCCIH — Ashwagandha: https://www.nccih.nih.gov/health/ashwagandha
-- Liver injury associated with ashwagandha — case series: https://pubmed.ncbi.nlm.nih.gov/31517876/
-- Ashwagandha for stress and anxiety — systematic review: https://pubmed.ncbi.nlm.nih.gov/31728244/
+- Ashwagandha-induced liver injury — case series (2020): https://pubmed.ncbi.nlm.nih.gov/31991029/
+- Ashwagandha for anxiety and stress — meta-analysis (2022): https://pubmed.ncbi.nlm.nih.gov/36017529/
 
 ## 5-HTP
 
@@ -1699,13 +1699,13 @@ Usual dose: 1200–2400 mg (Monacolin K content is what matters and is rarely di
 
 Contains lovastatin. It is a statin sold as a supplement, with none of the dose control.
 
-Verdict: Do not take it alongside a prescription statin — that is double-dosing. Monacolin K content varies by up to a hundredfold between products, so you cannot know your dose.
+Verdict: Do not take it alongside a prescription statin — that is double-dosing. Monacolin K content varied more than sixtyfold across 28 US brands in one study, so you cannot know your dose.
 
 Monacolin K is chemically identical to lovastatin, and red yeast rice lowers LDL by 15–25% as you would expect. The difficulty is manufacturing: analyses of commercial products have found monacolin content varying from undetectable to prescription-strength, plus occasional citrinin contamination, a nephrotoxic mycotoxin. The EU has capped monacolin K at 3 mg per serving for this reason.
 
 Sources:
 - NCCIH — Red Yeast Rice: https://www.nccih.nih.gov/health/red-yeast-rice
-- Monacolin K content variability in commercial products: https://pubmed.ncbi.nlm.nih.gov/28616384/
+- Red yeast rice strength — 28 US brands tested (2017): https://pubmed.ncbi.nlm.nih.gov/28641460/
 
 ## Ginkgo Biloba
 
@@ -1735,12 +1735,12 @@ Usual dose: 600–1200 mg
 
 A small blood pressure effect and a real antiplatelet effect.
 
-Verdict: Lowers systolic pressure by a few mmHg in hypertensive people. Worth knowing it affects platelets if you are already on fish oil or aspirin.
+Verdict: Lowers systolic pressure by several mmHg in people with hypertension. Worth knowing it affects platelets if you are already on fish oil or aspirin.
 
-Meta-analyses show systolic reductions of roughly 5–8 mmHg in hypertensive subjects, less in normotensive ones. Garlic inhibits platelet aggregation, and notably induces the metabolism of saquinavir, substantially reducing its levels.
+Meta-analyses show systolic reductions of roughly 5 mmHg across all trials and 8 to 9 mmHg in people with hypertension. Garlic inhibits platelet aggregation, and notably induces the metabolism of saquinavir, substantially reducing its levels.
 
 Sources:
-- Garlic and blood pressure — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27155281/
+- Ried — garlic, blood pressure, and cholesterol meta-analysis (2016): https://pubmed.ncbi.nlm.nih.gov/26764326/
 
 ## Saw Palmetto
 
@@ -1754,11 +1754,11 @@ The largest, best-controlled trials found it no better than placebo for prostate
 
 Verdict: Early positive trials did not survive better methodology. CAMUS, with 369 men and escalating doses, found nothing. Skip it.
 
-The CAMUS trial escalated to three times the standard dose and found no improvement over placebo in lower urinary tract symptoms. The Cochrane review of 32 trials reached the same conclusion. Earlier positive results came largely from smaller, lower-quality studies.
+The CAMUS trial escalated to three times the standard dose and found no improvement over placebo in lower urinary tract symptoms. A 2023 Cochrane review reached the same conclusion. Earlier positive results came largely from smaller, lower-quality studies.
 
 Sources:
 - CAMUS trial (JAMA 2011): https://pubmed.ncbi.nlm.nih.gov/21954478/
-- Cochrane — Serenoa repens for BPH: https://pubmed.ncbi.nlm.nih.gov/23076925/
+- Cochrane — Serenoa repens for enlarged prostate (2023): https://pubmed.ncbi.nlm.nih.gov/37345871/
 
 ## Milk Thistle
 
@@ -1775,7 +1775,7 @@ Verdict: The Cochrane review found no convincing effect on liver disease mortali
 Cochrane reviewed 18 trials in alcoholic and hepatitis B/C liver disease and found no significant effect on mortality, complications or liver histology, with the apparent benefits concentrated in the lowest-quality studies. Mild CYP2C9 inhibition has been reported.
 
 Sources:
-- Cochrane — Milk thistle for liver diseases: https://pubmed.ncbi.nlm.nih.gov/17943856/
+- Cochrane — milk thistle for liver diseases (2007): https://pubmed.ncbi.nlm.nih.gov/17943794/
 
 ## Rhodiola Rosea
 
@@ -1792,7 +1792,7 @@ Verdict: Plausible for mental fatigue, poorly established. Avoid combining with 
 Several small randomised trials report reduced fatigue and improved performance under stress, but the systematic reviews consistently flag high risk of bias and small samples. Mechanistically it has monoamine effects, which is the basis for caution with stimulants and antidepressants.
 
 Sources:
-- Rhodiola rosea for physical and mental fatigue — systematic review: https://pubmed.ncbi.nlm.nih.gov/22228617/
+- Rhodiola rosea for physical and mental fatigue — systematic review (2012): https://pubmed.ncbi.nlm.nih.gov/22643043/
 
 ## Glucosamine
 
@@ -1847,7 +1847,7 @@ Effects do not generalise across strains: Lactobacillus rhamnosus GG and Sacchar
 
 Sources:
 - NCCIH — Probiotics: What You Need To Know: https://www.nccih.nih.gov/health/probiotics
-- Cochrane — Probiotics for antibiotic-associated diarrhoea: https://pubmed.ncbi.nlm.nih.gov/23235595/
+- Cochrane — probiotics for antibiotic-associated diarrhoea in children (2019): https://pubmed.ncbi.nlm.nih.gov/31039287/
 
 ## Psyllium Husk
 
@@ -1864,7 +1864,8 @@ Verdict: Genuinely effective and cheap. The one thing to know is that it is a bu
 Psyllium increases stool water content and reliably improves both constipation and, somewhat paradoxically, diarrhoea. It lowers LDL cholesterol by around 7% at 10 g daily by binding bile acids. That same binding capacity reduces absorption of medications taken at the same time.
 
 Sources:
-- Psyllium for constipation and cholesterol — review: https://pubmed.ncbi.nlm.nih.gov/30078355/
+- Psyllium and LDL cholesterol — meta-analysis (2018): https://pubmed.ncbi.nlm.nih.gov/30239559/
+- Fibre supplements for chronic constipation — meta-analysis (2022): https://pubmed.ncbi.nlm.nih.gov/35816465/
 
 ## CoQ10
 
@@ -1898,7 +1899,7 @@ Verdict: Unambiguously effective intravenously for paracetamol overdose. Oral su
 NAC replenishes glutathione, which is why it works as an overdose antidote. Oral trials in psychiatry — trichotillomania, OCD, substance use — show scattered positive results at 1,200–2,400 mg with inconsistent replication. It potentiates nitroglycerin-induced hypotension and headache.
 
 Sources:
-- N-acetylcysteine in psychiatry — systematic review: https://pubmed.ncbi.nlm.nih.gov/23887223/
+- N-acetylcysteine in psychiatry and neurology — systematic review (2015): https://pubmed.ncbi.nlm.nih.gov/25957927/
 
 ## Alpha-Lipoic Acid
 
@@ -1915,7 +1916,7 @@ Verdict: The neuropathy data is the strongest thing about it. If you take diabet
 The SYDNEY and ALADIN trials showed symptomatic improvement in diabetic peripheral neuropathy at 600 mg, mostly intravenously, with weaker oral data. It improves insulin sensitivity, which is a benefit and an interaction at once. Rare reports of insulin autoimmune syndrome exist.
 
 Sources:
-- SYDNEY 2 trial — oral alpha-lipoic acid in diabetic neuropathy: https://pubmed.ncbi.nlm.nih.gov/16704741/
+- SYDNEY 2 trial — oral alpha-lipoic acid in diabetic neuropathy (2006): https://pubmed.ncbi.nlm.nih.gov/17065669/
 
 ## Biotin
 
@@ -2001,10 +2002,11 @@ One of the better-evidenced supplements for depression, and one of the riskiest 
 
 Verdict: Genuinely active — which is the problem. It raises serotonin, so combining it with an antidepressant risks serotonin syndrome, and it can trigger mania in people with bipolar disorder. Not a casual purchase.
 
-Meta-analyses find SAMe superior to placebo for major depression and roughly comparable to tricyclic antidepressants, which is a stronger result than almost any other supplement in psychiatry. The caveats are substantial: trials are mostly short, many used injections rather than tablets, oral SAMe is unstable and poorly absorbed, and it is expensive. It has precipitated mania in people with undiagnosed bipolar disorder.
+A 2024 meta-analysis found SAMe better than placebo for depression and not clearly different from antidepressants, but adding it to an antidepressant gave no clear benefit. A 2016 Cochrane review rated the evidence as low quality and would not draw a firm conclusion. The caveats are substantial: trials are mostly short, many used injections rather than tablets, oral SAMe is unstable and poorly absorbed, and it is expensive. It has precipitated mania in people with undiagnosed bipolar disorder.
 
 Sources:
-- SAMe for depression — systematic review and meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27113121/
+- SAMe for depression — meta-analysis (2024): https://pubmed.ncbi.nlm.nih.gov/38423354/
+- Cochrane — SAMe for depression in adults (2016): https://pubmed.ncbi.nlm.nih.gov/27727432/
 - NCCIH — SAMe: https://www.nccih.nih.gov/health/sam-e
 
 ## Kava
@@ -2040,8 +2042,8 @@ Verdict: The fat-loss effect is trivial — a few extra calories a day. The live
 Meta-analyses of green tea catechins for weight loss find reductions on the order of a kilogram over twelve weeks, which is close to noise. Meanwhile green tea extract is one of the most common botanical causes of drug-induced liver injury in Western case series, and the EFSA's 2018 opinion identified 800 mg/day of EGCG as the threshold of concern. Brewed tea has not shown the same signal — the dose and the matrix both differ.
 
 Sources:
-- EFSA scientific opinion on green tea catechins: https://pubmed.ncbi.nlm.nih.gov/30374196/
-- Cochrane — Green tea for weight loss: https://pubmed.ncbi.nlm.nih.gov/23235645/
+- EFSA scientific opinion on green tea catechins (2018): https://pubmed.ncbi.nlm.nih.gov/32625874/
+- Cochrane — green tea for weight loss (2012): https://pubmed.ncbi.nlm.nih.gov/23235664/
 
 ## Black Cohosh
 
@@ -2058,7 +2060,7 @@ Verdict: Trials disagree, and the better-designed ones are less positive. Regula
 The Cochrane review found insufficient evidence for menopausal symptoms, with substantial heterogeneity between trials. Case reports of hepatitis and liver failure led the EMA to require a warning, and Australia and the UK followed. Causation is contested — some cases involved misidentified species — but the regulatory consensus has been to warn rather than wait.
 
 Sources:
-- Cochrane — Black cohosh for menopausal symptoms: https://pubmed.ncbi.nlm.nih.gov/22895968/
+- Cochrane — black cohosh for menopausal symptoms (2012): https://pubmed.ncbi.nlm.nih.gov/22972105/
 - NCCIH — Black Cohosh: https://www.nccih.nih.gov/health/blackcohosh
 
 ## Garcinia Cambogia
@@ -2077,7 +2079,7 @@ Heymsfield's 1998 JAMA trial randomised 135 people and found garcinia produced n
 
 Sources:
 - Garcinia cambogia for weight loss — randomised trial (JAMA 1998): https://pubmed.ncbi.nlm.nih.gov/9820262/
-- Hepatotoxicity associated with garcinia cambogia: https://pubmed.ncbi.nlm.nih.gov/28899970/
+- Garcinia cambogia liver injury — US DILIN cases (2022): https://pubmed.ncbi.nlm.nih.gov/34400337/
 
 ## DHEA
 
@@ -2095,7 +2097,7 @@ DHEA replacement helps in adrenal insufficiency, where there is a genuine defici
 
 Sources:
 - NCCIH — DHEA: https://www.nccih.nih.gov/health/dhea
-- DHEA in elderly women and men — randomised trial (NEJM 2006): https://pubmed.ncbi.nlm.nih.gov/17062768/
+- DHEA in elderly women and men — randomised trial (NEJM 2006): https://pubmed.ncbi.nlm.nih.gov/17050889/
 
 ## Bacopa Monnieri
 
@@ -2146,7 +2148,7 @@ Verdict: The lifespan story came from yeast, worms and flies, and did not surviv
 Resveratrol activates sirtuins in model organisms and extends lifespan in some of them. Human trials of metabolic and cardiovascular endpoints have been small and largely null, and a prospective cohort found no association between resveratrol intake and mortality. Oral bioavailability is under 1% because it is conjugated almost immediately. The sirtuin-ageing field was also damaged by the retraction of multiple papers from Dipak Das in 2012.
 
 Sources:
-- Resveratrol levels and all-cause mortality in older adults (JAMA Intern Med 2014): https://pubmed.ncbi.nlm.nih.gov/24819398/
+- Resveratrol levels and mortality in older adults (JAMA Intern Med 2014): https://pubmed.ncbi.nlm.nih.gov/24819981/
 
 ## Quercetin
 
@@ -2214,8 +2216,8 @@ Verdict: The fat-burning logic is a mechanism, not a result. Trials show little.
 Meta-analyses of carnitine for weight loss find around a kilogram of difference, concentrated in lower-quality studies. There is better evidence in specific clinical contexts — haemodialysis, diagnosed carnitine deficiency, some cardiac settings. The TMAO pathway is a genuine open question: carnitine from red meat and supplements is converted by gut microbiota into a compound linked to atherosclerosis in observational work.
 
 Sources:
-- Intestinal microbiota metabolism of L-carnitine and atherosclerosis (Nat Med 2013): https://pubmed.ncbi.nlm.nih.gov/23435695/
-- L-carnitine and weight loss — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/26813529/
+- L-carnitine, gut bacteria, and atherosclerosis (Nat Med 2013): https://pubmed.ncbi.nlm.nih.gov/23563705/
+- Carnitine and weight loss — meta-analysis (2016): https://pubmed.ncbi.nlm.nih.gov/27335245/
 
 ## Casein Protein
 
@@ -2259,15 +2261,16 @@ Also sold as: —
 Evidence: weak
 Usual dose: 35–200 mcg
 
-Marketed for blood sugar and cravings; trials keep coming back empty.
+Marketed for blood sugar and cravings; the trials conflict and the benefit is unproven.
 
-Verdict: Deficiency is essentially unheard of on a normal diet, and supplementation has not reliably improved glucose control or body weight in people who are not deficient. Harmless, pointless.
+Verdict: Deficiency is essentially unheard of on a normal diet, and supplementation has not reliably improved glucose control or body weight. Some diabetes trials look positive, but they disagree too much to justify buying it.
 
-Cochrane found no reliable evidence that chromium improves glycaemic control in type 2 diabetes. Weight loss meta-analyses show differences under a kilogram, within the range explained by publication bias. The picolinate form has drawn some theoretical DNA-damage concerns in vitro, which have not been borne out clinically.
+A 2020 meta-analysis of 28 trials found lower HbA1c and fasting glucose in people with type 2 diabetes who took chromium, but the results differed so widely between trials that the average is hard to trust. For weight, a 2013 Cochrane review found a difference of about 1 kg from low-quality evidence and could not reach a firm conclusion. The picolinate form has drawn some theoretical DNA-damage concerns in vitro, which have not been borne out clinically.
 
 Sources:
 - NIH Office of Dietary Supplements — Chromium: https://ods.od.nih.gov/factsheets/Chromium-HealthProfessional/
-- Chromium for type 2 diabetes — Cochrane review: https://pubmed.ncbi.nlm.nih.gov/23979591/
+- Chromium and blood sugar in type 2 diabetes — meta-analysis (2020): https://pubmed.ncbi.nlm.nih.gov/32730903/
+- Cochrane — chromium picolinate for overweight or obesity (2013): https://pubmed.ncbi.nlm.nih.gov/24293292/
 
 ## Chondroitin
 
@@ -2454,7 +2457,7 @@ Verdict: Real evidence here, and it is recommended in IBS guidelines. The coatin
 Meta-analyses of randomised trials show enteric-coated peppermint oil significantly improves global IBS symptoms and abdominal pain versus placebo, with a number-needed-to-treat around three to four. It relaxes intestinal smooth muscle via calcium channel blockade. Heartburn is the main side effect and is largely a coating problem.
 
 Sources:
-- Peppermint oil for irritable bowel syndrome — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/30654409/
+- Peppermint oil for irritable bowel syndrome — meta-analysis (2019): https://pubmed.ncbi.nlm.nih.gov/30654773/
 
 ## Prebiotics
 
@@ -2575,7 +2578,7 @@ Verdict: Reasonable evidence for preserving muscle during bed rest, illness and 
 HMB is a leucine metabolite that appears to reduce muscle protein breakdown. Meta-analyses show benefit in untrained and older populations and in catabolic states, with trivial effects in resistance-trained people. Some of the most striking trained-athlete results came from a single research group and have not replicated.
 
 Sources:
-- HMB supplementation and resistance training — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/22830805/
+- HMB with resistance training — meta-analysis (2009): https://pubmed.ncbi.nlm.nih.gov/19387395/
 
 ## L-Glutamine
 
@@ -2592,7 +2595,7 @@ Verdict: Glutamine matters clinically in burns, trauma and short bowel syndrome.
 Glutamine is conditionally essential — the body makes plenty unless severely stressed. Trials in athletes have found no effect on strength, body composition or infection rates. The gut-healing claims rest largely on clinical populations with damaged intestines, not on healthy people.
 
 Sources:
-- Glutamine supplementation in exercise and sport: https://pubmed.ncbi.nlm.nih.gov/18059593/
+- Glutamine in athletes — meta-analysis (2019): https://pubmed.ncbi.nlm.nih.gov/29784526/
 
 ## L-Arginine
 
@@ -2609,7 +2612,7 @@ Verdict: Most oral arginine is destroyed by the liver before it reaches circulat
 Arginine undergoes extensive first-pass metabolism by intestinal and hepatic arginase, so large oral doses raise plasma arginine inefficiently and cause GI upset. It modestly lowers blood pressure in some trials. A post-infarction trial was stopped early after more deaths in the arginine arm.
 
 Sources:
-- L-arginine therapy in acute myocardial infarction (VINTAGE MI): https://pubmed.ncbi.nlm.nih.gov/16403929/
+- L-arginine after heart attack — VINTAGE MI (JAMA 2006): https://pubmed.ncbi.nlm.nih.gov/16391217/
 
 ## Phosphatidylserine
 
@@ -2626,7 +2629,7 @@ Verdict: The cognitive benefit was found with bovine cortex-derived PS, withdraw
 Trials in the 1990s found memory improvement in older adults with bovine-derived phosphatidylserine. Soy-derived PS, which replaced it, has produced weaker and less consistent results. The FDA permits only a qualified health claim, explicitly noting the evidence is limited and inconclusive.
 
 Sources:
-- Soy-derived phosphatidylserine and memory — review: https://pubmed.ncbi.nlm.nih.gov/20523044/
+- Soy-derived phosphatidylserine and memory — randomised trial (2001): https://pubmed.ncbi.nlm.nih.gov/11842880/
 
 ## Spirulina
 
@@ -2643,7 +2646,7 @@ Verdict: A decent protein and micronutrient source with small blood pressure and
 Meta-analyses show modest reductions in LDL and blood pressure. Spirulina itself does not produce microcystins, but the cyanobacteria that grow alongside it in uncontrolled ponds do, and contaminated product has been found repeatedly in market surveys. It also contains phenylalanine, which matters in phenylketonuria.
 
 Sources:
-- Spirulina and lipid profile — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27651255/
+- Spirulina and blood lipids — meta-analysis (2016): https://pubmed.ncbi.nlm.nih.gov/26433766/
 
 ## Chlorella
 
@@ -2660,7 +2663,7 @@ Verdict: Reasonable nutrition, no demonstrated detoxification. The heavy metal b
 Small trials report modest lipid and blood pressure effects. The chelation claims are extrapolated from rodent studies of cadmium and methylmercury. Market surveys have found heavy metal content varying widely between products, and the iodine content can be high enough to matter in thyroid disease.
 
 Sources:
-- Chlorella supplementation and cardiovascular risk factors: https://pubmed.ncbi.nlm.nih.gov/24965675/
+- Chlorella and cardiovascular risk factors — meta-analysis (2018): https://pubmed.ncbi.nlm.nih.gov/29037431/
 
 ## Matcha
 
@@ -2677,7 +2680,7 @@ Verdict: As a drink it is pleasant and fine. Because you consume the whole leaf,
 Matcha delivers the entire leaf rather than an infusion, so catechin and caffeine content per serving is substantially higher than steeped green tea. The l-theanine content gives it a smoother profile than coffee. Health claims largely borrow from the green tea literature.
 
 Sources:
-- Matcha green tea — composition and effects review: https://pubmed.ncbi.nlm.nih.gov/32340392/
+- Matcha composition and health effects — review (2020): https://pubmed.ncbi.nlm.nih.gov/33375458/
 
 ## Echinacea
 
@@ -2728,7 +2731,7 @@ Verdict: Wild Cordyceps sinensis is one of the most expensive biological substan
 Small trials report modest improvements in VO2 max and time to exhaustion, mostly in older or untrained participants, with several null results in trained athletes. Labelling rarely distinguishes fruiting body from mycelium-on-grain, and the latter is substantially starch.
 
 Sources:
-- Cordyceps and exercise performance — systematic review: https://pubmed.ncbi.nlm.nih.gov/27408987/
+- Cordyceps militaris mushroom blend and exercise — small trial (2017): https://pubmed.ncbi.nlm.nih.gov/27408987/
 
 ## Chaga Mushroom
 
@@ -2745,7 +2748,8 @@ Verdict: There is a published case of irreversible kidney failure from chaga, an
 Chaga is among the richest known dietary sources of oxalate. A Japanese case report documented a woman who developed end-stage oxalate nephropathy after months of chaga powder; further cases have followed. Benefit claims rest on antioxidant assays and cell culture work with no clinical trials behind them.
 
 Sources:
-- Oxalate nephropathy caused by Chaga mushroom powder: https://pubmed.ncbi.nlm.nih.gov/25002220/
+- Chaga mushroom-induced oxalate nephropathy — case report (2014): https://pubmed.ncbi.nlm.nih.gov/23149251/
+- Kidney failure after long-term chaga use — case report (2020): https://pubmed.ncbi.nlm.nih.gov/32419395/
 
 ## Maca Root
 
@@ -2776,10 +2780,10 @@ Contains a weak PDE5 inhibitor, which is also what makes it risky with heart med
 
 Verdict: Icariin acts on the same enzyme as sildenafil, far more weakly. That is enough mechanism to matter with nitrates and blood pressure drugs, and not enough evidence to justify taking it. Human trials are essentially absent.
 
-Icariin inhibits phosphodiesterase type 5 in vitro at roughly a thousandth the potency of sildenafil. There are no adequate human efficacy trials. Adulteration of 'natural' erectile dysfunction products with undeclared sildenafil analogues is common enough that the FDA maintains a running list of them.
+Icariin inhibits phosphodiesterase type 5 in vitro at roughly one eightieth of the potency of sildenafil. There are no adequate human efficacy trials. Adulteration of 'natural' erectile dysfunction products with undeclared sildenafil analogues is common enough that the FDA maintains a running list of them.
 
 Sources:
-- Icariin as a PDE5 inhibitor — in vitro characterisation: https://pubmed.ncbi.nlm.nih.gov/18551025/
+- Icariin and PDE5 — laboratory study (2008): https://pubmed.ncbi.nlm.nih.gov/18778098/
 
 ## Holy Basil
 
@@ -2813,7 +2817,7 @@ Verdict: Reasonable evidence for modest glucose reduction. Three things to know:
 Meta-analyses find reductions in fasting glucose and HbA1c, probably through soluble fibre slowing carbohydrate absorption. The testosterone claims rest on a few small industry-funded trials. Fenugreek contains coumarin-like compounds and has been associated with raised bleeding risk, and it is in the same family as peanuts and chickpeas, so cross-reactivity occurs.
 
 Sources:
-- Fenugreek and glycaemic control — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/26502953/
+- Fenugreek and blood sugar — meta-analysis (2014): https://pubmed.ncbi.nlm.nih.gov/24438170/
 
 ## Artichoke Extract
 
@@ -2830,7 +2834,7 @@ Verdict: One of the quieter entries on this list with a real signal. Meta-analys
 Pooled trials show total cholesterol reductions of roughly 15–20 mg/dL, smaller than any statin but consistent in direction. Separate trials support symptom relief in functional dyspepsia. Because cynarin is choleretic, it is contraindicated in bile duct obstruction.
 
 Sources:
-- Artichoke leaf extract and cholesterol — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/29350470/
+- Artichoke extract and cholesterol — meta-analysis (2018): https://pubmed.ncbi.nlm.nih.gov/28609140/
 
 ## Grape Seed Extract
 
@@ -2847,7 +2851,7 @@ Verdict: Meta-analyses find systolic reductions of a few mmHg. Everything else �
 Pooled randomised trials show reductions of around 6 mmHg systolic, concentrated in younger participants and those with metabolic syndrome. Effects on lipids and inflammatory markers are inconsistent. Proanthocyanidins inhibit platelet aggregation in vitro.
 
 Sources:
-- Grape seed extract and blood pressure — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/21427277/
+- Grape seed extract and blood pressure — meta-analysis (2016): https://pubmed.ncbi.nlm.nih.gov/27537554/
 
 ## Hyaluronic Acid (oral)
 
@@ -2864,7 +2868,7 @@ Verdict: Injected hyaluronic acid clearly does things. Swallowed, it is broken d
 Oral HA is depolymerised by the microbiome and absorbed as smaller fragments, some of which do reach the skin in animal tracing studies. Human trials report improvements in skin hydration and wrinkle depth over 8–12 weeks, with small samples and industry funding the norm. Knee osteoarthritis results are weaker than for injection.
 
 Sources:
-- Oral hyaluronan and skin hydration — randomised trial: https://pubmed.ncbi.nlm.nih.gov/28761304/
+- Oral hyaluronan and skin — 12-week randomised trial (2021): https://pubmed.ncbi.nlm.nih.gov/34203487/
 
 ## Bone Broth Protein
 
