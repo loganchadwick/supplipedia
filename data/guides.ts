@@ -1041,8 +1041,26 @@ export const GUIDES: Guide[] = [
     verdict:
       "Spend money on protein first and fibre second. A plain once-daily multivitamin is a reasonable backup when you are eating little. Skip anything sold as a “GLP-1 support” blend unless its label beats a multivitamin and a tub of protein on dose and price. If you cannot keep food or fluids down, call your prescriber. That is a medication problem, and a supplement will not fix it.",
     evidence: "limited",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
+      {
+        heading: "Chart: match the supplement to the problem",
+        paragraphs: [
+          "Most lists tell everyone to take the same eight products. Start with the problem you have, and skip the rows that do not apply to you.",
+        ],
+        table: {
+          headers: ["What is happening", "What to consider", "What to know first"],
+          rows: [
+            ["You are eating much less protein", "Protein powder, to reach 80 to 120 g a day with food", "Kidney disease needs a personal target"],
+            ["Constipation (11 to 17% on Zepbound, 5% on placebo)", "Psyllium, increased slowly with water", "Severe pain or vomiting needs medical help"],
+            ["Your meals have become very small", "A standard multivitamin, and perhaps vitamin D", "Reasonable, but no trial shows better results"],
+            ["You also take metformin, or eat no animal foods", "Ask for a B12 blood test", "Take B12 if it is low"],
+            ["A blood test shows low iron", "Iron, in the dose your clinician suggests", "Can worsen nausea and constipation"],
+            ["Hair shedding (about 5% on Zepbound, 1% on placebo)", "No supplement is proven", "The label links it to weight loss. Biotin can distort blood tests"],
+            ["You cannot keep food or fluids down", "No supplement", "Call your prescriber"],
+          ],
+        },
+      },
       {
         heading: "What people on these drugs run short of",
         paragraphs: [
@@ -1130,7 +1148,7 @@ export const GUIDES: Guide[] = [
     verdict:
       "If you take one multivitamin and nothing else, you do not need a schedule. If you take separate iron, calcium, or zinc, put them at different meals. Check your labels for the same nutrient appearing in two products, because that is an easy mistake to miss. If you take a prescription, check the medicine before you worry about the vitamins.",
     evidence: "moderate",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "Chart: which supplements to separate",
@@ -1153,6 +1171,22 @@ export const GUIDES: Guide[] = [
             ["Vitamin C + iron", "Fine together", "Vitamin C helps absorption of iron from plants and supplements"],
             ["Vitamin C + B12", "Fine together", "1 g of vitamin C did not reduce B12 absorption"],
             ["Magnesium + zinc", "Fine at normal doses", "Interference was seen at 142 mg of zinc a day"],
+          ],
+        },
+      },
+      {
+        heading: "A simple daily timetable",
+        paragraphs: [
+          "You need this only if you take iron, calcium, and zinc as separate pills. Leave out the rows you do not need.",
+          "This timetable does not cover prescriptions. Levothyroxine, some antibiotics, and bone drugs need their own gaps, which are listed below.",
+        ],
+        table: {
+          headers: ["When", "Take", "Keep away from it"],
+          rows: [
+            ["Breakfast", "Iron, with water or something containing vitamin C", "Calcium, zinc, coffee, and tea"],
+            ["Lunch", "Calcium, up to 500 mg, with vitamin D", "Iron and zinc"],
+            ["Dinner", "Zinc and magnesium", "Iron and calcium"],
+            ["Any meal", "B12, folate, and fish oil", "Nothing in this list"],
           ],
         },
       },
@@ -1334,7 +1368,7 @@ export const GUIDES: Guide[] = [
     verdict:
       "If you are healthy and your creatinine came back slightly high while you were taking creatine, the supplement is a likely reason, but do not assume it. Tell your clinician and get it checked properly. If you have kidney disease, or a condition or medicine that affects your kidneys, ask before you take creatine at all.",
     evidence: "moderate",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "Why the number goes up",
@@ -1346,9 +1380,21 @@ export const GUIDES: Guide[] = [
       {
         heading: "What it can do to your eGFR",
         paragraphs: [
-          "The eGFR on your report is usually calculated from creatinine, your age, and your sex. Here is an example using the standard 2021 equation. A 40-year-old man with a creatinine of 1.0 mg/dL has an eGFR of about 98. Add 0.13 and it reads about 84. His kidneys have not changed.",
+          "The eGFR on your report is usually calculated from creatinine, your age, and your sex. Here is an example using the standard 2021 equation. A 40-year-old man with a creatinine of 1.0 mg/dL has an eGFR of about 98. Add 0.13 and it reads about 84. His kidneys have not changed. The chart does the same sum for other ages.",
           "Large muscles, a recent hard workout, and a big serving of cooked meat can push creatinine up as well. The National Kidney Foundation lists all of these, along with creatine supplements.",
+          "The chart uses the average rise. Yours could be smaller or larger. If your creatinine has gone up by much more than 0.13, do not assume that creatine explains it.",
         ],
+        table: {
+          headers: ["Example", "eGFR without creatine", "eGFR after a 0.13 rise"],
+          rows: [
+            ["Woman, 25, creatinine 0.8", "105", "87"],
+            ["Woman, 40, creatinine 0.8", "95", "80"],
+            ["Woman, 60, creatinine 0.8", "84", "70"],
+            ["Man, 25, creatinine 1.0", "107", "93"],
+            ["Man, 40, creatinine 1.0", "98", "84"],
+            ["Man, 60, creatinine 1.0", "86", "74"],
+          ],
+        },
       },
       {
         heading: "What to ask for",
@@ -1360,7 +1406,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Should you stop creatine before a blood test?",
         paragraphs: [
-          "Ask the person who ordered it. There is no official waiting period. In a 1996 study, muscle creatine was back to its starting level 30 days after people stopped, and they passed extra creatinine in their urine during that time. Stopping the day before is therefore unlikely to give you a clean result.",
+          "Ask the person who ordered it. There is no official waiting period. In a 1996 study, muscle creatine was back to its starting level 30 days after people stopped, and they passed extra creatinine in their urine during that time. Some health sites suggest stopping for two or three days. Based on that study, a few days is unlikely to give you a clean result.",
           "If you do pause, about a month is a sensible length based on that study. If a repeat test is still high after that, creatine is a poor explanation and the result needs a proper look. Do not delay an urgent test to clear creatine from your system.",
         ],
       },
@@ -1518,7 +1564,7 @@ export const GUIDES: Guide[] = [
     verdict:
       "Do not add it on your own. If your medicine is not controlling your anxiety, the better conversation is about the dose or the drug, because those options are far better studied. If your prescriber agrees to a trial of ashwagandha, change nothing else at the same time, and stop it if you notice itching, dark urine, yellow skin, or a new racing heart.",
     evidence: "limited",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "The one trial that tested the combination",
@@ -1533,6 +1579,24 @@ export const GUIDES: Guide[] = [
           "A 2023 review of patient charts looked for problems in people who took herbal “adaptogens” with antidepressants. For ashwagandha, it described severe diarrhoea with sertraline, and nausea, vomiting, muscle pain, and restless legs with escitalopram. It also described muscle and eye pain with paroxetine.",
           "Chart reviews cannot prove what caused a symptom, and they cannot tell you how often it happens. Several of these are also known side effects of the antidepressants on their own. They are a reason to pay attention, and they do not show that the combination is always harmful.",
         ],
+      },
+      {
+        heading: "Chart: what is known for each antidepressant",
+        paragraphs: [
+          "The one trial was too small to tell you about any single drug. “No report” means that we did not find one. It does not mean that the pair is safe.",
+        ],
+        table: {
+          headers: ["Antidepressant", "Tested in a trial?", "Problems reported with ashwagandha"],
+          rows: [
+            ["Lexapro (escitalopram)", "Only as part of the SSRI group", "Nausea, vomiting, stomach and muscle pain, restless legs, severe cough"],
+            ["Zoloft (sertraline)", "Only as part of the SSRI group", "Severe diarrhoea"],
+            ["Paxil (paroxetine)", "Only as part of the SSRI group", "Muscle pain, eye pain, raised eye pressure"],
+            ["Prozac (fluoxetine), Celexa (citalopram)", "Only as part of the SSRI group", "No report in the 2023 review"],
+            ["Effexor (venlafaxine), Cymbalta (duloxetine)", "No trial found", "No report in the 2023 review"],
+            ["Wellbutrin (bupropion)", "No trial found", "No report in the 2023 review"],
+            ["Trazodone, mirtazapine", "No trial found", "No report in the 2023 review, but drowsiness could add up"],
+          ],
+        },
       },
       {
         heading: "Is serotonin syndrome a risk?",
@@ -1604,7 +1668,7 @@ export const GUIDES: Guide[] = [
     verdict:
       "Take it with your largest meal for a week. If that does not work, check the label for iron and zinc, and change the product instead of forcing it down. A multivitamin is optional for most healthy adults, so you do not have to put up with feeling sick.",
     evidence: "moderate",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "Which ingredients cause it",
@@ -1617,6 +1681,21 @@ export const GUIDES: Guide[] = [
             ["Iron", "Ferrous sulfate raised the odds of stomach side effects about 2.3 times over placebo", "Take it with food, or use an iron-free multivitamin if you do not need iron"],
             ["Zinc", "Nausea, cramps, and vomiting were common in a trial of 150 mg a day", "Take it with a meal and stay under 40 mg a day in total"],
             ["Vitamin C", "High doses can cause nausea, cramps, and diarrhoea", "Take a smaller dose. The adult upper limit is 2,000 mg a day"],
+          ],
+        },
+      },
+      {
+        heading: "Is your dose high enough to be the cause?",
+        paragraphs: [
+          "Compare your label with this chart. The adult limit for iron was set at 45 mg because of stomach side effects, and one ordinary iron tablet has more than that. If your iron pill makes you sick, you are not unusually sensitive.",
+          "A basic multivitamin has too little vitamin C to be a likely cause. Look at the iron first.",
+        ],
+        table: {
+          headers: ["Nutrient", "Basic multivitamin", "Common single pill", "Adult daily limit"],
+          rows: [
+            ["Iron", "18 mg, or none", "65 mg (a 325 mg ferrous sulfate tablet)", "45 mg"],
+            ["Zinc", "About 11 mg", "Up to 50 mg", "40 mg"],
+            ["Vitamin C", "About 90 mg", "500 to 1,000 mg", "2,000 mg"],
           ],
         },
       },
@@ -1669,7 +1748,7 @@ export const GUIDES: Guide[] = [
       pubmed("25700159", "Ferrous sulfate and stomach side effects — meta-analysis (2015)", "Odds ratio 2.32 versus placebo; no clear link with dose"),
       pubmed("3547053", "Zinc supplements and reported symptoms — crossover trial (1987)", "150 mg a day; nausea, cramps, and vomiting reported"),
       pubmed("19280488", "Stopping iron-containing prenatal vitamins and nausea (2009)", "63 of 97 women reported improvement; no control group"),
-      ods("Iron", "Iron", "Stomach effects, especially without food; iron content of multivitamins"),
+      ods("Iron", "Iron", "Stomach effects, 45 mg upper limit, and iron content of multivitamins and ferrous sulfate"),
       ods("Zinc", "Zinc", "Nausea and vomiting; 40 mg upper limit"),
       ods("VitaminC", "Vitamin C", "Stomach effects of high doses; 2,000 mg upper limit"),
       {
@@ -1692,7 +1771,7 @@ export const GUIDES: Guide[] = [
     verdict:
       "You can ignore it. If the colour bothers you, choose a multivitamin with a normal amount of riboflavin, about 1.3 mg, instead of a high-dose B-complex.",
     evidence: "strong",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "Where the colour comes from",
@@ -1700,6 +1779,21 @@ export const GUIDES: Guide[] = [
           "Adults need only about 1.1 to 1.3 mg of riboflavin a day. A standard multivitamin contains about that much, and a high-dose [B-complex](/supplements/b-complex) can contain many times more. In a study of healthy adults, the most the body could absorb from a single dose was about 27 mg. Anything above that mostly passes through.",
           "The effect is reliable enough that surgeons have used it. In a trial of 66 women having gynaecological surgery, 400 mg of riboflavin the night before made urine visibly yellower, which helped surgeons see that urine was flowing normally.",
         ],
+      },
+      {
+        heading: "Chart: how much is in your pill?",
+        paragraphs: [
+          "Find riboflavin or vitamin B2 on the label. Your body can absorb only about 27 mg from one dose, so a 100 mg pill should not put much more into your urine than a 50 mg pill. We worked that out from the absorption study. Nobody has compared the colours side by side.",
+        ],
+        table: {
+          headers: ["Product", "Riboflavin", "Most you can absorb", "What to expect"],
+          rows: [
+            ["Basic multivitamin", "About 1.3 mg", "Nearly all of it", "A little brighter, or no change"],
+            ["B-complex 50", "50 mg", "About 27 mg", "Bright yellow"],
+            ["B-complex 100", "100 mg", "About 27 mg", "Bright yellow, probably no brighter"],
+            ["Migraine dose", "400 mg", "About 27 mg", "Bright yellow. Visible to surgeons in a trial"],
+          ],
+        },
       },
       {
         heading: "Are you wasting your money?",
@@ -1959,24 +2053,27 @@ export const GUIDES: Guide[] = [
     verdict:
       "Write down the date you start, what you want to change, and the date you will judge it. Change one thing at a time. If the date passes and you cannot tell, save your money.",
     evidence: "moderate",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "Chart: how long each one takes",
         paragraphs: [
-          "These times come from trials. They show when a change was measured, which may be later than when it started.",
+          "These times come from trials. They show when a change was measured, which may be later than when it started. The last column matters most, because several of these work without you feeling anything.",
         ],
         table: {
-          headers: ["Supplement and goal", "When to expect it", "When to judge it"],
+          headers: ["Supplement and goal", "When to expect it", "When to judge it", "How to tell"],
           rows: [
-            ["Psyllium for constipation", "12 to 72 hours", "4 weeks"],
-            ["Creatine with loading (20 g a day)", "About 6 days to fill muscles", "8 weeks of training"],
-            ["Creatine at 3 g a day", "About 4 weeks to fill muscles", "8 to 12 weeks of training"],
-            ["Iron for anaemia", "Haemoglobin began to rise by about 10 days", "Repeat blood test, on your doctor’s schedule"],
-            ["Iron for fatigue with low ferritin", "Tested at 12 weeks", "12 weeks"],
-            ["Vitamin D blood level", "6 to 8 weeks to settle", "Retest after about 3 months"],
-            ["Ashwagandha for stress or sleep", "Tested at about 8 weeks", "8 weeks"],
-            ["Magnesium for migraine", "Weeks 9 to 12", "12 weeks"],
+            ["Melatonin for falling asleep", "The same night", "1 to 2 weeks", "Time how long you take to fall asleep. The average gain is about 7 minutes"],
+            ["Psyllium for constipation", "12 to 72 hours", "4 weeks", "You will notice"],
+            ["Creatine with loading (20 g a day)", "About 6 days to fill muscles", "8 weeks of training", "Compare your lifts"],
+            ["Creatine at 3 g a day", "About 4 weeks to fill muscles", "8 to 12 weeks of training", "Compare your lifts"],
+            ["Iron for anaemia", "Haemoglobin began to rise by about 10 days", "On your doctor’s schedule", "Blood test"],
+            ["Iron for fatigue with low ferritin", "Tested at 12 weeks", "12 weeks", "Score your tiredness each week"],
+            ["Vitamin D blood level", "6 to 8 weeks to settle", "About 3 months", "Blood test. You may feel nothing"],
+            ["Ashwagandha for stress or sleep", "Tested at about 8 weeks", "8 weeks", "Score your stress each week"],
+            ["Magnesium for migraine", "Weeks 9 to 12", "12 weeks", "Count your migraine days"],
+            ["Collagen for skin", "At least 12 weeks for elasticity", "12 weeks", "Hard to see. Trials used instruments, and wrinkles did not reliably improve"],
+            ["Fish oil for triglycerides", "Tested at 14 weeks", "About 3 months", "Blood test. You will not feel it"],
           ],
         },
       },
@@ -2040,6 +2137,9 @@ export const GUIDES: Guide[] = [
       pubmed("34559859", "Ashwagandha and sleep — meta-analysis (2021)", "Larger effects at 8 weeks or more"),
       pubmed("23439798", "Ashwagandha for stress — 60-day trial (2012)", "Lower stress scores than placebo at day 60"),
       pubmed("31991029", "Ashwagandha-induced liver injury — case series (2020)", "Started 2 to 12 weeks after first use"),
+      pubmed("23691095", "Melatonin for sleep disorders — meta-analysis (2013)", "Fell asleep about 7 minutes faster than with placebo"),
+      pubmed("43047141", "Collagen peptides and skin — meta-analysis (2026)", "Elasticity needed at least 12 weeks; wrinkle results were not reliable"),
+      pubmed("25123060", "Algal oil and fish oil for high triglycerides — trial (2014)", "Triglycerides about 23% lower with 2 g a day of EPA and DHA after 14 weeks"),
       {
         label: "Drugs.com — Metamucil and MiraLAX compared",
         url: "https://drugs.com/medical-answers/metamucil-miralax-compare-3562488",
@@ -2942,13 +3042,13 @@ export const GUIDES: Guide[] = [
     title: "Is colostrum good for adults?",
     metaTitle: "Is colostrum good for adults? What trials show",
     description:
-      "Colostrum may mean fewer cold symptoms for people who train hard. The trials used 10 to 60 g a day, which is far more than most capsules contain.",
+      "Colostrum may mean fewer cold symptoms for people who train hard. Most trials used 10 to 60 g a day, far more than most capsules contain.",
     summary:
       "Bovine colostrum is the first milk a cow makes after giving birth. In people who train hard, it cut days with cold symptoms by about 44 percent across five small trials. It may also make the gut less leaky. There is no good evidence that it helps healthy adults with skin, hair, or weight. Many trials used 10 to 60 g a day, and capsules often contain 1 to 3 g.",
     verdict:
       "It is worth considering if you train hard and often catch colds in winter. For most people it is an expensive milk protein. Do not take it if you are allergic to cow’s milk.",
     evidence: "limited",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "Chart: claims about colostrum",
@@ -2967,14 +3067,25 @@ export const GUIDES: Guide[] = [
       {
         heading: "Will it stop you catching colds?",
         paragraphs: [
-          "A review of five trials followed people who exercised regularly for 8 to 12 weeks. Those taking colostrum had 44 percent fewer days with cold symptoms and 38 percent fewer episodes. Four of the five trials had a moderate or high risk of bias. Nobody has shown the same benefit in people who do not train.",
+          "A review of five trials followed people who exercised regularly for 8 to 12 weeks. Those taking colostrum had 44 percent fewer days with cold symptoms and 38 percent fewer episodes. Four of the five trials had a moderate or high risk of bias. A 2023 trial in students gave a mixed answer outside sport. Medical students, who meet more infections, reported fewer days with symptoms on colostrum. Health science students did not clearly benefit.",
         ],
       },
       {
         heading: "Check the dose before you buy",
         paragraphs: [
-          "This is where most products fall short. Studies have used 10 g, 20 g, 30 g, and even 60 g a day. If a serving is 1 g, you would need at least ten servings to match the lowest of those. Work out the price per 10 g before you compare brands.",
+          "Most studies used far more than a capsule holds. The chart shows how many 1 g servings you would need to copy each one. Work out the price per 10 g before you compare brands.",
+          "One trial is an exception. It used only 0.5 to 1 g a day in students. The symptoms were self-reported and we did not find a repeat of it, so do not count on a low dose yet.",
         ],
+        table: {
+          headers: ["Trial", "Amount a day", "1 g servings a day", "Result"],
+          rows: [
+            ["Students, 107-day trial", "0.5 to 1 g", "1", "Fewer symptom days in medical students only"],
+            ["Adults taking it with plant protein, 12 weeks", "10 g", "10", "Slightly less fat gained in the legs"],
+            ["53 active men, 12 weeks of winter", "20 g", "20", "Fewer days ill"],
+            ["Older adults, 12 weeks", "30 g", "30", "Lower LDL cholesterol"],
+            ["Older adults, 8 weeks", "60 g", "60", "0.4% less body fat"],
+          ],
+        },
       },
       {
         heading: "Safety and sport rules",
@@ -3004,6 +3115,8 @@ export const GUIDES: Guide[] = [
     ],
     citations: [
       pubmed("27462401", "Colostrum and cold symptoms during training — review (2016)", "44% fewer symptom days and 38% fewer episodes"),
+      pubmed("37111143", "Low-dose colostrum in students — trial (2023)", "0.5 to 1 g a day; fewer symptom days among medical students"),
+      pubmed("24200515", "Colostrum in active men — trial (2014)", "20 g a day for 12 weeks; fewer days ill"),
       pubmed("32276466", "Colostrum and immune markers in active people — review (2020)", "Little or no change in antibodies and white cells"),
       pubmed("38361147", "Colostrum and gut permeability — review (2024)", "Small improvement in gut tests"),
       pubmed("42197039", "Colostrum, body fat, and blood lipids — review (2026)", "Small and inconsistent changes"),
@@ -3261,7 +3374,7 @@ export const GUIDES: Guide[] = [
     verdict:
       "Do not start a nightly magnesium gummy for sleep without asking your paediatrician. If you do use one, count the elemental magnesium against the limit for your child’s age, and keep the bottle locked away.",
     evidence: "limited",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "Chart: magnesium by age",
@@ -3276,6 +3389,22 @@ export const GUIDES: Guide[] = [
             ["9 to 13", "240 mg", "350 mg"],
             ["14 to 18, girls", "360 mg", "350 mg"],
             ["14 to 18, boys", "410 mg", "350 mg"],
+          ],
+        },
+      },
+      {
+        heading: "Does your child’s gummy fit under the limit?",
+        paragraphs: [
+          "Find “magnesium” on the Supplement Facts panel and use the amount for the whole serving. Percentages are the share of the daily supplement limit. A product sold for children can still be over the limit for a toddler.",
+          "The limit can look strange, because at ages 4 to 8 it is lower than the total a child needs. The limit counts only supplements and medicines. The total includes food, which does not count toward the limit.",
+        ],
+        table: {
+          headers: ["Magnesium in a serving", "Ages 1 to 3", "Ages 4 to 8", "Ages 9 to 18"],
+          rows: [
+            ["50 mg", "77%", "45%", "14%"],
+            ["85 mg", "Over the limit (131%)", "77%", "24%"],
+            ["100 mg", "Over the limit (154%)", "91%", "29%"],
+            ["150 mg", "Over the limit (231%)", "Over the limit (136%)", "43%"],
           ],
         },
       },
@@ -3500,7 +3629,7 @@ export const GUIDES: Guide[] = [
     verdict:
       "Use either kind in cooking. For a daily capsule, choose Ceylon (Cinnamomum verum or zeylanicum) from a brand that tests for lead. Keep taking your diabetes medicine, and tell your doctor, because your blood sugar could drop.",
     evidence: "limited",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "Chart: the two kinds",
@@ -3526,9 +3655,20 @@ export const GUIDES: Guide[] = [
       {
         heading: "How much coumarin is too much?",
         paragraphs: [
-          "European safety experts set a daily limit of 0.1 mg of coumarin for each kilogram you weigh. That is about 7 mg for a 70 kg (154 lb) adult. Cassia varies a lot, so a teaspoon or a few capsules a day can reach the limit. Some people are more sensitive than others.",
+          "European safety experts set a daily limit of 0.1 mg of coumarin for each kilogram you weigh. That is about 7 mg for a 70 kg (154 lb) adult. Some people are more sensitive than others.",
+          "ConsumerLab measured 8.5 to 15.5 mg of coumarin in a teaspoon (2.5 g) of the cassia brands it tested. The chart turns that into teaspoons for your weight. The limit is for eating it every day, so one large helping is not a reason to panic. Cassia varies a lot, even within one tree, so treat these as rough amounts.",
           "In one report, a 73-year-old woman developed hepatitis about a week after she added cinnamon capsules to her statin. Avoid cassia supplements if you have liver disease or take medicine that can affect your liver.",
         ],
+        table: {
+          headers: ["Body weight", "Coumarin limit a day", "Cassia that reaches it"],
+          rows: [
+            ["15 kg (33 lb) child", "1.5 mg", "About 1/10 to 1/6 teaspoon"],
+            ["25 kg (55 lb) child", "2.5 mg", "About 1/6 to 1/4 teaspoon"],
+            ["50 kg (110 lb)", "5 mg", "About 1/3 to 1/2 teaspoon"],
+            ["70 kg (154 lb)", "7 mg", "About 1/2 to 3/4 teaspoon"],
+            ["90 kg (198 lb)", "9 mg", "About 1/2 to 1 teaspoon"],
+          ],
+        },
       },
       {
         heading: "The lead warning",
@@ -3558,6 +3698,9 @@ export const GUIDES: Guide[] = [
       pubmed("41412108", "Ceylon cinnamon extract in type 2 diabetes — trial (2025)", "Better fasting sugar and A1C over 4 months"),
       pubmed("21929834", "One dose of Ceylon cinnamon — trial (2012)", "No effect on sugar after a glucose drink"),
       pubmed("20024932", "Coumarin risk assessment (2010)", "Daily limit of 0.1 mg per kg of body weight"),
+      pubmed("20853872", "Coumarin in cassia bark (2010)", "Levels vary widely, even within one tree"),
+      pubmed("23627682", "Coumarin in US cinnamon foods and supplements (2013)", "Only traces in Ceylon; substantial amounts in cassia"),
+      { label: "ConsumerLab — Cinnamon and coumarin", url: "https://www.consumerlab.com/answers/cinnamon-coumarin-liver-danger/cinnamon-liver-danger/", supports: "8.5 to 15.5 mg in a teaspoon of cassia" },
       pubmed("25923145", "Hepatitis with cinnamon and a statin — case report (2015)", "One case in a 73-year-old woman"),
       { label: "NCCIH — Cinnamon", url: "https://www.nccih.nih.gov/health/cinnamon", supports: "Effectiveness, coumarin, and pregnancy" },
       { label: "FDA — Ground cinnamon and lead alert", url: "https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead", supports: "List of products with elevated lead, updated 14 December 2026" },
@@ -3576,7 +3719,7 @@ export const GUIDES: Guide[] = [
     verdict:
       "If you already take 3 to 5 g a day for your muscles, a small brain benefit may come with it. We would not take 20 g a day for thinking until larger trials are done.",
     evidence: "limited",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "Chart: doses tested for the brain",
@@ -3585,11 +3728,19 @@ export const GUIDES: Guide[] = [
           headers: ["Who", "Dose", "Result"],
           rows: [
             ["123 healthy adults", "5 g a day for 6 weeks", "Small effect at best"],
+            ["30 healthy young adults", "10 g or 20 g a day for 6 weeks", "No improvement at either dose"],
             ["Older adults, 66 to 76", "Various doses in several trials", "Better memory scores"],
             ["Adults kept awake for 21 hours", "One dose of 0.35 g per kg (about 25 g at 70 kg)", "Faster thinking for several hours"],
             ["20 people with Alzheimer’s disease", "20 g a day for 8 weeks", "Brain creatine up 11%. No placebo group"],
           ],
         },
+      },
+      {
+        heading: "Is 10 or 20 g better than 5 g?",
+        paragraphs: [
+          "Nobody has shown that it is. You will often read that the brain needs 10 to 20 g a day. One trial tested that directly in 30 healthy young adults. They took 10 g, 20 g, or a placebo for six weeks, and neither dose improved memory, attention, or processing speed.",
+          "That trial had only about ten people in each group, so it could miss a small effect. It also says nothing about older adults. But it is a good reason not to pay for four times as much powder.",
+        ],
       },
       {
         heading: "Does it improve memory?",
@@ -3635,6 +3786,7 @@ export const GUIDES: Guide[] = [
     ],
     citations: [
       pubmed("37968687", "Creatine and thinking — trial of 123 adults (2023)", "Small effect at best, more side effects than placebo"),
+      pubmed("37759877", "Creatine at 10 g or 20 g a day and thinking — trial (2023)", "No improvement at either dose in 30 young adults"),
       pubmed("35984306", "Creatine and memory — review (2023)", "Better memory, mainly at ages 66 to 76"),
       pubmed("39070254", "Creatine and thinking in adults — review (2024)", "Memory improved, overall thinking did not"),
       pubmed("38418482", "One dose of creatine during sleep loss — trial (2024)", "Better performance and processing speed"),
@@ -3737,25 +3889,25 @@ export const GUIDES: Guide[] = [
     verdict:
       "Start with glycinate for sleep or a low intake. Try L-threonate only if memory is your main goal, the price does not bother you, and you will stop after two or three months if you notice nothing.",
     evidence: "limited",
-    reviewed: "2026-12-23",
+    reviewed: "2026-12-24",
     sections: [
       {
         heading: "Chart: what the trials found",
-        paragraphs: ["All of these used a placebo, and all tested the branded ingredient or a formula made with it."],
+        paragraphs: ["All of these used a placebo, and all tested the branded ingredient or a formula made with it. All four also had a link to a company with an interest in the result. That does not make them wrong, but we did not find an independent repeat."],
         table: {
-          headers: ["Trial", "Sleep", "Thinking"],
+          headers: ["Trial", "Sleep", "Thinking", "Company link"],
           rows: [
-            ["80 adults with poor sleep, 1 g a day, 3 weeks (2024)", "Better deep and REM scores on a ring", "Better self-rated alertness"],
-            ["Adults unhappy with their sleep, 6 weeks (2025)", "No difference on the ring. One of several questionnaires improved", "Better overall score"],
-            ["109 adults, mixed formula, 30 days (2022)", "Not reported", "Better memory scores"],
-            ["44 adults aged 50 to 70 with weaker thinking, 12 weeks (2016)", "Could not tell. Placebo helped too much", "Better overall score"],
+            ["80 adults with poor sleep, 1 g a day, 3 weeks (2024)", "Better deep and REM scores on a ring", "Better self-rated alertness", "Three authors worked for a supplier"],
+            ["Adults unhappy with their sleep, 6 weeks (2025)", "No difference on the ring. One of several questionnaires improved", "Better overall score", "Paid for by Threotech, which helped design it"],
+            ["109 adults, mixed formula, 30 days (2022)", "Not reported", "Better memory scores", "Paid for by Wuxi Magtein Bioscience"],
+            ["44 adults aged 50 to 70 with weaker thinking, 12 weeks (2016)", "Could not tell. Placebo helped too much", "Better overall score", "Several authors worked for Neurocentria"],
           ],
         },
       },
       {
         heading: "Does it help you sleep?",
         paragraphs: [
-          "The two newest trials disagree. Both used the same sleep-tracking ring. The 2024 trial found better deep and REM sleep scores. The 2025 trial found no difference in sleep on the ring, although resting heart rate fell slightly. The 2024 paper has also had a published correction.",
+          "The two newest trials disagree. Both used the same sleep-tracking ring. The 2024 trial found better deep and REM sleep scores. The 2025 trial found no difference in sleep on the ring, although resting heart rate fell slightly. Both papers have since had a published correction.",
           "If sleep is your goal, compare the options in our [sleep supplement guide](/guides/best-supplements-for-sleep) first.",
         ],
       },
@@ -3769,7 +3921,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Check the elemental magnesium",
         paragraphs: [
-          "A 2,000 mg serving of L-threonate usually contains only about 144 mg of actual magnesium. The rest is threonate. Glycinate gives you more magnesium for less money. The adult limit from supplements is 350 mg a day, so count both if you take two forms.",
+          "A 2,000 mg serving of L-threonate usually contains only about 144 mg of actual magnesium. The rest is threonate. Glycinate gives you more magnesium for less money. One price comparison put 300 mg of actual magnesium at about $0.50 as glycinate and just over $2 as L-threonate. The adult limit from supplements is 350 mg a day, so count both if you take two forms.",
         ],
       },
       {
@@ -3800,6 +3952,7 @@ export const GUIDES: Guide[] = [
       pubmed("41601871", "Magnesium L-threonate, thinking, and sleep — trial (2025)", "Better thinking score, no difference in sleep on the ring"),
       pubmed("36558392", "Magnesium L-threonate formula and memory — trial (2022)", "Better memory scores with a mixed formula in 109 adults"),
       pubmed("26519439", "MMFS-01 in older adults — trial (2016)", "Better thinking score, sleep effect unclear"),
+      { label: "Verified Supplement Data — L-threonate vs glycinate", url: "https://www.verifiedsupplementdata.com/magnesium/threonate-vs-glycinate/", supports: "Price for 300 mg of elemental magnesium" },
       ods("Magnesium", "Magnesium", "350 mg supplement limit and medicine interactions"),
     ],
     relatedSupplements: ["magnesium-glycinate", "l-theanine", "phosphatidylserine", "melatonin"],
