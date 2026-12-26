@@ -1,4 +1,5 @@
-import { logClickEvent, safeLog, type AnalyticsEnv } from "./log.ts";
+import { logClickEvent, logPageHit, safeLog, type AnalyticsEnv } from "./log.ts";
+import { existingVisitorId } from "./visitor.ts";
 
 const EVENT_TYPES = new Set([
   "outbound_click",
@@ -6,6 +7,7 @@ const EVENT_TYPES = new Set([
   "internal_click",
   "engage",
   "custom",
+  "page_view",
 ]);
 
 const MAX_BODY_BYTES = 4096;
@@ -95,13 +97,35 @@ export async function handleEvent(
     return new Response("Bad Request", { status: 400 });
   }
 
+  const visitorId = existingVisitorId(request) ?? asString(body.visitor_id, 80);
+
+  // Moving between pages inside the site loads no new document, so the browser
+  // reports those page views itself.
+  if (eventType === "page_view") {
+    const page = path.split(/[?#]/)[0];
+    ctx.waitUntil(
+      safeLog("page_view_log_failed", () =>
+        logPageHit(
+          env,
+          request,
+          new Response(null, { headers: { "Content-Type": "text/html" } }),
+          visitorId,
+          page,
+        ),
+      ),
+    );
+    return new Response(null, { status: 204 });
+  }
+
   const payload = {
     eventType,
     path,
     targetUrl: asString(body.target_url, 1000),
     targetHost: asString(body.target_host, 255),
     label: asString(body.label, 200),
-    visitorId: asString(body.visitor_id, 80),
+    // Page views are stored under the cookie's ID, which page scripts cannot
+    // read. Using it here lets the dashboard match a click to its visit.
+    visitorId,
     visitId: asString(body.visit_id, 80),
   };
 

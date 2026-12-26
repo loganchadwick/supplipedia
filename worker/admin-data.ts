@@ -70,6 +70,10 @@ export interface VisitRow {
   visitNumber: number;
   clicks: number;
   includesHuman: boolean;
+  referrerSource: string | null;
+  referrerHost: string;
+  utmSource: string | null;
+  utmCampaign: string | null;
 }
 
 export interface SourceRow {
@@ -128,7 +132,7 @@ export interface DashboardData {
 const PACIFIC = "America/Los_Angeles";
 const AI_SOURCES = ["chatgpt", "perplexity", "claude", "gemini", "copilot"] as const;
 
-const FAMILY_LABELS: Record<string, string> = {
+export const FAMILY_LABELS: Record<string, string> = {
   ai_search: "AI search",
   ai_assistant: "AI assistants",
   ai_crawler: "AI crawlers",
@@ -163,7 +167,7 @@ const CLICK_LABELS: Record<string, string> = {
   custom: "Other recorded clicks",
 };
 
-interface HitRow {
+export interface HitRow {
   id?: number;
   created_at: string;
   path: string;
@@ -182,9 +186,11 @@ interface HitRow {
   country: string | null;
   city: string | null;
   traffic_reason: string | null;
+  utm_source?: string | null;
+  utm_campaign?: string | null;
 }
 
-interface ClickEventRow {
+export interface ClickEventRow {
   created_at: string;
   event_type: string;
   path: string;
@@ -196,7 +202,7 @@ interface ClickEventRow {
   visitor_id?: string | null;
 }
 
-const VISIT_GAP_MS = 30 * 60 * 1000;
+export const VISIT_GAP_MS = 30 * 60 * 1000;
 const VISIT_LIST_LIMIT = 120;
 const CLASS_LABELS: Record<string, string> = {
   human: "Human",
@@ -243,7 +249,7 @@ export function parseDay(value: string | null): string | undefined {
   return value;
 }
 
-function pacificParts(date: Date): {
+export function pacificParts(date: Date): {
   year: string;
   month: string;
   day: string;
@@ -280,14 +286,14 @@ export function formatPacific(date: Date): string {
   }).format(date);
 }
 
-function parseUtc(value: string): Date {
+export function parseUtc(value: string): Date {
   if (value.includes("T")) {
     return new Date(value.endsWith("Z") ? value : `${value}Z`);
   }
   return new Date(`${value.replace(" ", "T")}Z`);
 }
 
-function zonedMidnightUtc(day: string): Date {
+export function zonedMidnightUtc(day: string): Date {
   const guess = new Date(`${day}T08:00:00Z`);
   for (let hour = 0; hour < 24; hour++) {
     const candidate = new Date(`${day}T${String(hour).padStart(2, "0")}:00:00Z`);
@@ -303,7 +309,7 @@ function zonedMidnightUtc(day: string): Date {
   return guess;
 }
 
-function addDays(day: string, amount: number): string {
+export function addDays(day: string, amount: number): string {
   const [year, month, date] = day.split("-").map(Number);
   const utc = new Date(Date.UTC(year, month - 1, date + amount));
   return utc.toISOString().slice(0, 10);
@@ -329,7 +335,7 @@ export function rangeBounds(
   };
 }
 
-function sqliteUtc(date: Date): string {
+export function sqliteUtc(date: Date): string {
   return date.toISOString().slice(0, 19).replace("T", " ");
 }
 
@@ -408,9 +414,9 @@ function applyBurstRule(rows: HitRow[]): HitRow[] {
     })),
   );
   if (flagged.size === 0) return rows;
+  const flaggedRows = new Set([...flagged].map((offset) => humanIndexes[offset]));
   return rows.map((row, index) => {
-    const humanOffset = humanIndexes.indexOf(index);
-    if (humanOffset === -1 || !flagged.has(humanOffset)) return row;
+    if (!flaggedRows.has(index)) return row;
     return markBot(row, row.bot_name?.trim() || "Rapid page burst");
   });
 }
@@ -507,13 +513,32 @@ function applyIsolatedVisitRule(rows: HitRow[]): HitRow[] {
       city: rows[index].city,
     })),
   );
+  const flaggedRows = new Set([...flagged].map((offset) => candidateIndexes[offset]));
   return rows.map((row, index) => {
-    const candidateOffset = candidateIndexes.indexOf(index);
-    if (candidateOffset === -1) return row;
-    if (flagged.has(candidateOffset)) return markUnidentified(row);
+    if (!isAudienceCandidate(row)) return row;
+    if (flaggedRows.has(index)) return markUnidentified(row);
     if (row.traffic_class === "unknown") return markPerson(row);
     return row;
   });
+}
+
+/**
+ * Until December 26, 2026 preloaded links were stored as page views, which made
+ * ordinary readers look like rapid bursts. Those rows are no longer loaded, so
+ * the burst rule decides again from the pages that were really opened.
+ */
+function reopenBurst(row: HitRow): HitRow {
+  return row.traffic_reason === "rapid_page_burst" && row.traffic_class === "suspected_bot"
+    ? { ...markPerson(row), traffic_reason: "browser_user_agent" }
+    : row;
+}
+
+/** Every read-time rule, in order. All reports must count hits after this. */
+export function reclassifyHits(rows: HitRow[]): HitRow[] {
+  const read = rows.map(reopenBurst).map(effectiveHit);
+  return applyIsolatedVisitRule(
+    applyInternalCheckRule(applyFanoutRule(applyBurstRule(read))),
+  );
 }
 
 function clickKindLabel(kind: string): string {
@@ -531,40 +556,34 @@ function bump(map: Map<string, number>, key: string, amount = 1): void {
   map.set(key, (map.get(key) || 0) + amount);
 }
 
-async function loadHits(
+export async function loadHits(
   db: D1Database,
   startUtc: string | null,
   endUtc: string,
+  options: { limit?: number; skipConfirmedBots?: boolean } = {},
 ): Promise<HitRow[]> {
-  const sql = startUtc
-    ? `SELECT id, created_at, path, visitor_id, referrer, referrer_source, referrer_host,
+  const sql = `SELECT id, created_at, path, visitor_id, referrer, referrer_source, referrer_host,
               is_ai_referral, traffic_class, is_bot, bot_family, bot_name,
-              user_agent, asn, as_organization, country, city, traffic_reason
+              user_agent, asn, as_organization, country, city, traffic_reason,
+              utm_source, utm_campaign
        FROM page_hits
-       WHERE created_at >= ? AND created_at < ?
+       WHERE ${startUtc ? "created_at >= ? AND " : ""}created_at < ?
          AND path NOT LIKE '/admin%'
          AND path NOT LIKE '/stack-checker%'
          AND status_code = 200
+         AND method <> 'HEAD'
          AND content_type LIKE '%text/html%'
-       ORDER BY created_at, id`
-    : `SELECT id, created_at, path, visitor_id, referrer, referrer_source, referrer_host,
-              is_ai_referral, traffic_class, is_bot, bot_family, bot_name,
-              user_agent, asn, as_organization, country, city, traffic_reason
-       FROM page_hits
-       WHERE created_at < ?
-         AND path NOT LIKE '/admin%'
-         AND path NOT LIKE '/stack-checker%'
-         AND status_code = 200
-         AND content_type LIKE '%text/html%'
-       ORDER BY created_at, id`;
+         ${options.skipConfirmedBots ? "AND traffic_class <> 'confirmed_bot'" : ""}
+       ORDER BY created_at DESC, id DESC
+       ${options.limit ? `LIMIT ${options.limit}` : ""}`;
   const statement = startUtc
     ? db.prepare(sql).bind(startUtc, endUtc)
     : db.prepare(sql).bind(endUtc);
   const result = await statement.all<HitRow>();
-  return result.results ?? [];
+  return (result.results ?? []).reverse();
 }
 
-async function loadClicks(
+export async function loadClicks(
   db: D1Database,
   startUtc: string | null,
   endUtc: string,
@@ -642,7 +661,7 @@ function classLabel(trafficClass: string): string {
   return CLASS_LABELS[trafficClass] || trafficClass;
 }
 
-function buildVisits(hits: HitRow[], clicks: ClickEventRow[]): VisitRow[] {
+export function buildVisits(hits: HitRow[], clicks: ClickEventRow[]): VisitRow[] {
   const ordered = [...hits].sort(
     (a, b) => hitTimeMs(a.created_at) - hitTimeMs(b.created_at) || (a.id || 0) - (b.id || 0),
   );
@@ -726,6 +745,10 @@ function buildVisits(hits: HitRow[], clicks: ClickEventRow[]): VisitRow[] {
         visitNumber,
         clicks: clickCount,
         includesHuman: group.some((hit) => hit.traffic_class === "human"),
+        referrerSource: first.referrer_source,
+        referrerHost: first.referrer_host,
+        utmSource: first.utm_source ?? null,
+        utmCampaign: first.utm_campaign ?? null,
       } satisfies VisitRow;
     });
 
@@ -815,11 +838,7 @@ export async function loadDashboard(
     loadHits(db, bounds.startUtc, bounds.endUtc),
     loadClicks(db, bounds.startUtc, bounds.endUtc),
   ]);
-  const pageHits = applyIsolatedVisitRule(
-    applyInternalCheckRule(
-      applyFanoutRule(applyBurstRule(storedHits.map(effectiveHit))),
-    ),
-  );
+  const pageHits = reclassifyHits(storedHits);
   const allHits = pageHits;
 
   const viewsByDay = new Map<string, number>();

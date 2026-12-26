@@ -37,7 +37,8 @@ export function shouldLogPageHit(
   request: Request,
   response: Response,
 ): boolean {
-  if (request.method !== "GET" && request.method !== "HEAD") return false;
+  // The site's own links send HEAD requests to preload pages nobody has opened.
+  if (request.method !== "GET") return false;
   const url = new URL(request.url);
   if (
     isApiEventPath(url.pathname) ||

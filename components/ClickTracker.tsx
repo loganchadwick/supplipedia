@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect } from "react";
+import { usePathname } from "next/navigation";
+import { useEffect, useRef } from "react";
 
 const VISITOR_KEY = "supplipedia.visitor_id";
 const VISIT_KEY = "supplipedia.visit_id";
@@ -114,6 +115,22 @@ function trackClick(event: MouseEvent): void {
 }
 
 export function ClickTracker() {
+  const pathname = usePathname();
+  const lastPath = useRef(pathname);
+
+  // The server records each full page load. Following a link inside the site
+  // loads no new document, so report those pages from here.
+  useEffect(() => {
+    if (lastPath.current === pathname) return;
+    lastPath.current = pathname;
+    if (privacyOptOut()) return;
+    sendEvent({
+      event_type: "page_view",
+      path: pathname,
+      visitor_id: readId(sessionStorage, VISITOR_KEY),
+    });
+  }, [pathname]);
+
   useEffect(() => {
     if (privacyOptOut()) return;
     const onClick = (event: MouseEvent) => trackClick(event);

@@ -284,12 +284,15 @@ export async function logPageHit(
   request: Request,
   response: Response,
   visitorId: string | null = null,
+  /** The page being viewed, when it is not the address of the request itself. */
+  pagePath?: string,
 ): Promise<void> {
   const url = new URL(request.url);
+  const pathname = pagePath ?? url.pathname;
   const evidence = await classifyLoggedHit(
     env.DB,
     request,
-    url.pathname,
+    pathname,
     visitorId,
   );
   const referral = classifyReferrer(url, request.headers.get("Referer"));
@@ -307,7 +310,7 @@ export async function logPageHit(
   )
     .bind(
       url.hostname,
-      clip(url.pathname, MAX_PATH),
+      clip(pathname, MAX_PATH),
       clip(url.search ? url.search.slice(1) : null, MAX_QUERY),
       request.method,
       response.status,
