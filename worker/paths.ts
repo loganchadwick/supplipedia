@@ -18,6 +18,11 @@ export function isAdminPath(pathname: string): boolean {
 
 export const CHECKER_PATH = "/supplement-interaction-checker";
 
+/** Pages other sites show in a frame. Their readers are not our visitors. */
+export function isEmbedPath(pathname: string): boolean {
+  return pathname.startsWith("/embed/");
+}
+
 /** The checker used to live here, unlisted. Old shared links still arrive. */
 export function isOldCheckerPath(pathname: string): boolean {
   return /^\/stack-checker(?:\.html|\/)?$/.test(pathname);

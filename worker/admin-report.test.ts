@@ -124,6 +124,16 @@ describe("dashboard periods", () => {
 });
 
 describe("dashboard audience", () => {
+  it("leaves out checkers shown on other sites", async () => {
+    const before = (await loadAudience(db, state("traffic=all"))).everyVisit.length;
+    hit("2026-12-26 18:00:00", "/embed/interaction-checker", null, {
+      referrer_source: "other",
+      referrer_host: "health.example",
+    });
+    const after = await loadAudience(db, state("traffic=all"));
+    assert.equal(after.everyVisit.length, before);
+  });
+
   it("counts people, names their sources and matches clicks to visits", async () => {
     const data = await loadAudience(db, state());
     assert.deepEqual(

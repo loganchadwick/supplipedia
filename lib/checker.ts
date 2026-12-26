@@ -2,7 +2,7 @@ import { INTERACTION_RULES } from "../data/interactions.ts";
 import { BY_SLUG, SUPPLEMENTS } from "../data/supplements.ts";
 import type { SlugRule } from "./check-pairs.ts";
 
-export const CHECKER_PATH = "/supplement-interaction-checker";
+export * from "./checker-paths.ts";
 
 /** Editorial date of the pair list. Not a clinical review. */
 export const CHECKER_REVIEWED = "2026-12-23";

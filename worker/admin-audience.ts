@@ -132,7 +132,7 @@ export async function loadAudience(
         .prepare(
           `SELECT COUNT(*) AS requests FROM page_hits
            WHERE created_at >= ? AND created_at < ? AND traffic_class = 'confirmed_bot'
-             AND path NOT LIKE '/admin%' AND status_code = 200 AND method <> 'HEAD'
+             AND path NOT LIKE '/admin%' AND path NOT LIKE '/embed/%' AND status_code = 200 AND method <> 'HEAD'
              AND content_type LIKE '%text/html%'`,
         )
         .bind(start, end),

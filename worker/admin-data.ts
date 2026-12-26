@@ -574,6 +574,7 @@ export async function loadHits(
        WHERE ${startUtc ? "created_at >= ? AND " : ""}created_at < ?
          AND path NOT LIKE '/admin%'
          AND path NOT LIKE '/stack-checker%'
+         AND path NOT LIKE '/embed/%'
          AND status_code = 200
          AND method <> 'HEAD'
          AND content_type LIKE '%text/html%'
