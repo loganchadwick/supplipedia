@@ -5,6 +5,7 @@ import type { AnalyticsEnv } from "./log.ts";
  * wrangler.jsonc). The Worker signs in as a Google service account that can
  * only read this one Search Console property.
  */
+export const SEARCH_CONSOLE_CRON = "30 12 * * *"; // Must match wrangler.jsonc.
 const SITE = "sc-domain:supplipedia.com";
 const API = "https://www.googleapis.com/webmasters/v3/sites";
 const TOKEN_URL = "https://oauth2.googleapis.com/token";

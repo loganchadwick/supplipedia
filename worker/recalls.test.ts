@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { afterEach, beforeEach, describe, it } from "node:test";
 import worker from "./index.ts";
 import type { AnalyticsEnv } from "./log.ts";
+import { SEARCH_CONSOLE_CRON } from "./search-console.ts";
 import {
   fillRecallsPage,
   handleRecallsApi,
@@ -12,7 +13,7 @@ import {
   renderRecalls,
   shortProduct,
 } from "./recalls-page.ts";
-import { parseWarnings, RECALLS_CRON, syncRecalls, type FdaAlert } from "./recalls.ts";
+import { parseWarnings, syncRecalls, type FdaAlert } from "./recalls.ts";
 
 const NOW = new Date("2026-12-26T12:30:00Z");
 const realFetch = globalThis.fetch;
@@ -104,14 +105,14 @@ describe("FDA recall update", () => {
     assert.equal(kv.has("list"), false);
   });
 
-  it("runs only at its own scheduled time", async () => {
+  it("does not run at the Search Console update's time", async () => {
     const run = (cron: string) =>
       worker.scheduled({ cron, scheduledTime: NOW.getTime() } as ScheduledController, env);
-    await assert.rejects(run("30 12 * * *"), /GSC_SERVICE_ACCOUNT/);
+    await assert.rejects(run(SEARCH_CONSOLE_CRON), /GSC_SERVICE_ACCOUNT/);
     assert.equal(kv.size, 0);
-    await run(RECALLS_CRON);
+    await run("45 12 * * *");
     assert.equal(kv.has("list"), true);
-    assert.ok(readFileSync(new URL("../wrangler.jsonc", import.meta.url), "utf8").includes(`"${RECALLS_CRON}"`));
+    assert.ok(readFileSync(new URL("../wrangler.jsonc", import.meta.url), "utf8").includes(`"${SEARCH_CONSOLE_CRON}"`));
   });
 
   it("never credits one company's product to another, and leaves out cosmetics and other sites", () => {

@@ -47,7 +47,7 @@
   "kv_namespaces": [{ "binding": "RECALLS", "id": "0e05e4a161054c6b900a8d5846679cc7" }],
 
   // 12:30 UTC copies Google Search Console results into D1. 12:45 UTC updates
-  // the recalls list (RECALLS_CRON in worker/recalls.ts).
+  // the recalls list.
   "triggers": { "crons": ["30 12 * * *", "45 12 * * *"] },
 
   "observability": {

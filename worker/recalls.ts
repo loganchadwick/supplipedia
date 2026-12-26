@@ -14,8 +14,6 @@ import { renderRecalls } from "./recalls-page.ts";
  * - warnings: products the FDA tested or warned about, usually for hidden drugs
  */
 
-/** Must match the second time in wrangler.jsonc. */
-export const RECALLS_CRON = "45 12 * * *";
 const FDA = "https://www.fda.gov";
 const ANNOUNCEMENTS_URL = `${FDA}/datatables-json/recalls-market-withdrawals.json`;
 const WARNINGS_URL = `${FDA}/consumers/health-fraud-scams/health-fraud-product-database`;

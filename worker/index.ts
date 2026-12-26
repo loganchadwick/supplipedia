@@ -16,8 +16,8 @@ import {
   RECALLS_API_PATH,
   withoutCacheChecks,
 } from "./recalls-page.ts";
-import { RECALLS_CRON, syncRecalls } from "./recalls.ts";
-import { syncSearchConsole } from "./search-console.ts";
+import { syncRecalls } from "./recalls.ts";
+import { SEARCH_CONSOLE_CRON, syncSearchConsole } from "./search-console.ts";
 import {
   assignVisitorId,
   shouldAssignVisitor,
@@ -81,7 +81,7 @@ export default {
   async scheduled(controller: ScheduledController, env: AnalyticsEnv): Promise<void> {
     const now = new Date(controller.scheduledTime);
     // Each update has its own run, so that neither can stop the other.
-    if (controller.cron === RECALLS_CRON) await syncRecalls(env, now);
-    else await syncSearchConsole(env, now);
+    if (controller.cron === SEARCH_CONSOLE_CRON) await syncSearchConsole(env, now);
+    else await syncRecalls(env, now);
   },
 } satisfies ExportedHandler<AnalyticsEnv>;
