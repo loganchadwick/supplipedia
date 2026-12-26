@@ -155,12 +155,24 @@ Sources:
 ## Best supplements for hip, knee, and other joint pain
 
 URL: https://www.supplipedia.com/guides/best-supplements-for-joint-pain
-Last reviewed: 2026-12-16 (editorial, not clinical)
+Last reviewed: 2026-12-26 (editorial, not clinical)
 Evidence: limited
 
-No supplement on this site has strong evidence as a treatment for osteoarthritis pain. The largest independent glucosamine trial found no benefit overall. Curcumin has some pain data, but only in forms that are actually absorbed. Collagen’s positive skin and joint trials are mostly small and industry-funded, and the skin signal disappears in better studies.
+No supplement has convincing evidence for hip pain. Glucosamine and avocado-soybean extract both failed to ease hip arthritis symptoms in long placebo-controlled trials. For knees, curcumin and boswellia have some positive trials, but a 2026 Cochrane review found that curcumin made little to no difference to pain.
 
-Verdict: Do not spend money on glucosamine expecting the large NIH trial to be wrong. A bioavailability-enhanced curcumin is the least-bad trial-backed option for knee pain, with drug-interaction caveats. Collagen is optional and easy to overpay for. None of this replaces exercise, weight loss when relevant, or prescribed care.
+Verdict: Do not spend money on glucosamine expecting the large NIH trial to be wrong. For knee pain, curcumin’s average benefit is too small for most people to notice, and it can interact with medicines. For hip pain, no supplement here is worth buying on the evidence. Collagen is optional and easy to overpay for. None of this replaces exercise, weight loss when relevant, or prescribed care.
+
+### Hip pain and knee pain: what each supplement did
+
+Most joint supplement trials studied knees, so a product that claims to help hips is often borrowing knee results. All of these trials were in people with osteoarthritis. Hip pain from bursitis, a tendon problem or an injury has not been tested this way.
+
+| Supplement | Knee arthritis | Hip arthritis |
+| --- | --- | --- |
+| Glucosamine | No better than placebo overall in the NIH trial of 1,583 people | No better than placebo over two years in 222 people |
+| Chondroitin | No better than placebo overall in the same NIH trial | No hip trial covered here |
+| Curcumin (turmeric) | Pain 0.7 points lower than placebo on a 10-point scale, which is too small to be meaningful | No hip trials in the 2026 Cochrane review |
+| Boswellia | No clear benefit across all 13 trials in a 2024 review, though it did better than placebo in the trials that compared the two | No hip trial covered here |
+| Avocado-soybean extract (ASU) | Small average pain reduction in trials supported by the manufacturer | No difference in symptoms over three years in 399 people |
 
 ### Glucosamine and chondroitin
 
@@ -172,7 +184,7 @@ Manufacturer-funded trials of glucosamine sulfate look better than independent o
 
 ### Curcumin and collagen
 
-Curcumin from ordinary turmeric is barely absorbed. Trials of enhanced formulations have found osteoarthritis pain reductions, in some studies similar to ibuprofen. Piperine raises curcumin absorption and can raise the levels of other drugs. That is a real interaction, not a footnote.
+Curcumin from ordinary turmeric is barely absorbed. Some trials of enhanced formulations found osteoarthritis pain reductions similar to ibuprofen. A 2026 Cochrane review was less positive. Across four placebo-controlled trials in knee osteoarthritis, pain was only 0.7 points lower on a 10-point scale, and the review counted 1.5 points as meaningful. Piperine raises curcumin absorption and can raise the levels of other drugs. That is a real interaction, not a footnote.
 
 Collagen peptides are digested into amino acids and small peptides. Meta-analyses report small skin changes that are concentrated in industry-funded and lower-quality trials; a 2025 analysis found no effect in the independent or high-quality subsets. Joint evidence is weaker than the skin claims. See does collagen work.
 
@@ -184,21 +196,28 @@ A supplement is not a substitute for load management, strength work, or a diagno
 
 ### Frequently asked questions
 
+Q: What is the best supplement for hip pain?
+A: None has convincing evidence. In people with hip osteoarthritis, glucosamine did no better than placebo over two years, and avocado-soybean extract did not improve symptoms over three years. Most other joint supplements were tested mainly on knees.
+
 Q: Does glucosamine work for knee pain?
 A: The largest independent trial, GAIT, found it no better than placebo overall for knee osteoarthritis. A possible signal in more severe pain was exploratory. Industry-funded sulfate trials look more positive.
 
 Q: Is turmeric good for joints?
-A: Plain turmeric powder is barely absorbed, so it is a spice, not a joint treatment. Enhanced curcumin extracts have osteoarthritis pain data. Piperine, used to boost absorption, also boosts the absorption of many drugs.
+A: Plain turmeric powder is barely absorbed, so it is a spice, not a joint treatment. Curcumin extracts have been tested for knee osteoarthritis, and a 2026 Cochrane review found little to no difference in pain compared with placebo. Piperine, used to boost absorption, also boosts the absorption of many drugs.
 
 Q: Does collagen help joint pain?
 A: The joint evidence is weaker than the advertising. Skin trials are small and mostly industry-funded, and a 2025 meta-analysis found no skin benefit in independent or high-quality studies. It is an incomplete protein.
 
 Q: What supplement should I take for arthritis?
-A: None has strong evidence as a treatment. Curcumin, in an absorbed form, has the most relevant pain data among common options, with interaction caveats. Inflammatory arthritis needs medical care, not a shelf product.
+A: None has strong evidence as a treatment. Curcumin has been studied for knee arthritis, but a 2026 Cochrane review found its effect on pain was too small to be meaningful. Inflammatory arthritis needs medical care, not a shelf product.
 
 Sources:
 - GAIT trial (NEJM 2006): https://pubmed.ncbi.nlm.nih.gov/16495392/
 - Glucosamine sulfate for hip osteoarthritis (2008): https://pubmed.ncbi.nlm.nih.gov/18283204/
+- Cochrane — turmeric for osteoarthritis (2026): https://pubmed.ncbi.nlm.nih.gov/43051256/
+- Avocado-soybean extract for hip osteoarthritis — ERADIAS (2014): https://pubmed.ncbi.nlm.nih.gov/23345601/
+- Avocado-soybean extract — meta-analysis (2008): https://pubmed.ncbi.nlm.nih.gov/18042410/
+- Boswellia for knee osteoarthritis — meta-analysis (2024): https://pubmed.ncbi.nlm.nih.gov/39314013/
 - Curcumin for knee osteoarthritis — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27533649/
 - Collagen peptides and skin ageing — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/33742704/
 - Collagen supplements and skin ageing, by funding and quality: https://pubmed.ncbi.nlm.nih.gov/40324552/
@@ -3025,6 +3044,22 @@ Also sold as: Cholecalciferol, Vitamin D
 Evidence: strong
 Usual dose: 1000–4000 IU (4,000 IU is the no-monitoring ceiling)
 
+How much vitamin D3 should you take per day?
+
+The recommended amount is 600 IU (15 mcg) a day for adults up to age 70, and 800 IU (20 mcg) after that. The upper limit for adults is 4,000 IU (100 mcg) a day unless a doctor is checking your blood levels.
+
+| Age | Daily amount | Upper limit |
+| --- | --- | --- |
+| 0–6 months | 400 IU (10 mcg) | 1,000 IU |
+| 7–12 months | 400 IU (10 mcg) | 1,500 IU |
+| 1–3 years | 600 IU (15 mcg) | 2,500 IU |
+| 4–8 years | 600 IU (15 mcg) | 3,000 IU |
+| 9–70 years | 600 IU (15 mcg) | 4,000 IU |
+| 71 and older | 800 IU (20 mcg) | 4,000 IU |
+| Pregnant or breastfeeding | 600 IU (15 mcg) | 4,000 IU |
+
+The amounts are the same for vitamin D2 and D3. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 1,000–4,000 IU supplement dose on this page is for people who run low, not what everyone needs.
+
 The one supplement most people in northern latitudes genuinely run low on.
 
 Verdict: Worth taking if you get little sun, have dark skin, are over 65, or have a measured level below 20 ng/mL. Test first if you can — guessing is how people end up at 10,000 IU for years.
@@ -3046,6 +3081,22 @@ Also sold as: Menaquinone-7, MK-7
 Evidence: moderate
 Usual dose: 90–200 mcg
 
+How much vitamin K2 should you take per day?
+
+There is no official daily amount for vitamin K2. MK-7 supplements usually provide 90 to 200 mcg a day. The US target for all vitamin K is 120 mcg a day for men and 90 mcg for women.
+
+| Age | All vitamin K per day |
+| --- | --- |
+| 0–6 months | 2 mcg |
+| 7–12 months | 2.5 mcg |
+| 1–3 years | 30 mcg |
+| 4–8 years | 55 mcg |
+| 9–13 years | 60 mcg |
+| 14–18 years | 75 mcg |
+| 19 and older | 120 mcg (men), 90 mcg (women) |
+
+These are the US amounts from the NIH fact sheet. They cover K1 and K2 together, and most people’s intake is K1 from green vegetables. No upper limit has been set. Do not take K2 with warfarin unless your prescriber is managing the dose.
+
 Directs calcium into bone rather than arteries — the usual partner to vitamin D.
 
 Verdict: Reasonable alongside vitamin D and calcium, especially past middle age. The bone-fracture evidence is better than the artery evidence. Absolutely not if you take warfarin.
@@ -3065,6 +3116,23 @@ Category: Vitamins
 Also sold as: Cobalamin, Methylcobalamin
 Evidence: strong
 Usual dose: 250–1000 mcg
+
+How much vitamin B12 do you need per day?
+
+Adults need 2.4 mcg of vitamin B12 a day, or 2.6 mcg in pregnancy and 2.8 mcg while breastfeeding. Supplements often contain 500 to 1,000 mcg because the body absorbs only a small share of a large dose.
+
+| Age | Daily amount |
+| --- | --- |
+| 0–6 months | 0.4 mcg |
+| 7–12 months | 0.5 mcg |
+| 1–3 years | 0.9 mcg |
+| 4–8 years | 1.2 mcg |
+| 9–13 years | 1.8 mcg |
+| 14 and older | 2.4 mcg |
+| Pregnant | 2.6 mcg |
+| Breastfeeding | 2.8 mcg |
+
+No upper limit has been set, because high doses have not been shown to cause harm. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 250–1,000 mcg supplement dose on this page is for people who absorb B12 poorly or eat little of it.
 
 Essential, and genuinely deficient in vegans, over-60s, and anyone on long-term metformin or acid blockers.
 
@@ -3138,6 +3206,24 @@ Category: Vitamins
 Also sold as: Retinyl palmitate, Preformed vitamin A
 Evidence: limited
 Usual dose: 0–3000 mcg RAE
+
+How much vitamin A do you need per day?
+
+Men need 900 mcg RAE of vitamin A a day and women need 700 mcg. The upper limit for adults is 3,000 mcg a day of preformed vitamin A (retinol). Going over it in early pregnancy can cause birth defects.
+
+| Age | Daily amount (RAE) | Upper limit (retinol) |
+| --- | --- | --- |
+| 0–6 months | 400 mcg | 600 mcg |
+| 7–12 months | 500 mcg | 600 mcg |
+| 1–3 years | 300 mcg | 600 mcg |
+| 4–8 years | 400 mcg | 900 mcg |
+| 9–13 years | 600 mcg | 1,700 mcg |
+| 14–18 years | 900 mcg (boys), 700 mcg (girls) | 2,800 mcg |
+| 19 and older | 900 mcg (men), 700 mcg (women) | 3,000 mcg |
+| Pregnant, 19 and older | 770 mcg | 3,000 mcg |
+| Breastfeeding, 19 and older | 1,300 mcg | 3,000 mcg |
+
+These are the US amounts from the NIH fact sheet. The daily amount counts food and supplements together. The upper limit covers retinol only, not the beta-carotene in vegetables.
 
 Easy to overdose, especially if you stack a multivitamin with cod liver oil.
 
@@ -3214,6 +3300,24 @@ Also sold as: —
 Evidence: moderate
 Usual dose: 8–50 mg (Elemental zinc. Cold treatment uses 75+ mg as lozenges for under a week)
 
+How much zinc should you take per day?
+
+Men need 11 mg of zinc a day and women need 8 mg. The upper limit for adults is 40 mg a day from food and supplements together. Staying above it for months can cause copper deficiency.
+
+| Age | Daily amount | Upper limit |
+| --- | --- | --- |
+| 0–6 months | 2 mg | 4 mg |
+| 7–12 months | 3 mg | 5 mg |
+| 1–3 years | 3 mg | 7 mg |
+| 4–8 years | 5 mg | 12 mg |
+| 9–13 years | 8 mg | 23 mg |
+| 14–18 years | 11 mg (boys), 9 mg (girls) | 34 mg |
+| 19 and older | 11 mg (men), 8 mg (women) | 40 mg |
+| Pregnant, 19 and older | 11 mg | 40 mg |
+| Breastfeeding, 19 and older | 12 mg | 40 mg |
+
+These are the US amounts from the NIH fact sheet, and they count food and supplements together. Zinc lozenges for a cold go over the limit on purpose, for less than a week. See zinc for colds.
+
 Genuinely shortens colds at lozenge doses. Depletes copper if you take it daily for months.
 
 Verdict: Useful short-term at the first sign of a cold. Not a good daily supplement above about 25 mg unless paired with copper — chronic zinc is the most common cause of acquired copper deficiency.
@@ -3249,6 +3353,23 @@ Category: Minerals
 Also sold as: —
 Evidence: moderate
 Usual dose: 200–1000 mg (Absorption drops sharply above 500 mg per dose)
+
+How much calcium do you need per day?
+
+Most adults need 1,000 mg of calcium a day. Women over 50 and everyone over 70 need 1,200 mg. Food counts toward that total, so a supplement only needs to cover what your diet is missing.
+
+| Age | Daily amount | Upper limit |
+| --- | --- | --- |
+| 0–6 months | 200 mg | 1,000 mg |
+| 7–12 months | 260 mg | 1,500 mg |
+| 1–3 years | 700 mg | 2,500 mg |
+| 4–8 years | 1,000 mg | 2,500 mg |
+| 9–18 years | 1,300 mg | 3,000 mg |
+| 19–50 years | 1,000 mg | 2,500 mg |
+| 51–70 years | 1,000 mg (men), 1,200 mg (women) | 2,000 mg |
+| 71 and older | 1,200 mg | 2,000 mg |
+
+These are the US amounts from the NIH fact sheet, and they count food and supplements together. Adults who are pregnant or breastfeeding need the same amount as other adults their age. Take no more than 500 mg from a supplement at one time, because absorption drops above that.
 
 Better from food. Supplemental calcium blocks other minerals and may not help your arteries.
 
@@ -3448,6 +3569,18 @@ Also sold as: —
 Evidence: moderate
 Usual dose: 0.3–3 mg (Products sold at 5–10 mg are well above the trial-effective dose)
 
+How much melatonin should an adult take?
+
+Most adults should start with 0.5 to 1 mg of melatonin, and the usual range is 0.3 to 3 mg. In a 2024 analysis of 26 trials, the effect on sleep peaked at 4 mg a day, so a 10 mg pill is unlikely to work better.
+
+| Reason | Adult dose | When to take it |
+| --- | --- | --- |
+| Moving your body clock earlier | 0.5–1 mg | Several hours before you currently fall asleep |
+| Falling asleep, short term | 2 mg slow-release (NHS) | 1 to 2 hours before bed |
+| Jet lag | 3 mg, or up to 6 mg if needed (NHS) | At your normal bedtime after you arrive, for up to 5 days |
+
+The two NHS rows are the UK health service’s doses for melatonin medicines, which are prescribed there. This chart is for adults only. For more on timing, see how much melatonin to take.
+
 A circadian signal, not a sedative. Almost everyone takes far too much, far too late.
 
 Verdict: Excellent for jet lag and delayed sleep phase. Mediocre as a general sleeping pill. Use 0.5–1 mg several hours before target bedtime, not 10 mg at lights-out.
@@ -3459,6 +3592,8 @@ Side effects: Doses of 5–10 mg are above the amount that shifts the body clock
 Sources:
 - NCCIH — Melatonin: What You Need To Know: https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know
 - Meta-analysis of melatonin for primary sleep disorders: https://pubmed.ncbi.nlm.nih.gov/23691095/
+- Melatonin dose and timing — dose-response meta-analysis (2024): https://pubmed.ncbi.nlm.nih.gov/38888087/
+- NHS — How and when to take melatonin: https://www.nhs.uk/medicines/melatonin/how-and-when-to-take-melatonin/
 - AASM guideline — pharmacologic treatment of chronic insomnia: https://pubmed.ncbi.nlm.nih.gov/27998379/
 
 ## L-Theanine
@@ -3557,17 +3692,18 @@ Sources:
 URL: https://www.supplipedia.com/supplements/curcumin
 Category: Herbs & botanicals
 Also sold as: Turmeric extract
-Evidence: moderate
+Evidence: limited
 Usual dose: 500–1500 mg (Of a bioavailability-enhanced extract, not raw turmeric powder)
 
 Barely absorbed on its own, which is why every product adds something to fix that.
 
-Verdict: Reasonable evidence for osteoarthritis pain. The absorption problem is real and the enhanced formulations are the only ones worth considering — but piperine also raises the blood levels of your other medications.
+Verdict: Do not expect much for knee arthritis. A 2026 Cochrane review found little to no difference in pain compared with placebo. If you still try it, choose an enhanced formulation, and remember that piperine also raises the blood levels of other medications.
 
-Plain curcumin has oral bioavailability close to nothing, which is why it has been called a 'pan-assay interference compound' and why much of the in-vitro literature does not translate. Trials using enhanced formulations do show pain reduction in knee osteoarthritis comparable to ibuprofen in some head-to-head studies. Piperine increases curcumin absorption roughly twentyfold, and does the same to many drugs.
+Plain curcumin has oral bioavailability close to nothing, which is why it has been called a 'pan-assay interference compound' and why much of the in-vitro literature does not translate. A 2026 Cochrane review of knee osteoarthritis pooled four placebo-controlled trials and found pain only 0.7 points lower on a 10-point scale, less than the 1.5 points it counted as meaningful. Some earlier head-to-head trials found results similar to ibuprofen. Piperine increases curcumin absorption roughly twentyfold, and does the same to many drugs.
 
 Sources:
 - NCCIH — Turmeric: https://www.nccih.nih.gov/health/turmeric
+- Cochrane — turmeric for osteoarthritis (2026): https://pubmed.ncbi.nlm.nih.gov/43051256/
 - Curcumin for knee osteoarthritis — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27533649/
 
 ## Berberine
@@ -3880,6 +4016,24 @@ Also sold as: Nicotinic acid, Vitamin B3
 Evidence: weak
 Usual dose: 16–35 mg (Gram doses are a prescription-strength intervention, not a supplement)
 
+How much niacin do you need per day?
+
+Men need 16 mg of niacin a day and women need 14 mg. The upper limit for adults is 35 mg a day from supplements. A 500 mg niacin pill is far above that and should only be taken under a doctor’s care.
+
+| Age | Daily amount | Upper limit from supplements |
+| --- | --- | --- |
+| 0–6 months | 2 mg | Not set |
+| 7–12 months | 4 mg | Not set |
+| 1–3 years | 6 mg | 10 mg |
+| 4–8 years | 8 mg | 15 mg |
+| 9–13 years | 12 mg | 20 mg |
+| 14–18 years | 16 mg (boys), 14 mg (girls) | 30 mg |
+| 19 and older | 16 mg (men), 14 mg (women) | 35 mg |
+| Pregnant | 18 mg | 30 mg to age 18, then 35 mg |
+| Breastfeeding | 17 mg | 30 mg to age 18, then 35 mg |
+
+These are the US amounts from the NIH fact sheet, in niacin equivalents. The daily amount counts food and supplements together, and most people reach it from food.
+
 Raises HDL impressively and improves no outcome whatsoever. Two large trials settled it.
 
 Verdict: Do not take high-dose niacin for cholesterol. AIM-HIGH and HPS2-THRIVE both found no cardiovascular benefit on top of a statin, and HPS2-THRIVE found real harm. The 35 mg in a B-complex is a different thing and is fine.
@@ -4161,6 +4315,25 @@ Category: Minerals
 Also sold as: —
 Evidence: weak
 Usual dose: 35–200 mcg
+
+How much chromium do you need per day?
+
+The US target is 35 mcg of chromium a day for men up to age 50 and 25 mcg for women, and slightly less after that. Many supplements contain 200 mcg, but the trials do not show a reliable benefit from the extra.
+
+| Age | Daily amount |
+| --- | --- |
+| 0–6 months | 0.2 mcg |
+| 7–12 months | 5.5 mcg |
+| 1–3 years | 11 mcg |
+| 4–8 years | 15 mcg |
+| 9–13 years | 25 mcg (boys), 21 mcg (girls) |
+| 14–18 years | 35 mcg (boys), 24 mcg (girls) |
+| 19–50 years | 35 mcg (men), 25 mcg (women) |
+| 51 and older | 30 mcg (men), 20 mcg (women) |
+| Pregnant, 19 and older | 30 mcg |
+| Breastfeeding, 19 and older | 45 mcg |
+
+These are the US amounts from the NIH fact sheet, and most people reach them from food. No upper limit has been set, but people with kidney or liver disease should be careful with high doses.
 
 Marketed for blood sugar and cravings; the trials conflict and the benefit is unproven.
 

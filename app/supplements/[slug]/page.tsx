@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SUPPLEMENTS, BY_SLUG, CATEGORY_LABELS } from "@/data/supplements";
 import { buyLinks, DISCLOSURE_SHORT } from "@/lib/affiliates";
-import { doseSentence, EVIDENCE_LABEL, supplementFaqs } from "@/lib/faqs";
+import { doseSentence, EVIDENCE_LABEL, supplementFaqs, supplementTitle } from "@/lib/faqs";
 import {
   guidesForSupplement,
   interactionsFor,
@@ -18,6 +18,7 @@ import {
   SHARE_IMAGES,
 } from "@/lib/seo";
 import { CATEGORY_STYLE, CategoryMark } from "@/components/CategoryMark";
+import { DataTable } from "@/components/DataTable";
 import { EvidenceMeter, SEV_STYLE, SeverityBadge } from "@/components/Severity";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
@@ -39,15 +40,15 @@ export async function generateMetadata({
   const { slug } = await params;
   const sup = BY_SLUG[slug];
   if (!sup) return {};
-  const title = `${sup.name}: dose, evidence and verdict`;
-  const description = clip(sup.verdict);
+  const title = supplementTitle(sup);
+  const description = clip(sup.search?.description ?? sup.verdict);
   return {
     title,
     description,
     alternates: { canonical: `/supplements/${sup.slug}` },
     openGraph: {
       title,
-      description: clip(sup.summary, 200),
+      description: clip(sup.search?.description ?? sup.summary, 200),
       url: `/supplements/${sup.slug}`,
       type: "article",
       images: SHARE_IMAGES,
@@ -104,10 +105,11 @@ export default async function SupplementPage({
   );
   const whatIs = sup.longform?.[0];
   const detail = sup.longform && sup.longform.length > 1 ? sup.longform.slice(1) : [];
-  const title = `${sup.name}: dose, evidence and verdict`;
+  const title = supplementTitle(sup);
   const cat = CATEGORY_STYLE[sup.category];
 
   const toc = [
+    ...(sup.daily ? [{ href: "#daily-amount", label: "How much per day" }] : []),
     { href: "#what-is", label: "What it is" },
     { href: "#benefits", label: "Benefits" },
     { href: "#dosage", label: "Dosage" },
@@ -126,7 +128,7 @@ export default async function SupplementPage({
   const jsonLd = referenceGraph({
     path: `/supplements/${sup.slug}`,
     title,
-    description: sup.summary,
+    description: sup.search?.description ?? sup.summary,
     reviewed,
     aboutName: sup.name,
     citations: sup.citations.map((c) => c.url),
@@ -184,7 +186,7 @@ export default async function SupplementPage({
             id="quick-answer"
             className="mt-5 max-w-3xl font-serif text-xl leading-snug sm:text-2xl sm:leading-snug"
           >
-            {sup.summary}
+            {sup.daily?.answer ?? sup.summary}
           </p>
         </div>
       </header>
@@ -199,7 +201,9 @@ export default async function SupplementPage({
               <p className="kicker text-ink-3">At a glance</p>
               <dl className="mt-4 divide-y divide-rule">
                 <div className="pb-4">
-                  <dt className="kicker text-ink-3">Usual dose</dt>
+                  <dt className="kicker text-ink-3">
+                    {sup.daily ? "Usual supplement dose" : "Usual dose"}
+                  </dt>
                   <dd className="mt-1 font-serif text-[1.65rem] font-medium leading-tight tabular-nums tracking-tight text-ink">
                     {doseLabel(sup.dose.low, sup.dose.high, sup.dose.unit)}
                   </dd>
@@ -279,6 +283,16 @@ export default async function SupplementPage({
         <div className="min-w-0 lg:col-start-1 lg:row-start-1">
           <OnThisPage items={toc} />
           <Verdict>{sup.verdict}</Verdict>
+
+          {sup.daily && (
+            <section className="mt-12 border-t border-rule pt-8" id="daily-amount">
+              <h2 className={H2}>{sup.daily.question}</h2>
+              <DataTable {...sup.daily.table} />
+              <div className="prose-entry mt-4">
+                <RichText text={sup.daily.note} />
+              </div>
+            </section>
+          )}
 
           <section className="mt-12 border-t border-rule pt-8" id="what-is">
             <h2 className={H2}>What is {sup.name}?</h2>

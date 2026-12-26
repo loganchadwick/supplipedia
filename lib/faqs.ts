@@ -22,6 +22,10 @@ export function doseSentence(sup: Supplement): string {
   return text;
 }
 
+export function supplementTitle(sup: Supplement): string {
+  return sup.search?.title ?? `${sup.name}: dosage, benefits and evidence`;
+}
+
 /**
  * FAQs are restatements of fields already on the entry, plus any extra
  * questions the entry itself supplies. They do not add new claims.
@@ -47,6 +51,7 @@ export function supplementFaqs(
     "This page does not add a separate adverse-effect list beyond the verdict, the interaction rules, and the cited sources. Check those, and ask a pharmacist if you take prescription medicine.";
 
   const generated: Faq[] = [
+    ...(sup.daily ? [{ question: sup.daily.question, answer: sup.daily.answer }] : []),
     { question: `What is ${sup.name}?`, answer: what },
     {
       question: `What is the usual dose of ${sup.name}?`,
