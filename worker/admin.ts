@@ -18,6 +18,7 @@ import {
   parseTab,
   parseTraffic,
 } from "./admin-data.ts";
+import { parseReportState } from "./admin-state.ts";
 import {
   dashboardPage,
   jsonResponse,
@@ -138,8 +139,7 @@ export async function handleAdmin(
       return new Response("Method Not Allowed", { status: 405 });
     }
     if (!signedIn) return loginPage({ configured });
-    const data = await loadDashboard(env.DB, query);
-    return dashboardPage(data);
+    return dashboardPage(env.DB, parseReportState(url.searchParams));
   }
 
   return new Response("Not Found", {

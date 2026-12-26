@@ -168,13 +168,10 @@ describe("admin dashboard access", () => {
     );
     assert.equal(page.status, 200);
     const html = await page.text();
-    assert.match(html, /Overview/);
-    assert.match(html, /Visitors/);
-    assert.match(html, /Sources/);
-    assert.match(html, /Traffic quality/);
-    assert.match(html, /Link clicks/);
+    for (const tab of ["Overview", "Sources", "Pages", "Journeys", "Left-out traffic"]) {
+      assert.ok(html.includes(`>${tab}</a>`), tab);
+    }
     assert.match(html, /Pacific Time/);
-    assert.match(html, /Primary traffic/);
 
     const summary = await worker.fetch(
       new Request(

@@ -392,6 +392,52 @@ describe("POST /api/event", () => {
     assert.equal(recorded[0].args[15], "visit-1");
   });
 
+  it("stores a click under the same visitor ID as the page views", async () => {
+    const { env, recorded, waits } = mockEnv();
+    const visitorId = "22222222-2222-4222-8222-222222222222";
+    await worker.fetch(
+      new Request("https://www.supplipedia.com/api/event", {
+        method: "POST",
+        headers: { ...humanHeaders, Cookie: `sp_vid=${visitorId}` },
+        body: JSON.stringify({
+          event_type: "outbound_click",
+          path: "/supplements/magnesium",
+          visitor_id: "from-the-page-script",
+        }),
+      }),
+      env,
+      mockCtx(waits),
+    );
+    await flush(waits);
+    assert.equal(recorded[0].args[14], visitorId);
+  });
+
+  it("records a page opened by a link inside the site as a page view", async () => {
+    const { env, recorded, waits } = mockEnv();
+    const visitorId = "22222222-2222-4222-8222-222222222222";
+    await worker.fetch(
+      new Request("https://www.supplipedia.com/api/event", {
+        method: "POST",
+        headers: {
+          ...humanHeaders,
+          Cookie: `sp_vid=${visitorId}`,
+          Referer: "https://www.supplipedia.com/guides",
+        },
+        body: JSON.stringify({ event_type: "page_view", path: "/supplements/zinc?x=1" }),
+      }),
+      env,
+      mockCtx(waits),
+    );
+    await flush(waits);
+    const inserts = recorded.filter((entry) => entry.sql.includes("INSERT"));
+    assert.equal(inserts.length, 1);
+    assert.match(inserts[0].sql, /INSERT INTO page_hits/);
+    assert.equal(inserts[0].args[1], "/supplements/zinc");
+    assert.equal(inserts[0].args[4], 200);
+    assert.equal(inserts[0].args[7], "internal");
+    assert.ok(inserts[0].args.includes(visitorId));
+  });
+
   it("rejects cross-origin posts", async () => {
     const { env, recorded, waits } = mockEnv();
     const response = await worker.fetch(

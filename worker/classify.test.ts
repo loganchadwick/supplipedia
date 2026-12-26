@@ -354,7 +354,8 @@ describe("page hit filters", () => {
           headers: { "content-type": "text/html; charset=utf-8" },
         }),
       ),
-      true,
+      false,
+      "a HEAD request is a link being preloaded, not a page being read",
     );
   });
 

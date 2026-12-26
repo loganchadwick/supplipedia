@@ -44,10 +44,14 @@ That matters for portability: the site will run on any static host. It is
 currently on Vercel, and `wrangler.jsonc` deploys the same build to
 Cloudflare Workers static assets with no Next.js adapter. The Worker logs
 HTML pages plus `/llms.txt`, `/llms-full.txt`, `/sitemap.xml` and
-`/robots.txt`, and accepts `POST /api/event` from the click tracker.
+`/robots.txt`, and accepts `POST /api/event` from the click tracker, which
+also reports page views for links followed inside the site.
 The same Worker serves a private owner dashboard at `/admin`. That path
 is password-protected with the Cloudflare secret `ADMIN_PASSWORD`, marked
 noindex, and disallowed in robots.txt. It is not linked from the site.
+It has the same layout as the Deployment Playbook dashboard: Overview,
+Sources, Pages, Journeys and Left-out traffic (`worker/admin-ui.ts`, with
+the counting in `worker/admin-audience.ts`).
 The dashboard keeps every page-hit row, including visitor ID, bot status,
 referrer, and time on each page. It does not roll visits up into daily
 tallies only.
@@ -63,6 +67,11 @@ npm run preview    # serve out/ locally
 npm test           # classifier and Worker request handling
 npm run deploy:cf  # build, then wrangler deploy to Cloudflare
 ```
+
+Google search terms on the dashboard come from Search Console. Apply
+`migrations/0003_search_console.sql` once, then run `./scripts/gsc-sync.sh`
+whenever you want newer results. It uses the same Google login and Python
+environment as the Deployment Playbook sync.
 
 Set the dashboard password once per Worker, without committing it:
 
