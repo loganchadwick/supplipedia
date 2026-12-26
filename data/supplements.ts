@@ -57,7 +57,7 @@ export const SUPPLEMENTS: Supplement[] = [
         ],
       },
       note:
-        "The amounts are the same for vitamin D2 and D3. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 1,000–4,000 IU range further down this page is what supplements usually provide for people who run low, not what everyone needs.",
+        "The amounts are the same for vitamin D2 and D3. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 1,000–4,000 IU supplement dose on this page is for people who run low, not what everyone needs.",
     },
     dose: { low: 1000, high: 4000, unit: "IU", typical: 2000, note: "4,000 IU is the no-monitoring ceiling" },
     timing: "with-meal",
@@ -180,7 +180,7 @@ export const SUPPLEMENTS: Supplement[] = [
         ],
       },
       note:
-        "No upper limit has been set, because high doses have not been shown to cause harm. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 250–1,000 mcg range further down this page is a supplement dose for people who absorb B12 poorly or eat little of it.",
+        "No upper limit has been set, because high doses have not been shown to cause harm. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 250–1,000 mcg supplement dose on this page is for people who absorb B12 poorly or eat little of it.",
     },
     dose: { low: 250, high: 1000, unit: "mcg", typical: 500 },
     timing: "morning",

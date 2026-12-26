@@ -201,7 +201,9 @@ export default async function SupplementPage({
               <p className="kicker text-ink-3">At a glance</p>
               <dl className="mt-4 divide-y divide-rule">
                 <div className="pb-4">
-                  <dt className="kicker text-ink-3">Usual dose</dt>
+                  <dt className="kicker text-ink-3">
+                    {sup.daily ? "Usual supplement dose" : "Usual dose"}
+                  </dt>
                   <dd className="mt-1 font-serif text-[1.65rem] font-medium leading-tight tabular-nums tracking-tight text-ink">
                     {doseLabel(sup.dose.low, sup.dose.high, sup.dose.unit)}
                   </dd>

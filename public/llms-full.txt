@@ -3058,7 +3058,7 @@ The recommended amount is 600 IU (15 mcg) a day for adults up to age 70, and 800
 | 71 and older | 800 IU (20 mcg) | 4,000 IU |
 | Pregnant or breastfeeding | 600 IU (15 mcg) | 4,000 IU |
 
-The amounts are the same for vitamin D2 and D3. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 1,000–4,000 IU range further down this page is what supplements usually provide for people who run low, not what everyone needs.
+The amounts are the same for vitamin D2 and D3. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 1,000–4,000 IU supplement dose on this page is for people who run low, not what everyone needs.
 
 The one supplement most people in northern latitudes genuinely run low on.
 
@@ -3132,7 +3132,7 @@ Adults need 2.4 mcg of vitamin B12 a day, or 2.6 mcg in pregnancy and 2.8 mcg wh
 | Pregnant | 2.6 mcg |
 | Breastfeeding | 2.8 mcg |
 
-No upper limit has been set, because high doses have not been shown to cause harm. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 250–1,000 mcg range further down this page is a supplement dose for people who absorb B12 poorly or eat little of it.
+No upper limit has been set, because high doses have not been shown to cause harm. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 250–1,000 mcg supplement dose on this page is for people who absorb B12 poorly or eat little of it.
 
 Essential, and genuinely deficient in vegans, over-60s, and anyone on long-term metformin or acid blockers.
 
