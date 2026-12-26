@@ -10,6 +10,7 @@ import {
   type VisitRow,
 } from "./admin-data.ts";
 import { parseHitTime } from "./burst.ts";
+import { CALCULATOR_USE } from "./calculator.ts";
 import { ISOLATED_REASON } from "./isolated.ts";
 import { CHECKER_PATH } from "./paths.ts";
 import { previousBounds, reportBounds, type ReportState } from "./admin-state.ts";
@@ -35,6 +36,8 @@ export interface Visit extends VisitRow {
   device: Device;
   returning: boolean;
   clickList: ClickEventRow[];
+  /** The last answer the calculator gave on each page, so one use per page. */
+  calculatorUses: Map<string, ClickEventRow>;
 }
 
 export interface Click extends ClickEventRow {
@@ -164,6 +167,7 @@ export async function loadAudience(
       returning:
         visit.visitNumber > 1 || (visit.visitorId !== null && known.has(visit.visitorId)),
       clickList: [],
+      calculatorUses: new Map(),
     };
   });
 
@@ -182,6 +186,11 @@ export async function loadAudience(
           at >= parseHitTime(candidate.enteredAt) &&
           at <= parseHitTime(candidate.lastAt) + VISIT_GAP_MS,
       );
+    if (row.event_type === CALCULATOR_USE) {
+      const last = visit?.calculatorUses.get(row.path);
+      if (!last || row.created_at >= last.created_at) visit?.calculatorUses.set(row.path, row);
+      continue;
+    }
     if (!counts(state, visit?.trafficClass ?? row.traffic_class)) continue;
     visit?.clickList.push(row);
     clicks.push({ ...row, visit: visit ?? null });
@@ -329,6 +338,7 @@ export function median(values: number[]): number | null {
 
 export const movedOn = (visit: Visit) => visit.steps.length > 1;
 export const openedChecker = (visit: Visit) => visit.steps.includes(CHECKER_PATH);
+export const usedCalculator = (visit: Visit) => visit.calculatorUses.size > 0;
 export const readEntry = (visit: Visit) =>
   visit.steps.some((path) => /^\/(?:supplements|guides|reviews)\/./.test(path));
 export const leavesSite = (click: ClickEventRow) =>

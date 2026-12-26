@@ -14,6 +14,7 @@ import {
   readEntry,
   reasonText,
   transitions,
+  usedCalculator,
   type AiRead,
   type Audience,
   type Bar,
@@ -37,6 +38,7 @@ import {
 } from "./admin-state.ts";
 import { ADMIN_STYLES } from "./admin-styles.ts";
 import { parseHitTime } from "./burst.ts";
+import { CALCULATOR_RESULTS } from "./calculator.ts";
 import { CHECKER_PATH } from "./paths.ts";
 
 const SITE = "https://www.supplipedia.com";
@@ -393,6 +395,9 @@ const PLACED_LABEL = /^(nav|footer|home):(.+)$/;
 const clickTarget = (click: Pick<Click, "label" | "target_host" | "target_url">) =>
   click.label?.replace(PLACED_LABEL, "$2") || click.target_host || click.target_url || "Link not recorded";
 
+const calculatorResult = (use: Pick<Click, "label">) =>
+  (CALCULATOR_RESULTS[use.label || ""] || "Answer not recorded").toLowerCase();
+
 /** One expandable row per visit, newest first, with every page behind it. */
 function visitList(visits: Visit[], limit: number): string {
   if (!visits.length) return `<p class="empty">No visits in this period.</p>`;
@@ -418,6 +423,13 @@ function visitRow(visit: Visit): string {
       detail: click.target_host || "",
       path: click.path,
     })),
+    ...[...visit.calculatorUses.values()].map((use) => ({
+      at: use.created_at,
+      kind: "click",
+      what: `Used the calculator: ${calculatorResult(use)}`,
+      detail: "",
+      path: use.path,
+    })),
   ].sort((a, b) => a.at.localeCompare(b.at));
   const hidden = visit.steps.length - 6;
   const shown = (
@@ -436,7 +448,7 @@ function visitRow(visit: Visit): string {
   const times = (count: number) => (count > 1 ? ` ×${count}` : "");
   const marks = `${shopping ? `<span class="mark mark-shop">Shopping link${times(shopping)}</span>` : ""}${
     outbound ? `<span class="mark mark-out">Clicked a link${times(outbound)}</span>` : ""
-  }`;
+  }${usedCalculator(visit) ? `<span class="mark mark-out">Used the calculator${times(visit.calculatorUses.size)}</span>` : ""}`;
   const facts: Array<[string, string]> = [
     ["Started", when(visit.enteredAt)],
     ["Landed on", visit.entryPage],
@@ -619,6 +631,7 @@ async function overview(db: D1Database, state: ReportState): Promise<Report> {
     tile("From AI assistants", (visit) => visit.group === "ai"),
     tile("Opened a second page", movedOn),
     tile("Opened the checker", openedChecker),
+    tile("Used a calculator", usedCalculator),
     [
       "Clicks to other sites",
       left.length,
@@ -920,6 +933,37 @@ function linkPlace(click: Click): Bar {
   return { label, note: `${place}, from ${pageName(click.path)}`, count: 1 };
 }
 
+/** Who typed an amount, and the answer they saw. The amounts are never stored. */
+function calculatorSection(visits: Visit[]): string {
+  const uses = visits.flatMap((visit) => [...visit.calculatorUses.values()]);
+  const pages = [...groupBy(uses, (use) => use.path)]
+    .map(([path, group]) => ({
+      path,
+      group,
+      opened: visits.filter((visit) => visit.steps.includes(path)).length,
+    }))
+    .sort((a, b) => b.group.length - a.group.length || a.path.localeCompare(b.path));
+  return `<section><h2>Calculator use</h2>
+      <p>Each visit counts once per supplement, with the last answer it saw. The amounts people type are never stored.</p>${
+        uses.length
+          ? table<(typeof pages)[number]>(
+              [
+                { heading: "Supplement", value: (row) => pageName(row.path) },
+                { heading: "Opened the page", value: (row) => row.opened },
+                { heading: "Used the calculator", value: (row) => row.group.length },
+                ...Object.entries(CALCULATOR_RESULTS).map(([result, heading]) => ({
+                  heading,
+                  value: (row: (typeof pages)[number]) =>
+                    row.group.filter((use) => use.label === result).length,
+                })),
+              ],
+              pages,
+              "Calculator use",
+            )
+          : `<p class="empty">Nobody used a calculator in this period.</p>`
+      }</section>`;
+}
+
 async function journeys(db: D1Database, state: ReportState): Promise<Report> {
   const data = await loadAudience(db, state);
   const { visits, clicks } = data.now;
@@ -932,6 +976,7 @@ async function journeys(db: D1Database, state: ReportState): Promise<Report> {
     ["Read a supplement or guide", "Opened at least one of those pages", count(readEntry)],
     ["Opened a second page", "Went on to another page", count(movedOn)],
     ["Opened the checker", "Reached the interaction checker", count(openedChecker)],
+    ["Used a calculator", "Typed an amount on a supplement page", count(usedCalculator)],
     ["Clicked to another site", `Followed a source or shopping link. ${plural(left.length, "click")} in all`, count(clickedOut)],
   ];
   const moves = transitions(visits)
@@ -975,6 +1020,7 @@ async function journeys(db: D1Database, state: ReportState): Promise<Report> {
       <section><h2>Where visits end</h2><p>The last page opened.</p>${bars(ends)}</section></div>
       <div class="columns"><section><h2>Links people click</h2><p>Menu, footer and homepage links, and links to other sites.</p>${bars(links, "No link clicks recorded in this period.")}</section>
       <section><h2>Supplements people look up</h2><p>Visits that opened each supplement’s page.</p>${bars(looked, "No supplement pages opened in this period.")}</section></div>
+      ${calculatorSection(visits)}
       <section><h2>Who clicked to another site</h2>${
         left.length
           ? `<p>One row per click, newest first.</p>${table<Click>(

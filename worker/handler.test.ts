@@ -412,6 +412,37 @@ describe("POST /api/event", () => {
     assert.equal(recorded[0].args[14], visitorId);
   });
 
+  it("stores the calculator's answer and never the amount typed", async () => {
+    const { env, recorded, waits } = mockEnv();
+    const send = (body: object) =>
+      worker.fetch(
+        new Request("https://www.supplipedia.com/api/event", {
+          method: "POST",
+          headers: humanHeaders,
+          body: JSON.stringify({
+            event_type: "calculator_use",
+            path: "/supplements/zinc",
+            label: "over",
+            visitor_id: "visitor-1",
+            ...body,
+          }),
+        }),
+        env,
+        mockCtx(waits),
+      );
+    const extras = { target_url: "https://x.example/98765", target_host: "98765", amount: "98765" };
+    assert.equal((await send(extras)).status, 204);
+    assert.equal((await send({ label: "98765 mg" })).status, 400);
+    assert.equal((await send({ label: "constructor" })).status, 400);
+    assert.equal((await send({ path: "/supplements/zinc?amount=98765" })).status, 400);
+    await flush(waits);
+    assert.equal(recorded.length, 1);
+    assert.equal(recorded[0].args[0], "calculator_use");
+    assert.equal(recorded[0].args[1], "/supplements/zinc");
+    assert.equal(recorded[0].args[4], "over");
+    assert.doesNotMatch(JSON.stringify(recorded), /98765/);
+  });
+
   it("records a page opened by a link inside the site as a page view", async () => {
     const { env, recorded, waits } = mockEnv();
     const visitorId = "22222222-2222-4222-8222-222222222222";

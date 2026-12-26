@@ -45,7 +45,9 @@ currently on Vercel, and `wrangler.jsonc` deploys the same build to
 Cloudflare Workers static assets with no Next.js adapter. The Worker logs
 HTML pages plus `/llms.txt`, `/llms-full.txt`, `/sitemap.xml` and
 `/robots.txt`, and accepts `POST /api/event` from the click tracker, which
-also reports page views for links followed inside the site.
+also reports page views for links followed inside the site. The calculator
+on supplement pages reports that it was used and which answer it gave, and
+never the amount typed.
 The same Worker serves a private owner dashboard at `/admin`. That path
 is password-protected with the Cloudflare secret `ADMIN_PASSWORD`, marked
 noindex, and disallowed in robots.txt. It is not linked from the site.

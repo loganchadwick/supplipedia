@@ -37,7 +37,7 @@ label{display:grid;gap:4px;color:var(--muted);font-size:14px}
 input,select,button{font:inherit}
 input,select{min-height:42px;max-width:100%;padding:6px 9px;color:var(--ink);background:var(--surface);border:1px solid var(--muted)}
 button{min-height:42px;padding:6px 14px;color:var(--paper);background:var(--green);border:1px solid var(--green);cursor:pointer;font-weight:650}
-.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 20px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:0}
+.tiles{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0 20px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:0}
 .tiles div{padding:14px 0 16px}
 .tiles dt{font-weight:600;line-height:1.25}
 .tiles dd{margin:4px 0 0;font-size:48px;line-height:1.05;font-weight:800;letter-spacing:-.03em;color:var(--green);font-variant-numeric:tabular-nums}
@@ -124,7 +124,7 @@ code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted
 .login h1{font-size:32px}
 .login form{display:grid;gap:12px;margin-top:20px}
 .error{color:var(--signal);font-weight:650}
-@media (max-width:1200px){.tiles dt{min-height:2.5em}}
+@media (max-width:1500px){.tiles dt{min-height:2.5em}}
 @media (max-width:960px){
   .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
   .columns{grid-template-columns:minmax(0,1fr)}

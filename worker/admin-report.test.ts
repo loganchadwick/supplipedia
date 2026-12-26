@@ -271,3 +271,42 @@ describe("dashboard pages", () => {
     assert.equal(pageName("/bad%5"), "Bad%5");
   });
 });
+
+describe("calculator use", () => {
+  const use = (at: string, visitor: string, path: string, label: string) =>
+    insert("click_events", {
+      created_at: at,
+      event_type: "calculator_use",
+      path,
+      label,
+      traffic_class: "human",
+      visitor_id: visitor,
+    });
+
+  it("counts one use per visit and page, with the last answer", async () => {
+    use("2026-12-26 16:01:00", "bob", "/supplements/coq10", "over");
+    use("2026-12-26 16:00:30", "bob", "/supplements/coq10", "low");
+    const { now } = await loadAudience(db, state());
+    const bob = now.visits.find((visit) => visit.visitorId === "bob");
+    assert.deepEqual([...bob!.calculatorUses.values()].map((row) => row.label), ["over"]);
+    assert.equal(now.clicks.length, 1, "a calculator use is not a link click");
+
+    assert.match(await page(), /Used a calculator<\/dt><dd>1</);
+    const journeys = await page("tab=journeys");
+    assert.match(journeys, /Used the calculator: too much/);
+    assert.doesNotMatch(journeys, /Used the calculator: not enough/);
+  });
+
+  it("leaves out bots, the owner and browsers with no visit", async () => {
+    insert("owner_browsers", { visitor_id: "cat" });
+    hit("2026-12-26 15:00:00", "/supplements/zinc", "bot", {
+      traffic_class: "suspected_bot",
+      is_bot: 1,
+    });
+    for (const visitor of ["cat", "bot", "nobody"]) {
+      use("2026-12-26 15:00:10", visitor, "/supplements/zinc", "fine");
+    }
+    assert.match(await page(), /Used a calculator<\/dt><dd>0</);
+    assert.match(await page("tab=journeys"), /Nobody used a calculator in this period/);
+  });
+});

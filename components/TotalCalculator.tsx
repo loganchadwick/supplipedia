@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { SEV_STYLE } from "@/components/Severity";
 import {
   formatAmount,
@@ -11,6 +11,7 @@ import {
   type TotalRow,
   type TotalTone,
 } from "@/lib/daily-total";
+import { privacyOptOut, sendEvent, visitId, visitorId } from "@/lib/track";
 import type { Severity } from "@/lib/types";
 
 const TONE: Record<TotalTone, Severity> = {
@@ -19,6 +20,38 @@ const TONE: Record<TotalTone, Severity> = {
   close: "caution",
   over: "avoid",
 };
+
+/** How long the amount must stay the same before the answer counts as final. */
+const SETTLE_MS = 1500;
+
+/**
+ * Reports that the calculator was used and which answer it gave. The amount is
+ * personal health information, so it must never be sent.
+ */
+function useReportAnswer(slug: string, total: number, tone: TotalTone | null) {
+  const reported = useRef<TotalTone | null>(null);
+  useEffect(() => {
+    if (!tone || tone === reported.current || privacyOptOut()) return;
+    const report = () => {
+      if (reported.current === tone) return;
+      reported.current = tone;
+      sendEvent({
+        event_type: "calculator_use",
+        path: `/supplements/${slug}`,
+        label: tone,
+        visitor_id: visitorId(),
+        visit_id: visitId(),
+      });
+    };
+    const timer = setTimeout(report, SETTLE_MS);
+    window.addEventListener("pagehide", report);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("pagehide", report);
+    };
+    // The total restarts the wait each time the amount changes.
+  }, [slug, total, tone]);
+}
 
 export function TotalCalculator({ slug }: { slug: string }) {
   const calc = TOTAL_CALCULATORS[slug];
@@ -31,6 +64,7 @@ export function TotalCalculator({ slug }: { slug: string }) {
   const invalid = rows.some((r) => r.amount.trim() && parseAmount(r.amount) === null);
   const total = totalPerDay(calc, rows);
   const result = total > 0 && !invalid ? judgeTotal(calc, total) : null;
+  useReportAnswer(slug, total, result?.tone ?? null);
   const style = result && SEV_STYLE[TONE[result.tone]];
 
   return (
