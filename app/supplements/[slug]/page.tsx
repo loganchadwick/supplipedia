@@ -114,7 +114,7 @@ export default async function SupplementPage({
   const calculator = TOTAL_CALCULATORS[slug];
 
   const toc = [
-    ...(calculator ? [{ href: "#calculator", label: "Add up yours" }] : []),
+    ...(calculator ? [{ href: "#calculator", label: "Calculator" }] : []),
     ...(sup.daily ? [{ href: "#daily-amount", label: "How much per day" }] : []),
     { href: "#what-is", label: "What it is" },
     { href: "#benefits", label: "Benefits" },
@@ -292,11 +292,7 @@ export default async function SupplementPage({
 
           {calculator && (
             <section className="mt-12 border-t border-rule pt-8" id="calculator">
-              <h2 className={H2}>{calculator.heading}</h2>
-              <p className="mt-2 leading-relaxed text-ink-2">
-                Add every product you take that contains {calculator.nutrient},
-                and see what it comes to per day.
-              </p>
+              <h2 className={H2}>Are you taking too much?</h2>
               <TotalCalculator slug={slug} />
             </section>
           )}
