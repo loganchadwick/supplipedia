@@ -1,4 +1,5 @@
 import { GUIDES } from "@/data/guides";
+import { REVIEWS } from "@/data/reviews";
 import { SUPPLEMENTS, BY_SLUG } from "@/data/supplements";
 import {
   MEDICATION_RULES,
@@ -118,4 +119,9 @@ export function linkedSupplements(slug: string, limit = 4): Supplement[] {
 /** Guides that name this supplement. Public pages only. */
 export function guidesForSupplement(slug: string) {
   return GUIDES.filter((g) => g.relatedSupplements.includes(slug));
+}
+
+/** Brand reviews that name this supplement. */
+export function reviewsForSupplement(slug: string) {
+  return REVIEWS.filter((r) => r.relatedSupplements.includes(slug));
 }

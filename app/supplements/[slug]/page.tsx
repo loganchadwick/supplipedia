@@ -9,6 +9,7 @@ import {
   interactionsFor,
   linkedSupplements,
   medicationsFor,
+  reviewsForSupplement,
 } from "@/lib/related";
 import {
   clip,
@@ -98,6 +99,7 @@ export default async function SupplementPage({
   const medications = medicationsFor(slug);
   const siblings = linkedSupplements(slug);
   const guides = guidesForSupplement(slug);
+  const reviews = reviewsForSupplement(slug);
   const links = buyLinks(sup.name, sup.buyKeys);
   const reviewed = sup.reviewed ?? EDITORIAL_DATE;
   const faqs = supplementFaqs(
@@ -511,7 +513,7 @@ export default async function SupplementPage({
             </section>
           )}
 
-          {(guides.length > 0 || siblings.length > 0) && (
+          {(guides.length > 0 || reviews.length > 0 || siblings.length > 0) && (
             <section className="mt-12 border-t border-rule pt-8" id="related">
               <h2 className={H2}>Related reading</h2>
               <ul className="mt-4 border-t border-rule">
@@ -525,6 +527,19 @@ export default async function SupplementPage({
                     </Link>
                     <span className="mt-1 block text-sm leading-relaxed text-ink-3">
                       {g.summary}
+                    </span>
+                  </li>
+                ))}
+                {reviews.map((r) => (
+                  <li key={r.slug} className="border-b border-rule py-4">
+                    <Link
+                      href={`/reviews/${r.slug}`}
+                      className="font-serif text-lg font-medium text-ink underline decoration-rule underline-offset-[3px] hover:text-accent hover:decoration-accent"
+                    >
+                      {r.title}
+                    </Link>
+                    <span className="mt-1 block text-sm leading-relaxed text-ink-3">
+                      {r.summary}
                     </span>
                   </li>
                 ))}

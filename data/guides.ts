@@ -265,6 +265,7 @@ export const GUIDES: Guide[] = [
         heading: "Omega-3, and what this is not",
         paragraphs: [
           "The NIH fact sheet on omega-3s says some trials in rheumatoid arthritis found that supplements used with standard treatment may reduce the need for pain medication. It also says it is unclear whether they reduce joint pain, swelling or stiffness. Rheumatoid arthritis is not osteoarthritis. [Fish oil](/supplements/fish-oil)’s reliable effect is triglyceride lowering.",
+          "Wondering about a product you saw advertised? We checked [Omega XL](/reviews/omega-xl), [Relief Factor](/reviews/relief-factor) and [Provitalize](/reviews/provitalize) against the published trials.",
           "A supplement is not a substitute for load management, strength work, or a diagnosis. Knee pain has several causes. Anyone on warfarin, with inflammatory arthritis, or heading for surgery should talk to a clinician before adding glucosamine, high-dose omega-3, or a curcumin product that contains piperine.",
         ],
       },

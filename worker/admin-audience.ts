@@ -330,7 +330,7 @@ export function median(values: number[]): number | null {
 export const movedOn = (visit: Visit) => visit.steps.length > 1;
 export const openedChecker = (visit: Visit) => visit.steps.includes(CHECKER_PATH);
 export const readEntry = (visit: Visit) =>
-  visit.steps.some((path) => /^\/(?:supplements|guides)\/./.test(path));
+  visit.steps.some((path) => /^\/(?:supplements|guides|reviews)\/./.test(path));
 export const leavesSite = (click: ClickEventRow) =>
   click.event_type === "outbound_click" || click.event_type === "affiliate_click";
 
@@ -348,6 +348,7 @@ const PAGE_NAMES: Record<string, string> = {
   "/": "Homepage",
   "/supplements": "All supplements",
   "/guides": "All guides",
+  "/reviews": "All brand reviews",
   [CHECKER_PATH]: "Interaction checker",
   "/how-we-rate": "How we rate",
   "/disclosure": "Disclosure",
@@ -374,6 +375,7 @@ export function pageName(path: string): string {
     .join(" ")
     .replace(/\bvitamin ([a-e])\b/gi, (_, letter: string) => `vitamin ${letter.toUpperCase()}`);
   const name = words.charAt(0).toUpperCase() + words.slice(1);
+  if (path.startsWith("/reviews/")) return `Review, ${name}`;
   return path.startsWith("/guides/") ? `Guide, ${name}` : name;
 }
 
@@ -383,6 +385,7 @@ export function pageKind(path: string): string {
   if (path === "/supplements") return "Supplement list";
   if (path.startsWith("/supplements/")) return "Supplement pages";
   if (path.startsWith("/guides")) return "Guides";
+  if (path.startsWith("/reviews")) return "Brand reviews";
   return "Other pages";
 }
 

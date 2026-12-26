@@ -257,3 +257,17 @@ export interface Guide {
   relatedSupplements: string[];
   relatedGuides: string[];
 }
+
+/**
+ * Review of one branded product, from its label and published research only.
+ * Nobody here has used or lab-tested the product, and pages must not imply it.
+ */
+export interface Review extends Omit<Guide, "relatedGuides"> {
+  /** Product name as sold. */
+  product: string;
+  company: string;
+  /** Short facts from the label and the seller's page, as [name, value]. */
+  facts: [string, string][];
+  /** What the evidence grade refers to. */
+  gradeFor: string;
+}
