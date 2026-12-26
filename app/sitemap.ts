@@ -45,6 +45,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     addToYourSite,
     // The list changes daily, after the build, so there is no date to give here.
     { url: `${SITE}/supplement-recalls`, changeFrequency: "daily" as const, priority: 0.8 },
+    {
+      url: `${SITE}${STUDY_PATH}`,
+      lastModified: reviewedOn(STUDY_DATE),
+      changeFrequency: "yearly" as const,
+      priority: 0.8,
+    },
     ...GUIDES.map((g) => ({
       url: `${SITE}/guides/${g.slug}`,
       lastModified: reviewedOn(g.reviewed),
