@@ -3,6 +3,9 @@ import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import { beforeEach, describe, it } from "node:test";
 import { loadAudience, pageName } from "./admin-audience.ts";
+import { createSessionCookie } from "./admin-auth.ts";
+import { handleAdmin } from "./admin.ts";
+import type { AnalyticsEnv } from "./log.ts";
 import { parseReportState, previousBounds, reportBounds } from "./admin-state.ts";
 import { dashboardPage } from "./admin-ui.ts";
 
@@ -46,11 +49,14 @@ const page = async (query = "") => (await dashboardPage(db, state(query))).text(
 
 beforeEach(() => {
   sqlite = new DatabaseSync(":memory:");
-  sqlite.exec(readFileSync(new URL("../migrations/0001_analytics.sql", import.meta.url), "utf8"));
+  for (const file of ["0001_analytics.sql", "0004_owner_browsers.sql"]) {
+    sqlite.exec(readFileSync(new URL(`../migrations/${file}`, import.meta.url), "utf8"));
+  }
   db = {
     prepare: (sql: string) => ({
       bind: (...args: Array<string | number | null>) => ({
         all: async () => ({ results: sqlite.prepare(sql).all(...args) }),
+        run: async () => sqlite.prepare(sql).run(...args),
       }),
     }),
   } as unknown as D1Database;
@@ -131,6 +137,34 @@ describe("dashboard audience", () => {
     assert.equal(data.now.visits[3].returning, true);
     assert.equal(data.confirmedBotPages, 1);
     assert.equal(data.everyVisit.filter((visit) => visit.trafficClass === "unknown").length, 1);
+  });
+
+  it("leaves out a browser's visits and clicks once it has opened the dashboard", async () => {
+    const ann = "11111111-1111-4111-8111-111111111111";
+    sqlite.exec(`UPDATE page_hits SET visitor_id = '${ann}' WHERE visitor_id = 'ann';
+      UPDATE click_events SET visitor_id = '${ann}' WHERE visitor_id = 'ann'`);
+    const password = "correct-horse";
+    const env = { DB: db, ADMIN_PASSWORD: password } as AnalyticsEnv;
+    const open = (cookie: string) =>
+      handleAdmin(new Request("https://www.supplipedia.com/admin", { headers: { Cookie: cookie } }), env);
+    const count = async () => {
+      const { now } = await loadAudience(db, state());
+      return [now.visits.length, now.clicks.length];
+    };
+
+    await open(`sp_vid=${ann}`);
+    assert.deepEqual(await count(), [4, 1], "a visitor who is not signed in still counts");
+
+    const session = (await createSessionCookie(password, true)).split(";")[0];
+    const known = await open(`${session}; sp_vid=${ann}`);
+    assert.equal(known.headers.get("Set-Cookie"), null);
+    assert.deepEqual(await count(), [3, 0]);
+
+    // A browser that has never opened the site is given an ID to remember.
+    const cookie = (await open(session)).headers.get("Set-Cookie") ?? "";
+    const id = /sp_vid=([^;]+)/.exec(cookie)?.[1] ?? "";
+    hit("2026-12-26 18:00:00", "/guides", id, google);
+    assert.deepEqual(await count(), [3, 0]);
   });
 
   it("ignores preloaded links, and the bursts they caused", async () => {

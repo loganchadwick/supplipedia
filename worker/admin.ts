@@ -25,7 +25,8 @@ import {
   loginPage,
   redirectResponse,
 } from "./admin-ui.ts";
-import type { AnalyticsEnv } from "./log.ts";
+import { safeLog, type AnalyticsEnv } from "./log.ts";
+import { assignVisitorId, withVisitorCookie } from "./visitor.ts";
 
 const MAX_LOGIN_BODY = 2048;
 
@@ -139,7 +140,16 @@ export async function handleAdmin(
       return new Response("Method Not Allowed", { status: 405 });
     }
     if (!signedIn) return loginPage({ configured });
-    return dashboardPage(env.DB, parseReportState(url.searchParams));
+    // Whoever can sign in is the site owner, so remember this browser and leave
+    // its visits out of the reports, including the ones already stored.
+    const visitor = assignVisitorId(request, { eligible: true });
+    await safeLog("owner_browser_save_failed", async () => {
+      await env.DB.prepare("INSERT OR IGNORE INTO owner_browsers (visitor_id) VALUES (?)")
+        .bind(visitor.id)
+        .run();
+    });
+    const page = await dashboardPage(env.DB, parseReportState(url.searchParams));
+    return visitor.isNew && visitor.id ? withVisitorCookie(page, visitor.id, url) : page;
   }
 
   return new Response("Not Found", {

@@ -75,6 +75,10 @@ needs `migrations/0003_search_console.sql` and the Worker secret
 Add that account's email address to the Search Console property as a
 Restricted user.
 
+The dashboard leaves out the owner's own visits. Opening it while signed in
+stores that browser's visitor ID in `owner_browsers`
+(`migrations/0004_owner_browsers.sql`).
+
 Set the dashboard password once per Worker, without committing it:
 
 ```bash
