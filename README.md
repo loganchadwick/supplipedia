@@ -103,6 +103,7 @@ app/
   sitemap.ts, robots.ts
 components/
   InteractionChecker.tsx      the checker's picker and results — client component
+  TotalCalculator.tsx         "how much are you really taking?" on four entry pages
   Severity.tsx                severity badges, evidence meter
 data/
   supplements.ts              47 entries: dose, timing, forms, flags, citations
@@ -111,6 +112,7 @@ data/
   interactions.ts             55 rules + 23 medication classes
 lib/
   check-pairs.ts              checker logic: which rules cover which pairs
+  daily-total.ts              total calculator amounts, limits, and wording
   checker.ts                  checker names, options, and rules from the catalog
   engine.ts                   older dose, medication, and schedule analysis (no page uses it now)
   affiliates.ts               every outbound commercial link is built here
