@@ -2878,7 +2878,7 @@ Evidence: limited
 
 It might help knee pain a little, but the proof is thin. In one trial of 80 people, the type of mussel oil in Omega XL eased knee pain more than a placebo. A company behind that oil helped pay for the study, and we found no large independent trial that confirms it.
 
-Verdict: Omega XL has better evidence than most advertised joint pills, but that is a low bar. The two best-known trials of its mussel oil were small and partly paid for by the company behind the oil. If you try it, give it about two months, check the price of the second order first, and stop if nothing changes. Do not take it if you are allergic to shellfish.
+Verdict: There are real trials behind the oil in Omega XL, which is a good sign. But the two that matter most were small and partly paid for by a company behind the oil. If you try it, give it about two months, check the price of the second order first, and stop if nothing changes. Do not take it if you are allergic to shellfish.
 
 ### What is in Omega XL?
 
@@ -3059,11 +3059,11 @@ A different probiotic mix slightly improved menopause symptoms in a 2026 trial, 
 
 We found no trial that shows it. The only ingredient with much joint research is turmeric, and a 2026 Cochrane review found that it made little to no difference to knee pain. That review found no trials in hips at all. See what the trials found for hip and knee pain.
 
-If your hip hurts, you may already be taking ibuprofen or naproxen. Those are NSAIDs, and the company’s own page says not to take Provitalize with them.
+If your hip hurts, you may already be taking ibuprofen or naproxen. Those are NSAIDs, and the disclaimer on the company’s own page says not to take Provitalize with them.
 
 ### Side effects and cost
 
-The company says that some people have mild bloating at first. It also says not to take Provitalize with NSAIDs, COX-2 inhibitors or blood thinners, and to ask a doctor first if you take any medicine or have a medical condition. Turmeric products have been linked to rare but serious liver injury, and some of those products also contained black pepper extract, as this one does.
+The company says that some people have mild bloating at first. Its disclaimer says that Provitalize should not be taken with NSAIDs, COX-2 inhibitors or blood thinners. Its FAQ is softer and says to ask a doctor first if you take any of those. Turmeric products have been linked to rare but serious liver injury, and some of those products also contained black pepper extract, as this one does.
 
 One bottle was $53 on the company’s website and $49.99 at The Vitamin Shoppe when we checked on 26 December 2026. The company advertises a 90-day money-back guarantee, and it suggests trying the product for at least three months, so read the refund terms before you start.
 
@@ -3076,7 +3076,7 @@ Q: Does Provitalize help with hip pain?
 A: We found no trial that shows it. Its turmeric has been studied for knee arthritis, with little to no benefit over placebo in a 2026 Cochrane review, and that review found no hip trials.
 
 Q: Can I take Provitalize with ibuprofen?
-A: The company says no. Its product page says not to take Provitalize with NSAIDs, which include ibuprofen and naproxen, or with blood thinners.
+A: The disclaimer on the company’s product page says no. It says not to take Provitalize with NSAIDs, which include ibuprofen and naproxen, or with blood thinners. Ask your doctor if you already take one.
 
 Q: How long does Provitalize take to work?
 A: The company says that most women need at least four to six weeks. The belly fat trials of its main probiotic lasted 12 weeks.
@@ -3104,7 +3104,7 @@ Evidence: limited
 
 It may help a little in the short term, mainly if your nerve pain comes from diabetes. Its main ingredient, alpha-lipoic acid, beat placebo in a five-week trial. But a 2024 Cochrane review found that it probably makes little or no difference after six months.
 
-Verdict: Nervive has a real, studied ingredient at a studied dose, which is more than many nerve supplements can say. The benefit over a placebo is much smaller than “50%” sounds, and it may not last. One tablet a day did as well as three in the trial. New numbness, burning or tingling needs a doctor first, because some causes can be treated.
+Verdict: Nervive has a real, studied ingredient at a studied dose. The benefit over a placebo is much smaller than “50%” sounds, and it may not last. One tablet a day did as well as three in the trial. New numbness, burning or tingling needs a doctor first, because some causes can be treated.
 
 ### What is in Nervive Nerve Relief?
 
