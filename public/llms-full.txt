@@ -3439,7 +3439,8 @@ The recommended amount is 600 IU (15 mcg) a day for adults up to age 70, and 800
 | 7–12 months | 400 IU (10 mcg) | 1,500 IU |
 | 1–3 years | 600 IU (15 mcg) | 2,500 IU |
 | 4–8 years | 600 IU (15 mcg) | 3,000 IU |
-| 9–70 years | 600 IU (15 mcg) | 4,000 IU |
+| 9–18 years | 600 IU (15 mcg) | 4,000 IU |
+| 19–70 years | 600 IU (15 mcg) | 4,000 IU |
 | 71 and older | 800 IU (20 mcg) | 4,000 IU |
 | Pregnant or breastfeeding | 600 IU (15 mcg) | 4,000 IU |
 

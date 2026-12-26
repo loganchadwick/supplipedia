@@ -103,7 +103,7 @@ app/
   sitemap.ts, robots.ts
 components/
   InteractionChecker.tsx      the checker's picker and results — client component
-  TotalCalculator.tsx         "how much are you really taking?" on four entry pages
+  TotalCalculator.tsx         "are you taking too much?" on four entry pages
   Severity.tsx                severity badges, evidence meter
 data/
   supplements.ts              47 entries: dose, timing, forms, flags, citations
