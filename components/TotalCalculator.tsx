@@ -127,10 +127,13 @@ export function TotalCalculator({ slug }: { slug: string }) {
     () => read(slug),
     () => "",
   );
-  const saved = useMemo(
+  const own = useMemo(
     () => parseSaved(raw, unitNames, calc.profiles?.length ?? 0),
     [raw, unitNames, calc],
   );
+  // The example is never saved, so it cannot replace the visitor's own list.
+  const [example, setExample] = useState<Saved | null>(null);
+  const saved = example ?? own;
   const [focusRow, setFocusRow] = useState<number | null>(null);
 
   const blank: TotalRow = { name: "", amount: "", unit: mainUnit, often: "1" };
@@ -138,8 +141,11 @@ export function TotalCalculator({ slug }: { slug: string }) {
   const profileIndex = saved?.profile ?? 0;
   const profile = profiles[profileIndex];
 
-  const save = (next: TotalRow[], nextProfile = profileIndex) =>
-    write(slug, JSON.stringify({ rows: next, profile: nextProfile }));
+  const save = (next: TotalRow[], nextProfile = profileIndex) => {
+    const list = { rows: next, profile: nextProfile };
+    if (example) setExample(list);
+    else write(slug, JSON.stringify(list));
+  };
   const edit = (index: number, change: Partial<TotalRow>) =>
     save(rows.map((r, i) => (i === index ? { ...r, ...change } : r)));
 
@@ -156,6 +162,23 @@ export function TotalCalculator({ slug }: { slug: string }) {
     <div className="mt-5 border border-rule bg-surface">
       <div className="h-1.5 bg-gold" />
       <div className="p-4 sm:p-6">
+        <div className="mb-5 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <button
+            type="button"
+            onClick={() => {
+              setFocusRow(null);
+              setExample(example ? null : { rows: calc.example, profile: 0 });
+            }}
+            className="min-h-11 border-2 border-accent bg-accent-soft px-4 font-semibold text-accent hover:bg-accent-fill hover:text-on-accent"
+          >
+            {example ? "Close the example" : "Show me an example"}
+          </button>
+          {example && (
+            <p className="text-sm text-ink-2">
+              This is an example. Close it to enter your own.
+            </p>
+          )}
+        </div>
         {profiles.length > 0 && (
           <div className="mb-5 sm:max-w-xs">
             <label htmlFor="total-profile" className={LABEL}>
@@ -291,7 +314,7 @@ export function TotalCalculator({ slug }: { slug: string }) {
           >
             Add another product
           </button>
-          {saved ? (
+          {own && !example && (
             <button
               type="button"
               onClick={() => {
@@ -301,14 +324,6 @@ export function TotalCalculator({ slug }: { slug: string }) {
               className={TEXT_BUTTON}
             >
               Start over
-            </button>
-          ) : (
-            <button
-              type="button"
-              onClick={() => save(calc.example)}
-              className={TEXT_BUTTON}
-            >
-              Show me an example
             </button>
           )}
         </div>
