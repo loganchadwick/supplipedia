@@ -6,6 +6,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { GUIDES } from "../data/guides.ts";
 import { INTERACTION_RULES } from "../data/interactions.ts";
+import { REVIEWS } from "../data/reviews.ts";
 import { SUPPLEMENTS, CATEGORY_LABELS } from "../data/supplements.ts";
 import { SITE_URL } from "../lib/site.ts";
 
@@ -45,6 +46,13 @@ for (const g of GUIDES) {
   lines.push(`- [${g.title}](${SITE_URL}/guides/${g.slug}): ${g.description}`);
 }
 
+lines.push("", "## Brand reviews", "");
+lines.push("Based on product labels and published research, not on using or lab-testing the products.", "");
+
+for (const r of REVIEWS) {
+  lines.push(`- [${r.title}](${SITE_URL}/reviews/${r.slug}): ${r.description}`);
+}
+
 lines.push("", "## Supplements", "");
 
 for (const s of [...SUPPLEMENTS].sort((a, b) => a.name.localeCompare(b.name))) {
@@ -70,10 +78,20 @@ const full: string[] = [
   "",
 ];
 
-for (const g of GUIDES) {
+const articles = [
+  ...GUIDES.map((g) => ({ ...g, path: `/guides/${g.slug}`, note: "" })),
+  ...REVIEWS.map((r) => ({
+    ...r,
+    path: `/reviews/${r.slug}`,
+    note: `Product: ${r.product}. Based on the label and published research, not on using or lab-testing the product.`,
+  })),
+];
+
+for (const g of articles) {
   full.push(`## ${g.title}`);
   full.push("");
-  full.push(`URL: ${SITE_URL}/guides/${g.slug}`);
+  full.push(`URL: ${SITE_URL}${g.path}`);
+  if (g.note) full.push(g.note);
   full.push(`Last reviewed: ${g.reviewed} (editorial, not clinical)`);
   full.push(`Evidence: ${g.evidence}`);
   full.push("");

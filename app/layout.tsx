@@ -134,6 +134,15 @@ function Footer() {
               </li>
               <li>
                 <Link
+                  href="/reviews"
+                  data-track-click="footer:reviews"
+                  className="hover:text-on-forest"
+                >
+                  Brand reviews
+                </Link>
+              </li>
+              <li>
+                <Link
                   href={CHECKER_PATH}
                   data-track-click="footer:checker"
                   className="hover:text-on-forest"

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { GUIDES } from "@/data/guides";
+import { REVIEWS } from "@/data/reviews";
 import { SUPPLEMENTS } from "@/data/supplements";
 import { CHECKER_PATH, CHECKER_REVIEWED, EMBED_PAGE_PATH } from "@/lib/checker";
 import { EDITORIAL_DATE } from "@/lib/seo";
@@ -44,6 +45,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GUIDES.map((g) => ({
       url: `${SITE}/guides/${g.slug}`,
       lastModified: reviewedOn(g.reviewed),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+    {
+      url: `${SITE}/reviews`,
+      lastModified: reviewedOn(REVIEWS.map((r) => r.reviewed).sort().at(-1)!),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    },
+    ...REVIEWS.map((r) => ({
+      url: `${SITE}/reviews/${r.slug}`,
+      lastModified: reviewedOn(r.reviewed),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
