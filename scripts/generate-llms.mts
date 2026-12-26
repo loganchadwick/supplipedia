@@ -35,6 +35,7 @@ const lines: string[] = [
   `- [All supplements](${SITE_URL}/supplements): A–Z index grouped by category.`,
   `- [Guides and comparisons](${SITE_URL}/guides): Which form, whether a claim holds up, and what is worth taking for a goal.`,
   `- [Supplement interaction checker](${SITE_URL}/supplement-interaction-checker): Pick supplements and see which pairs to avoid, separate, or take together. No medications. A pair that is not listed has not been checked and should not be read as safe.`,
+  `- [Supplement recalls and FDA warnings](${SITE_URL}/supplement-recalls): The last 12 months of recalls and warnings, updated daily from the FDA, with a link to each FDA notice.`,
   `- [How we rate evidence](${SITE_URL}/how-we-rate): Strong, moderate, limited, and weak — and why negative verdicts stay up.`,
   `- [Affiliate disclosure](${SITE_URL}/disclosure): The site currently earns nothing from purchases.`,
   "",

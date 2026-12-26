@@ -9,6 +9,14 @@ import {
   isOldCheckerPath,
   shouldLogPageHit,
 } from "./paths.ts";
+import {
+  fillRecallsPage,
+  handleRecallsApi,
+  isRecallsPage,
+  RECALLS_API_PATH,
+  withoutCacheChecks,
+} from "./recalls-page.ts";
+import { RECALLS_CRON, syncRecalls } from "./recalls.ts";
 import { syncSearchConsole } from "./search-console.ts";
 import {
   assignVisitorId,
@@ -28,6 +36,10 @@ export default {
       return handleEvent(request, env, ctx);
     }
 
+    if (url.pathname === RECALLS_API_PATH) {
+      return handleRecallsApi(request, env);
+    }
+
     if (isAdminPath(url.pathname)) {
       return handleAdmin(request, env);
     }
@@ -40,7 +52,9 @@ export default {
       return Response.redirect(target.toString(), 301);
     }
 
-    const response = await env.ASSETS.fetch(request);
+    const response = isRecallsPage(url.pathname)
+      ? await fillRecallsPage(await env.ASSETS.fetch(withoutCacheChecks(request)), env)
+      : await env.ASSETS.fetch(request);
     const evidence = classifyTraffic(request);
     // Readers of other sites get no cookie and are not matched to visits here.
     const visitor = isEmbedPath(url.pathname)
@@ -65,6 +79,9 @@ export default {
   },
 
   async scheduled(controller: ScheduledController, env: AnalyticsEnv): Promise<void> {
-    await syncSearchConsole(env, new Date(controller.scheduledTime));
+    const now = new Date(controller.scheduledTime);
+    // Each update has its own run, so that neither can stop the other.
+    if (controller.cron === RECALLS_CRON) await syncRecalls(env, now);
+    else await syncSearchConsole(env, now);
   },
 } satisfies ExportedHandler<AnalyticsEnv>;

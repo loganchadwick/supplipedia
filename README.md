@@ -81,6 +81,15 @@ needs `migrations/0003_search_console.sql` and the Worker secret
 Add that account's email address to the Search Console property as a
 Restricted user.
 
+The list on `/supplement-recalls` comes from three public FDA sources, which
+the Worker reads every day at 12:45 UTC (`worker/recalls.ts`). It saves the
+finished list in the KV namespace `RECALLS`. The page is static except for a placeholder
+that the Worker replaces with the list (`worker/recalls-page.ts`), so new
+entries need no build. `npm run preview` has no Worker and shows only the
+placeholder; use `npx wrangler dev` instead. Entries keep the FDA's wording and
+link to the FDA. If one source fails, its last list stays and the page says so
+after three days.
+
 The dashboard leaves out the owner's own visits. Opening it while signed in
 stores that browser's visitor ID in `owner_browsers`
 (`migrations/0004_owner_browsers.sql`).

@@ -42,6 +42,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticPages,
     checker,
     addToYourSite,
+    // The list changes daily, after the build, so there is no date to give here.
+    { url: `${SITE}/supplement-recalls`, changeFrequency: "daily" as const, priority: 0.8 },
     ...GUIDES.map((g) => ({
       url: `${SITE}/guides/${g.slug}`,
       lastModified: reviewedOn(g.reviewed),
