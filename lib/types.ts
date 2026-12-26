@@ -73,6 +73,15 @@ export interface Faq {
   answer: string;
 }
 
+export interface DailyAmount {
+  question: string;
+  /** Written to be quoted on its own. */
+  answer: string;
+  table: { headers: string[]; rows: string[][] };
+  /** Explains how the chart relates to the supplement dose on the page. */
+  note: string;
+}
+
 export interface Supplement {
   slug: string;
   name: string;
@@ -93,6 +102,10 @@ export interface Supplement {
   reviewed?: string;
   /** Slugs to link before same-category neighbours. */
   related?: string[];
+  /** Title and description for search results, for pages with known searches. */
+  search?: { title: string; description: string };
+  /** Direct answer to "how much per day?", shown first on the page. */
+  daily?: DailyAmount;
   dose: DoseRange;
   timing: Timing;
   timingNote: string;

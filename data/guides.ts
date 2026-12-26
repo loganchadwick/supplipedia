@@ -222,14 +222,30 @@ export const GUIDES: Guide[] = [
     title: "Best supplements for hip, knee, and other joint pain",
     metaTitle: "Supplements for hip and knee pain: what helps",
     description:
-      "Glucosamine did no better than placebo in key hip and knee arthritis trials. Curcumin may ease knee pain if your body absorbs it. See what to buy or skip.",
+      "Glucosamine did not ease hip or knee arthritis pain in key trials, and a 2026 review found curcumin barely helped knees. See the results for each supplement.",
     summary:
-      "No supplement on this site has strong evidence as a treatment for osteoarthritis pain. The largest independent glucosamine trial found no benefit overall. Curcumin has some pain data, but only in forms that are actually absorbed. Collagen’s positive skin and joint trials are mostly small and industry-funded, and the skin signal disappears in better studies.",
+      "No supplement has convincing evidence for hip pain. Glucosamine and avocado-soybean extract both failed to ease hip arthritis symptoms in long placebo-controlled trials. For knees, curcumin and boswellia have some positive trials, but a 2026 Cochrane review found that curcumin made little to no difference to pain.",
     verdict:
-      "Do not spend money on glucosamine expecting the large NIH trial to be wrong. A bioavailability-enhanced curcumin is the least-bad trial-backed option for knee pain, with drug-interaction caveats. Collagen is optional and easy to overpay for. None of this replaces exercise, weight loss when relevant, or prescribed care.",
+      "Do not spend money on glucosamine expecting the large NIH trial to be wrong. For knee pain, curcumin’s average benefit is too small for most people to notice, and it can interact with medicines. For hip pain, no supplement here is worth buying on the evidence. Collagen is optional and easy to overpay for. None of this replaces exercise, weight loss when relevant, or prescribed care.",
     evidence: "limited",
-    reviewed: REVIEWED,
+    reviewed: "2026-12-26",
     sections: [
+      {
+        heading: "Hip pain and knee pain: what each supplement did",
+        paragraphs: [
+          "Most joint supplement trials studied knees, so a product that claims to help hips is often borrowing knee results. All of these trials were in people with osteoarthritis. Hip pain from bursitis, a tendon problem or an injury has not been tested this way.",
+        ],
+        table: {
+          headers: ["Supplement", "Knee arthritis", "Hip arthritis"],
+          rows: [
+            ["Glucosamine", "No better than placebo overall in the NIH trial of 1,583 people", "No better than placebo over two years in 222 people"],
+            ["Chondroitin", "No better than placebo overall in the same NIH trial", "No hip trial covered here"],
+            ["Curcumin (turmeric)", "Pain 0.7 points lower than placebo on a 10-point scale, which is too small to be meaningful", "No hip trials in the 2026 Cochrane review"],
+            ["Boswellia", "No clear benefit across all 13 trials in a 2024 review, though it did better than placebo in the trials that compared the two", "No hip trial covered here"],
+            ["Avocado-soybean extract (ASU)", "Small average pain reduction in trials supported by the manufacturer", "No difference in symptoms over three years in 399 people"],
+          ],
+        },
+      },
       {
         heading: "Glucosamine and chondroitin",
         paragraphs: [
@@ -241,7 +257,7 @@ export const GUIDES: Guide[] = [
       {
         heading: "Curcumin and collagen",
         paragraphs: [
-          "[Curcumin](/supplements/curcumin) from ordinary turmeric is barely absorbed. Trials of enhanced formulations have found osteoarthritis pain reductions, in some studies similar to ibuprofen. Piperine raises curcumin absorption and can raise the levels of other drugs. That is a real interaction, not a footnote.",
+          "[Curcumin](/supplements/curcumin) from ordinary turmeric is barely absorbed. Some trials of enhanced formulations found osteoarthritis pain reductions similar to ibuprofen. A 2026 Cochrane review was less positive. Across four placebo-controlled trials in knee osteoarthritis, pain was only 0.7 points lower on a 10-point scale, and the review counted 1.5 points as meaningful. Piperine raises curcumin absorption and can raise the levels of other drugs. That is a real interaction, not a footnote.",
           "[Collagen peptides](/supplements/collagen-peptides) are digested into amino acids and small peptides. Meta-analyses report small skin changes that are concentrated in industry-funded and lower-quality trials; a 2025 analysis found no effect in the independent or high-quality subsets. Joint evidence is weaker than the skin claims. See [does collagen work](/guides/does-collagen-work).",
         ],
       },
@@ -255,6 +271,11 @@ export const GUIDES: Guide[] = [
     ],
     faqs: [
       {
+        question: "What is the best supplement for hip pain?",
+        answer:
+          "None has convincing evidence. In people with hip osteoarthritis, glucosamine did no better than placebo over two years, and avocado-soybean extract did not improve symptoms over three years. Most other joint supplements were tested mainly on knees.",
+      },
+      {
         question: "Does glucosamine work for knee pain?",
         answer:
           "The largest independent trial, GAIT, found it no better than placebo overall for knee osteoarthritis. A possible signal in more severe pain was exploratory. Industry-funded sulfate trials look more positive.",
@@ -262,7 +283,7 @@ export const GUIDES: Guide[] = [
       {
         question: "Is turmeric good for joints?",
         answer:
-          "Plain turmeric powder is barely absorbed, so it is a spice, not a joint treatment. Enhanced curcumin extracts have osteoarthritis pain data. Piperine, used to boost absorption, also boosts the absorption of many drugs.",
+          "Plain turmeric powder is barely absorbed, so it is a spice, not a joint treatment. Curcumin extracts have been tested for knee osteoarthritis, and a 2026 Cochrane review found little to no difference in pain compared with placebo. Piperine, used to boost absorption, also boosts the absorption of many drugs.",
       },
       {
         question: "Does collagen help joint pain?",
@@ -272,12 +293,16 @@ export const GUIDES: Guide[] = [
       {
         question: "What supplement should I take for arthritis?",
         answer:
-          "None has strong evidence as a treatment. Curcumin, in an absorbed form, has the most relevant pain data among common options, with interaction caveats. Inflammatory arthritis needs medical care, not a shelf product.",
+          "None has strong evidence as a treatment. Curcumin has been studied for knee arthritis, but a 2026 Cochrane review found its effect on pain was too small to be meaningful. Inflammatory arthritis needs medical care, not a shelf product.",
       },
     ],
     citations: [
       pubmed("16495392", "GAIT trial (NEJM 2006)", "Glucosamine and chondroitin no better than placebo overall"),
       pubmed("18283204", "Glucosamine sulfate for hip osteoarthritis (2008)", "No better than placebo over two years"),
+      pubmed("43051256", "Cochrane — turmeric for osteoarthritis (2026)", "Little to no difference in knee pain compared with placebo"),
+      pubmed("23345601", "Avocado-soybean extract for hip osteoarthritis — ERADIAS (2014)", "No difference in symptoms over three years"),
+      pubmed("18042410", "Avocado-soybean extract — meta-analysis (2008)", "Small pain reduction; all four trials supported by the manufacturer"),
+      pubmed("39314013", "Boswellia for knee osteoarthritis — meta-analysis (2024)", "No significant effect overall; better than placebo in a subgroup analysis"),
       pubmed("27533649", "Curcumin for knee osteoarthritis — meta-analysis", "Pain reduction with the products studied"),
       pubmed("33742704", "Collagen peptides and skin ageing — meta-analysis", "Small effects, mostly manufacturer-funded trials"),
       pubmed("40324552", "Collagen supplements and skin ageing, by funding and quality", "No effect in independent or high-quality trials"),

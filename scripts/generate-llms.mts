@@ -132,6 +132,19 @@ for (const s of SUPPLEMENTS) {
   full.push(`Evidence: ${s.evidence}`);
   full.push(`Usual dose: ${dose(s)}`);
   full.push("");
+  if (s.daily) {
+    const { headers, rows } = s.daily.table;
+    full.push(s.daily.question);
+    full.push("");
+    full.push(s.daily.answer);
+    full.push("");
+    full.push(`| ${headers.join(" | ")} |`);
+    full.push(`| ${headers.map(() => "---").join(" | ")} |`);
+    for (const row of rows) full.push(`| ${row.join(" | ")} |`);
+    full.push("");
+    full.push(s.daily.note.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"));
+    full.push("");
+  }
   full.push(s.summary);
   full.push("");
   full.push(`Verdict: ${s.verdict}`);

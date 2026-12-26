@@ -34,6 +34,31 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "strong",
     evidenceNote:
       "Deficiency correction is well established for bone health. The large trials of supplementation in people who were already replete — VITAL and D-Health, together over 45,000 participants — found no reduction in cancer or cardiovascular events. That is the honest picture: it fixes a deficiency reliably and does very little for people who are not deficient.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "How much vitamin D3 per day? Chart by age",
+      description:
+        "Adults need 600 IU (15 mcg) of vitamin D a day, or 800 IU after age 70. The upper limit is 4,000 IU. See the amounts by age, and who should take more.",
+    },
+    daily: {
+      question: "How much vitamin D3 should you take per day?",
+      answer:
+        "The recommended amount is 600 IU (15 mcg) a day for adults up to age 70, and 800 IU (20 mcg) after that. The upper limit for adults is 4,000 IU (100 mcg) a day unless a doctor is checking your blood levels.",
+      table: {
+        headers: ["Age", "Daily amount", "Upper limit"],
+        rows: [
+          ["0–6 months", "400 IU (10 mcg)", "1,000 IU"],
+          ["7–12 months", "400 IU (10 mcg)", "1,500 IU"],
+          ["1–3 years", "600 IU (15 mcg)", "2,500 IU"],
+          ["4–8 years", "600 IU (15 mcg)", "3,000 IU"],
+          ["9–70 years", "600 IU (15 mcg)", "4,000 IU"],
+          ["71 and older", "800 IU (20 mcg)", "4,000 IU"],
+          ["Pregnant or breastfeeding", "600 IU (15 mcg)", "4,000 IU"],
+        ],
+      },
+      note:
+        "The amounts are the same for vitamin D2 and D3. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 1,000–4,000 IU range further down this page is what supplements usually provide for people who run low, not what everyone needs.",
+    },
     dose: { low: 1000, high: 4000, unit: "IU", typical: 2000, note: "4,000 IU is the no-monitoring ceiling" },
     timing: "with-meal",
     timingNote:
@@ -73,6 +98,31 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "moderate",
     evidenceNote:
       "K2 activates osteocalcin and matrix Gla protein, the proteins that put calcium into bone and keep it out of vessel walls. Japanese trials of high-dose MK-4 showed fracture reduction; Western MK-7 trials are smaller and more mixed. The mechanism is sound and the safety margin is wide, but this is not vitamin-D-grade evidence.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "How much vitamin K2 per day? MK-7 dose guide",
+      description:
+        "No official daily amount exists for vitamin K2. Most MK-7 supplements use 90 to 200 mcg. See the vitamin K amounts by age, and who should avoid K2.",
+    },
+    daily: {
+      question: "How much vitamin K2 should you take per day?",
+      answer:
+        "There is no official daily amount for vitamin K2. MK-7 supplements usually provide 90 to 200 mcg a day. The US target for all vitamin K is 120 mcg a day for men and 90 mcg for women.",
+      table: {
+        headers: ["Age", "All vitamin K per day"],
+        rows: [
+          ["0–6 months", "2 mcg"],
+          ["7–12 months", "2.5 mcg"],
+          ["1–3 years", "30 mcg"],
+          ["4–8 years", "55 mcg"],
+          ["9–13 years", "60 mcg"],
+          ["14–18 years", "75 mcg"],
+          ["19 and older", "120 mcg (men), 90 mcg (women)"],
+        ],
+      },
+      note:
+        "These are the US amounts from the NIH fact sheet. They cover K1 and K2 together, and most people’s intake is K1 from green vegetables. No upper limit has been set. Do not take K2 with warfarin unless your prescriber is managing the dose.",
+    },
     dose: { low: 90, high: 200, unit: "mcg", typical: 100 },
     timing: "with-meal",
     timingNote: "Fat-soluble — take with vitamin D and a meal containing fat.",
@@ -106,6 +156,32 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "strong",
     evidenceNote:
       "Deficiency causes macrocytic anaemia and, more seriously, irreversible nerve damage if allowed to run. Oral supplementation at 500–1,000 mcg works even without intrinsic factor, because about 1% is absorbed by passive diffusion — which is why injections are rarely necessary anymore.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "How much vitamin B12 per day? Chart by age",
+      description:
+        "Adults need 2.4 mcg of vitamin B12 a day, yet most pills contain 500 to 1,000 mcg. See the amounts by age, why pills are so strong, and who needs one.",
+    },
+    daily: {
+      question: "How much vitamin B12 do you need per day?",
+      answer:
+        "Adults need 2.4 mcg of vitamin B12 a day, or 2.6 mcg in pregnancy and 2.8 mcg while breastfeeding. Supplements often contain 500 to 1,000 mcg because the body absorbs only a small share of a large dose.",
+      table: {
+        headers: ["Age", "Daily amount"],
+        rows: [
+          ["0–6 months", "0.4 mcg"],
+          ["7–12 months", "0.5 mcg"],
+          ["1–3 years", "0.9 mcg"],
+          ["4–8 years", "1.2 mcg"],
+          ["9–13 years", "1.8 mcg"],
+          ["14 and older", "2.4 mcg"],
+          ["Pregnant", "2.6 mcg"],
+          ["Breastfeeding", "2.8 mcg"],
+        ],
+      },
+      note:
+        "No upper limit has been set, because high doses have not been shown to cause harm. These are the US amounts from the NIH fact sheet, and they count food and supplements together. The 250–1,000 mcg range further down this page is a supplement dose for people who absorb B12 poorly or eat little of it.",
+    },
     dose: { low: 250, high: 1000, unit: "mcg", typical: 500 },
     timing: "morning",
     timingNote: "Anytime, but mildly stimulating for some people — take it in the morning.",
@@ -213,6 +289,33 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "limited",
     evidenceNote:
       "Deficiency is a major cause of childhood blindness in low-income countries, where supplementation saves lives. In well-fed populations the risk runs the other way: chronic intake above the UL causes liver damage and bone loss, and high intake in early pregnancy is teratogenic.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "How much vitamin A per day? Dose and limit",
+      description:
+        "Men need 900 mcg of vitamin A a day and women need 700 mcg. More than 3,000 mcg of retinol a day is unsafe, above all in pregnancy. See the chart by age.",
+    },
+    daily: {
+      question: "How much vitamin A do you need per day?",
+      answer:
+        "Men need 900 mcg RAE of vitamin A a day and women need 700 mcg. The upper limit for adults is 3,000 mcg a day of preformed vitamin A (retinol). Going over it in early pregnancy can cause birth defects.",
+      table: {
+        headers: ["Age", "Daily amount (RAE)", "Upper limit (retinol)"],
+        rows: [
+          ["0–6 months", "400 mcg", "600 mcg"],
+          ["7–12 months", "500 mcg", "600 mcg"],
+          ["1–3 years", "300 mcg", "600 mcg"],
+          ["4–8 years", "400 mcg", "900 mcg"],
+          ["9–13 years", "600 mcg", "1,700 mcg"],
+          ["14–18 years", "900 mcg (boys), 700 mcg (girls)", "2,800 mcg"],
+          ["19 and older", "900 mcg (men), 700 mcg (women)", "3,000 mcg"],
+          ["Pregnant, 19 and older", "770 mcg", "3,000 mcg"],
+          ["Breastfeeding, 19 and older", "1,300 mcg", "3,000 mcg"],
+        ],
+      },
+      note:
+        "These are the US amounts from the NIH fact sheet. The daily amount counts food and supplements together. The upper limit covers retinol only, not the beta-carotene in vegetables.",
+    },
     dose: { low: 0, high: 3000, unit: "mcg RAE", typical: 900 },
     timing: "with-meal",
     timingNote: "Fat-soluble. Accumulates in the liver — daily excess adds up over months.",
@@ -359,6 +462,33 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "moderate",
     evidenceNote:
       "Zinc lozenges started within 24 hours of symptom onset shorten colds by roughly two days in meta-analysis, at doses of 75 mg or more daily as a lozenge. That is a short-term, high-dose, local-contact use case. Chronic oral zinc above 40 mg interferes with copper absorption and can cause anaemia and myelopathy over months.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "How much zinc per day? Dose, limit and timing",
+      description:
+        "Men need 11 mg of zinc a day and women need 8 mg. The adult upper limit is 40 mg. See the amounts by age, and how to take zinc without feeling sick.",
+    },
+    daily: {
+      question: "How much zinc should you take per day?",
+      answer:
+        "Men need 11 mg of zinc a day and women need 8 mg. The upper limit for adults is 40 mg a day from food and supplements together. Staying above it for months can cause copper deficiency.",
+      table: {
+        headers: ["Age", "Daily amount", "Upper limit"],
+        rows: [
+          ["0–6 months", "2 mg", "4 mg"],
+          ["7–12 months", "3 mg", "5 mg"],
+          ["1–3 years", "3 mg", "7 mg"],
+          ["4–8 years", "5 mg", "12 mg"],
+          ["9–13 years", "8 mg", "23 mg"],
+          ["14–18 years", "11 mg (boys), 9 mg (girls)", "34 mg"],
+          ["19 and older", "11 mg (men), 8 mg (women)", "40 mg"],
+          ["Pregnant, 19 and older", "11 mg", "40 mg"],
+          ["Breastfeeding, 19 and older", "12 mg", "40 mg"],
+        ],
+      },
+      note:
+        "These are the US amounts from the NIH fact sheet, and they count food and supplements together. Zinc lozenges for a cold go over the limit on purpose, for less than a week. See [zinc for colds](/guides/zinc-for-colds).",
+    },
     dose: { low: 8, high: 50, unit: "mg", typical: 15, note: "Elemental zinc. Cold treatment uses 75+ mg as lozenges for under a week" },
     timing: "with-meal",
     timingNote:
@@ -420,6 +550,32 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "moderate",
     evidenceNote:
       "Calcium with vitamin D reduces fracture risk modestly in institutionalised older adults; in community-dwelling adults the effect is small or absent. Several meta-analyses have found a signal for increased cardiovascular events with supplemental — not dietary — calcium, which remains contested but is reason enough to prefer food.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "How much calcium per day? Chart by age",
+      description:
+        "Most adults need 1,000 mg of calcium a day. Women over 50 and everyone over 70 need 1,200 mg. See the amounts by age, the limits, and how to split a dose.",
+    },
+    daily: {
+      question: "How much calcium do you need per day?",
+      answer:
+        "Most adults need 1,000 mg of calcium a day. Women over 50 and everyone over 70 need 1,200 mg. Food counts toward that total, so a supplement only needs to cover what your diet is missing.",
+      table: {
+        headers: ["Age", "Daily amount", "Upper limit"],
+        rows: [
+          ["0–6 months", "200 mg", "1,000 mg"],
+          ["7–12 months", "260 mg", "1,500 mg"],
+          ["1–3 years", "700 mg", "2,500 mg"],
+          ["4–8 years", "1,000 mg", "2,500 mg"],
+          ["9–18 years", "1,300 mg", "3,000 mg"],
+          ["19–50 years", "1,000 mg", "2,500 mg"],
+          ["51–70 years", "1,000 mg (men), 1,200 mg (women)", "2,000 mg"],
+          ["71 and older", "1,200 mg", "2,000 mg"],
+        ],
+      },
+      note:
+        "These are the US amounts from the NIH fact sheet, and they count food and supplements together. Adults who are pregnant or breastfeeding need the same amount as other adults their age. Take no more than 500 mg from a supplement at one time, because absorption drops above that.",
+    },
     dose: { low: 200, high: 1000, unit: "mg", typical: 500, note: "Absorption drops sharply above 500 mg per dose" },
     timing: "split",
     timingNote:
@@ -707,6 +863,27 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "moderate",
     evidenceNote:
       "Melatonin shifts the body clock, and the dose-response for phase-shifting is flat above about 0.5 mg — larger doses do not shift the clock further, they just spill over into the next day and cause grogginess. Meta-analysis shows it reduces sleep latency by around 7 minutes and improves total sleep time modestly. For jet lag the effect is considerably larger.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "Melatonin dosage for adults: how much, and when",
+      description:
+        "Most adults should start with 0.5 to 1 mg. A 10 mg pill is unlikely to work better than a small one. See the dose and the timing for sleep and for jet lag.",
+    },
+    daily: {
+      question: "How much melatonin should an adult take?",
+      answer:
+        "Most adults should start with 0.5 to 1 mg of melatonin, and the usual range is 0.3 to 3 mg. In a 2024 analysis of 26 trials, the effect on sleep peaked at 4 mg a day, so a 10 mg pill is unlikely to work better.",
+      table: {
+        headers: ["Reason", "Adult dose", "When to take it"],
+        rows: [
+          ["Moving your body clock earlier", "0.5–1 mg", "Several hours before you currently fall asleep"],
+          ["Falling asleep, short term", "2 mg slow-release (NHS)", "1 to 2 hours before bed"],
+          ["Jet lag", "3 mg, or up to 6 mg if needed (NHS)", "At your normal bedtime after you arrive, for up to 5 days"],
+        ],
+      },
+      note:
+        "The two NHS rows are the UK health service’s doses for melatonin medicines, which are prescribed there. This chart is for adults only. For more on timing, see [how much melatonin to take](/guides/how-much-melatonin).",
+    },
     dose: { low: 0.3, high: 3, unit: "mg", typical: 0.5, note: "Products sold at 5–10 mg are well above the trial-effective dose" },
     timing: "evening",
     timingNote:
@@ -720,6 +897,8 @@ export const SUPPLEMENTS: Supplement[] = [
     citations: [
       nccih("melatonin-what-you-need-to-know", "Melatonin: What You Need To Know", "Dosing, jet lag, safety"),
       pubmed("23691095", "Meta-analysis of melatonin for primary sleep disorders", "~7 min reduction in sleep latency"),
+      pubmed("38888087", "Melatonin dose and timing — dose-response meta-analysis (2024)", "Effect on sleep peaked at 4 mg a day"),
+      { label: "NHS — How and when to take melatonin", url: "https://www.nhs.uk/medicines/melatonin/how-and-when-to-take-melatonin/", supports: "Doses for short-term sleep problems and jet lag" },
       pubmed("27998379", "AASM guideline — pharmacologic treatment of chronic insomnia", "Weak suggestion against melatonin for adult insomnia"),
     ],
     buyKeys: ["iherb", "amazon"],
@@ -814,6 +993,12 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "moderate",
     evidenceNote:
       "Cochrane found it comparable to SSRIs for mild to moderate depression with fewer side effects — the efficacy is not in doubt. The problem is that it is a potent inducer of CYP3A4, CYP2C9 and P-glycoprotein, lowering blood levels of oral contraceptives, warfarin, ciclosporin, protease inhibitors, statins and many more. Documented consequences include unplanned pregnancies and rejected organ transplants.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "St John’s wort: does it work, and is it safe?",
+      description:
+        "St John’s wort can ease mild depression, but it can also make birth control, blood thinners and other medicines fail. See the dose and what not to mix it with.",
+    },
     dose: { low: 300, high: 900, unit: "mg", typical: 300, note: "Standardised to 0.3% hypericin, three times daily in trials" },
     timing: "split",
     timingNote: "Usually three times daily with meals.",
@@ -855,10 +1040,11 @@ export const SUPPLEMENTS: Supplement[] = [
     summary:
       "Barely absorbed on its own, which is why every product adds something to fix that.",
     verdict:
-      "Reasonable evidence for osteoarthritis pain. The absorption problem is real and the enhanced formulations are the only ones worth considering — but piperine also raises the blood levels of your other medications.",
-    evidence: "moderate",
+      "Do not expect much for knee arthritis. A 2026 Cochrane review found little to no difference in pain compared with placebo. If you still try it, choose an enhanced formulation, and remember that piperine also raises the blood levels of other medications.",
+    evidence: "limited",
     evidenceNote:
-      "Plain curcumin has oral bioavailability close to nothing, which is why it has been called a 'pan-assay interference compound' and why much of the in-vitro literature does not translate. Trials using enhanced formulations do show pain reduction in knee osteoarthritis comparable to ibuprofen in some head-to-head studies. Piperine increases curcumin absorption roughly twentyfold, and does the same to many drugs.",
+      "Plain curcumin has oral bioavailability close to nothing, which is why it has been called a 'pan-assay interference compound' and why much of the in-vitro literature does not translate. A 2026 Cochrane review of knee osteoarthritis pooled four placebo-controlled trials and found pain only 0.7 points lower on a 10-point scale, less than the 1.5 points it counted as meaningful. Some earlier head-to-head trials found results similar to ibuprofen. Piperine increases curcumin absorption roughly twentyfold, and does the same to many drugs.",
+    reviewed: "2026-12-26",
     dose: { low: 500, high: 1500, unit: "mg", typical: 1000, note: "Of a bioavailability-enhanced extract, not raw turmeric powder" },
     timing: "with-meal",
     timingNote: "With a fat-containing meal.",
@@ -873,7 +1059,8 @@ export const SUPPLEMENTS: Supplement[] = [
     flags: ["antiplatelet", "cyp-inhibitor"],
     citations: [
       nccih("turmeric", "Turmeric", "Bioavailability and evidence"),
-      pubmed("27533649", "Curcumin for knee osteoarthritis — meta-analysis", "Pain reduction comparable to NSAIDs"),
+      pubmed("43051256", "Cochrane — turmeric for osteoarthritis (2026)", "Little to no difference in pain or function compared with placebo"),
+      pubmed("27533649", "Curcumin for knee osteoarthritis — meta-analysis", "Pain reduction comparable to NSAIDs in earlier trials"),
     ],
     buyKeys: ["iherb", "brand-direct"],
   },
@@ -1283,6 +1470,33 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "weak",
     evidenceNote:
       "Niacin is the textbook case of a surrogate marker misleading everyone. It raises HDL by 20–25%, which for decades was assumed to mean fewer heart attacks. AIM-HIGH stopped early for futility. HPS2-THRIVE, with 25,673 patients, found no reduction in vascular events and a significant excess of diabetes, infection and bleeding. The HDL went up; the patients did not do better.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "How much niacin per day? Dose and safe limit",
+      description:
+        "Men need 16 mg of niacin a day and women need 14 mg. The adult limit from supplements is 35 mg, far below a 500 mg pill. See the amounts by age.",
+    },
+    daily: {
+      question: "How much niacin do you need per day?",
+      answer:
+        "Men need 16 mg of niacin a day and women need 14 mg. The upper limit for adults is 35 mg a day from supplements. A 500 mg niacin pill is far above that and should only be taken under a doctor’s care.",
+      table: {
+        headers: ["Age", "Daily amount", "Upper limit from supplements"],
+        rows: [
+          ["0–6 months", "2 mg", "Not set"],
+          ["7–12 months", "4 mg", "Not set"],
+          ["1–3 years", "6 mg", "10 mg"],
+          ["4–8 years", "8 mg", "15 mg"],
+          ["9–13 years", "12 mg", "20 mg"],
+          ["14–18 years", "16 mg (boys), 14 mg (girls)", "30 mg"],
+          ["19 and older", "16 mg (men), 14 mg (women)", "35 mg"],
+          ["Pregnant", "18 mg", "30 mg to age 18, then 35 mg"],
+          ["Breastfeeding", "17 mg", "30 mg to age 18, then 35 mg"],
+        ],
+      },
+      note:
+        "These are the US amounts from the NIH fact sheet, in niacin equivalents. The daily amount counts food and supplements together, and most people reach it from food.",
+    },
     dose: { low: 16, high: 35, unit: "mg", typical: 20, note: "Gram doses are a prescription-strength intervention, not a supplement" },
     timing: "with-meal",
     timingNote:
@@ -1386,6 +1600,12 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "limited",
     evidenceNote:
       "The Cochrane review found insufficient evidence for menopausal symptoms, with substantial heterogeneity between trials. Case reports of hepatitis and liver failure led the EMA to require a warning, and Australia and the UK followed. Causation is contested — some cases involved misidentified species — but the regulatory consensus has been to warn rather than wait.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "Black cohosh for hot flashes: does it work?",
+      description:
+        "Trials of black cohosh for hot flashes disagree, and several countries require a liver warning on the label. See the evidence, the usual dose, and the risks.",
+    },
     dose: { low: 20, high: 80, unit: "mg", typical: 40, note: "Standardised extract" },
     timing: "anytime",
     timingNote: "No constraint. Stop at any sign of jaundice, dark urine or unexplained fatigue.",
@@ -1638,6 +1858,34 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "weak",
     evidenceNote:
       "A 2020 meta-analysis of 28 trials found lower HbA1c and fasting glucose in people with type 2 diabetes who took chromium, but the results differed so widely between trials that the average is hard to trust. For weight, a 2013 Cochrane review found a difference of about 1 kg from low-quality evidence and could not reach a firm conclusion. The picolinate form has drawn some theoretical DNA-damage concerns in vitro, which have not been borne out clinically.",
+    reviewed: "2026-12-26",
+    search: {
+      title: "How much chromium per day? Dose by age",
+      description:
+        "Men need about 35 mcg of chromium a day and women about 25 mcg. Many pills contain 200 mcg. See the amounts by age, and whether taking more does anything.",
+    },
+    daily: {
+      question: "How much chromium do you need per day?",
+      answer:
+        "The US target is 35 mcg of chromium a day for men up to age 50 and 25 mcg for women, and slightly less after that. Many supplements contain 200 mcg, but the trials do not show a reliable benefit from the extra.",
+      table: {
+        headers: ["Age", "Daily amount"],
+        rows: [
+          ["0–6 months", "0.2 mcg"],
+          ["7–12 months", "5.5 mcg"],
+          ["1–3 years", "11 mcg"],
+          ["4–8 years", "15 mcg"],
+          ["9–13 years", "25 mcg (boys), 21 mcg (girls)"],
+          ["14–18 years", "35 mcg (boys), 24 mcg (girls)"],
+          ["19–50 years", "35 mcg (men), 25 mcg (women)"],
+          ["51 and older", "30 mcg (men), 20 mcg (women)"],
+          ["Pregnant, 19 and older", "30 mcg"],
+          ["Breastfeeding, 19 and older", "45 mcg"],
+        ],
+      },
+      note:
+        "These are the US amounts from the NIH fact sheet, and most people reach them from food. No upper limit has been set, but people with kidney or liver disease should be careful with high doses.",
+    },
     dose: { low: 35, high: 200, unit: "mcg", typical: 200 },
     timing: "with-meal",
     timingNote: "With food.",
