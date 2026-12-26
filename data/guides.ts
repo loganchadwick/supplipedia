@@ -219,10 +219,10 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: "best-supplements-for-joint-pain",
-    title: "Best supplements for joint pain",
-    metaTitle: "Best supplements for joint pain",
+    title: "Best supplements for hip, knee, and other joint pain",
+    metaTitle: "Supplements for hip and knee pain: what helps",
     description:
-      "Glucosamine failed its largest independent trial. Curcumin has some osteoarthritis pain data if it is actually absorbed. Collagen’s results are funding-sensitive. None replaces treatment.",
+      "Glucosamine did no better than placebo in key hip and knee arthritis trials. Curcumin may ease knee pain if your body absorbs it. See what to buy or skip.",
     summary:
       "No supplement on this site has strong evidence as a treatment for osteoarthritis pain. The largest independent glucosamine trial found no benefit overall. Curcumin has some pain data, but only in forms that are actually absorbed. Collagen’s positive skin and joint trials are mostly small and industry-funded, and the skin signal disappears in better studies.",
     verdict:
@@ -234,6 +234,7 @@ export const GUIDES: Guide[] = [
         heading: "Glucosamine and chondroitin",
         paragraphs: [
           "The NIH-funded GAIT trial assigned 1,583 people with knee osteoarthritis to [glucosamine](/supplements/glucosamine), chondroitin, both, celecoxib, or placebo. Glucosamine and chondroitin did not beat placebo overall. An exploratory look at the moderate-to-severe subgroup favoured the combination; that was not the primary result.",
+          "Glucosamine did not help hips either. In a Dutch trial, 222 people with hip osteoarthritis took 1,500 mg of glucosamine sulfate or a placebo every day for two years. Pain, function, and joint space narrowing did not differ between the groups.",
           "Manufacturer-funded trials of glucosamine sulfate look better than independent ones. Glucosamine has also been linked to a higher INR in people on warfarin. [Chondroitin](/supplements/chondroitin) does not rescue the combination.",
         ],
       },
@@ -276,6 +277,7 @@ export const GUIDES: Guide[] = [
     ],
     citations: [
       pubmed("16495392", "GAIT trial (NEJM 2006)", "Glucosamine and chondroitin no better than placebo overall"),
+      pubmed("18283204", "Glucosamine sulfate for hip osteoarthritis (2008)", "No better than placebo over two years"),
       pubmed("27533649", "Curcumin for knee osteoarthritis — meta-analysis", "Pain reduction with the products studied"),
       pubmed("33742704", "Collagen peptides and skin ageing — meta-analysis", "Small effects, mostly manufacturer-funded trials"),
       pubmed("40324552", "Collagen supplements and skin ageing, by funding and quality", "No effect in independent or high-quality trials"),

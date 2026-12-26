@@ -152,7 +152,7 @@ Sources:
 - NCCIH — Valerian: https://www.nccih.nih.gov/health/valerian
 - NIH Office of Dietary Supplements — Magnesium: https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/
 
-## Best supplements for joint pain
+## Best supplements for hip, knee, and other joint pain
 
 URL: https://www.supplipedia.com/guides/best-supplements-for-joint-pain
 Last reviewed: 2026-12-16 (editorial, not clinical)
@@ -165,6 +165,8 @@ Verdict: Do not spend money on glucosamine expecting the large NIH trial to be w
 ### Glucosamine and chondroitin
 
 The NIH-funded GAIT trial assigned 1,583 people with knee osteoarthritis to glucosamine, chondroitin, both, celecoxib, or placebo. Glucosamine and chondroitin did not beat placebo overall. An exploratory look at the moderate-to-severe subgroup favoured the combination; that was not the primary result.
+
+Glucosamine did not help hips either. In a Dutch trial, 222 people with hip osteoarthritis took 1,500 mg of glucosamine sulfate or a placebo every day for two years. Pain, function, and joint space narrowing did not differ between the groups.
 
 Manufacturer-funded trials of glucosamine sulfate look better than independent ones. Glucosamine has also been linked to a higher INR in people on warfarin. Chondroitin does not rescue the combination.
 
@@ -196,6 +198,7 @@ A: None has strong evidence as a treatment. Curcumin, in an absorbed form, has t
 
 Sources:
 - GAIT trial (NEJM 2006): https://pubmed.ncbi.nlm.nih.gov/16495392/
+- Glucosamine sulfate for hip osteoarthritis (2008): https://pubmed.ncbi.nlm.nih.gov/18283204/
 - Curcumin for knee osteoarthritis — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/27533649/
 - Collagen peptides and skin ageing — meta-analysis: https://pubmed.ncbi.nlm.nih.gov/33742704/
 - Collagen supplements and skin ageing, by funding and quality: https://pubmed.ncbi.nlm.nih.gov/40324552/
