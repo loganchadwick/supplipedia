@@ -36,9 +36,9 @@ export const SUPPLEMENTS: Supplement[] = [
       "Deficiency correction is well established for bone health. The large trials of supplementation in people who were already replete — VITAL and D-Health, together over 45,000 participants — found no reduction in cancer or cardiovascular events. That is the honest picture: it fixes a deficiency reliably and does very little for people who are not deficient.",
     reviewed: "2026-12-26",
     search: {
-      title: "How much vitamin D3 per day? Chart by age",
+      title: "Recommended daily dose of vitamin D3 (with calculator)",
       description:
-        "Adults need 600 IU (15 mcg) of vitamin D a day, or 800 IU after age 70. The upper limit is 4,000 IU. See the amounts by age, and who should take more.",
+        "Most adults need 600 IU a day. Add up your multivitamin, D3 pill and anything else to see if your own total is too low, fine or over the 4,000 IU limit.",
     },
     daily: {
       question: "How much vitamin D3 should you take per day?",
@@ -158,9 +158,9 @@ export const SUPPLEMENTS: Supplement[] = [
       "Deficiency causes macrocytic anaemia and, more seriously, irreversible nerve damage if allowed to run. Oral supplementation at 500–1,000 mcg works even without intrinsic factor, because about 1% is absorbed by passive diffusion — which is why injections are rarely necessary anymore.",
     reviewed: "2026-12-26",
     search: {
-      title: "How much vitamin B12 per day? Chart by age",
+      title: "Recommended daily dose of vitamin B12 (with calculator)",
       description:
-        "Adults need 2.4 mcg of vitamin B12 a day, yet most pills contain 500 to 1,000 mcg. See the amounts by age, why pills are so strong, and who needs one.",
+        "Adults need 2.4 mcg a day, yet most pills contain 500 to 1,000 mcg. Add up the B12 in everything you take, and see if you need that extra pill at all.",
     },
     daily: {
       question: "How much vitamin B12 do you need per day?",
@@ -464,9 +464,9 @@ export const SUPPLEMENTS: Supplement[] = [
       "Zinc lozenges started within 24 hours of symptom onset shorten colds by roughly two days in meta-analysis, at doses of 75 mg or more daily as a lozenge. That is a short-term, high-dose, local-contact use case. Chronic oral zinc above 40 mg interferes with copper absorption and can cause anaemia and myelopathy over months.",
     reviewed: "2026-12-26",
     search: {
-      title: "How much zinc per day? Dose, limit and timing",
+      title: "Zinc supplementation: daily dose, limit and calculator",
       description:
-        "Men need 11 mg of zinc a day and women need 8 mg. The adult upper limit is 40 mg. See the amounts by age, and how to take zinc without feeling sick.",
+        "Men need 11 mg a day and women need 8 mg. Add up your multivitamin, zinc pill and lozenges to see if your own total is over the 40 mg adult limit.",
     },
     daily: {
       question: "How much zinc should you take per day?",
@@ -865,9 +865,9 @@ export const SUPPLEMENTS: Supplement[] = [
       "Melatonin shifts the body clock, and the dose-response for phase-shifting is flat above about 0.5 mg — larger doses do not shift the clock further, they just spill over into the next day and cause grogginess. Meta-analysis shows it reduces sleep latency by around 7 minutes and improves total sleep time modestly. For jet lag the effect is considerably larger.",
     reviewed: "2026-12-26",
     search: {
-      title: "Melatonin dosage for adults: how much, and when",
+      title: "Melatonin dosage for adults: chart and calculator",
       description:
-        "Most adults should start with 0.5 to 1 mg. A 10 mg pill is unlikely to work better than a small one. See the dose and the timing for sleep and for jet lag.",
+        "Most adults should start with 0.5 to 1 mg. Add up your sleep gummy, pills and blends to see how your own total compares with the doses that worked in trials.",
     },
     daily: {
       question: "How much melatonin should an adult take?",
