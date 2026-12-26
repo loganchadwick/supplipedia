@@ -5,6 +5,7 @@ import Link from "next/link";
 import { SEV_STYLE, SeverityBadge } from "@/components/Severity";
 import { checkPairs, parseSelection, type SlugRule } from "@/lib/check-pairs";
 import type { CheckerOption } from "@/lib/checker";
+import { CHECKER_PATH, EMBED_SOURCE } from "@/lib/checker-paths";
 import type { Severity } from "@/lib/types";
 
 const EXAMPLES: string[][] = [
@@ -201,9 +202,12 @@ function Picker({
 export default function InteractionChecker({
   options,
   rules,
+  embedded = false,
 }: {
   options: CheckerOption[];
   rules: SlugRule[];
+  /** Shown in a frame on another site, so links open Supplipedia in a new tab. */
+  embedded?: boolean;
 }) {
   const names = useMemo(
     () => new Map(options.map((o) => [o.slug, o.name])),
@@ -284,7 +288,17 @@ export default function InteractionChecker({
               >
                 Clear list
               </button>
-              {chosen.length > 1 && (
+              {chosen.length > 1 && embedded && (
+                <a
+                  href={`${CHECKER_PATH}${EMBED_SOURCE}#s=${chosen.join(",")}`}
+                  target="_blank"
+                  rel="noopener"
+                  className="py-2 text-ink-2 underline underline-offset-[3px] hover:text-accent"
+                >
+                  Open this list on Supplipedia
+                </a>
+              )}
+              {chosen.length > 1 && !embedded && (
                 <button
                   type="button"
                   onClick={copyLink}
@@ -330,7 +344,9 @@ export default function InteractionChecker({
                     <span key={slug}>
                       {i > 0 && " + "}
                       <Link
-                        href={`/supplements/${slug}`}
+                        href={`/supplements/${slug}${embedded ? EMBED_SOURCE : ""}`}
+                        target={embedded ? "_blank" : undefined}
+                        prefetch={embedded ? false : undefined}
                         className="underline decoration-rule underline-offset-[3px] hover:text-accent hover:decoration-accent"
                       >
                         {nameOf(slug)}

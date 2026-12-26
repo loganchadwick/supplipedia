@@ -11,6 +11,7 @@ import {
   CHECKER_PATH,
   CHECKER_REVIEWED,
   CHECKER_RULES,
+  EMBED_PAGE_PATH,
   checkerName,
 } from "@/lib/checker";
 import { absoluteUrl, formatReviewed, referenceGraph, SHARE_IMAGES } from "@/lib/seo";
@@ -167,6 +168,16 @@ export default function InteractionCheckerPage() {
           <time dateTime={CHECKER_REVIEWED}>{formatReviewed(CHECKER_REVIEWED)}</time>.
           Compiled from NIH pages and published studies. No pharmacist or
           doctor has reviewed it.
+        </p>
+        <p className="mt-2 text-sm leading-relaxed text-ink-2">
+          Do you run a website?{" "}
+          <Link
+            href={EMBED_PAGE_PATH}
+            className="text-accent underline underline-offset-[3px]"
+          >
+            Add this checker to your own site for free
+          </Link>
+          .
         </p>
 
         <section className="mt-12 border-t border-rule pt-8" id="chart">

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { GUIDES } from "@/data/guides";
 import { SUPPLEMENTS } from "@/data/supplements";
-import { CHECKER_PATH, CHECKER_REVIEWED } from "@/lib/checker";
+import { CHECKER_PATH, CHECKER_REVIEWED, EMBED_PAGE_PATH } from "@/lib/checker";
 import { EDITORIAL_DATE } from "@/lib/seo";
 import { SITE_URL as SITE } from "@/lib/site";
 
@@ -30,9 +30,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   };
 
+  const addToYourSite = {
+    url: `${SITE}${EMBED_PAGE_PATH}`,
+    lastModified: reviewedOn("2026-12-26"),
+    changeFrequency: "yearly" as const,
+    priority: 0.5,
+  };
+
   return [
     ...staticPages,
     checker,
+    addToYourSite,
     ...GUIDES.map((g) => ({
       url: `${SITE}/guides/${g.slug}`,
       lastModified: reviewedOn(g.reviewed),

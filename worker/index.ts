@@ -5,6 +5,7 @@ import { logPageHit, safeLog, type AnalyticsEnv } from "./log.ts";
 import {
   CHECKER_PATH,
   isApiEventPath,
+  isEmbedPath,
   isOldCheckerPath,
   shouldLogPageHit,
 } from "./paths.ts";
@@ -41,9 +42,12 @@ export default {
 
     const response = await env.ASSETS.fetch(request);
     const evidence = classifyTraffic(request);
-    const visitor = assignVisitorId(request, {
-      eligible: shouldAssignVisitor(request, response, evidence.isBot),
-    });
+    // Readers of other sites get no cookie and are not matched to visits here.
+    const visitor = isEmbedPath(url.pathname)
+      ? { id: null, isNew: false }
+      : assignVisitorId(request, {
+          eligible: shouldAssignVisitor(request, response, evidence.isBot),
+        });
 
     if (shouldLogPageHit(request, response)) {
       ctx.waitUntil(

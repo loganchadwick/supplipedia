@@ -553,3 +553,26 @@ describe("old checker address", () => {
     );
   });
 });
+
+describe("checker shown on other sites", () => {
+  it("sets no cookie and records which site it is on without a visitor", async () => {
+    const { env, recorded, waits } = mockEnv();
+    const response = await worker.fetch(
+      new Request("https://www.supplipedia.com/embed/interaction-checker", {
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+          Referer: "https://health.example/",
+          Cookie: "sp_vid=6f1c2a34-5b6d-4e7f-8a9b-0c1d2e3f4a5b",
+        },
+      }),
+      env,
+      mockCtx(waits),
+    );
+    assert.equal(response.headers.get("set-cookie"), null);
+    await flush(waits);
+    assert.equal(recorded[0].args[1], "/embed/interaction-checker");
+    assert.equal(recorded[0].args[6], "health.example");
+    assert.equal(recorded[0].args[26], null);
+  });
+});

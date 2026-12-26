@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Analytics } from "@vercel/analytics/next";
 import { ClickTracker } from "@/components/ClickTracker";
 import { Sprig } from "@/components/CategoryMark";
+import { SiteOnly } from "@/components/SiteOnly";
 import { JsonLd } from "@/components/JsonLd";
 import { CHECKER_PATH } from "@/lib/checker";
 import { organizationGraph, SHARE_IMAGES } from "@/lib/seo";
@@ -203,13 +204,17 @@ export default function RootLayout({
         >
           Skip to content
         </a>
-        <Header />
+        <SiteOnly>
+          <Header />
+        </SiteOnly>
         <main id="main" className="flex-1">
           {children}
         </main>
-        <Footer />
-        <ClickTracker />
-        <Analytics />
+        <SiteOnly>
+          <Footer />
+          <ClickTracker />
+          <Analytics />
+        </SiteOnly>
       </body>
     </html>
   );
