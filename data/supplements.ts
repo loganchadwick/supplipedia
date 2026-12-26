@@ -101,7 +101,7 @@ export const SUPPLEMENTS: Supplement[] = [
       "K2 activates osteocalcin and matrix Gla protein, the proteins that put calcium into bone and keep it out of vessel walls. Japanese trials of high-dose MK-4 showed fracture reduction; Western MK-7 trials are smaller and more mixed. The mechanism is sound and the safety margin is wide, but this is not vitamin-D-grade evidence.",
     reviewed: "2026-12-26",
     search: {
-      title: "How much vitamin K2 per day? MK-7 dose guide",
+      title: "How much vitamin K2 per day? Dose guide and calculator",
       description:
         "No official daily amount exists for vitamin K2. Most MK-7 supplements use 90 to 200 mcg. See the vitamin K amounts by age, and who should avoid K2.",
     },
@@ -212,6 +212,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "strong",
     evidenceNote:
       "Periconceptional folic acid cuts neural tube defects by roughly 70%, established by the MRC Vitamin Study in 1991 and the reason for mandatory fortification in over 80 countries. Outside pregnancy, supplementation has not shown benefit, and high intakes can mask B12 deficiency.",
+    search: {
+      title: "How much folate per day? Dose, limit and calculator",
+      description:
+        "Adults need 400 mcg DFE of folate a day, and 600 in pregnancy. Type in what your label says to see if it is too little, enough or too much.",
+    },
     dose: { low: 400, high: 800, unit: "mcg", typical: 400 },
     timing: "anytime",
     timingNote: "No timing constraint.",
@@ -240,6 +245,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "moderate",
     evidenceNote:
       "The Cochrane review of 29 trials and 11,000 people found regular supplementation did not reduce cold incidence in the general population, but did shorten duration by about 8% in adults. Starting it after symptoms begin does nothing. Absorption saturates around 200 mg per dose; beyond that most of it is excreted.",
+    search: {
+      title: "How much vitamin C per day? Dose, limit and calculator",
+      description:
+        "Men need 90 mg of vitamin C a day and women need 75 mg. The upper limit is 2,000 mg. Type in what you take to see if it is too much.",
+    },
     dose: { low: 200, high: 1000, unit: "mg", typical: 500, note: "Split doses above 500 mg — absorption saturates" },
     timing: "anytime",
     timingNote:
@@ -264,6 +274,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "weak",
     evidenceNote:
       "The SELECT trial randomised 35,000 men to 400 IU daily and found a 17% increase in prostate cancer. A dose-response meta-analysis found increased all-cause mortality above 400 IU/day. Isolated alpha-tocopherol also displaces the other seven tocopherols and tocotrienols found in food.",
+    search: {
+      title: "How much vitamin E is too much? Limit and calculator",
+      description:
+        "Adults need 15 mg of vitamin E a day. Many pills contain 400 IU, a dose linked to harm in a large trial. Type in what you take to check it.",
+    },
     dose: { low: 15, high: 268, unit: "mg", typical: 15, note: "268 mg ≈ 400 IU natural — the dose associated with harm" },
     timing: "with-meal",
     timingNote: "Fat-soluble.",
@@ -292,7 +307,7 @@ export const SUPPLEMENTS: Supplement[] = [
       "Deficiency is a major cause of childhood blindness in low-income countries, where supplementation saves lives. In well-fed populations the risk runs the other way: chronic intake above the UL causes liver damage and bone loss, and high intake in early pregnancy is teratogenic.",
     reviewed: "2026-12-26",
     search: {
-      title: "How much vitamin A per day? Dose and limit",
+      title: "How much vitamin A per day? Dose, limit and calculator",
       description:
         "Men need 900 mcg of vitamin A a day and women need 700 mcg. More than 3,000 mcg of retinol a day is unsafe, above all in pregnancy. See the chart by age.",
     },
@@ -341,6 +356,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "moderate",
     evidenceNote:
       "Effective for nausea in pregnancy at 10–25 mg and for some cases of premenstrual symptoms. Above that the picture turns: sensory peripheral neuropathy is documented with long-term use, sometimes at doses under the 100 mg UL, and recovery can be incomplete.",
+    search: {
+      title: "How much vitamin B6 is too much? Limit and calculator",
+      description:
+        "Most adults need 1.3 mg of vitamin B6 a day. High doses over a long time can damage nerves. Type in what you take to see if it is too much.",
+    },
     dose: { low: 1.3, high: 50, unit: "mg", typical: 10 },
     timing: "anytime",
     timingNote:
@@ -422,7 +442,12 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "moderate",
     evidenceNote:
       "Roughly half of US adults consume less magnesium than the estimated requirement. Supplementation lowers blood pressure by about 2 mmHg on average, modestly improves sleep latency in older adults, and helps nocturnal cramps in some. The glycinate form matters mainly for tolerability — organic salts are better absorbed than oxide.",
-    dose: { low: 100, high: 400, unit: "mg", typical: 200, note: "Elemental magnesium, not the weight of the compound" },
+    search: {
+      title: "Magnesium glycinate dosage: daily limit and calculator",
+      description:
+        "The limit for magnesium from supplements is 350 mg a day. Type in what you take to see if it is too much, and learn which number on the label to use.",
+    },
+    dose: { low: 100, high: 350, unit: "mg", typical: 200, note: "Elemental magnesium, not the weight of the compound" },
     timing: "evening",
     timingNote:
       "Evening suits most people — it is mildly relaxing and does not need to be with food. Keep it 2 hours clear of thyroid medication and 4 hours from tetracycline or quinolone antibiotics.",
@@ -490,7 +515,7 @@ export const SUPPLEMENTS: Supplement[] = [
       note:
         "These are the US amounts from the NIH fact sheet, and they count food and supplements together. Zinc lozenges for a cold go over the limit on purpose, for less than a week. See [zinc for colds](/guides/zinc-for-colds).",
     },
-    dose: { low: 8, high: 50, unit: "mg", typical: 15, note: "Elemental zinc. Cold treatment uses 75+ mg as lozenges for under a week" },
+    dose: { low: 8, high: 40, unit: "mg", typical: 15, note: "Elemental zinc. Cold treatment uses 75+ mg as lozenges for under a week" },
     timing: "with-meal",
     timingNote:
       "On an empty stomach it causes nausea in a lot of people. Keep it 2 hours from iron, calcium and high-dose folate, and 4 hours from tetracycline or quinolone antibiotics.",
@@ -521,6 +546,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "strong",
     evidenceNote:
       "For diagnosed deficiency, oral iron works and the evidence is unambiguous. The important recent finding is that alternate-day dosing produces better total absorption than daily dosing, because a dose raises hepcidin for about 24 hours and blocks the next one. 60 mg every other day beats 60 mg daily.",
+    search: {
+      title: "How much iron per day? Dose, limit and calculator",
+      description:
+        "Women up to age 50 need 18 mg of iron a day, and men need 8 mg. The upper limit is 45 mg. Type in what you take to see if it is too much.",
+    },
     dose: { low: 18, high: 65, unit: "mg", typical: 18, note: "Elemental iron. Alternate-day dosing absorbs better than daily" },
     timing: "empty-stomach",
     timingNote:
@@ -553,7 +583,7 @@ export const SUPPLEMENTS: Supplement[] = [
       "Calcium with vitamin D reduces fracture risk modestly in institutionalised older adults; in community-dwelling adults the effect is small or absent. Several meta-analyses have found a signal for increased cardiovascular events with supplemental — not dietary — calcium, which remains contested but is reason enough to prefer food.",
     reviewed: "2026-12-26",
     search: {
-      title: "How much calcium per day? Chart by age",
+      title: "How much calcium per day? Chart and calculator",
       description:
         "Most adults need 1,000 mg of calcium a day. Women over 50 and everyone over 70 need 1,200 mg. See the amounts by age, the limits, and how to split a dose.",
     },
@@ -606,6 +636,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "limited",
     evidenceNote:
       "Correcting deficiency matters for thyroid and immune function. Supplementation in replete people has not delivered: SELECT found no cancer prevention, and some analyses suggest higher selenium status is associated with increased type 2 diabetes risk.",
+    search: {
+      title: "How much selenium is too much? Limit and calculator",
+      description:
+        "Adults need 55 mcg of selenium a day, and the upper limit is 400 mcg. Type in what you take to see if it is too much.",
+    },
     dose: { low: 55, high: 200, unit: "mcg", typical: 55 },
     timing: "with-meal",
     timingNote: "No particular constraint.",
@@ -627,6 +662,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "strong",
     evidenceNote:
       "Iodine deficiency remains the leading preventable cause of intellectual disability worldwide, and requirements rise in pregnancy. But the dose-response is U-shaped: excess iodine triggers both hyperthyroidism and hypothyroidism, particularly in people with existing autoimmune thyroid disease.",
+    search: {
+      title: "How much iodine per day? Dose, limit and calculator",
+      description:
+        "Adults need 150 mcg of iodine a day, and more in pregnancy. The upper limit is 1,100 mcg. Type in what you take to see if it is too much.",
+    },
     dose: { low: 150, high: 300, unit: "mcg", typical: 150 },
     timing: "anytime",
     timingNote: "No constraint.",
@@ -646,6 +686,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "limited",
     evidenceNote:
       "Primary copper deficiency is rare from diet alone. Secondary deficiency from zinc over-supplementation is not rare, and presents as anaemia unresponsive to iron, neutropenia, or a spinal cord syndrome that can be permanent.",
+    search: {
+      title: "How much copper per day? Dose, limit and calculator",
+      description:
+        "Adults need 0.9 mg of copper a day, and the upper limit is 10 mg. Type in what you take to see if it is too little, enough or too much.",
+    },
     dose: { low: 0.9, high: 2, unit: "mg", typical: 1 },
     timing: "with-meal",
     timingNote: "Separate from zinc by a couple of hours if you take both.",
@@ -1397,6 +1442,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "weak",
     evidenceNote:
       "Biotin deficiency does cause hair loss, and correcting it reverses that. There is no evidence supplementation helps hair in people who are replete, which is nearly everyone. The FDA has issued a safety communication about biotin interference with immunoassays at the 5,000–10,000 mcg doses common in hair products.",
+    search: {
+      title: "How much biotin per day? Dose guide and calculator",
+      description:
+        "Adults need only 30 mcg of biotin a day, but hair pills often contain 5,000 mcg or more, which can make blood tests wrong. Check your dose here.",
+    },
     dose: { low: 30, high: 5000, unit: "mcg", typical: 30 },
     timing: "anytime",
     timingNote: "Stop at least 72 hours before any blood test.",
@@ -1473,7 +1523,7 @@ export const SUPPLEMENTS: Supplement[] = [
       "Niacin is the textbook case of a surrogate marker misleading everyone. It raises HDL by 20–25%, which for decades was assumed to mean fewer heart attacks. AIM-HIGH stopped early for futility. HPS2-THRIVE, with 25,673 patients, found no reduction in vascular events and a significant excess of diabetes, infection and bleeding. The HDL went up; the patients did not do better.",
     reviewed: "2026-12-26",
     search: {
-      title: "How much niacin per day? Dose and safe limit",
+      title: "How much niacin per day? Safe limit and calculator",
       description:
         "Men need 16 mg of niacin a day and women need 14 mg. The adult limit from supplements is 35 mg, far below a 500 mg pill. See the amounts by age.",
     },
@@ -1861,7 +1911,7 @@ export const SUPPLEMENTS: Supplement[] = [
       "A 2020 meta-analysis of 28 trials found lower HbA1c and fasting glucose in people with type 2 diabetes who took chromium, but the results differed so widely between trials that the average is hard to trust. For weight, a 2013 Cochrane review found a difference of about 1 kg from low-quality evidence and could not reach a firm conclusion. The picolinate form has drawn some theoretical DNA-damage concerns in vitro, which have not been borne out clinically.",
     reviewed: "2026-12-26",
     search: {
-      title: "How much chromium per day? Dose by age",
+      title: "How much chromium per day? Dose and calculator",
       description:
         "Men need about 35 mcg of chromium a day and women about 25 mcg. Many pills contain 200 mcg. See the amounts by age, and whether taking more does anything.",
     },
@@ -1970,6 +2020,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "weak",
     evidenceNote:
       "Pantothenic acid is ubiquitous in food — the name comes from the Greek for 'from everywhere'. Isolated deficiency is essentially unknown outside of starvation. High-dose use for acne rests on one small unblinded trial.",
+    search: {
+      title: "Pantothenic acid (B5): daily dose and calculator",
+      description:
+        "Adults need 5 mg of vitamin B5 a day, and most people get it from food. Type in what you take to see how it compares.",
+    },
     dose: { low: 5, high: 10, unit: "mg", typical: 5 },
     timing: "anytime",
     timingNote: "No constraint.",
@@ -1989,6 +2044,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "weak",
     evidenceNote:
       "Boron influences calcium and magnesium metabolism and may affect sex hormone binding globulin, but the human literature is a scattering of small, short studies with inconsistent results. There is no established requirement.",
+    search: {
+      title: "How much boron is safe per day? Limit and calculator",
+      description:
+        "There is no official daily amount for boron, but there is an upper limit of 20 mg for adults. Type in what you take to check it.",
+    },
     dose: { low: 3, high: 10, unit: "mg", typical: 3, note: "Upper limit is 20 mg/day" },
     timing: "with-meal",
     timingNote: "With food.",
@@ -2007,6 +2067,11 @@ export const SUPPLEMENTS: Supplement[] = [
     evidence: "weak",
     evidenceNote:
       "Manganese is abundant in grains, nuts and tea. The 11 mg upper limit is based on neurological effects, and people with liver disease clear it poorly. Multivitamins commonly contain 2–5 mg, which is already at or above typical requirement.",
+    search: {
+      title: "How much manganese is too much? Limit and calculator",
+      description:
+        "Men need 2.3 mg of manganese a day and women need 1.8 mg. The upper limit is 11 mg. Type in what you take to see if it is too much.",
+    },
     dose: { low: 1.8, high: 5, unit: "mg", typical: 2 },
     timing: "with-meal",
     timingNote: "With food. Keep away from iron and calcium, which compete with it.",

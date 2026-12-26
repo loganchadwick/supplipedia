@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
+import { LIMIT_BY_KEY } from "../data/nutrients.ts";
 import { BY_SLUG } from "../data/supplements.ts";
-import { judgeTotal, parseAmount, TOTAL_CALCULATORS, totalPerDay } from "./daily-total.ts";
+import type { NutrientKey } from "./types.ts";
+import { formatAmount, judgeTotal, parseAmount, TOTAL_CALCULATORS, totalPerDay } from "./daily-total.ts";
 
 const D = TOTAL_CALCULATORS["vitamin-d3"];
 const B12 = TOTAL_CALCULATORS["vitamin-b12"];
@@ -30,6 +32,42 @@ describe("calculator amounts", () => {
     assert.equal(MELATONIN.enough, low);
     assert.equal(MELATONIN.needText, `The usual adult dose is ${low} to ${high} mg.`);
     assert.match(BY_SLUG.melatonin.daily!.answer, /peaked at 4 mg a day/);
+  });
+});
+
+describe("every calculator", () => {
+  // These are in other units, or are not in data/nutrients.ts.
+  const LIMITS: Record<string, number> = { folate: 1700, boron: 20 };
+
+  for (const [slug, calc] of Object.entries(TOTAL_CALCULATORS)) {
+    it(`${slug} uses the site's limit and says it in words`, () => {
+      const sup = BY_SLUG[slug];
+      const key = Object.keys(sup.contributes ?? {})[0] as NutrientKey | undefined;
+      assert.equal(calc.limit, LIMITS[slug] ?? (key && LIMIT_BY_KEY[key].ul));
+      if (calc.limit === undefined) return;
+      const words = formatAmount(calc.limit, calc.units[0].name);
+      assert.ok(calc.high.includes(words), `${slug}: ${words}`);
+      assert.equal(judgeTotal(calc, calc.limit * 1.001).tone, "over");
+      assert.notEqual(judgeTotal(calc, calc.limit).tone, "over");
+    });
+
+    it(`${slug} has words for every amount`, () => {
+      const top = (calc.limit ?? 5000) * 2;
+      for (let n = top / 2000; n <= top; n += top / 2000) {
+        const { headline, detail } = judgeTotal(calc, n);
+        assert.ok(headline);
+        assert.doesNotMatch(detail, /undefined|^\s*$|\s$/, `${slug} at ${n}`);
+      }
+    });
+  }
+
+  it("covers every vitamin and mineral page with an official amount", () => {
+    // Potassium pills hold 99 mg at most, and the two mixes have no one dose.
+    const skipped = new Set(["potassium", "multivitamin", "b-complex"]);
+    for (const sup of Object.values(BY_SLUG)) {
+      if (sup.category !== "vitamin" && sup.category !== "mineral") continue;
+      assert.equal(sup.slug in TOTAL_CALCULATORS, !skipped.has(sup.slug), sup.slug);
+    }
   });
 });
 
@@ -67,6 +105,26 @@ describe("judgeTotal", () => {
   it("calls melatonin normal only within the usual range", () => {
     assert.match(judgeTotal(MELATONIN, 3).headline, /normal dose/);
     assert.match(judgeTotal(MELATONIN, 4).headline, /more than the usual/);
+  });
+  it("handles labels with two units", () => {
+    const one = (calc: typeof D, amount: string, unit: string) =>
+      tone(calc, totalPerDay(calc, [{ amount, unit }]));
+    const { folate, biotin } = TOTAL_CALCULATORS;
+    assert.equal(one(folate, "1000", "mcg folic acid"), "close");
+    assert.equal(one(folate, "1001", "mcg folic acid"), "over");
+    assert.equal(one(folate, "400", "mcg folic acid"), "fine");
+    assert.equal(one(TOTAL_CALCULATORS["vitamin-a"], "10,000", "IU"), "close");
+    assert.equal(one(TOTAL_CALCULATORS["vitamin-a"], "25,000", "IU"), "over");
+    assert.equal(one(TOTAL_CALCULATORS["vitamin-e"], "400", "IU"), "close");
+    assert.equal(one(biotin, "10", "mg"), "close");
+    assert.equal(one(TOTAL_CALCULATORS.copper, "900", "mcg"), "fine");
+  });
+  it("leaves out food when the limit covers supplements only", () => {
+    const mg = TOTAL_CALCULATORS["magnesium-glycinate"];
+    assert.equal(tone(mg, 50), "fine");
+    assert.equal(tone(mg, 350), "fine");
+    assert.equal(tone(mg, 351), "over");
+    assert.equal(tone(TOTAL_CALCULATORS.niacin, 35), "fine");
   });
   it("never reports a limit where none is set", () => {
     assert.equal(tone(B12, 5000), "fine");
