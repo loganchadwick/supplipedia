@@ -26,7 +26,9 @@ import { MedicalDisclaimer } from "@/components/MedicalDisclaimer";
 import { OnThisPage } from "@/components/OnThisPage";
 import { RichText } from "@/components/RichText";
 import { SourceList } from "@/components/SourceList";
+import { TotalCalculator } from "@/components/TotalCalculator";
 import { Verdict } from "@/components/Verdict";
+import { TOTAL_CALCULATORS } from "@/lib/daily-total";
 
 export function generateStaticParams() {
   return SUPPLEMENTS.map((s) => ({ slug: s.slug }));
@@ -107,8 +109,10 @@ export default async function SupplementPage({
   const detail = sup.longform && sup.longform.length > 1 ? sup.longform.slice(1) : [];
   const title = supplementTitle(sup);
   const cat = CATEGORY_STYLE[sup.category];
+  const calculator = TOTAL_CALCULATORS[slug];
 
   const toc = [
+    ...(calculator ? [{ href: "#calculator", label: "Add up yours" }] : []),
     ...(sup.daily ? [{ href: "#daily-amount", label: "How much per day" }] : []),
     { href: "#what-is", label: "What it is" },
     { href: "#benefits", label: "Benefits" },
@@ -283,6 +287,17 @@ export default async function SupplementPage({
         <div className="min-w-0 lg:col-start-1 lg:row-start-1">
           <OnThisPage items={toc} />
           <Verdict>{sup.verdict}</Verdict>
+
+          {calculator && (
+            <section className="mt-12 border-t border-rule pt-8" id="calculator">
+              <h2 className={H2}>{calculator.heading}</h2>
+              <p className="mt-2 leading-relaxed text-ink-2">
+                Add every product you take that contains {calculator.nutrient},
+                and see what it comes to per day.
+              </p>
+              <TotalCalculator slug={slug} />
+            </section>
+          )}
 
           {sup.daily && (
             <section className="mt-12 border-t border-rule pt-8" id="daily-amount">
