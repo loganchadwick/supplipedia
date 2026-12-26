@@ -61,6 +61,10 @@ and one row per remaining index. Production still has unused indexes from
 the first schema; apply `migrations/0002_drop_unused_indexes.sql` to drop
 those unused indexes. Do not delete analytics rows.
 
+`migrations/0005_page_hits_visitor_index.sql` adds the index that the
+per-visitor lookup in `worker/log.ts` needs. Without it, every human page view
+reads the whole `page_hits` table.
+
 ```bash
 npm run build      # emits out/
 npm run preview    # serve out/ locally
