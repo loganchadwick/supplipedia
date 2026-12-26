@@ -124,7 +124,7 @@ code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted
 .login h1{font-size:32px}
 .login form{display:grid;gap:12px;margin-top:20px}
 .error{color:var(--signal);font-weight:650}
-@media (max-width:1500px){.tiles dt{min-height:2.5em}}
+.tiles dt{min-height:2.5em}
 @media (max-width:960px){
   .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
   .columns{grid-template-columns:minmax(0,1fr)}
