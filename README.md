@@ -109,6 +109,7 @@ app/
   supplements/page.tsx        A–Z index grouped by category
   supplements/[slug]/page.tsx entry pages, statically generated per supplement
   reviews/[slug]/page.tsx     brand reviews, from labels and published research only
+  supplement-label-study/page.tsx  count of labels over the adult limits, with its method
   how-we-rate/page.tsx        evidence grading, editorial rules
   disclosure/page.tsx         FTC affiliate disclosure
   sitemap.ts, robots.ts
@@ -119,6 +120,7 @@ components/
 data/
   supplements.ts              47 entries: dose, timing, forms, flags, citations
   reviews.ts                  brand reviews: every product claim needs a listed source
+  label-study.ts              label study results; the product lists are public/data/label-study-*.csv
   nutrients.ts                upper intake limits (NIH Food and Nutrition Board)
   interactions.ts             55 rules + 23 medication classes
 lib/

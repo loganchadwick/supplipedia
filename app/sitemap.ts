@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { GUIDES } from "@/data/guides";
+import { STUDY_DATE, STUDY_PATH } from "@/data/label-study";
 import { REVIEWS } from "@/data/reviews";
 import { SUPPLEMENTS } from "@/data/supplements";
 import { CHECKER_PATH, CHECKER_REVIEWED, EMBED_PAGE_PATH } from "@/lib/checker";

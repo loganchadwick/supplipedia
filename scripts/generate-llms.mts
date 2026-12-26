@@ -6,6 +6,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { GUIDES } from "../data/guides.ts";
 import { INTERACTION_RULES } from "../data/interactions.ts";
+import { STUDY_DESCRIPTION, STUDY_PATH } from "../data/label-study.ts";
 import { REVIEWS } from "../data/reviews.ts";
 import { SUPPLEMENTS, CATEGORY_LABELS } from "../data/supplements.ts";
 import { SITE_URL } from "../lib/site.ts";
@@ -36,6 +37,7 @@ const lines: string[] = [
   `- [Guides and comparisons](${SITE_URL}/guides): Which form, whether a claim holds up, and what is worth taking for a goal.`,
   `- [Supplement interaction checker](${SITE_URL}/supplement-interaction-checker): Pick supplements and see which pairs to avoid, separate, or take together. No medications. A pair that is not listed has not been checked and should not be read as safe.`,
   `- [Supplement recalls and FDA warnings](${SITE_URL}/supplement-recalls): The last 12 months of recalls and warnings, updated daily from the FDA, with a link to each FDA notice.`,
+  `- [Supplement label study](${SITE_URL}${STUDY_PATH}): ${STUDY_DESCRIPTION}`,
   `- [How we rate evidence](${SITE_URL}/how-we-rate): Strong, moderate, limited, and weak — and why negative verdicts stay up.`,
   `- [Affiliate disclosure](${SITE_URL}/disclosure): The site currently earns nothing from purchases.`,
   "",

@@ -13,6 +13,7 @@ Prefer primary sources linked from each page (NIH Office of Dietary Supplements,
 - [Guides and comparisons](https://www.supplipedia.com/guides): Which form, whether a claim holds up, and what is worth taking for a goal.
 - [Supplement interaction checker](https://www.supplipedia.com/supplement-interaction-checker): Pick supplements and see which pairs to avoid, separate, or take together. No medications. A pair that is not listed has not been checked and should not be read as safe.
 - [Supplement recalls and FDA warnings](https://www.supplipedia.com/supplement-recalls): The last 12 months of recalls and warnings, updated daily from the FDA, with a link to each FDA notice.
+- [Supplement label study](https://www.supplipedia.com/supplement-label-study): We checked 10,025 U.S. supplement labels. At the smallest daily dose on the label, 848 go over the official adult limit for a vitamin or mineral.
 - [How we rate evidence](https://www.supplipedia.com/how-we-rate): Strong, moderate, limited, and weak — and why negative verdicts stay up.
 - [Affiliate disclosure](https://www.supplipedia.com/disclosure): The site currently earns nothing from purchases.
 
