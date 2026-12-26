@@ -2,9 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
-
-const VISITOR_KEY = "supplipedia.visitor_id";
-const VISIT_KEY = "supplipedia.visit_id";
+import { privacyOptOut, sendEvent, visitId, visitorId } from "@/lib/track";
 
 const AFFILIATE_HOST =
   /(?:^|\.)(?:amazon\.[a-z.]+|amzn\.to|iherb\.com)$/i;
@@ -12,34 +10,6 @@ const AFFILIATE_PARAM =
   /^(?:tag|rcode|aff|affiliate|aff_id|irclickid|clickid|ref_?id)$/i;
 
 type EventType = "outbound_click" | "affiliate_click" | "internal_click";
-
-function privacyOptOut(): boolean {
-  if (typeof navigator === "undefined") return true;
-  if (navigator.doNotTrack === "1") return true;
-  const gpc = (
-    navigator as Navigator & { globalPrivacyControl?: boolean }
-  ).globalPrivacyControl;
-  return gpc === true;
-}
-
-function randomId(): string {
-  if (typeof crypto !== "undefined" && crypto.randomUUID) {
-    return crypto.randomUUID();
-  }
-  return `id-${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-}
-
-function readId(storage: Storage, key: string): string {
-  try {
-    const existing = storage.getItem(key);
-    if (existing) return existing;
-    const created = randomId();
-    storage.setItem(key, created);
-    return created;
-  } catch {
-    return randomId();
-  }
-}
 
 function isAffiliateLink(anchor: HTMLAnchorElement, url: URL): boolean {
   const rel = (anchor.getAttribute("rel") || "").toLowerCase();
@@ -50,22 +20,6 @@ function isAffiliateLink(anchor: HTMLAnchorElement, url: URL): boolean {
     if (AFFILIATE_PARAM.test(key)) return true;
   }
   return false;
-}
-
-function sendEvent(payload: Record<string, string | null>): void {
-  const body = JSON.stringify(payload);
-  const blob = new Blob([body], { type: "application/json" });
-  if (typeof navigator.sendBeacon === "function") {
-    const queued = navigator.sendBeacon("/api/event", blob);
-    if (queued) return;
-  }
-  void fetch("/api/event", {
-    method: "POST",
-    body,
-    headers: { "Content-Type": "application/json" },
-    keepalive: true,
-    credentials: "same-origin",
-  }).catch(() => {});
 }
 
 function trackClick(event: MouseEvent): void {
@@ -109,8 +63,8 @@ function trackClick(event: MouseEvent): void {
     target_url: url.toString(),
     target_host: url.hostname,
     label,
-    visitor_id: readId(sessionStorage, VISITOR_KEY),
-    visit_id: readId(sessionStorage, VISIT_KEY),
+    visitor_id: visitorId(),
+    visit_id: visitId(),
   });
 }
 
@@ -127,7 +81,7 @@ export function ClickTracker() {
     sendEvent({
       event_type: "page_view",
       path: pathname,
-      visitor_id: readId(sessionStorage, VISITOR_KEY),
+      visitor_id: visitorId(),
     });
   }, [pathname]);
 

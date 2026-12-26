@@ -1,5 +1,6 @@
 import { burstIndexes, parseHitTime } from "./burst.ts";
 import { hasImpossibleBrowserVersion } from "./browser.ts";
+import { CALCULATOR_USE } from "./calculator.ts";
 import { fanoutIndexes } from "./fanout.ts";
 import { looksAutomatedVisit } from "./hosting.ts";
 import { isolatedIndexes, ISOLATED_REASON } from "./isolated.ts";
@@ -893,8 +894,8 @@ export async function loadDashboard(
     } else other += 1;
   }
 
-  const filteredClicks = clickRows.filter((row) =>
-    matchesAudience(row, query.humansOnly),
+  const filteredClicks = clickRows.filter(
+    (row) => row.event_type !== CALCULATOR_USE && matchesAudience(row, query.humansOnly),
   );
   const byKind = new Map<string, number>();
   const fromPages = new Map<string, number>();

@@ -1,4 +1,5 @@
 import { logClickEvent, logPageHit, safeLog, type AnalyticsEnv } from "./log.ts";
+import { CALCULATOR_RESULTS, CALCULATOR_USE } from "./calculator.ts";
 import { existingVisitorId } from "./visitor.ts";
 
 const EVENT_TYPES = new Set([
@@ -8,6 +9,7 @@ const EVENT_TYPES = new Set([
   "engage",
   "custom",
   "page_view",
+  CALCULATOR_USE,
 ]);
 
 const MAX_BODY_BYTES = 4096;
@@ -112,6 +114,29 @@ export async function handleEvent(
           visitorId,
           page,
         ),
+      ),
+    );
+    return new Response(null, { status: 204 });
+  }
+
+  // Only the supplement page and one of four fixed answers are stored. Anything
+  // else sent along, such as the amount someone typed, is dropped here.
+  if (eventType === CALCULATOR_USE) {
+    const result = asString(body.label, 20);
+    if (!result || !Object.hasOwn(CALCULATOR_RESULTS, result) || !/^\/supplements\/[a-z0-9-]+$/.test(path)) {
+      return new Response("Bad Request", { status: 400 });
+    }
+    ctx.waitUntil(
+      safeLog("click_event_log_failed", () =>
+        logClickEvent(env, request, {
+          eventType,
+          path,
+          targetUrl: null,
+          targetHost: null,
+          label: result,
+          visitorId,
+          visitId: asString(body.visit_id, 80),
+        }),
       ),
     );
     return new Response(null, { status: 204 });
