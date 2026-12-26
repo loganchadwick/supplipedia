@@ -168,6 +168,34 @@ describe("dashboard pages", () => {
     assert.match(await page("tab=quality"), /<h1>1 visit did not look like a person<\/h1>/);
   });
 
+  it("shows Google searches, and opens before their tables exist", async () => {
+    assert.match(await page("tab=sources"), /No Search Console results loaded/);
+    sqlite.exec(
+      readFileSync(new URL("../migrations/0003_search_console.sql", import.meta.url), "utf8"),
+    );
+    const search = (day: string, query: string, shown: number, clicks: number, at: number) =>
+      insert("gsc_query_daily", { day, query, impressions: shown, clicks, position: at });
+    search("2026-12-22", "<i>magnesium", 30, 1, 10);
+    search("2026-12-23", "<i>magnesium", 10, 0, 6);
+    search("2026-12-10", "too old", 99, 0, 6);
+    insert("gsc_page_daily", {
+      day: "2026-12-23", path: "/guides/zinc-for-colds", impressions: 200, clicks: 1, position: 8.4,
+    });
+
+    const sources = await page("tab=sources");
+    assert.match(
+      sources,
+      /<td>&lt;i&gt;magnesium<\/td><td>40<\/td><td>1<\/td><td>9\.0<\/td>/,
+    );
+    assert.doesNotMatch(sources, /too old/);
+    assert.match(await page("tab=pages"), /Zinc for colds.*<td>200<\/td><td>1<\/td><td>8\.4<\/td>/);
+    const overview = await page();
+    assert.match(overview, /Win more clicks for “Guide, Zinc for colds”/);
+    assert.match(overview, /Answer “&lt;i&gt;magnesium” better/);
+    // Google has nothing for today yet, so the latest week stands in.
+    assert.match(await page("tab=sources&range=today"), /December 17\s–\s23\. Google reports/);
+  });
+
   it("escapes what browsers send", async () => {
     for (const tab of ["overview", "sources", "pages", "journeys", "quality"]) {
       assert.doesNotMatch(await page(`tab=${tab}`), /<b>Magnesium/);

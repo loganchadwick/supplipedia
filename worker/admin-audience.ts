@@ -1,4 +1,5 @@
 import {
+  addDays,
   buildVisits,
   loadClicks,
   loadHits,
@@ -223,6 +224,59 @@ export function loadAiReads(db: D1Database, state: ReportState): Promise<AiRead[
       )
       .bind(...reportBounds(state)),
   );
+}
+
+export interface SearchRow {
+  name: string;
+  shown: number;
+  clicks: number;
+  position: number | null;
+}
+
+export interface SearchResults {
+  rows: SearchRow[];
+  /** The days covered, or null when nothing has been loaded. */
+  days: [string, string] | null;
+}
+
+/**
+ * Google Search Console results, loaded by scripts/gsc-sync.sh. Google reports
+ * a few days late, so a period with no results yet uses the latest seven days
+ * there are, and the report says which days those were.
+ */
+export async function loadSearch(
+  db: D1Database,
+  state: ReportState,
+  by: "query" | "path",
+): Promise<SearchResults> {
+  const source = by === "query" ? "gsc_query_daily" : "gsc_page_daily";
+  try {
+    const [latest] = await rows<{ day: string | null }>(
+      db.prepare(`SELECT MAX(day) AS day FROM ${source} WHERE day <= ?`).bind(state.end),
+    );
+    if (!latest?.day) return { rows: [], days: null };
+    const from =
+      state.since === null && state.start < latest.day
+        ? state.start
+        : addDays(latest.day, -6);
+    const found = await rows<SearchRow>(
+      db
+        .prepare(
+          `SELECT ${by} AS name, SUM(impressions) AS shown, SUM(clicks) AS clicks,
+             SUM(position * impressions)
+               / NULLIF(SUM(CASE WHEN position IS NOT NULL THEN impressions END), 0) AS position
+           FROM ${source} WHERE day >= ? AND day <= ?
+           GROUP BY ${by} ORDER BY shown DESC, clicks DESC, ${by} LIMIT 300`,
+        )
+        .bind(from, latest.day),
+    );
+    return { rows: found, days: [from, latest.day] };
+  } catch (error) {
+    // The rest of the dashboard must open before migration 0003 is applied.
+    const message = error instanceof Error ? error.message : String(error);
+    console.error(JSON.stringify({ message: "search_results_load_failed", error: message }));
+    return { rows: [], days: null };
+  }
 }
 
 export interface CrawlerCount {

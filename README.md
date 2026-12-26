@@ -68,6 +68,11 @@ npm test           # classifier and Worker request handling
 npm run deploy:cf  # build, then wrangler deploy to Cloudflare
 ```
 
+Google search terms on the dashboard come from Search Console. Apply
+`migrations/0003_search_console.sql` once, then run `./scripts/gsc-sync.sh`
+whenever you want newer results. It uses the same Google login and Python
+environment as the Deployment Playbook sync.
+
 Set the dashboard password once per Worker, without committing it:
 
 ```bash

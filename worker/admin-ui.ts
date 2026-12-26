@@ -5,6 +5,7 @@ import {
   loadAiReads,
   loadAudience,
   loadCrawlers,
+  loadSearch,
   median,
   movedOn,
   openedChecker,
@@ -17,6 +18,8 @@ import {
   type Audience,
   type Bar,
   type Click,
+  type SearchResults,
+  type SearchRow,
   type SourceGroup,
   type Visit,
 } from "./admin-audience.ts";
@@ -474,16 +477,58 @@ interface Report {
   compare: boolean;
 }
 
+// --- Google Search Console -------------------------------------------------
+
+const position = (value: number | null | undefined) => (value == null ? "—" : value.toFixed(1));
+
+const searchDays = (search: SearchResults, state: ReportState) =>
+  search.days ? dayRange(...search.days, state) : "";
+
+/** Within reach of the top results, but clicked by under 1 in 20 who saw it. */
+function missedClicks(rows: SearchRow[], minimumShown: number): SearchRow | undefined {
+  const missed = (row: SearchRow) => row.shown * 0.05 - row.clicks;
+  return rows
+    .filter(
+      (row) =>
+        row.shown >= minimumShown &&
+        row.position !== null &&
+        row.position > 3 &&
+        row.position <= 20 &&
+        missed(row) > 0,
+    )
+    .sort((a, b) => missed(b) - missed(a))[0];
+}
+
 // --- Overview --------------------------------------------------------------
 
 /**
  * Rules, not guesses: each suggestion needs enough visits behind it, and
  * states the numbers that triggered it.
  */
-function nextSteps(data: Audience, reads: AiRead[]): Array<[string, string]> {
+function nextSteps(
+  data: Audience,
+  reads: AiRead[],
+  search: { pages: SearchResults; queries: SearchResults },
+  state: ReportState,
+): Array<[string, string]> {
   const { now, before } = data;
   const total = now.visits.length;
   const steps: Array<[string, string]> = [];
+
+  const page = missedClicks(search.pages.rows, 30);
+  if (page) {
+    steps.push([
+      `Win more clicks for “${pageName(page.name)}”`,
+      `Google showed it ${plural(page.shown, "time")} at average position ${position(page.position)}, and it got ${plural(page.clicks, "click")} (${searchDays(search.pages, state)}). Rewrite its title and first paragraph around what people searched.`,
+    ]);
+  }
+  const query = missedClicks(search.queries.rows, 20);
+  if (query) {
+    steps.push([
+      `Answer “${query.name}” better`,
+      `People saw the site ${plural(query.shown, "time")} for this search at average position ${position(query.position)} and clicked ${plural(query.clicks, "time")} (${searchDays(search.queries, state)}). Give the page that ranks for it a direct answer near the top.`,
+    ]);
+  }
 
   const leak = [...groupBy(now.visits, (visit) => visit.entryPage)]
     .map(([path, group]) => ({
@@ -553,7 +598,12 @@ function nextSteps(data: Audience, reads: AiRead[]): Array<[string, string]> {
 }
 
 async function overview(db: D1Database, state: ReportState): Promise<Report> {
-  const [data, reads] = await Promise.all([loadAudience(db, state), loadAiReads(db, state)]);
+  const [data, reads, searchedPages, queries] = await Promise.all([
+    loadAudience(db, state),
+    loadAiReads(db, state),
+    loadSearch(db, state, "path"),
+    loadSearch(db, state, "query"),
+  ]);
   const { now, before, compare } = data;
   const was = (value: number) => (compare ? `was ${fmt(value)}` : "");
   const tile = (label: string, test: (visit: Visit) => boolean): [string, number, string] => [
@@ -580,7 +630,7 @@ async function overview(db: D1Database, state: ReportState): Promise<Report> {
         .join(", "),
     ],
   ];
-  const steps = nextSteps(data, reads);
+  const steps = nextSteps(data, reads, { pages: searchedPages, queries }, state);
   const short = isShort(state);
   const limit = short ? 60 : 8;
   const total = now.visits.length;
@@ -633,7 +683,11 @@ const AI_FAMILIES: Record<string, string> = {
 };
 
 async function sources(db: D1Database, state: ReportState): Promise<Report> {
-  const [data, reads] = await Promise.all([loadAudience(db, state), loadAiReads(db, state)]);
+  const [data, reads, queries] = await Promise.all([
+    loadAudience(db, state),
+    loadAiReads(db, state),
+    loadSearch(db, state, "query"),
+  ]);
   const { now, before, compare } = data;
   const nowBy = groupBy(now.visits, (visit) => visit.sourceName);
   const beforeBy = groupBy(before.visits, (visit) => visit.sourceName);
@@ -710,6 +764,20 @@ async function sources(db: D1Database, state: ReportState): Promise<Report> {
       ${kind("Country", countBy(now.visits, (visit) => country(visit.country)))}
       ${kind("Person or bot, all traffic", byClass)}
       </div></section>
+      <section><h2>What people search on Google</h2>${
+        queries.rows.length
+          ? `<p>${searchDays(queries, state)}. Google reports about three days late and hides rare searches.</p>${table<SearchRow>(
+              [
+                { heading: "Search", value: (row) => row.name },
+                { heading: "Shown", value: (row) => row.shown },
+                { heading: "Clicked", value: (row) => row.clicks },
+                { heading: "Average position", value: (row) => position(row.position) },
+              ],
+              queries.rows.slice(0, 25),
+              "Google searches",
+            )}`
+          : `<p class="empty">No Search Console results loaded for this period.</p>`
+      }</section>
       <section><h2>AI assistants</h2><p>What they read here, against the people they sent.</p><div class="columns">
       <div><h3>Pages they opened</h3>${bars(sum((read) => AI_FAMILIES[read.bot_family] || read.bot_family))}
       ${reads.length ? `<h3>Most read</h3>${bars(sum((read) => pageName(read.path)).slice(0, 12))}` : ""}</div>
@@ -726,7 +794,10 @@ async function sources(db: D1Database, state: ReportState): Promise<Report> {
 // --- Pages -----------------------------------------------------------------
 
 async function pages(db: D1Database, state: ReportState): Promise<Report> {
-  const data = await loadAudience(db, state);
+  const [data, search] = await Promise.all([
+    loadAudience(db, state),
+    loadSearch(db, state, "path"),
+  ]);
   const { now, before, compare } = data;
   const visits = now.visits;
   const blank = () => ({
@@ -737,6 +808,7 @@ async function pages(db: D1Database, state: ReportState): Promise<Report> {
     left: 0,
     seconds: [] as number[],
     next: new Map<string, number>(),
+    google: null as SearchRow | null,
   });
   const stats = new Map<string, ReturnType<typeof blank>>();
   const page = (path: string) => {
@@ -766,7 +838,15 @@ async function pages(db: D1Database, state: ReportState): Promise<Report> {
     const row = stats.get(click.path);
     if (row) row.left++;
   }
-  const rows = [...stats].sort(([a, x], [b, y]) => y.visits - x.visits || a.localeCompare(b));
+  for (const row of search.rows) {
+    if (stats.has(row.name) || row.shown >= 5) page(row.name).google = row;
+  }
+  const rows = [...stats].sort(
+    ([a, x], [b, y]) =>
+      y.visits - x.visits ||
+      (y.google?.shown ?? 0) - (x.google?.shown ?? 0) ||
+      a.localeCompare(b),
+  );
   const kinds = countBy(
     visits.flatMap((visit) => [...new Set(visit.steps.map(pageKind))]),
     (kind) => kind,
@@ -793,10 +873,16 @@ async function pages(db: D1Database, state: ReportState): Promise<Report> {
       ];
       return `<tr><th scope="row"><a href="${escapeHtml(SITE + path)}" rel="noreferrer">${escapeHtml(pageName(path))}</a></th>${cells
         .map((cell) => `<td>${cell}</td>`)
-        .join("")}<td class="text">${next ? `${escapeHtml(pageName(next[0]))} (${next[1]})` : "—"}</td></tr>`;
+        .join("")}<td class="text">${next ? `${escapeHtml(pageName(next[0]))} (${next[1]})` : "—"}</td>${[
+        row.google ? fmt(row.google.shown) : "—",
+        row.google ? fmt(row.google.clicks) : "—",
+        position(row.google?.position),
+      ]
+        .map((cell) => `<td>${cell}</td>`)
+        .join("")}</tr>`;
     })
     .join("");
-  const top = rows[0];
+  const top = rows[0]?.[1].visits ? rows[0] : null;
   return {
     compare,
     title: top
@@ -804,12 +890,16 @@ async function pages(db: D1Database, state: ReportState): Promise<Report> {
       : "No visits in this period",
     content: `${partialNote(data)}<section><h2>Kinds of pages people open</h2>
       <p>Visits that opened at least one page of each kind.</p>${bars(kinds)}</section>
-      <section><h2>Every page</h2><p>Time on page is the middle visitor’s, measured until they opened the next page. The last page of a visit has no time. Moves between pages were only partly recorded before December 26.</p>
+      <section><h2>Every page</h2><p>Time on page is the middle visitor’s, measured until they opened the next page. The last page of a visit has no time. Moves between pages were only partly recorded before December 26. ${
+        search.days
+          ? `Google columns cover ${searchDays(search, state)}.`
+          : "Google columns fill in once Search Console results are loaded."
+      }</p>
       ${
         rows.length
           ? `<div class="table" role="region" tabindex="0" aria-label="Every page"><table class="numbers"><thead><tr><th scope="col">Page</th>${headings
               .map((heading) => `<th scope="col">${heading}</th>`)
-              .join("")}<th scope="col" class="text">Most went next to</th></tr></thead><tbody>${body}</tbody></table></div>`
+              .join("")}<th scope="col" class="text">Most went next to</th><th scope="col">Shown on Google</th><th scope="col">Google clicks</th><th scope="col">Google position</th></tr></thead><tbody>${body}</tbody></table></div>`
           : `<p class="empty">No pages in this period.</p>`
       }
       ${rows.length > 80 ? `<p class="hint">Showing the first 80 of ${rows.length} pages.</p>` : ""}</section>${leftOut(data, state)}`,
