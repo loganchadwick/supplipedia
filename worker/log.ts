@@ -19,6 +19,7 @@ export interface AnalyticsEnv {
   DB: D1Database;
   ASSETS: Fetcher;
   ADMIN_PASSWORD?: string;
+  GSC_SERVICE_ACCOUNT?: string;
 }
 
 const MAX_UA = 500;

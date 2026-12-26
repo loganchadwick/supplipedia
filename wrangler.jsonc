@@ -43,6 +43,9 @@
     }
   ],
 
+  // Copies Google Search Console results into D1 every day at 12:30 UTC.
+  "triggers": { "crons": ["30 12 * * *"] },
+
   "observability": {
     "enabled": true,
     "logs": { "enabled": true, "head_sampling_rate": 1 },

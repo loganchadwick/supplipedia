@@ -8,6 +8,7 @@ import {
   isOldCheckerPath,
   shouldLogPageHit,
 } from "./paths.ts";
+import { syncSearchConsole } from "./search-console.ts";
 import {
   assignVisitorId,
   shouldAssignVisitor,
@@ -57,5 +58,9 @@ export default {
     }
 
     return response;
+  },
+
+  async scheduled(controller: ScheduledController, env: AnalyticsEnv): Promise<void> {
+    await syncSearchConsole(env, new Date(controller.scheduledTime));
   },
 } satisfies ExportedHandler<AnalyticsEnv>;

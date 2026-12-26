@@ -1,4 +1,4 @@
--- Google Search Console results, loaded by scripts/gsc-sync.sh.
+-- Google Search Console results, loaded daily by worker/search-console.ts.
 -- Same tables as the Deployment Playbook database.
 CREATE TABLE IF NOT EXISTS gsc_query_daily (
   day TEXT NOT NULL,

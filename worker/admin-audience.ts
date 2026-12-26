@@ -240,7 +240,7 @@ export interface SearchResults {
 }
 
 /**
- * Google Search Console results, loaded by scripts/gsc-sync.sh. Google reports
+ * Google Search Console results, loaded daily by search-console.ts. Google reports
  * a few days late, so a period with no results yet uses the latest seven days
  * there are, and the report says which days those were.
  */
