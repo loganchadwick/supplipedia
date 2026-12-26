@@ -1,0 +1,887 @@
+nih_label_id,nih_label_url,nutrient,amount_per_serving,amount_unit,percent_daily_value,smallest_daily_amount,adult_limit,limit_unit,times_the_limit
+270489,https://dsld.od.nih.gov/label/270489,magnesium,375,mg,90,375,350,mg,1.07
+271611,https://dsld.od.nih.gov/label/271611,vitamin a,4500,mcg,500,3015,3000,mcg,1.00
+271616,https://dsld.od.nih.gov/label/271616,vitamin d,10000,IU,2500,250,100,mcg,2.50
+276335,https://dsld.od.nih.gov/label/276335,vitamin d,125,mcg,625,125,100,mcg,1.25
+277651,https://dsld.od.nih.gov/label/277651,vitamin d,125,mcg,625,250,100,mcg,2.50
+277740,https://dsld.od.nih.gov/label/277740,vitamin d,125,mcg,625,125,100,mcg,1.25
+278952,https://dsld.od.nih.gov/label/278952,magnesium,400,mg,95,400,350,mg,1.14
+278957,https://dsld.od.nih.gov/label/278957,vitamin d,125,mcg,625,125,100,mcg,1.25
+279591,https://dsld.od.nih.gov/label/279591,magnesium,400,mg,95,400,350,mg,1.14
+282114,https://dsld.od.nih.gov/label/282114,magnesium,373,mg,89,373,350,mg,1.07
+282114,https://dsld.od.nih.gov/label/282114,vitamin b6,102,mg,5995,102,100,mg,1.02
+282180,https://dsld.od.nih.gov/label/282180,magnesium,250,mg,60,500,350,mg,1.43
+282494,https://dsld.od.nih.gov/label/282494,vitamin d,125,mcg,630,125,100,mcg,1.25
+282623,https://dsld.od.nih.gov/label/282623,vitamin d,125,mcg,625,125,100,mcg,1.25
+282648,https://dsld.od.nih.gov/label/282648,vitamin d,250,mcg,1250,250,100,mcg,2.50
+282650,https://dsld.od.nih.gov/label/282650,magnesium,200,mg,48,400,350,mg,1.14
+283011,https://dsld.od.nih.gov/label/283011,vitamin d,200,mcg,1000,200,100,mcg,2.00
+283020,https://dsld.od.nih.gov/label/283020,vitamin d,125,mcg,625,125,100,mcg,1.25
+283092,https://dsld.od.nih.gov/label/283092,vitamin b6,500,mg,29412,500,100,mg,5.00
+283095,https://dsld.od.nih.gov/label/283095,zinc,50,mg,455,50,40,mg,1.25
+283096,https://dsld.od.nih.gov/label/283096,zinc,50,mg,455,50,40,mg,1.25
+283127,https://dsld.od.nih.gov/label/283127,magnesium,400,mg,95,400,350,mg,1.14
+283136,https://dsld.od.nih.gov/label/283136,magnesium,500,mg,119,500,350,mg,1.43
+283137,https://dsld.od.nih.gov/label/283137,magnesium,500,mg,119,500,350,mg,1.43
+283228,https://dsld.od.nih.gov/label/283228,magnesium,400,mg,95,400,350,mg,1.14
+283313,https://dsld.od.nih.gov/label/283313,vitamin a,7500,mcg,833,7500,3000,mcg,2.50
+283329,https://dsld.od.nih.gov/label/283329,vitamin d,125,mcg,625,125,100,mcg,1.25
+283342,https://dsld.od.nih.gov/label/283342,zinc,50,mg,455,50,40,mg,1.25
+283916,https://dsld.od.nih.gov/label/283916,magnesium,400,mg,95,400,350,mg,1.14
+284102,https://dsld.od.nih.gov/label/284102,vitamin d,125,mcg,625,125,100,mcg,1.25
+284123,https://dsld.od.nih.gov/label/284123,vitamin a,5000,IU,100,4500,3000,mcg,1.50
+284123,https://dsld.od.nih.gov/label/284123,vitamin d,1500,IU,375,112.5,100,mcg,1.12
+285044,https://dsld.od.nih.gov/label/285044,magnesium,100,mg,24,400,350,mg,1.14
+285046,https://dsld.od.nih.gov/label/285046,manganese,50,mg,2174,50,11,mg,4.55
+285344,https://dsld.od.nih.gov/label/285344,magnesium,408,mg,108.8,408,350,mg,1.17
+285424,https://dsld.od.nih.gov/label/285424,vitamin d,125,mcg,625,125,100,mcg,1.25
+285479,https://dsld.od.nih.gov/label/285479,vitamin d,250,mcg,1250,250,100,mcg,2.50
+285542,https://dsld.od.nih.gov/label/285542,iron,60,mg,333,60,45,mg,1.33
+285586,https://dsld.od.nih.gov/label/285586,magnesium,420,mg,100,420,350,mg,1.20
+285746,https://dsld.od.nih.gov/label/285746,vitamin d,125,mcg,625,125,100,mcg,1.25
+286044,https://dsld.od.nih.gov/label/286044,magnesium,200,mg,48,400,350,mg,1.14
+286149,https://dsld.od.nih.gov/label/286149,vitamin d,125,mcg,625,125,100,mcg,1.25
+286207,https://dsld.od.nih.gov/label/286207,vitamin d,125,mcg,625,125,100,mcg,1.25
+286297,https://dsld.od.nih.gov/label/286297,vitamin d,125,mcg,625,125,100,mcg,1.25
+286357,https://dsld.od.nih.gov/label/286357,magnesium,500,mg,119,500,350,mg,1.43
+286491,https://dsld.od.nih.gov/label/286491,magnesium,420,mg,100,420,350,mg,1.20
+286779,https://dsld.od.nih.gov/label/286779,vitamin d,125,mcg,625,125,100,mcg,1.25
+286787,https://dsld.od.nih.gov/label/286787,magnesium,500,mg,119,500,350,mg,1.43
+286824,https://dsld.od.nih.gov/label/286824,vitamin d,125,mcg,626,125,100,mcg,1.25
+286831,https://dsld.od.nih.gov/label/286831,zinc,75,mg,682,75,40,mg,1.88
+286897,https://dsld.od.nih.gov/label/286897,vitamin d,250,mcg,1250,250,100,mcg,2.50
+286941,https://dsld.od.nih.gov/label/286941,magnesium,380,mg,101,380,350,mg,1.09
+287074,https://dsld.od.nih.gov/label/287074,vitamin d,125,mcg,625,125,100,mcg,1.25
+287247,https://dsld.od.nih.gov/label/287247,magnesium,364,mg,86,364,350,mg,1.04
+287301,https://dsld.od.nih.gov/label/287301,magnesium,500,mg,119,500,350,mg,1.43
+287302,https://dsld.od.nih.gov/label/287302,magnesium,375,mg,89,375,350,mg,1.07
+287419,https://dsld.od.nih.gov/label/287419,iodine,3.75,mg,2500,1875,1100,mcg,1.70
+287441,https://dsld.od.nih.gov/label/287441,vitamin d,5000,IU,1250,250,100,mcg,2.50
+287458,https://dsld.od.nih.gov/label/287458,magnesium,425,mg,110,425,350,mg,1.21
+288056,https://dsld.od.nih.gov/label/288056,vitamin d,125,mcg,625,125,100,mcg,1.25
+288172,https://dsld.od.nih.gov/label/288172,vitamin d,125,mcg,625,125,100,mcg,1.25
+288233,https://dsld.od.nih.gov/label/288233,vitamin d,125,mcg,625,125,100,mcg,1.25
+288568,https://dsld.od.nih.gov/label/288568,niacin (nicotinic acid),50,mg,313,50,35,mg,1.43
+288576,https://dsld.od.nih.gov/label/288576,magnesium,450,mg,107,450,350,mg,1.29
+288656,https://dsld.od.nih.gov/label/288656,magnesium,367,mg,98,367,350,mg,1.05
+288697,https://dsld.od.nih.gov/label/288697,iron,50,mg,278,50,45,mg,1.11
+289165,https://dsld.od.nih.gov/label/289165,magnesium,435,mg,104,435,350,mg,1.24
+291853,https://dsld.od.nih.gov/label/291853,vitamin d,125,mcg,625,125,100,mcg,1.25
+291955,https://dsld.od.nih.gov/label/291955,vitamin d,125,mcg,625,125,100,mcg,1.25
+291955,https://dsld.od.nih.gov/label/291955,zinc,50,mg,455,50,40,mg,1.25
+292100,https://dsld.od.nih.gov/label/292100,manganese,8,mg,348,16,11,mg,1.45
+292105,https://dsld.od.nih.gov/label/292105,manganese,16,mg,696,32,11,mg,2.91
+292245,https://dsld.od.nih.gov/label/292245,vitamin b6,200,mg,11765,200,100,mg,2.00
+292266,https://dsld.od.nih.gov/label/292266,magnesium,400,mg,95,400,350,mg,1.14
+292304,https://dsld.od.nih.gov/label/292304,magnesium,450,mg,107,450,350,mg,1.29
+292545,https://dsld.od.nih.gov/label/292545,vitamin d,125,mcg,625,125,100,mcg,1.25
+292564,https://dsld.od.nih.gov/label/292564,vitamin d,125,mcg,625,125,100,mcg,1.25
+292594,https://dsld.od.nih.gov/label/292594,vitamin d,125,mcg,625,125,100,mcg,1.25
+292627,https://dsld.od.nih.gov/label/292627,calcium,1320,mg,102,2640,2500,mg,1.06
+292767,https://dsld.od.nih.gov/label/292767,vitamin d,125,mcg,625,250,100,mcg,2.50
+293213,https://dsld.od.nih.gov/label/293213,vitamin d,125,mcg,625,250,100,mcg,2.50
+293215,https://dsld.od.nih.gov/label/293215,vitamin d,125,mcg,625,125,100,mcg,1.25
+293232,https://dsld.od.nih.gov/label/293232,manganese,50,mg,2174,50,11,mg,4.55
+293262,https://dsld.od.nih.gov/label/293262,magnesium,249,mg,59,498,350,mg,1.42
+293345,https://dsld.od.nih.gov/label/293345,magnesium,730,mg,174,730,350,mg,2.09
+293443,https://dsld.od.nih.gov/label/293443,magnesium,400,mg,95,400,350,mg,1.14
+293456,https://dsld.od.nih.gov/label/293456,magnesium,500,mg,125,500,350,mg,1.43
+293788,https://dsld.od.nih.gov/label/293788,magnesium,200,mg,48,400,350,mg,1.14
+294107,https://dsld.od.nih.gov/label/294107,vitamin d,125,mcg,625,125,100,mcg,1.25
+294152,https://dsld.od.nih.gov/label/294152,vitamin d,250,mcg,1250,250,100,mcg,2.50
+294197,https://dsld.od.nih.gov/label/294197,magnesium,400,mg,100,400,350,mg,1.14
+294267,https://dsld.od.nih.gov/label/294267,vitamin d,5000,IU,1250,125,100,mcg,1.25
+294268,https://dsld.od.nih.gov/label/294268,zinc,50,mg,455,50,40,mg,1.25
+294596,https://dsld.od.nih.gov/label/294596,vitamin d,1000,mcg,5000,1000,100,mcg,10.00
+294601,https://dsld.od.nih.gov/label/294601,magnesium,450,mg,113,450,350,mg,1.29
+294603,https://dsld.od.nih.gov/label/294603,magnesium,450,mg,107,450,350,mg,1.29
+295141,https://dsld.od.nih.gov/label/295141,vitamin a,7500,mcg RAE,833,7500,3000,mcg,2.50
+295221,https://dsld.od.nih.gov/label/295221,vitamin d,250,mcg,1250,250,100,mcg,2.50
+295236,https://dsld.od.nih.gov/label/295236,magnesium,500,mg,120,500,350,mg,1.43
+295246,https://dsld.od.nih.gov/label/295246,magnesium,500,mg,119,500,350,mg,1.43
+295255,https://dsld.od.nih.gov/label/295255,vitamin d,250,mcg,2500,250,100,mcg,2.50
+295257,https://dsld.od.nih.gov/label/295257,magnesium,600,mg,143,600,350,mg,1.71
+295348,https://dsld.od.nih.gov/label/295348,vitamin d,125,mcg,625,125,100,mcg,1.25
+295353,https://dsld.od.nih.gov/label/295353,vitamin d,125,mcg,625,125,100,mcg,1.25
+295446,https://dsld.od.nih.gov/label/295446,vitamin d,125,mcg,625,125,100,mcg,1.25
+295497,https://dsld.od.nih.gov/label/295497,vitamin b6,200,mg,11765,200,100,mg,2.00
+295613,https://dsld.od.nih.gov/label/295613,vitamin c,1000,mg,1667,3000,2000,mg,1.50
+295673,https://dsld.od.nih.gov/label/295673,vitamin d,125,mcg,625,125,100,mcg,1.25
+295806,https://dsld.od.nih.gov/label/295806,niacin (nicotinic acid),500,mg,3125,500,35,mg,14.29
+295874,https://dsld.od.nih.gov/label/295874,magnesium,230,mg,55,460,350,mg,1.31
+295875,https://dsld.od.nih.gov/label/295875,magnesium,200,mg,48,400,350,mg,1.14
+295900,https://dsld.od.nih.gov/label/295900,vitamin d,125,mcg,625,125,100,mcg,1.25
+295914,https://dsld.od.nih.gov/label/295914,zinc,45,mg,409,45,40,mg,1.12
+295917,https://dsld.od.nih.gov/label/295917,vitamin d,775,mcg,3876,775,100,mcg,7.75
+295969,https://dsld.od.nih.gov/label/295969,magnesium,200,mg,50,400,350,mg,1.14
+296013,https://dsld.od.nih.gov/label/296013,magnesium,1000,mg,238,1000,350,mg,2.86
+296046,https://dsld.od.nih.gov/label/296046,iron,50,mg,278,50,45,mg,1.11
+296146,https://dsld.od.nih.gov/label/296146,magnesium,450,mg,107,450,350,mg,1.29
+296192,https://dsld.od.nih.gov/label/296192,vitamin d,125,mcg,625,125,100,mcg,1.25
+296234,https://dsld.od.nih.gov/label/296234,vitamin d,125,mcg,625,125,100,mcg,1.25
+296367,https://dsld.od.nih.gov/label/296367,vitamin d,5000,IU,1250,125,100,mcg,1.25
+296376,https://dsld.od.nih.gov/label/296376,vitamin d,150,mcg,750,150,100,mcg,1.50
+296398,https://dsld.od.nih.gov/label/296398,zinc,50,mg,333,50,40,mg,1.25
+296513,https://dsld.od.nih.gov/label/296513,iron,65,mg,361,65,45,mg,1.44
+296564,https://dsld.od.nih.gov/label/296564,vitamin d,125,mcg,625,125,100,mcg,1.25
+296594,https://dsld.od.nih.gov/label/296594,vitamin d,125,mcg,630,125,100,mcg,1.25
+296679,https://dsld.od.nih.gov/label/296679,magnesium,500,mg,119,500,350,mg,1.43
+296758,https://dsld.od.nih.gov/label/296758,vitamin d,125,mcg,625,125,100,mcg,1.25
+296786,https://dsld.od.nih.gov/label/296786,magnesium,400,mg,95,400,350,mg,1.14
+296799,https://dsld.od.nih.gov/label/296799,zinc,50,mg,454,50,40,mg,1.25
+296808,https://dsld.od.nih.gov/label/296808,vitamin d,125,mcg,625,125,100,mcg,1.25
+297019,https://dsld.od.nih.gov/label/297019,vitamin d,5000,IU,1250,125,100,mcg,1.25
+297104,https://dsld.od.nih.gov/label/297104,zinc,50,mg,455,50,40,mg,1.25
+297215,https://dsld.od.nih.gov/label/297215,vitamin d,5000,IU,625,125,100,mcg,1.25
+297222,https://dsld.od.nih.gov/label/297222,magnesium,133,mg,32,399,350,mg,1.14
+297255,https://dsld.od.nih.gov/label/297255,vitamin b6,250,mg,14706,200,100,mg,2.00
+297544,https://dsld.od.nih.gov/label/297544,magnesium,420,mg,100,420,350,mg,1.20
+297636,https://dsld.od.nih.gov/label/297636,magnesium,450,mg,107,450,350,mg,1.29
+298136,https://dsld.od.nih.gov/label/298136,magnesium,500,mg,125,500,350,mg,1.43
+298140,https://dsld.od.nih.gov/label/298140,vitamin d,5000,IU,1250,125,100,mcg,1.25
+298160,https://dsld.od.nih.gov/label/298160,magnesium,470,mg,118,470,350,mg,1.34
+298162,https://dsld.od.nih.gov/label/298162,vitamin a,15000,IU,300,3015,3000,mcg,1.00
+298190,https://dsld.od.nih.gov/label/298190,zinc,50,mg,455,50,40,mg,1.25
+298222,https://dsld.od.nih.gov/label/298222,manganese,20,mg,870,20,11,mg,1.82
+298287,https://dsld.od.nih.gov/label/298287,magnesium,500,mg,119,500,350,mg,1.43
+298287,https://dsld.od.nih.gov/label/298287,zinc,75,mg,682,75,40,mg,1.88
+298289,https://dsld.od.nih.gov/label/298289,magnesium,600,mg,143,600,350,mg,1.71
+298291,https://dsld.od.nih.gov/label/298291,magnesium,600,mg,143,600,350,mg,1.71
+298305,https://dsld.od.nih.gov/label/298305,vitamin d,125,mcg,625,125,100,mcg,1.25
+298366,https://dsld.od.nih.gov/label/298366,vitamin d,125,mcg,625,125,100,mcg,1.25
+298408,https://dsld.od.nih.gov/label/298408,zinc,50,mg,455,50,40,mg,1.25
+298447,https://dsld.od.nih.gov/label/298447,zinc,100,mg,909,100,40,mg,2.50
+298448,https://dsld.od.nih.gov/label/298448,vitamin b6,125,mg,7353,125,100,mg,1.25
+298461,https://dsld.od.nih.gov/label/298461,vitamin d,125,mcg,625,125,100,mcg,1.25
+298462,https://dsld.od.nih.gov/label/298462,magnesium,420,mg,100,420,350,mg,1.20
+298468,https://dsld.od.nih.gov/label/298468,magnesium,420,mg,100,420,350,mg,1.20
+298469,https://dsld.od.nih.gov/label/298469,magnesium,420,mg,100,420,350,mg,1.20
+298550,https://dsld.od.nih.gov/label/298550,vitamin d,250,mcg,1250,250,100,mcg,2.50
+298564,https://dsld.od.nih.gov/label/298564,niacin (nicotinic acid),100,mg NE,625,100,35,mg,2.86
+298620,https://dsld.od.nih.gov/label/298620,vitamin c,4000,mg,4444,4000,2000,mg,2.00
+298636,https://dsld.od.nih.gov/label/298636,zinc,50,mg,333,50,40,mg,1.25
+298637,https://dsld.od.nih.gov/label/298637,vitamin d,125,mcg,625,125,100,mcg,1.25
+298638,https://dsld.od.nih.gov/label/298638,magnesium,500,mg,119,500,350,mg,1.43
+298638,https://dsld.od.nih.gov/label/298638,zinc,50,mg,455,50,40,mg,1.25
+298644,https://dsld.od.nih.gov/label/298644,vitamin c,5000,mg,5556,5000,2000,mg,2.50
+298699,https://dsld.od.nih.gov/label/298699,manganese,12,mg,600,12,11,mg,1.09
+298844,https://dsld.od.nih.gov/label/298844,zinc,50,mg,455,50,40,mg,1.25
+298854,https://dsld.od.nih.gov/label/298854,magnesium,400,mg,95,800,350,mg,2.29
+299110,https://dsld.od.nih.gov/label/299110,vitamin d,125,mcg,625,125,100,mcg,1.25
+299114,https://dsld.od.nih.gov/label/299114,magnesium,450,mg,107,450,350,mg,1.29
+299134,https://dsld.od.nih.gov/label/299134,vitamin d,5000,IU,1250,125,100,mcg,1.25
+299138,https://dsld.od.nih.gov/label/299138,magnesium,500,mg,119,500,350,mg,1.43
+299149,https://dsld.od.nih.gov/label/299149,vitamin d,5000,IU,625,125,100,mcg,1.25
+299169,https://dsld.od.nih.gov/label/299169,manganese,30,mg,1304,60,11,mg,5.45
+299174,https://dsld.od.nih.gov/label/299174,vitamin d,5000,IU,625,125,100,mcg,1.25
+299190,https://dsld.od.nih.gov/label/299190,vitamin d,5000,IU,650,125,100,mcg,1.25
+299192,https://dsld.od.nih.gov/label/299192,magnesium,450,mg,113,450,350,mg,1.29
+299293,https://dsld.od.nih.gov/label/299293,vitamin b6,200,mg,10000,200,100,mg,2.00
+299472,https://dsld.od.nih.gov/label/299472,magnesium,500,mg,119,500,350,mg,1.43
+299501,https://dsld.od.nih.gov/label/299501,vitamin d,125,mcg,625,125,100,mcg,1.25
+299512,https://dsld.od.nih.gov/label/299512,magnesium,400,mg,95,400,350,mg,1.14
+299565,https://dsld.od.nih.gov/label/299565,vitamin d,125,mcg,625,125,100,mcg,1.25
+299682,https://dsld.od.nih.gov/label/299682,vitamin d,125,mcg,625,125,100,mcg,1.25
+299687,https://dsld.od.nih.gov/label/299687,zinc,50,mg,455,50,40,mg,1.25
+299724,https://dsld.od.nih.gov/label/299724,vitamin d,125,mcg,625,125,100,mcg,1.25
+299738,https://dsld.od.nih.gov/label/299738,vitamin d,125,mcg,625,125,100,mcg,1.25
+299760,https://dsld.od.nih.gov/label/299760,magnesium,380,mg,90,380,350,mg,1.09
+299908,https://dsld.od.nih.gov/label/299908,vitamin d,125,mcg,625,125,100,mcg,1.25
+299954,https://dsld.od.nih.gov/label/299954,vitamin d,125,mcg,625,125,100,mcg,1.25
+300255,https://dsld.od.nih.gov/label/300255,vitamin d,5000,IU,625,125,100,mcg,1.25
+300255,https://dsld.od.nih.gov/label/300255,zinc,50,mg,333,50,40,mg,1.25
+301092,https://dsld.od.nih.gov/label/301092,magnesium,460,mg,110,460,350,mg,1.31
+301093,https://dsld.od.nih.gov/label/301093,vitamin c,2350,mg,2611,2350,2000,mg,1.18
+301106,https://dsld.od.nih.gov/label/301106,magnesium,750,mg,179,1500,350,mg,4.29
+301441,https://dsld.od.nih.gov/label/301441,vitamin d,125,mcg,625,125,100,mcg,1.25
+302068,https://dsld.od.nih.gov/label/302068,vitamin d,125,mcg,625,125,100,mcg,1.25
+302128,https://dsld.od.nih.gov/label/302128,magnesium,400,mg,95,400,350,mg,1.14
+302150,https://dsld.od.nih.gov/label/302150,vitamin d,125,mcg,625,125,100,mcg,1.25
+302151,https://dsld.od.nih.gov/label/302151,vitamin d,125,mcg,625,125,100,mcg,1.25
+302494,https://dsld.od.nih.gov/label/302494,iron,50,mg,278,50,45,mg,1.11
+302502,https://dsld.od.nih.gov/label/302502,zinc,50,mg,455,50,40,mg,1.25
+302503,https://dsld.od.nih.gov/label/302503,iron,54,mg,300,54,45,mg,1.20
+302523,https://dsld.od.nih.gov/label/302523,vitamin d,125,mcg,625,125,100,mcg,1.25
+302524,https://dsld.od.nih.gov/label/302524,iron,54,mg,300,54,45,mg,1.20
+302710,https://dsld.od.nih.gov/label/302710,niacin (nicotinic acid),500,mg,3125,500,35,mg,14.29
+302718,https://dsld.od.nih.gov/label/302718,vitamin d,125,mcg,625,125,100,mcg,1.25
+302752,https://dsld.od.nih.gov/label/302752,vitamin d,125,mcg,625,125,100,mcg,1.25
+302766,https://dsld.od.nih.gov/label/302766,iron,65,mg,361,65,45,mg,1.44
+303185,https://dsld.od.nih.gov/label/303185,iron,18,mg,100,54,45,mg,1.20
+303205,https://dsld.od.nih.gov/label/303205,vitamin b6,500,mg,29412,500,100,mg,5.00
+303206,https://dsld.od.nih.gov/label/303206,vitamin b6,150,mg,8824,150,100,mg,1.50
+303227,https://dsld.od.nih.gov/label/303227,manganese,10,mg,435,20,11,mg,1.82
+303242,https://dsld.od.nih.gov/label/303242,zinc,45,mg,410,45,40,mg,1.12
+303324,https://dsld.od.nih.gov/label/303324,manganese,12,mg,522,12,11,mg,1.09
+303329,https://dsld.od.nih.gov/label/303329,zinc,60,mg,545,60,40,mg,1.50
+303339,https://dsld.od.nih.gov/label/303339,niacin (nicotinic acid),50,mg,313,50,35,mg,1.43
+303339,https://dsld.od.nih.gov/label/303339,zinc,75,mg,682,75,40,mg,1.88
+303352,https://dsld.od.nih.gov/label/303352,vitamin b6,150,mg,8824,150,100,mg,1.50
+303359,https://dsld.od.nih.gov/label/303359,zinc,75,mg,682,75,40,mg,1.88
+303369,https://dsld.od.nih.gov/label/303369,magnesium,400,mg,95,400,350,mg,1.14
+303376,https://dsld.od.nih.gov/label/303376,vitamin d,125,mcg,625,125,100,mcg,1.25
+303382,https://dsld.od.nih.gov/label/303382,vitamin c,750,mg,833,2250,2000,mg,1.12
+303732,https://dsld.od.nih.gov/label/303732,vitamin d,125,mcg,625,125,100,mcg,1.25
+303858,https://dsld.od.nih.gov/label/303858,vitamin a,7500,mcg,833,7500,3000,mcg,2.50
+303859,https://dsld.od.nih.gov/label/303859,vitamin c,1500,mg,1667,3000,2000,mg,1.50
+303862,https://dsld.od.nih.gov/label/303862,iodine,12500,mcg,8333,12500,1100,mcg,11.36
+303942,https://dsld.od.nih.gov/label/303942,vitamin d,125,mcg,625,125,100,mcg,1.25
+304020,https://dsld.od.nih.gov/label/304020,manganese,4,mg,174,12,11,mg,1.09
+304038,https://dsld.od.nih.gov/label/304038,magnesium,180,mg,43,360,350,mg,1.03
+304039,https://dsld.od.nih.gov/label/304039,magnesium,180,mg,43,360,350,mg,1.03
+304065,https://dsld.od.nih.gov/label/304065,magnesium,400,mg,95,400,350,mg,1.14
+304097,https://dsld.od.nih.gov/label/304097,magnesium,500,mg,119,500,350,mg,1.43
+304108,https://dsld.od.nih.gov/label/304108,iron,65,mg,361,65,45,mg,1.44
+304122,https://dsld.od.nih.gov/label/304122,vitamin d,125,mcg,625,125,100,mcg,1.25
+304123,https://dsld.od.nih.gov/label/304123,vitamin d,250,mcg,1250,250,100,mcg,2.50
+304124,https://dsld.od.nih.gov/label/304124,zinc,50,mg,455,50,40,mg,1.25
+304168,https://dsld.od.nih.gov/label/304168,magnesium,400,mg,95,400,350,mg,1.14
+304184,https://dsld.od.nih.gov/label/304184,vitamin d,125,mcg,625,125,100,mcg,1.25
+304187,https://dsld.od.nih.gov/label/304187,magnesium,500,mg,125,500,350,mg,1.43
+304212,https://dsld.od.nih.gov/label/304212,magnesium,500,mg,125,500,350,mg,1.43
+304217,https://dsld.od.nih.gov/label/304217,vitamin b6,150,mg,7500,300,100,mg,3.00
+304243,https://dsld.od.nih.gov/label/304243,magnesium,600,mg,143,600,350,mg,1.71
+304277,https://dsld.od.nih.gov/label/304277,vitamin b6,103,mg,6059,103,100,mg,1.03
+304406,https://dsld.od.nih.gov/label/304406,manganese,20,mg,870,20,11,mg,1.82
+304416,https://dsld.od.nih.gov/label/304416,niacin (nicotinic acid),400,mg,2500,400,35,mg,11.43
+304449,https://dsld.od.nih.gov/label/304449,vitamin d,125,mcg,625,125,100,mcg,1.25
+304510,https://dsld.od.nih.gov/label/304510,magnesium,420,mg,100,420,350,mg,1.20
+304518,https://dsld.od.nih.gov/label/304518,iodine,30000,mcg,20000,15000,1100,mcg,13.64
+304521,https://dsld.od.nih.gov/label/304521,iodine,25000,mcg,16667,25000,1100,mcg,22.73
+304522,https://dsld.od.nih.gov/label/304522,iodine,3000,mcg,2000,3000,1100,mcg,2.73
+304523,https://dsld.od.nih.gov/label/304523,iodine,6250,mcg,4167,6250,1100,mcg,5.68
+304588,https://dsld.od.nih.gov/label/304588,magnesium,400,mg,95,400,350,mg,1.14
+304589,https://dsld.od.nih.gov/label/304589,magnesium,400,mg,95,400,350,mg,1.14
+304592,https://dsld.od.nih.gov/label/304592,zinc,50,mg,455,50,40,mg,1.25
+304621,https://dsld.od.nih.gov/label/304621,magnesium,420,mg,100,420,350,mg,1.20
+304872,https://dsld.od.nih.gov/label/304872,vitamin d,125,mcg,625,125,100,mcg,1.25
+304926,https://dsld.od.nih.gov/label/304926,magnesium,400,mg,95,400,350,mg,1.14
+304945,https://dsld.od.nih.gov/label/304945,vitamin b6,250,mg,14706,250,100,mg,2.50
+305052,https://dsld.od.nih.gov/label/305052,vitamin a,3000,mcg RAE,333,6000,3000,mcg,2.00
+305187,https://dsld.od.nih.gov/label/305187,vitamin a,7500,mcg RAE,833,7500,3000,mcg,2.50
+305190,https://dsld.od.nih.gov/label/305190,vitamin c,2000,mg,2222,3000,2000,mg,1.50
+305192,https://dsld.od.nih.gov/label/305192,vitamin d,250,mcg,1250,250,100,mcg,2.50
+305195,https://dsld.od.nih.gov/label/305195,vitamin d,125,mcg,625,125,100,mcg,1.25
+305209,https://dsld.od.nih.gov/label/305209,magnesium,450,mg,107,450,350,mg,1.29
+305238,https://dsld.od.nih.gov/label/305238,magnesium,450,mg,107,450,350,mg,1.29
+305549,https://dsld.od.nih.gov/label/305549,vitamin d,150,mcg,750,150,100,mcg,1.50
+305589,https://dsld.od.nih.gov/label/305589,vitamin d,125,mcg,625,125,100,mcg,1.25
+305772,https://dsld.od.nih.gov/label/305772,vitamin d,125,mcg,625,125,100,mcg,1.25
+305892,https://dsld.od.nih.gov/label/305892,vitamin d,125,mcg,625,125,100,mcg,1.25
+305893,https://dsld.od.nih.gov/label/305893,vitamin d,125,mcg,625,125,100,mcg,1.25
+305922,https://dsld.od.nih.gov/label/305922,zinc,80,mg,727,80,40,mg,2.00
+306001,https://dsld.od.nih.gov/label/306001,iron,65,mg,361,65,45,mg,1.44
+306008,https://dsld.od.nih.gov/label/306008,niacin (nicotinic acid),500,mg,3125,500,35,mg,14.29
+306186,https://dsld.od.nih.gov/label/306186,magnesium,431,mg,100,431,350,mg,1.23
+306236,https://dsld.od.nih.gov/label/306236,iron,65,mg,360,65,45,mg,1.44
+306268,https://dsld.od.nih.gov/label/306268,vitamin d,125,mcg,625,125,100,mcg,1.25
+306334,https://dsld.od.nih.gov/label/306334,magnesium,420,mg,100,420,350,mg,1.20
+306365,https://dsld.od.nih.gov/label/306365,niacin (nicotinic acid),500,mg,3130,500,35,mg,14.29
+306370,https://dsld.od.nih.gov/label/306370,iodine,3250,mcg,2170,3250,1100,mcg,2.95
+306407,https://dsld.od.nih.gov/label/306407,zinc,45,mg,410,45,40,mg,1.12
+306409,https://dsld.od.nih.gov/label/306409,vitamin d,250,mcg,1250,250,100,mcg,2.50
+306410,https://dsld.od.nih.gov/label/306410,vitamin d,125,mcg,630,125,100,mcg,1.25
+306414,https://dsld.od.nih.gov/label/306414,vitamin d,125,mcg,630,125,100,mcg,1.25
+306506,https://dsld.od.nih.gov/label/306506,vitamin d,120.8,mcg,604,120.8,100,mcg,1.21
+306544,https://dsld.od.nih.gov/label/306544,vitamin d,2500,IU,750,125,100,mcg,1.25
+306549,https://dsld.od.nih.gov/label/306549,vitamin b6,100,mg,5000,200,100,mg,2.00
+306606,https://dsld.od.nih.gov/label/306606,vitamin d,125,mcg,625,125,100,mcg,1.25
+306724,https://dsld.od.nih.gov/label/306724,vitamin d,125,mcg,625,125,100,mcg,1.25
+306738,https://dsld.od.nih.gov/label/306738,vitamin d,125,mcg,625,125,100,mcg,1.25
+306865,https://dsld.od.nih.gov/label/306865,vitamin d,125,mcg,625,125,100,mcg,1.25
+306878,https://dsld.od.nih.gov/label/306878,iodine,3,mg,2000,3000,1100,mcg,2.73
+306878,https://dsld.od.nih.gov/label/306878,magnesium,500,mg,125,500,350,mg,1.43
+306878,https://dsld.od.nih.gov/label/306878,manganese,15,mg,750,15,11,mg,1.36
+306880,https://dsld.od.nih.gov/label/306880,vitamin c,1500,mg,1667,4500,2000,mg,2.25
+306928,https://dsld.od.nih.gov/label/306928,magnesium,200,mg,48,400,350,mg,1.14
+306933,https://dsld.od.nih.gov/label/306933,vitamin d,125,mcg,625,125,100,mcg,1.25
+307152,https://dsld.od.nih.gov/label/307152,iodine,12500,mcg,8333,12500,1100,mcg,11.36
+307271,https://dsld.od.nih.gov/label/307271,zinc,30,mg,200,60,40,mg,1.50
+307742,https://dsld.od.nih.gov/label/307742,magnesium,166.7,mg,40,500.1,350,mg,1.43
+307749,https://dsld.od.nih.gov/label/307749,vitamin d,125,mcg,625,125,100,mcg,1.25
+307945,https://dsld.od.nih.gov/label/307945,magnesium,643.8,mg,153,643.8,350,mg,1.84
+307979,https://dsld.od.nih.gov/label/307979,vitamin c,800,mg,1333,2400,2000,mg,1.20
+307979,https://dsld.od.nih.gov/label/307979,zinc,30,mg,200,90,40,mg,2.25
+308064,https://dsld.od.nih.gov/label/308064,magnesium,360,mg,86,360,350,mg,1.03
+308114,https://dsld.od.nih.gov/label/308114,folic acid,1.6,mg,400,1600,1000,mcg,1.60
+308151,https://dsld.od.nih.gov/label/308151,vitamin d,125,mcg,625,125,100,mcg,1.25
+308181,https://dsld.od.nih.gov/label/308181,vitamin d,125,mcg,625,125,100,mcg,1.25
+308214,https://dsld.od.nih.gov/label/308214,zinc,50,mg,455,50,40,mg,1.25
+308355,https://dsld.od.nih.gov/label/308355,vitamin d,40,mcg,200,120,100,mcg,1.20
+308439,https://dsld.od.nih.gov/label/308439,magnesium,630,mg,150,630,350,mg,1.80
+308453,https://dsld.od.nih.gov/label/308453,magnesium,133,mg,32,399,350,mg,1.14
+308506,https://dsld.od.nih.gov/label/308506,magnesium,380,mg,90,380,350,mg,1.09
+308656,https://dsld.od.nih.gov/label/308656,magnesium,133,mg,32,399,350,mg,1.14
+308783,https://dsld.od.nih.gov/label/308783,zinc,25,mg,227,50,40,mg,1.25
+308798,https://dsld.od.nih.gov/label/308798,vitamin d,125,mcg,625,125,100,mcg,1.25
+308805,https://dsld.od.nih.gov/label/308805,vitamin b6,125,mg,7353,125,100,mg,1.25
+308809,https://dsld.od.nih.gov/label/308809,vitamin d,125,mcg,625,125,100,mcg,1.25
+308821,https://dsld.od.nih.gov/label/308821,zinc,25,mg,227,50,40,mg,1.25
+308823,https://dsld.od.nih.gov/label/308823,zinc,50,mg,455,50,40,mg,1.25
+308899,https://dsld.od.nih.gov/label/308899,magnesium,400,mg,100,400,350,mg,1.14
+308935,https://dsld.od.nih.gov/label/308935,vitamin d,5000,IU,1250,125,100,mcg,1.25
+308968,https://dsld.od.nih.gov/label/308968,vitamin d,6000,IU,1500,150,100,mcg,1.50
+308982,https://dsld.od.nih.gov/label/308982,manganese,6,mg,300,12,11,mg,1.09
+308990,https://dsld.od.nih.gov/label/308990,manganese,12,mg,600,24,11,mg,2.18
+309242,https://dsld.od.nih.gov/label/309242,vitamin d,150,mcg,750,150,100,mcg,1.50
+309308,https://dsld.od.nih.gov/label/309308,vitamin d,125,mcg,625,125,100,mcg,1.25
+309317,https://dsld.od.nih.gov/label/309317,vitamin c,3000,mg,3330,3000,2000,mg,1.50
+309454,https://dsld.od.nih.gov/label/309454,iodine,30000,mcg,20000,15000,1100,mcg,13.64
+309457,https://dsld.od.nih.gov/label/309457,iodine,12500,mcg,8333,12500,1100,mcg,11.36
+309619,https://dsld.od.nih.gov/label/309619,magnesium,420,mg,100,420,350,mg,1.20
+309683,https://dsld.od.nih.gov/label/309683,iron,150,mg,833,150,45,mg,3.33
+309718,https://dsld.od.nih.gov/label/309718,zinc,50,mg,455,50,40,mg,1.25
+309769,https://dsld.od.nih.gov/label/309769,vitamin c,1606,mg,2008,3212,2000,mg,1.61
+309808,https://dsld.od.nih.gov/label/309808,vitamin d,125,mcg,625,125,100,mcg,1.25
+309846,https://dsld.od.nih.gov/label/309846,magnesium,500,mg,119,500,350,mg,1.43
+309860,https://dsld.od.nih.gov/label/309860,iron,29,mg,161,58,45,mg,1.29
+309972,https://dsld.od.nih.gov/label/309972,vitamin d,250,mcg,1250,250,100,mcg,2.50
+309978,https://dsld.od.nih.gov/label/309978,vitamin d,125,mcg,625,125,100,mcg,1.25
+310013,https://dsld.od.nih.gov/label/310013,magnesium,500,mg,119,500,350,mg,1.43
+310022,https://dsld.od.nih.gov/label/310022,vitamin d,125,mcg,625,125,100,mcg,1.25
+310034,https://dsld.od.nih.gov/label/310034,niacin (nicotinic acid),40,mg NE,250,40,35,mg,1.14
+310042,https://dsld.od.nih.gov/label/310042,magnesium,425,mg,100,425,350,mg,1.21
+310050,https://dsld.od.nih.gov/label/310050,zinc,50,mg,455,50,40,mg,1.25
+310066,https://dsld.od.nih.gov/label/310066,vitamin d,250,mcg,1250,250,100,mcg,2.50
+310089,https://dsld.od.nih.gov/label/310089,zinc,50,mg,455,50,40,mg,1.25
+310094,https://dsld.od.nih.gov/label/310094,niacin (nicotinic acid),100,mg,500,100,35,mg,2.86
+310111,https://dsld.od.nih.gov/label/310111,vitamin d,125,mcg,625,125,100,mcg,1.25
+310198,https://dsld.od.nih.gov/label/310198,vitamin d,5000,IU,1250,125,100,mcg,1.25
+310346,https://dsld.od.nih.gov/label/310346,vitamin d,125,mcg,625,125,100,mcg,1.25
+310347,https://dsld.od.nih.gov/label/310347,vitamin d,250,mcg,1250,250,100,mcg,2.50
+310426,https://dsld.od.nih.gov/label/310426,zinc,69.6,mg,633,69.6,40,mg,1.74
+310435,https://dsld.od.nih.gov/label/310435,vitamin d,125,mcg,625,125,100,mcg,1.25
+310436,https://dsld.od.nih.gov/label/310436,vitamin d,250,mcg,1250,250,100,mcg,2.50
+310464,https://dsld.od.nih.gov/label/310464,iron,50,mg,278,50,45,mg,1.11
+310483,https://dsld.od.nih.gov/label/310483,vitamin d,125,mcg,625,125,100,mcg,1.25
+310484,https://dsld.od.nih.gov/label/310484,vitamin d,125,mcg,625,125,100,mcg,1.25
+310496,https://dsld.od.nih.gov/label/310496,vitamin d,250,mcg,1250,250,100,mcg,2.50
+310551,https://dsld.od.nih.gov/label/310551,vitamin d,250,mcg,1250,250,100,mcg,2.50
+310754,https://dsld.od.nih.gov/label/310754,magnesium,410,mg,98,410,350,mg,1.17
+310764,https://dsld.od.nih.gov/label/310764,manganese,60,mg,2609,60,11,mg,5.45
+310772,https://dsld.od.nih.gov/label/310772,manganese,40,mg,1739,80,11,mg,7.27
+310788,https://dsld.od.nih.gov/label/310788,vitamin d,250,mcg,1250,250,100,mcg,2.50
+310790,https://dsld.od.nih.gov/label/310790,vitamin d,1250,mcg,6250,1250,100,mcg,12.50
+310881,https://dsld.od.nih.gov/label/310881,manganese,8,mg,348,16,11,mg,1.45
+310976,https://dsld.od.nih.gov/label/310976,manganese,25,mg,1087,25,11,mg,2.27
+311943,https://dsld.od.nih.gov/label/311943,zinc,50,mg,450,50,40,mg,1.25
+312852,https://dsld.od.nih.gov/label/312852,magnesium,400,mg,95,400,350,mg,1.14
+312879,https://dsld.od.nih.gov/label/312879,vitamin d,125,mcg,625,125,100,mcg,1.25
+313008,https://dsld.od.nih.gov/label/313008,vitamin d,125,mcg,625,125,100,mcg,1.25
+313027,https://dsld.od.nih.gov/label/313027,magnesium,375,mg,89,375,350,mg,1.07
+313030,https://dsld.od.nih.gov/label/313030,vitamin d,125,mcg,625,125,100,mcg,1.25
+313081,https://dsld.od.nih.gov/label/313081,magnesium,600,mg,143,600,350,mg,1.71
+313105,https://dsld.od.nih.gov/label/313105,vitamin d,125,mcg,625,125,100,mcg,1.25
+313238,https://dsld.od.nih.gov/label/313238,vitamin d,125,mcg,625,125,100,mcg,1.25
+313363,https://dsld.od.nih.gov/label/313363,vitamin d,125,mcg,625,125,100,mcg,1.25
+313364,https://dsld.od.nih.gov/label/313364,vitamin d,125,mcg,625,125,100,mcg,1.25
+313394,https://dsld.od.nih.gov/label/313394,magnesium,400,mg,95,400,350,mg,1.14
+313399,https://dsld.od.nih.gov/label/313399,vitamin d,125,mcg,625,125,100,mcg,1.25
+313403,https://dsld.od.nih.gov/label/313403,zinc,50,mg,455,50,40,mg,1.25
+313418,https://dsld.od.nih.gov/label/313418,vitamin d,140,mcg,700,140,100,mcg,1.40
+313447,https://dsld.od.nih.gov/label/313447,vitamin d,125,mcg,625,125,100,mcg,1.25
+313475,https://dsld.od.nih.gov/label/313475,vitamin d,125,mcg,625,125,100,mcg,1.25
+313476,https://dsld.od.nih.gov/label/313476,iron,65,mg,361,65,45,mg,1.44
+313609,https://dsld.od.nih.gov/label/313609,magnesium,400,mg,95,400,350,mg,1.14
+313643,https://dsld.od.nih.gov/label/313643,magnesium,500,mg,119,500,350,mg,1.43
+313649,https://dsld.od.nih.gov/label/313649,magnesium,500,mg,119,500,350,mg,1.43
+313671,https://dsld.od.nih.gov/label/313671,vitamin d,125,mcg,625,125,100,mcg,1.25
+313713,https://dsld.od.nih.gov/label/313713,zinc,50,mg,455,50,40,mg,1.25
+313716,https://dsld.od.nih.gov/label/313716,vitamin d,250,mcg,1250,250,100,mcg,2.50
+313791,https://dsld.od.nih.gov/label/313791,vitamin d,250,mcg,1250,250,100,mcg,2.50
+313792,https://dsld.od.nih.gov/label/313792,magnesium,500,mg,125,500,350,mg,1.43
+313827,https://dsld.od.nih.gov/label/313827,vitamin d,125,mcg,625,125,100,mcg,1.25
+313828,https://dsld.od.nih.gov/label/313828,vitamin d,125,mcg,625,125,100,mcg,1.25
+313844,https://dsld.od.nih.gov/label/313844,vitamin d,125,mcg,625,125,100,mcg,1.25
+313877,https://dsld.od.nih.gov/label/313877,niacin (nicotinic acid),500,mg,3125,500,35,mg,14.29
+314025,https://dsld.od.nih.gov/label/314025,niacin (nicotinic acid),250,mg,1563,250,35,mg,7.14
+314199,https://dsld.od.nih.gov/label/314199,vitamin d,10000,IU,1250,250,100,mcg,2.50
+314428,https://dsld.od.nih.gov/label/314428,magnesium,133,mg,32,399,350,mg,1.14
+314469,https://dsld.od.nih.gov/label/314469,vitamin d,125,mcg,625,125,100,mcg,1.25
+314526,https://dsld.od.nih.gov/label/314526,magnesium,450,mg,107,450,350,mg,1.29
+314559,https://dsld.od.nih.gov/label/314559,zinc,50,mg,455,50,40,mg,1.25
+314563,https://dsld.od.nih.gov/label/314563,vitamin c,3000,mg,3333,3000,2000,mg,1.50
+314568,https://dsld.od.nih.gov/label/314568,zinc,50,mg,455,50,40,mg,1.25
+314646,https://dsld.od.nih.gov/label/314646,magnesium,400,mg,100,400,350,mg,1.14
+314707,https://dsld.od.nih.gov/label/314707,magnesium,800,mg,200,800,350,mg,2.29
+314742,https://dsld.od.nih.gov/label/314742,vitamin d,125,mcg,625,125,100,mcg,1.25
+314743,https://dsld.od.nih.gov/label/314743,vitamin d,250,mcg,1250,250,100,mcg,2.50
+314814,https://dsld.od.nih.gov/label/314814,magnesium,420,mg,100,420,350,mg,1.20
+314854,https://dsld.od.nih.gov/label/314854,niacin (nicotinic acid),40,mg NE,250,40,35,mg,1.14
+314886,https://dsld.od.nih.gov/label/314886,magnesium,400,mg,95,400,350,mg,1.14
+314887,https://dsld.od.nih.gov/label/314887,magnesium,400,mg,95,400,350,mg,1.14
+314896,https://dsld.od.nih.gov/label/314896,vitamin c,4500,mg,5000,4500,2000,mg,2.25
+314956,https://dsld.od.nih.gov/label/314956,vitamin d,125,mcg,625,125,100,mcg,1.25
+314991,https://dsld.od.nih.gov/label/314991,magnesium,400,mg,95,400,350,mg,1.14
+314996,https://dsld.od.nih.gov/label/314996,magnesium,500,mg,119,500,350,mg,1.43
+315035,https://dsld.od.nih.gov/label/315035,magnesium,400,mg,95,400,350,mg,1.14
+315052,https://dsld.od.nih.gov/label/315052,zinc,50,mg,455,50,40,mg,1.25
+315053,https://dsld.od.nih.gov/label/315053,vitamin d,125,mcg,625,125,100,mcg,1.25
+315114,https://dsld.od.nih.gov/label/315114,manganese,75,mg,3750,225,11,mg,20.45
+315115,https://dsld.od.nih.gov/label/315115,manganese,75,mg,3750,225,11,mg,20.45
+315144,https://dsld.od.nih.gov/label/315144,magnesium,250,mg,63,500,350,mg,1.43
+315199,https://dsld.od.nih.gov/label/315199,iron,29,mg,161,58,45,mg,1.29
+315276,https://dsld.od.nih.gov/label/315276,magnesium,200,mg,50,400,350,mg,1.14
+315276,https://dsld.od.nih.gov/label/315276,manganese,7,mg,350,14,11,mg,1.27
+315407,https://dsld.od.nih.gov/label/315407,magnesium,375,mg,94,750,350,mg,2.14
+315408,https://dsld.od.nih.gov/label/315408,manganese,33,mg,1650,33,11,mg,3.00
+315487,https://dsld.od.nih.gov/label/315487,vitamin d,125,mcg,625,125,100,mcg,1.25
+315556,https://dsld.od.nih.gov/label/315556,vitamin d,5000,IU,1250,125,100,mcg,1.25
+315558,https://dsld.od.nih.gov/label/315558,iron,60,mg,333,60,45,mg,1.33
+315558,https://dsld.od.nih.gov/label/315558,vitamin d,5000,IU,1250,125,100,mcg,1.25
+315791,https://dsld.od.nih.gov/label/315791,vitamin d,125,mcg,625,125,100,mcg,1.25
+315834,https://dsld.od.nih.gov/label/315834,vitamin d,250,mcg,1250,250,100,mcg,2.50
+316051,https://dsld.od.nih.gov/label/316051,vitamin d,375,mcg,1875,125,100,mcg,1.25
+316055,https://dsld.od.nih.gov/label/316055,vitamin d,125,mcg,625,125,100,mcg,1.25
+316056,https://dsld.od.nih.gov/label/316056,vitamin d,250,mcg,1250,250,100,mcg,2.50
+316078,https://dsld.od.nih.gov/label/316078,vitamin d,125,mcg,630,125,100,mcg,1.25
+316097,https://dsld.od.nih.gov/label/316097,vitamin d,200,mcg,1000,200,100,mcg,2.00
+316105,https://dsld.od.nih.gov/label/316105,vitamin d,125,mcg,625,125,100,mcg,1.25
+316109,https://dsld.od.nih.gov/label/316109,vitamin d,125,mcg,625,125,100,mcg,1.25
+316111,https://dsld.od.nih.gov/label/316111,magnesium,431,mg,110,431,350,mg,1.23
+316112,https://dsld.od.nih.gov/label/316112,magnesium,721,mg,180,721,350,mg,2.06
+316128,https://dsld.od.nih.gov/label/316128,magnesium,482.6,mg,121,482.6,350,mg,1.38
+316219,https://dsld.od.nih.gov/label/316219,vitamin d,125,mcg,625,250,100,mcg,2.50
+316219,https://dsld.od.nih.gov/label/316219,zinc,50,mg,333,100,40,mg,2.50
+316278,https://dsld.od.nih.gov/label/316278,vitamin d,125,mcg,625,125,100,mcg,1.25
+316285,https://dsld.od.nih.gov/label/316285,zinc,25,mg,227,50,40,mg,1.25
+316292,https://dsld.od.nih.gov/label/316292,vitamin b6,500,mg,29412,500,100,mg,5.00
+316305,https://dsld.od.nih.gov/label/316305,manganese,20,mg,867,20,11,mg,1.82
+316347,https://dsld.od.nih.gov/label/316347,vitamin d,125,mcg,625,125,100,mcg,1.25
+316390,https://dsld.od.nih.gov/label/316390,vitamin d,125,mcg,625,125,100,mcg,1.25
+316392,https://dsld.od.nih.gov/label/316392,vitamin d,125,mcg,625,125,100,mcg,1.25
+316613,https://dsld.od.nih.gov/label/316613,vitamin d,5000,IU,625,125,100,mcg,1.25
+316638,https://dsld.od.nih.gov/label/316638,vitamin d,125,mcg,625,125,100,mcg,1.25
+316665,https://dsld.od.nih.gov/label/316665,zinc,50,mg,333,50,40,mg,1.25
+316667,https://dsld.od.nih.gov/label/316667,magnesium,250,mg,60,500,350,mg,1.43
+316969,https://dsld.od.nih.gov/label/316969,vitamin d,125,mcg,625,125,100,mcg,1.25
+316984,https://dsld.od.nih.gov/label/316984,zinc,50,mg,333,50,40,mg,1.25
+317058,https://dsld.od.nih.gov/label/317058,vitamin a,5000,mcg RAE,556,5000,3000,mcg,1.67
+317063,https://dsld.od.nih.gov/label/317063,magnesium,400,mg,95,400,350,mg,1.14
+317257,https://dsld.od.nih.gov/label/317257,magnesium,400,mg,95,400,350,mg,1.14
+317331,https://dsld.od.nih.gov/label/317331,magnesium,500,mg,119,500,350,mg,1.43
+317354,https://dsld.od.nih.gov/label/317354,vitamin d,125,mcg,625,125,100,mcg,1.25
+317355,https://dsld.od.nih.gov/label/317355,vitamin d,250,mcg,1250,250,100,mcg,2.50
+317359,https://dsld.od.nih.gov/label/317359,vitamin d,125,mcg,625,125,100,mcg,1.25
+317362,https://dsld.od.nih.gov/label/317362,zinc,50,mg,455,50,40,mg,1.25
+317392,https://dsld.od.nih.gov/label/317392,vitamin d,120.8,mcg,600,120.8,100,mcg,1.21
+317566,https://dsld.od.nih.gov/label/317566,vitamin d,125,mcg,625,125,100,mcg,1.25
+317665,https://dsld.od.nih.gov/label/317665,magnesium,400,mg,95,400,350,mg,1.14
+317769,https://dsld.od.nih.gov/label/317769,vitamin b6,200,mg,11765,200,100,mg,2.00
+317770,https://dsld.od.nih.gov/label/317770,vitamin b6,250,mg,14706,250,100,mg,2.50
+317817,https://dsld.od.nih.gov/label/317817,iron,65,mg,361,65,45,mg,1.44
+317881,https://dsld.od.nih.gov/label/317881,iodine,12.5,mg,8333,12500,1100,mcg,11.36
+317903,https://dsld.od.nih.gov/label/317903,iron,11.3,mg,63,45.2,45,mg,1.00
+317903,https://dsld.od.nih.gov/label/317903,magnesium,100,mg,24,400,350,mg,1.14
+317946,https://dsld.od.nih.gov/label/317946,niacin (nicotinic acid),40,mg NE,250,40,35,mg,1.14
+317959,https://dsld.od.nih.gov/label/317959,vitamin d,125,mcg,625,250,100,mcg,2.50
+317980,https://dsld.od.nih.gov/label/317980,vitamin d,300,mcg,1500,300,100,mcg,3.00
+318000,https://dsld.od.nih.gov/label/318000,vitamin d,125,mcg,625,125,100,mcg,1.25
+318005,https://dsld.od.nih.gov/label/318005,zinc,50,mg,455,50,40,mg,1.25
+318035,https://dsld.od.nih.gov/label/318035,magnesium,530,mg,126,530,350,mg,1.51
+318072,https://dsld.od.nih.gov/label/318072,vitamin d,125,mcg,650,125,100,mcg,1.25
+318094,https://dsld.od.nih.gov/label/318094,vitamin d,125,mcg,625,125,100,mcg,1.25
+318127,https://dsld.od.nih.gov/label/318127,magnesium,400,mg,95,400,350,mg,1.14
+318152,https://dsld.od.nih.gov/label/318152,magnesium,500,mg,119,500,350,mg,1.43
+318155,https://dsld.od.nih.gov/label/318155,iron,65,mg,361,65,45,mg,1.44
+318162,https://dsld.od.nih.gov/label/318162,magnesium,400,mg,95,400,350,mg,1.14
+318201,https://dsld.od.nih.gov/label/318201,vitamin d,125,mcg,625,125,100,mcg,1.25
+318208,https://dsld.od.nih.gov/label/318208,vitamin d,157.5,mcg,788,157.5,100,mcg,1.57
+318220,https://dsld.od.nih.gov/label/318220,magnesium,400,mg,95,400,350,mg,1.14
+318250,https://dsld.od.nih.gov/label/318250,magnesium,500,mg,119,500,350,mg,1.43
+318251,https://dsld.od.nih.gov/label/318251,magnesium,400,mg,95,400,350,mg,1.14
+318261,https://dsld.od.nih.gov/label/318261,magnesium,400,mg,95,400,350,mg,1.14
+318328,https://dsld.od.nih.gov/label/318328,magnesium,400,mg,95,400,350,mg,1.14
+318346,https://dsld.od.nih.gov/label/318346,zinc,50,mg,455,50,40,mg,1.25
+318384,https://dsld.od.nih.gov/label/318384,magnesium,241.3,mg,60,482.6,350,mg,1.38
+318390,https://dsld.od.nih.gov/label/318390,vitamin d,125,mcg,625,125,100,mcg,1.25
+318392,https://dsld.od.nih.gov/label/318392,zinc,50,mg,455,50,40,mg,1.25
+318395,https://dsld.od.nih.gov/label/318395,zinc,100,mg,657,50,40,mg,1.25
+318490,https://dsld.od.nih.gov/label/318490,vitamin d,125,mcg,625,125,100,mcg,1.25
+318557,https://dsld.od.nih.gov/label/318557,magnesium,400,mg,95,400,350,mg,1.14
+318679,https://dsld.od.nih.gov/label/318679,vitamin d,125,mcg,625,125,100,mcg,1.25
+318754,https://dsld.od.nih.gov/label/318754,zinc,50,mg,455,50,40,mg,1.25
+318760,https://dsld.od.nih.gov/label/318760,vitamin d,125,mcg,630,125,100,mcg,1.25
+318877,https://dsld.od.nih.gov/label/318877,zinc,50,mg,455,50,40,mg,1.25
+318898,https://dsld.od.nih.gov/label/318898,magnesium,500,mg,119,500,350,mg,1.43
+318928,https://dsld.od.nih.gov/label/318928,manganese,50,mg,2174,50,11,mg,4.55
+319030,https://dsld.od.nih.gov/label/319030,magnesium,300,mg,71,600,350,mg,1.71
+319030,https://dsld.od.nih.gov/label/319030,vitamin b6,125,mg,7353,250,100,mg,2.50
+319065,https://dsld.od.nih.gov/label/319065,magnesium,450,mg,110,450,350,mg,1.29
+319139,https://dsld.od.nih.gov/label/319139,magnesium,400,mg,95,400,350,mg,1.14
+319183,https://dsld.od.nih.gov/label/319183,iron,85,mg,472,85,45,mg,1.89
+319184,https://dsld.od.nih.gov/label/319184,iron,85,mg,472,85,45,mg,1.89
+319186,https://dsld.od.nih.gov/label/319186,iron,85,mg,472,85,45,mg,1.89
+319189,https://dsld.od.nih.gov/label/319189,magnesium,420,mg,100,420,350,mg,1.20
+319196,https://dsld.od.nih.gov/label/319196,vitamin d,125,mcg,625,125,100,mcg,1.25
+319199,https://dsld.od.nih.gov/label/319199,magnesium,200,mg,48,400,350,mg,1.14
+319225,https://dsld.od.nih.gov/label/319225,magnesium,400,mg,95,400,350,mg,1.14
+319233,https://dsld.od.nih.gov/label/319233,vitamin d,125,mcg,625,125,100,mcg,1.25
+319242,https://dsld.od.nih.gov/label/319242,magnesium,400,mg,95,400,350,mg,1.14
+319247,https://dsld.od.nih.gov/label/319247,vitamin d,125,mcg,625,125,100,mcg,1.25
+319644,https://dsld.od.nih.gov/label/319644,magnesium,450,mg,107,450,350,mg,1.29
+319745,https://dsld.od.nih.gov/label/319745,magnesium,420,mg,100,420,350,mg,1.20
+319791,https://dsld.od.nih.gov/label/319791,magnesium,360,mg,86,360,350,mg,1.03
+319813,https://dsld.od.nih.gov/label/319813,vitamin d,125,mcg,625,125,100,mcg,1.25
+319862,https://dsld.od.nih.gov/label/319862,niacin (nicotinic acid),35,mg,219,105,35,mg,3.00
+319894,https://dsld.od.nih.gov/label/319894,vitamin d,125,mcg,625,125,100,mcg,1.25
+319923,https://dsld.od.nih.gov/label/319923,vitamin d,125,mcg,625,125,100,mcg,1.25
+319925,https://dsld.od.nih.gov/label/319925,vitamin d,250,mcg,1250,250,100,mcg,2.50
+319927,https://dsld.od.nih.gov/label/319927,vitamin d,125,mcg,625,125,100,mcg,1.25
+320009,https://dsld.od.nih.gov/label/320009,vitamin d,125,mcg,625,125,100,mcg,1.25
+320040,https://dsld.od.nih.gov/label/320040,magnesium,400,mg,95,400,350,mg,1.14
+320061,https://dsld.od.nih.gov/label/320061,magnesium,120,mg,28,360,350,mg,1.03
+320080,https://dsld.od.nih.gov/label/320080,magnesium,450,mg,107,450,350,mg,1.29
+320101,https://dsld.od.nih.gov/label/320101,vitamin d,125,mcg,625,125,100,mcg,1.25
+320390,https://dsld.od.nih.gov/label/320390,vitamin a,6110,mcg,679,6110,3000,mcg,2.04
+320476,https://dsld.od.nih.gov/label/320476,vitamin d,125,mcg,625,125,100,mcg,1.25
+320536,https://dsld.od.nih.gov/label/320536,vitamin b6,125,mg,7353,125,100,mg,1.25
+320642,https://dsld.od.nih.gov/label/320642,zinc,50,mg,455,50,40,mg,1.25
+320761,https://dsld.od.nih.gov/label/320761,vitamin c,833,mg,930,2499,2000,mg,1.25
+320924,https://dsld.od.nih.gov/label/320924,zinc,50,mg,455,50,40,mg,1.25
+321060,https://dsld.od.nih.gov/label/321060,zinc,50,mg,333,50,40,mg,1.25
+321082,https://dsld.od.nih.gov/label/321082,magnesium,422,mg,100,422,350,mg,1.21
+321082,https://dsld.od.nih.gov/label/321082,zinc,50,mg,455,50,40,mg,1.25
+321109,https://dsld.od.nih.gov/label/321109,vitamin d,125,mcg,625,125,100,mcg,1.25
+321248,https://dsld.od.nih.gov/label/321248,magnesium,400,mg,100,400,350,mg,1.14
+321250,https://dsld.od.nih.gov/label/321250,vitamin d,125,mcg,625,125,100,mcg,1.25
+321256,https://dsld.od.nih.gov/label/321256,folic acid,3000,mcg,750,3000,1000,mcg,3.00
+321276,https://dsld.od.nih.gov/label/321276,magnesium,225,mg,54,450,350,mg,1.29
+321349,https://dsld.od.nih.gov/label/321349,magnesium,575,mg,137,575,350,mg,1.64
+321384,https://dsld.od.nih.gov/label/321384,magnesium,386,mg,92,386,350,mg,1.10
+321395,https://dsld.od.nih.gov/label/321395,vitamin d,125,mcg,625,125,100,mcg,1.25
+321425,https://dsld.od.nih.gov/label/321425,magnesium,470,mg,112,470,350,mg,1.34
+321613,https://dsld.od.nih.gov/label/321613,vitamin d,125,mcg,625,125,100,mcg,1.25
+321720,https://dsld.od.nih.gov/label/321720,zinc,50,mg,455,50,40,mg,1.25
+321793,https://dsld.od.nih.gov/label/321793,zinc,45,mg,409,45,40,mg,1.12
+321805,https://dsld.od.nih.gov/label/321805,folic acid,12750,mcg DFE,3188,7500,1000,mcg,7.50
+321883,https://dsld.od.nih.gov/label/321883,vitamin d,125,mcg,625,125,100,mcg,1.25
+321951,https://dsld.od.nih.gov/label/321951,magnesium,166.7,mg,40,500.1,350,mg,1.43
+321984,https://dsld.od.nih.gov/label/321984,vitamin d,125,mcg,625,125,100,mcg,1.25
+322055,https://dsld.od.nih.gov/label/322055,magnesium,500,mg,120,500,350,mg,1.43
+322125,https://dsld.od.nih.gov/label/322125,zinc,50,mg,333,50,40,mg,1.25
+322150,https://dsld.od.nih.gov/label/322150,vitamin d,250,mcg,1250,250,100,mcg,2.50
+322161,https://dsld.od.nih.gov/label/322161,manganese,10,mg,435,30,11,mg,2.73
+322163,https://dsld.od.nih.gov/label/322163,magnesium,420,mg,100,420,350,mg,1.20
+322175,https://dsld.od.nih.gov/label/322175,vitamin d,125,mcg,625,125,100,mcg,1.25
+322180,https://dsld.od.nih.gov/label/322180,vitamin d,250,mcg,1250,250,100,mcg,2.50
+322208,https://dsld.od.nih.gov/label/322208,magnesium,180,mg,43,360,350,mg,1.03
+322220,https://dsld.od.nih.gov/label/322220,vitamin d,125,mcg,625,125,100,mcg,1.25
+322299,https://dsld.od.nih.gov/label/322299,magnesium,200,mg,50,400,350,mg,1.14
+322299,https://dsld.od.nih.gov/label/322299,vitamin b6,100,mg,5000,200,100,mg,2.00
+322317,https://dsld.od.nih.gov/label/322317,magnesium,243,mg,58,486,350,mg,1.39
+322320,https://dsld.od.nih.gov/label/322320,magnesium,260,mg,62,520,350,mg,1.49
+322430,https://dsld.od.nih.gov/label/322430,magnesium,420,mg,100,420,350,mg,1.20
+322515,https://dsld.od.nih.gov/label/322515,magnesium,200,mg,48,400,350,mg,1.14
+322522,https://dsld.od.nih.gov/label/322522,vitamin d,125,mcg,625,125,100,mcg,1.25
+322598,https://dsld.od.nih.gov/label/322598,magnesium,500,mg,119,500,350,mg,1.43
+322598,https://dsld.od.nih.gov/label/322598,manganese,40,mg,1739,40,11,mg,3.64
+322598,https://dsld.od.nih.gov/label/322598,vitamin b6,200,mg,11764,200,100,mg,2.00
+322601,https://dsld.od.nih.gov/label/322601,magnesium,500,mg,119,500,350,mg,1.43
+322601,https://dsld.od.nih.gov/label/322601,manganese,40,mg,1739,40,11,mg,3.64
+322625,https://dsld.od.nih.gov/label/322625,iron,85,mg,472,85,45,mg,1.89
+322628,https://dsld.od.nih.gov/label/322628,vitamin d,125,mcg,625,125,100,mcg,1.25
+322662,https://dsld.od.nih.gov/label/322662,magnesium,500,mg,119,500,350,mg,1.43
+322674,https://dsld.od.nih.gov/label/322674,niacin (nicotinic acid),50,mg NE,313,50,35,mg,1.43
+322694,https://dsld.od.nih.gov/label/322694,niacin (nicotinic acid),50,mg,313,50,35,mg,1.43
+322696,https://dsld.od.nih.gov/label/322696,vitamin c,2600,mg,2889,2600,2000,mg,1.30
+322898,https://dsld.od.nih.gov/label/322898,vitamin d,200,mcg,1000,200,100,mcg,2.00
+322921,https://dsld.od.nih.gov/label/322921,magnesium,500,mg,119,500,350,mg,1.43
+322922,https://dsld.od.nih.gov/label/322922,magnesium,500,mg,119,500,350,mg,1.43
+322948,https://dsld.od.nih.gov/label/322948,zinc,50,mg,455,50,40,mg,1.25
+323006,https://dsld.od.nih.gov/label/323006,magnesium,280,mg,67,560,350,mg,1.60
+323009,https://dsld.od.nih.gov/label/323009,magnesium,400,mg,95,400,350,mg,1.14
+323015,https://dsld.od.nih.gov/label/323015,zinc,30,mg,273,60,40,mg,1.50
+323021,https://dsld.od.nih.gov/label/323021,vitamin d,125,mcg,625,125,100,mcg,1.25
+323045,https://dsld.od.nih.gov/label/323045,vitamin d,125,mcg,625,125,100,mcg,1.25
+323046,https://dsld.od.nih.gov/label/323046,vitamin d,250,mcg,1250,250,100,mcg,2.50
+323233,https://dsld.od.nih.gov/label/323233,vitamin d,125,mcg,625,125,100,mcg,1.25
+323320,https://dsld.od.nih.gov/label/323320,vitamin d,250,mcg,1250,250,100,mcg,2.50
+323348,https://dsld.od.nih.gov/label/323348,vitamin d,250,mcg,1250,250,100,mcg,2.50
+323359,https://dsld.od.nih.gov/label/323359,vitamin d,125,mcg,625,125,100,mcg,1.25
+323411,https://dsld.od.nih.gov/label/323411,vitamin d,120.8,mcg,605,120.8,100,mcg,1.21
+323508,https://dsld.od.nih.gov/label/323508,vitamin d,250,mcg,1250,250,100,mcg,2.50
+323522,https://dsld.od.nih.gov/label/323522,vitamin d,125,mcg,625,125,100,mcg,1.25
+323523,https://dsld.od.nih.gov/label/323523,vitamin d,125,mcg,625,125,100,mcg,1.25
+323539,https://dsld.od.nih.gov/label/323539,vitamin d,125,mcg,625,125,100,mcg,1.25
+323567,https://dsld.od.nih.gov/label/323567,magnesium,200,mg,48,400,350,mg,1.14
+323568,https://dsld.od.nih.gov/label/323568,magnesium,200,mg,48,400,350,mg,1.14
+323626,https://dsld.od.nih.gov/label/323626,niacin (nicotinic acid),500,mg,3125,500,35,mg,14.29
+323668,https://dsld.od.nih.gov/label/323668,magnesium,200,mg,48,400,350,mg,1.14
+323707,https://dsld.od.nih.gov/label/323707,zinc,50,mg,455,50,40,mg,1.25
+323737,https://dsld.od.nih.gov/label/323737,niacin (nicotinic acid),40,mg,250,40,35,mg,1.14
+323757,https://dsld.od.nih.gov/label/323757,magnesium,500,mg,125,500,350,mg,1.43
+323758,https://dsld.od.nih.gov/label/323758,magnesium,500,mg,119,500,350,mg,1.43
+323861,https://dsld.od.nih.gov/label/323861,magnesium,500,mg,125,500,350,mg,1.43
+323877,https://dsld.od.nih.gov/label/323877,vitamin d,10000,IU,2500,250,100,mcg,2.50
+323878,https://dsld.od.nih.gov/label/323878,vitamin d,5000,IU,1250,125,100,mcg,1.25
+325599,https://dsld.od.nih.gov/label/325599,magnesium,400,mg,95,400,350,mg,1.14
+325644,https://dsld.od.nih.gov/label/325644,vitamin d,125,mcg,625,125,100,mcg,1.25
+325648,https://dsld.od.nih.gov/label/325648,niacin (nicotinic acid),40,mg,250,40,35,mg,1.14
+325679,https://dsld.od.nih.gov/label/325679,vitamin d,62.5,mcg,313,125,100,mcg,1.25
+325684,https://dsld.od.nih.gov/label/325684,iron,60,mg,333,60,45,mg,1.33
+325697,https://dsld.od.nih.gov/label/325697,vitamin d,62.5,mcg,313,125,100,mcg,1.25
+325714,https://dsld.od.nih.gov/label/325714,magnesium,360,mg,86,360,350,mg,1.03
+325714,https://dsld.od.nih.gov/label/325714,manganese,24,mg,1043,24,11,mg,2.18
+325723,https://dsld.od.nih.gov/label/325723,manganese,500,mg,21739,22.6,11,mg,2.06
+325749,https://dsld.od.nih.gov/label/325749,zinc,30,mg,273,60,40,mg,1.50
+325767,https://dsld.od.nih.gov/label/325767,iodine,30000,mcg,20000,15000,1100,mcg,13.64
+325768,https://dsld.od.nih.gov/label/325768,iodine,12500,mcg,8333,12500,1100,mcg,11.36
+325829,https://dsld.od.nih.gov/label/325829,vitamin d,125,mcg,625,125,100,mcg,1.25
+325845,https://dsld.od.nih.gov/label/325845,magnesium,500,mg,119,500,350,mg,1.43
+325858,https://dsld.od.nih.gov/label/325858,magnesium,380,mg,90,760,350,mg,2.17
+325885,https://dsld.od.nih.gov/label/325885,magnesium,500,mg,125,500,350,mg,1.43
+325928,https://dsld.od.nih.gov/label/325928,magnesium,500,mg,119,500,350,mg,1.43
+325934,https://dsld.od.nih.gov/label/325934,magnesium,500,mg,119,500,350,mg,1.43
+325996,https://dsld.od.nih.gov/label/325996,magnesium,500,mg,119,500,350,mg,1.43
+326144,https://dsld.od.nih.gov/label/326144,vitamin a,7500,mcg,833,4500,3000,mcg,1.50
+326150,https://dsld.od.nih.gov/label/326150,vitamin c,5000,mg,5556,5000,2000,mg,2.50
+326158,https://dsld.od.nih.gov/label/326158,zinc,50,mg,455,50,40,mg,1.25
+326179,https://dsld.od.nih.gov/label/326179,niacin (nicotinic acid),50,mg,313,50,35,mg,1.43
+326189,https://dsld.od.nih.gov/label/326189,zinc,50,mg,455,50,40,mg,1.25
+326251,https://dsld.od.nih.gov/label/326251,vitamin d,125,mcg,625,125,100,mcg,1.25
+326293,https://dsld.od.nih.gov/label/326293,vitamin d,125,mcg,625,125,100,mcg,1.25
+326294,https://dsld.od.nih.gov/label/326294,vitamin d,250,mcg,1250,250,100,mcg,2.50
+326302,https://dsld.od.nih.gov/label/326302,vitamin d,125,mcg,625,125,100,mcg,1.25
+326324,https://dsld.od.nih.gov/label/326324,vitamin d,250,mcg,1250,250,100,mcg,2.50
+326416,https://dsld.od.nih.gov/label/326416,vitamin d,125,mcg,625,125,100,mcg,1.25
+326515,https://dsld.od.nih.gov/label/326515,vitamin d,250,mcg,1250,250,100,mcg,2.50
+326663,https://dsld.od.nih.gov/label/326663,magnesium,400,mg,95,400,350,mg,1.14
+326674,https://dsld.od.nih.gov/label/326674,vitamin d,125,mcg,625,250,100,mcg,2.50
+326938,https://dsld.od.nih.gov/label/326938,vitamin d,125,mcg,625,125,100,mcg,1.25
+327064,https://dsld.od.nih.gov/label/327064,zinc,45,mg,300,45,40,mg,1.12
+327080,https://dsld.od.nih.gov/label/327080,vitamin b6,160,mg,9411,160,100,mg,1.60
+327093,https://dsld.od.nih.gov/label/327093,magnesium,136,mg,32,408,350,mg,1.17
+327095,https://dsld.od.nih.gov/label/327095,magnesium,500,mg,119,500,350,mg,1.43
+327118,https://dsld.od.nih.gov/label/327118,magnesium,600,mg,150,600,350,mg,1.71
+327140,https://dsld.od.nih.gov/label/327140,vitamin d,125,mcg,625,125,100,mcg,1.25
+327141,https://dsld.od.nih.gov/label/327141,magnesium,500,mg,119,500,350,mg,1.43
+327141,https://dsld.od.nih.gov/label/327141,vitamin d,125,mcg,625,125,100,mcg,1.25
+327153,https://dsld.od.nih.gov/label/327153,magnesium,420,mg,100,420,350,mg,1.20
+327179,https://dsld.od.nih.gov/label/327179,vitamin d,250,mcg,1250,250,100,mcg,2.50
+327183,https://dsld.od.nih.gov/label/327183,vitamin d,125,mcg,625,125,100,mcg,1.25
+327184,https://dsld.od.nih.gov/label/327184,vitamin d,125,mcg,625,125,100,mcg,1.25
+327211,https://dsld.od.nih.gov/label/327211,vitamin d,125,mcg,625,125,100,mcg,1.25
+327213,https://dsld.od.nih.gov/label/327213,magnesium,500,mg,119,500,350,mg,1.43
+327213,https://dsld.od.nih.gov/label/327213,vitamin d,125,mcg,625,125,100,mcg,1.25
+327410,https://dsld.od.nih.gov/label/327410,magnesium,386,mg,92,386,350,mg,1.10
+327588,https://dsld.od.nih.gov/label/327588,vitamin d,125,mcg,625,125,100,mcg,1.25
+327620,https://dsld.od.nih.gov/label/327620,magnesium,500,mg,119,500,350,mg,1.43
+327644,https://dsld.od.nih.gov/label/327644,vitamin d,125,mcg,625,125,100,mcg,1.25
+327681,https://dsld.od.nih.gov/label/327681,vitamin d,250,mcg,1250,250,100,mcg,2.50
+327707,https://dsld.od.nih.gov/label/327707,vitamin a,7500,mcg RAE,833,7500,3000,mcg,2.50
+327710,https://dsld.od.nih.gov/label/327710,vitamin d,125,mcg,625,125,100,mcg,1.25
+327760,https://dsld.od.nih.gov/label/327760,vitamin d,125,mcg,625,125,100,mcg,1.25
+327904,https://dsld.od.nih.gov/label/327904,magnesium,250,mg,60,500,350,mg,1.43
+327906,https://dsld.od.nih.gov/label/327906,magnesium,250,mg,60,500,350,mg,1.43
+327933,https://dsld.od.nih.gov/label/327933,magnesium,500,mg,119,500,350,mg,1.43
+327934,https://dsld.od.nih.gov/label/327934,magnesium,300,mg,71,600,350,mg,1.71
+327934,https://dsld.od.nih.gov/label/327934,zinc,30,mg,273,60,40,mg,1.50
+328078,https://dsld.od.nih.gov/label/328078,iron,50,mg,278,50,45,mg,1.11
+328086,https://dsld.od.nih.gov/label/328086,vitamin d,125,mcg,625,125,100,mcg,1.25
+328196,https://dsld.od.nih.gov/label/328196,magnesium,200,mg,48,400,350,mg,1.14
+328303,https://dsld.od.nih.gov/label/328303,iodine,2,mg,1333,2000,1100,mcg,1.82
+328343,https://dsld.od.nih.gov/label/328343,vitamin d,125,mcg,625,125,100,mcg,1.25
+328359,https://dsld.od.nih.gov/label/328359,zinc,50,mg,455,50,40,mg,1.25
+328436,https://dsld.od.nih.gov/label/328436,magnesium,400,mg,95,400,350,mg,1.14
+328436,https://dsld.od.nih.gov/label/328436,vitamin d,200,mcg,1000,200,100,mcg,2.00
+328449,https://dsld.od.nih.gov/label/328449,magnesium,200,mg,48,400,350,mg,1.14
+328487,https://dsld.od.nih.gov/label/328487,niacin (nicotinic acid),40,mg NE,250,40,35,mg,1.14
+328504,https://dsld.od.nih.gov/label/328504,zinc,50,mg,455,50,40,mg,1.25
+328515,https://dsld.od.nih.gov/label/328515,magnesium,420,mg,100,420,350,mg,1.20
+328515,https://dsld.od.nih.gov/label/328515,vitamin b6,105,mg,6176,105,100,mg,1.05
+328516,https://dsld.od.nih.gov/label/328516,magnesium,420,mg,100,420,350,mg,1.20
+328516,https://dsld.od.nih.gov/label/328516,vitamin b6,105,mg,6176,105,100,mg,1.05
+328517,https://dsld.od.nih.gov/label/328517,magnesium,420,mg,100,420,350,mg,1.20
+328517,https://dsld.od.nih.gov/label/328517,vitamin b6,105,mg,6176,105,100,mg,1.05
+328518,https://dsld.od.nih.gov/label/328518,magnesium,420,mg,100,420,350,mg,1.20
+328518,https://dsld.od.nih.gov/label/328518,vitamin b6,105,mg,6176,105,100,mg,1.05
+328519,https://dsld.od.nih.gov/label/328519,magnesium,420,mg,100,420,350,mg,1.20
+328519,https://dsld.od.nih.gov/label/328519,vitamin b6,105,mg,6167,105,100,mg,1.05
+328565,https://dsld.od.nih.gov/label/328565,magnesium,500,mg,119,500,350,mg,1.43
+328680,https://dsld.od.nih.gov/label/328680,magnesium,500,mg,119,500,350,mg,1.43
+328709,https://dsld.od.nih.gov/label/328709,zinc,50,mg,455,50,40,mg,1.25
+328760,https://dsld.od.nih.gov/label/328760,vitamin d,125,mcg,625,125,100,mcg,1.25
+328793,https://dsld.od.nih.gov/label/328793,vitamin b6,250,mg,14706,250,100,mg,2.50
+328870,https://dsld.od.nih.gov/label/328870,magnesium,420,mg,100,420,350,mg,1.20
+328939,https://dsld.od.nih.gov/label/328939,magnesium,500,mg,119,500,350,mg,1.43
+329030,https://dsld.od.nih.gov/label/329030,magnesium,380,mg,90,380,350,mg,1.09
+329041,https://dsld.od.nih.gov/label/329041,magnesium,420,mg,100,420,350,mg,1.20
+329113,https://dsld.od.nih.gov/label/329113,vitamin d,125,mcg,625,125,100,mcg,1.25
+329202,https://dsld.od.nih.gov/label/329202,magnesium,500,mg,119,500,350,mg,1.43
+329285,https://dsld.od.nih.gov/label/329285,vitamin d,5000,IU,625,125,100,mcg,1.25
+329290,https://dsld.od.nih.gov/label/329290,vitamin d,5000,IU,1250,125,100,mcg,1.25
+329553,https://dsld.od.nih.gov/label/329553,magnesium,375,mg,100,375,350,mg,1.07
+329720,https://dsld.od.nih.gov/label/329720,magnesium,500,mg,119,500,350,mg,1.43
+329884,https://dsld.od.nih.gov/label/329884,magnesium,400,mg,95,400,350,mg,1.14
+330093,https://dsld.od.nih.gov/label/330093,vitamin a,7500,mcg RAE,833,7500,3000,mcg,2.50
+330125,https://dsld.od.nih.gov/label/330125,vitamin d,125,mcg,630,125,100,mcg,1.25
+330745,https://dsld.od.nih.gov/label/330745,iodine,1950,mcg,1300,1950,1100,mcg,1.77
+331071,https://dsld.od.nih.gov/label/331071,vitamin d,125,mcg,625,125,100,mcg,1.25
+331107,https://dsld.od.nih.gov/label/331107,vitamin d,250,mcg,1250,250,100,mcg,2.50
+331274,https://dsld.od.nih.gov/label/331274,zinc,51,mg,464,51,40,mg,1.27
+331362,https://dsld.od.nih.gov/label/331362,magnesium,450,mg,113,450,350,mg,1.29
+331362,https://dsld.od.nih.gov/label/331362,zinc,80,mg,533,80,40,mg,2.00
+331465,https://dsld.od.nih.gov/label/331465,magnesium,500,mg,119,500,350,mg,1.43
+331547,https://dsld.od.nih.gov/label/331547,vitamin d,125,mcg,625,125,100,mcg,1.25
+331622,https://dsld.od.nih.gov/label/331622,vitamin d,125,mcg,625,125,100,mcg,1.25
+331623,https://dsld.od.nih.gov/label/331623,vitamin d,250,mcg,1250,250,100,mcg,2.50
+331642,https://dsld.od.nih.gov/label/331642,zinc,50,mg,455,50,40,mg,1.25
+331950,https://dsld.od.nih.gov/label/331950,magnesium,500,mg,119,500,350,mg,1.43
+332167,https://dsld.od.nih.gov/label/332167,magnesium,400,mg,95,400,350,mg,1.14
+332169,https://dsld.od.nih.gov/label/332169,zinc,35,mg,316,70,40,mg,1.75
+332196,https://dsld.od.nih.gov/label/332196,iron,65,mg,361,65,45,mg,1.44
+332419,https://dsld.od.nih.gov/label/332419,vitamin c,4100,mg,4556,4100,2000,mg,2.05
+332429,https://dsld.od.nih.gov/label/332429,magnesium,400,mg,95,400,350,mg,1.14
+332430,https://dsld.od.nih.gov/label/332430,magnesium,500,mg,119,500,350,mg,1.43
+332447,https://dsld.od.nih.gov/label/332447,magnesium,400,mg,95,400,350,mg,1.14
+332568,https://dsld.od.nih.gov/label/332568,magnesium,400,mg,95,400,350,mg,1.14
+332569,https://dsld.od.nih.gov/label/332569,magnesium,400,mg,95,400,350,mg,1.14
+332574,https://dsld.od.nih.gov/label/332574,magnesium,400,mg,95,400,350,mg,1.14
+332604,https://dsld.od.nih.gov/label/332604,magnesium,425,mg,101,425,350,mg,1.21
+332615,https://dsld.od.nih.gov/label/332615,zinc,50,mg,455,50,40,mg,1.25
+332628,https://dsld.od.nih.gov/label/332628,magnesium,420,mg,100,420,350,mg,1.20
+332636,https://dsld.od.nih.gov/label/332636,magnesium,420,mg,100,420,350,mg,1.20
+332647,https://dsld.od.nih.gov/label/332647,niacin (nicotinic acid),100,mg,625,100,35,mg,2.86
+332691,https://dsld.od.nih.gov/label/332691,iron,65,mg,361,65,45,mg,1.44
+332736,https://dsld.od.nih.gov/label/332736,magnesium,420,mg,100,420,350,mg,1.20
+332775,https://dsld.od.nih.gov/label/332775,vitamin b6,200,mg,11765,200,100,mg,2.00
+332781,https://dsld.od.nih.gov/label/332781,vitamin d,125,mcg,625,125,100,mcg,1.25
+332789,https://dsld.od.nih.gov/label/332789,vitamin d,125,mcg,625,125,100,mcg,1.25
+332799,https://dsld.od.nih.gov/label/332799,zinc,50,mg,455,50,40,mg,1.25
+332830,https://dsld.od.nih.gov/label/332830,manganese,40,mg,1739,20,11,mg,1.82
+332856,https://dsld.od.nih.gov/label/332856,magnesium,500,mg,119,500,350,mg,1.43
+332856,https://dsld.od.nih.gov/label/332856,vitamin b6,150,mg,8824,150,100,mg,1.50
+332868,https://dsld.od.nih.gov/label/332868,magnesium,450,mg,107,450,350,mg,1.29
+332908,https://dsld.od.nih.gov/label/332908,magnesium,250,mg,60,500,350,mg,1.43
+332944,https://dsld.od.nih.gov/label/332944,iodine,10000,mcg,6667,10000,1100,mcg,9.09
+333080,https://dsld.od.nih.gov/label/333080,vitamin d,125,mcg,625,125,100,mcg,1.25
+333222,https://dsld.od.nih.gov/label/333222,magnesium,250,mg,60,500,350,mg,1.43
+333226,https://dsld.od.nih.gov/label/333226,magnesium,500,mg,119,500,350,mg,1.43
+333231,https://dsld.od.nih.gov/label/333231,vitamin c,2500,mg,2778,2500,2000,mg,1.25
+333254,https://dsld.od.nih.gov/label/333254,magnesium,500,mg,119,500,350,mg,1.43
+333254,https://dsld.od.nih.gov/label/333254,zinc,50,mg,455,50,40,mg,1.25
+333258,https://dsld.od.nih.gov/label/333258,zinc,50,mg,455,50,40,mg,1.25
+333310,https://dsld.od.nih.gov/label/333310,magnesium,500,mg,119,500,350,mg,1.43
+333311,https://dsld.od.nih.gov/label/333311,magnesium,500,mg,119,500,350,mg,1.43
+333314,https://dsld.od.nih.gov/label/333314,magnesium,600,mg,143,600,350,mg,1.71
+333316,https://dsld.od.nih.gov/label/333316,zinc,50,mg,455,50,40,mg,1.25
+333438,https://dsld.od.nih.gov/label/333438,vitamin d,125,mcg,625,125,100,mcg,1.25
+333440,https://dsld.od.nih.gov/label/333440,vitamin d,112.5,mcg,563,112.5,100,mcg,1.12
+333442,https://dsld.od.nih.gov/label/333442,vitamin d,125,mcg,625,125,100,mcg,1.25
+333459,https://dsld.od.nih.gov/label/333459,vitamin d,125,mcg,625,125,100,mcg,1.25
+333473,https://dsld.od.nih.gov/label/333473,vitamin d,125,mcg,625,125,100,mcg,1.25
+333491,https://dsld.od.nih.gov/label/333491,vitamin d,125,mcg,625,125,100,mcg,1.25
+333513,https://dsld.od.nih.gov/label/333513,vitamin d,125,mcg,625,125,100,mcg,1.25
+333514,https://dsld.od.nih.gov/label/333514,magnesium,400,mg,95,400,350,mg,1.14
+333526,https://dsld.od.nih.gov/label/333526,vitamin b6,250,mg,14706,250,100,mg,2.50
+333537,https://dsld.od.nih.gov/label/333537,magnesium,500,mg,119,500,350,mg,1.43
+333546,https://dsld.od.nih.gov/label/333546,vitamin d,250,mcg,1250,250,100,mcg,2.50
+333557,https://dsld.od.nih.gov/label/333557,magnesium,482.6,mg,115,482.6,350,mg,1.38
+333587,https://dsld.od.nih.gov/label/333587,zinc,50,mg,455,50,40,mg,1.25
+333588,https://dsld.od.nih.gov/label/333588,zinc,50,mg,455,50,40,mg,1.25
+333599,https://dsld.od.nih.gov/label/333599,magnesium,420,mg,100,420,350,mg,1.20
+333680,https://dsld.od.nih.gov/label/333680,zinc,50,mg,450,50,40,mg,1.25
+333681,https://dsld.od.nih.gov/label/333681,zinc,50,mg,450,50,40,mg,1.25
+333758,https://dsld.od.nih.gov/label/333758,magnesium,500,mg,119,500,350,mg,1.43
+333974,https://dsld.od.nih.gov/label/333974,magnesium,450,mg,107,450,350,mg,1.29
+334040,https://dsld.od.nih.gov/label/334040,magnesium,200,mg,50,400,350,mg,1.14
+334060,https://dsld.od.nih.gov/label/334060,zinc,50,mg,455,50,40,mg,1.25
+334220,https://dsld.od.nih.gov/label/334220,vitamin d,125,mcg,625,125,100,mcg,1.25
+334282,https://dsld.od.nih.gov/label/334282,zinc,50,mg,455,50,40,mg,1.25
+334310,https://dsld.od.nih.gov/label/334310,niacin (nicotinic acid),40,mg NE,250,40,35,mg,1.14
+334468,https://dsld.od.nih.gov/label/334468,magnesium,500,mg,120,500,350,mg,1.43
+334594,https://dsld.od.nih.gov/label/334594,magnesium,450,mg,113,450,350,mg,1.29
+334722,https://dsld.od.nih.gov/label/334722,magnesium,400,mg,95,400,350,mg,1.14
+334762,https://dsld.od.nih.gov/label/334762,vitamin a,4,mg,444,4000,3000,mcg,1.33
+334878,https://dsld.od.nih.gov/label/334878,vitamin a,7500,mcg RAE,830,7500,3000,mcg,2.50
+334889,https://dsld.od.nih.gov/label/334889,magnesium,500,mg,119,500,350,mg,1.43
+334900,https://dsld.od.nih.gov/label/334900,vitamin a,4500,mcg RAE,500,4500,3000,mcg,1.50
+334981,https://dsld.od.nih.gov/label/334981,magnesium,500,mg,119,500,350,mg,1.43
+334991,https://dsld.od.nih.gov/label/334991,vitamin d,125,mcg,625,125,100,mcg,1.25
+335050,https://dsld.od.nih.gov/label/335050,magnesium,500,mg,119,500,350,mg,1.43
+335147,https://dsld.od.nih.gov/label/335147,vitamin d,125,mcg,625,125,100,mcg,1.25
+335210,https://dsld.od.nih.gov/label/335210,magnesium,400,mg,95,400,350,mg,1.14
+335269,https://dsld.od.nih.gov/label/335269,magnesium,400,mg,95,400,350,mg,1.14
+335272,https://dsld.od.nih.gov/label/335272,magnesium,450,mg,107,450,350,mg,1.29
+335273,https://dsld.od.nih.gov/label/335273,magnesium,400,mg,95,400,350,mg,1.14
+335277,https://dsld.od.nih.gov/label/335277,vitamin d,125,mcg,625,125,100,mcg,1.25
+335408,https://dsld.od.nih.gov/label/335408,vitamin d,123,mcg,615,123,100,mcg,1.23
+335447,https://dsld.od.nih.gov/label/335447,vitamin d,125,mcg,625,125,100,mcg,1.25
+335487,https://dsld.od.nih.gov/label/335487,vitamin d,250,mcg,1250,250,100,mcg,2.50
+335489,https://dsld.od.nih.gov/label/335489,vitamin d,125,mcg,625,125,100,mcg,1.25
+335580,https://dsld.od.nih.gov/label/335580,vitamin d,500,mcg,2500,500,100,mcg,5.00
+335607,https://dsld.od.nih.gov/label/335607,iron,106,mg,589,106,45,mg,2.36
+335620,https://dsld.od.nih.gov/label/335620,magnesium,200,mg,48,600,350,mg,1.71
+335625,https://dsld.od.nih.gov/label/335625,magnesium,200,mg,48,600,350,mg,1.71
+335625,https://dsld.od.nih.gov/label/335625,zinc,16,mg,145,48,40,mg,1.20
+335651,https://dsld.od.nih.gov/label/335651,zinc,50000,mcg,455,50,40,mg,1.25
+335685,https://dsld.od.nih.gov/label/335685,vitamin d,125,mcg,630,125,100,mcg,1.25
+335734,https://dsld.od.nih.gov/label/335734,zinc,45,mg,409,45,40,mg,1.12
+335737,https://dsld.od.nih.gov/label/335737,vitamin d,125,mcg,625,125,100,mcg,1.25
+335810,https://dsld.od.nih.gov/label/335810,niacin (nicotinic acid),50,mg,312,50,35,mg,1.43
+335838,https://dsld.od.nih.gov/label/335838,magnesium,510,mg,121,510,350,mg,1.46
+335840,https://dsld.od.nih.gov/label/335840,zinc,100,mg,909,100,40,mg,2.50
+335950,https://dsld.od.nih.gov/label/335950,zinc,75,mg,681,75,40,mg,1.88
+336008,https://dsld.od.nih.gov/label/336008,zinc,50,mg,455,50,40,mg,1.25
+336261,https://dsld.od.nih.gov/label/336261,niacin (nicotinic acid),100,mg,625,100,35,mg,2.86
+336261,https://dsld.od.nih.gov/label/336261,vitamin d,125,mcg,625,125,100,mcg,1.25
+336553,https://dsld.od.nih.gov/label/336553,magnesium,480,mg,114,480,350,mg,1.37
+336605,https://dsld.od.nih.gov/label/336605,magnesium,400,mg,95,400,350,mg,1.14
+336608,https://dsld.od.nih.gov/label/336608,zinc,80,mg,540,80,40,mg,2.00
+336624,https://dsld.od.nih.gov/label/336624,vitamin d,125,mcg,625,125,100,mcg,1.25
+336685,https://dsld.od.nih.gov/label/336685,vitamin c,4000,mg,6666,4000,2000,mg,2.00
+336695,https://dsld.od.nih.gov/label/336695,zinc,25,mg,167,50,40,mg,1.25
+336795,https://dsld.od.nih.gov/label/336795,vitamin d,125,mcg,625,125,100,mcg,1.25
+336808,https://dsld.od.nih.gov/label/336808,magnesium,500,mg,119,500,350,mg,1.43
+336811,https://dsld.od.nih.gov/label/336811,magnesium,400,mg,95,400,350,mg,1.14
+336819,https://dsld.od.nih.gov/label/336819,vitamin d,125,mcg,625,125,100,mcg,1.25
+336897,https://dsld.od.nih.gov/label/336897,vitamin d,125,mcg,625,125,100,mcg,1.25
+336940,https://dsld.od.nih.gov/label/336940,magnesium,420,mg,100,420,350,mg,1.20
+336951,https://dsld.od.nih.gov/label/336951,magnesium,500,mg,125,500,350,mg,1.43
+337082,https://dsld.od.nih.gov/label/337082,iron,60,mg,333,60,45,mg,1.33
+337083,https://dsld.od.nih.gov/label/337083,iron,60,mg,333,60,45,mg,1.33
+337096,https://dsld.od.nih.gov/label/337096,vitamin a,7500,mcg,833,7500,3000,mcg,2.50
+337100,https://dsld.od.nih.gov/label/337100,vitamin d,125,mcg,625,125,100,mcg,1.25
+337126,https://dsld.od.nih.gov/label/337126,niacin (nicotinic acid),40,mg NE,250,40,35,mg,1.14
+337132,https://dsld.od.nih.gov/label/337132,zinc,50,mg,455,50,40,mg,1.25
+337141,https://dsld.od.nih.gov/label/337141,vitamin d,375,mcg,1875,125,100,mcg,1.25
+337268,https://dsld.od.nih.gov/label/337268,vitamin b6,250,mg,14706,250,100,mg,2.50
+337270,https://dsld.od.nih.gov/label/337270,magnesium,750,mg,179,750,350,mg,2.14
+337274,https://dsld.od.nih.gov/label/337274,vitamin d,125,mcg,625,125,100,mcg,1.25
+337286,https://dsld.od.nih.gov/label/337286,magnesium,500,mg,119,500,350,mg,1.43
+337401,https://dsld.od.nih.gov/label/337401,niacin (nicotinic acid),40,mg,250,40,35,mg,1.14
+337541,https://dsld.od.nih.gov/label/337541,magnesium,400,mg,95,400,350,mg,1.14
+337583,https://dsld.od.nih.gov/label/337583,magnesium,400,mg,95,400,350,mg,1.14
+337611,https://dsld.od.nih.gov/label/337611,niacin (nicotinic acid),50,mg,312,50,35,mg,1.43
+337612,https://dsld.od.nih.gov/label/337612,niacin (nicotinic acid),500,mg,3125,500,35,mg,14.29
+337625,https://dsld.od.nih.gov/label/337625,vitamin d,125,mcg,625,125,100,mcg,1.25
+337650,https://dsld.od.nih.gov/label/337650,vitamin d,125,mcg,625,125,100,mcg,1.25
+337652,https://dsld.od.nih.gov/label/337652,vitamin d,125,mcg,625,125,100,mcg,1.25
+337705,https://dsld.od.nih.gov/label/337705,magnesium,400,mg,95,400,350,mg,1.14
+337784,https://dsld.od.nih.gov/label/337784,vitamin d,125,mcg,625,125,100,mcg,1.25
+337817,https://dsld.od.nih.gov/label/337817,vitamin d,125,mcg,625,125,100,mcg,1.25
+337829,https://dsld.od.nih.gov/label/337829,vitamin a,7500,mcg,833,7500,3000,mcg,2.50
+337837,https://dsld.od.nih.gov/label/337837,magnesium,300,mg,71,600,350,mg,1.71
+337854,https://dsld.od.nih.gov/label/337854,vitamin c,2.35,Gram(s),2611,2350,2000,mg,1.18
+338071,https://dsld.od.nih.gov/label/338071,vitamin d,62.5,mcg,313,125,100,mcg,1.25
+338071,https://dsld.od.nih.gov/label/338071,zinc,22.5,mg,205,45,40,mg,1.12
+338091,https://dsld.od.nih.gov/label/338091,vitamin d,125,mcg,625,125,100,mcg,1.25
+338165,https://dsld.od.nih.gov/label/338165,magnesium,383,mg,91,383,350,mg,1.09
+338206,https://dsld.od.nih.gov/label/338206,iron,60,mg,333,60,45,mg,1.33
+338261,https://dsld.od.nih.gov/label/338261,magnesium,500,mg,119,500,350,mg,1.43
+338271,https://dsld.od.nih.gov/label/338271,magnesium,500,mg,119,500,350,mg,1.43
+338306,https://dsld.od.nih.gov/label/338306,magnesium,500,mg,119,500,350,mg,1.43
+338307,https://dsld.od.nih.gov/label/338307,magnesium,500,mg,119,500,350,mg,1.43
+338425,https://dsld.od.nih.gov/label/338425,vitamin d,250,mcg,1250,250,100,mcg,2.50
+338474,https://dsld.od.nih.gov/label/338474,magnesium,400,mg,95,400,350,mg,1.14
+338479,https://dsld.od.nih.gov/label/338479,magnesium,500,mg,119,500,350,mg,1.43
+338695,https://dsld.od.nih.gov/label/338695,vitamin d,125,mcg,625,125,100,mcg,1.25
+338930,https://dsld.od.nih.gov/label/338930,magnesium,400,mg,100,400,350,mg,1.14
+338991,https://dsld.od.nih.gov/label/338991,magnesium,500,mg,119,500,350,mg,1.43
+338991,https://dsld.od.nih.gov/label/338991,zinc,50,mg,455,50,40,mg,1.25
+338998,https://dsld.od.nih.gov/label/338998,magnesium,400,mg,95,400,350,mg,1.14
+338998,https://dsld.od.nih.gov/label/338998,vitamin b6,125,mg,7353,125,100,mg,1.25
+340257,https://dsld.od.nih.gov/label/340257,manganese,35,mg,1522,70,11,mg,6.36
+340290,https://dsld.od.nih.gov/label/340290,manganese,16,mg,696,16,11,mg,1.45
+341228,https://dsld.od.nih.gov/label/341228,vitamin d,125,mcg,625,125,100,mcg,1.25

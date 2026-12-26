@@ -7,6 +7,7 @@ import { Sprig } from "@/components/CategoryMark";
 import { SiteOnly } from "@/components/SiteOnly";
 import { JsonLd } from "@/components/JsonLd";
 import { CHECKER_PATH } from "@/lib/checker";
+import { STUDY_PATH } from "@/data/label-study";
 import { organizationGraph, SHARE_IMAGES } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
@@ -140,6 +141,15 @@ function Footer() {
                   className="hover:text-on-forest"
                 >
                   Brand reviews
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={STUDY_PATH}
+                  data-track-click="footer:label-study"
+                  className="hover:text-on-forest"
+                >
+                  Supplement label study
                 </Link>
               </li>
               <li>
