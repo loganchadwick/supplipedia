@@ -56,6 +56,7 @@ const NAV = [
   { href: "/supplements", label: "A–Z" },
   { href: "/guides", label: "Guides" },
   { href: CHECKER_PATH, label: "Checker" },
+  { href: "/supplement-recalls", label: "Recalls" },
   { href: "/how-we-rate", label: "How we rate" },
   { href: "/disclosure", label: "Disclosure" },
 ];
@@ -148,6 +149,15 @@ function Footer() {
                   className="hover:text-on-forest"
                 >
                   Supplement interaction checker
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/supplement-recalls"
+                  data-track-click="footer:recalls"
+                  className="hover:text-on-forest"
+                >
+                  Recalls and FDA warnings
                 </Link>
               </li>
               <li>

@@ -43,8 +43,12 @@
     }
   ],
 
-  // Copies Google Search Console results into D1 every day at 12:30 UTC.
-  "triggers": { "crons": ["30 12 * * *"] },
+  // Holds the finished list for /supplement-recalls (worker/recalls.ts).
+  "kv_namespaces": [{ "binding": "RECALLS", "id": "0e05e4a161054c6b900a8d5846679cc7" }],
+
+  // 12:30 UTC copies Google Search Console results into D1. 12:45 UTC updates
+  // the recalls list.
+  "triggers": { "crons": ["30 12 * * *", "45 12 * * *"] },
 
   "observability": {
     "enabled": true,
@@ -57,6 +61,7 @@
   // mix with production analytics. Preview URLs are public unless Access
   // is enabled on the Worker.
   "previews": {
+    "kv_namespaces": [{ "binding": "RECALLS", "id": "c66dbcfbd49f40ecbbc017e4231c93ef" }],
     "d1_databases": [
       {
         "binding": "DB",
