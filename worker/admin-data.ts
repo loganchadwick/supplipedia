@@ -556,6 +556,10 @@ function bump(map: Map<string, number>, key: string, amount = 1): void {
   map.set(key, (map.get(key) || 0) + amount);
 }
 
+/** Leaves out the site owner's own browsers (see admin.ts). */
+const NOT_OWNER =
+  "(visitor_id IS NULL OR visitor_id NOT IN (SELECT visitor_id FROM owner_browsers))";
+
 export async function loadHits(
   db: D1Database,
   startUtc: string | null,
@@ -573,6 +577,7 @@ export async function loadHits(
          AND status_code = 200
          AND method <> 'HEAD'
          AND content_type LIKE '%text/html%'
+         AND ${NOT_OWNER}
          ${options.skipConfirmedBots ? "AND traffic_class <> 'confirmed_bot'" : ""}
        ORDER BY created_at DESC, id DESC
        ${options.limit ? `LIMIT ${options.limit}` : ""}`;
@@ -594,13 +599,15 @@ export async function loadClicks(
        FROM click_events
        WHERE created_at >= ? AND created_at < ?
          AND path NOT LIKE '/admin%'
-         AND path NOT LIKE '/stack-checker%'`
+         AND path NOT LIKE '/stack-checker%'
+         AND ${NOT_OWNER}`
     : `SELECT created_at, event_type, path, target_url, target_host, label,
               traffic_class, is_bot, visitor_id
        FROM click_events
        WHERE created_at < ?
          AND path NOT LIKE '/admin%'
-         AND path NOT LIKE '/stack-checker%'`;
+         AND path NOT LIKE '/stack-checker%'
+         AND ${NOT_OWNER}`;
   const statement = startUtc
     ? db.prepare(sql).bind(startUtc, endUtc)
     : db.prepare(sql).bind(endUtc);

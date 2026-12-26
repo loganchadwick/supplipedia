@@ -1030,6 +1030,7 @@ async function quality(db: D1Database, state: ReportState): Promise<Report> {
     title: `${plural(out.length, "visit")} did not look like a person`,
     content: `${partialNote(data)}<section><h2>Counted and left out</h2>
       <p>A visit counts as a person when it uses an ordinary browser on a home, office or phone network, and either came from another site or opened more than one page.</p>
+      <p class="hint">Your own visits never appear in any report. A browser is treated as yours once you have opened this dashboard in it.</p>
       ${table<(typeof rows)[number]>(
         [
           { heading: "Classification", value: (row) => row.label },
